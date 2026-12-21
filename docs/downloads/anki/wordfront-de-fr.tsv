@@ -1,0 +1,511 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#deck:Wordfront German
+#tags column:3
+hallo	salut (à l’arrivée)<br><small>/haˈloː/</small><br><br>Hallo, Lale!<br><small>Salut, Lale !</small>	wordfront de a1 a1-01
+guten Morgen	bonjour (le matin)<br><small>/ˌɡuːtn̩ ˈmɔʁɡn̩/</small><br><br>Guten Morgen, Timo!<br><small>Bonjour, Timo ! (le matin)</small>	wordfront de a1 a1-01
+guten Tag	bonjour<br><small>/ˌɡuːtn̩ ˈtaːk/</small><br><br>Guten Tag, Frau Lind!<br><small>Bonjour, madame Lind !</small>	wordfront de a1 a1-01
+guten Abend	bonsoir<br><small>/ˌɡuːtn̩ ˈaːbn̩t/</small><br><br>Guten Abend, Jona!<br><small>Bonsoir, Jona !</small>	wordfront de a1 a1-01
+tschüss	salut (au départ)<br><small>/tʃʏs/</small><br><br>Tschüss, Nora!<br><small>Salut, Nora ! (au départ)</small>	wordfront de a1 a1-01
+auf Wiedersehen	au revoir<br><small>/aʊ̯f ˈviːdɐˌzeːən/</small><br><br>Auf Wiedersehen, Herr Dorn!<br><small>Au revoir, monsieur Dorn !</small>	wordfront de a1 a1-01
+ich	je<br><small>/ɪç/</small><br><br>Ich bin Tom.<br><small>Je suis Tom.</small>	wordfront de a1 a1-02
+heißen	s’appeler<br><small>/ˈhaɪ̯sn̩/</small><br><br>Ich heiße Bo.<br><small>Je m’appelle Bo.</small>	wordfront de a1 a1-02
+der Name	nom<br><small>/ˈnaːmə/</small><br><br>Mein Name ist Ina.<br><small>Je m’appelle Ina.</small>	wordfront de a1 a1-02
+der Vorname	prénom<br><small>/ˈfoːɐ̯ˌnaːmə/</small><br><br>Mein Vorname ist Emma.<br><small>Mon prénom est Emma.</small>	wordfront de a1 a1-02
+der Nachname	nom de famille<br><small>/ˈnaːxˌnaːmə/</small><br><br>Mein Nachname ist Grau.<br><small>Mon nom de famille est Grau.</small>	wordfront de a1 a1-02
+du	tu<br><small>/duː/</small><br><br>Wie heißt du?<br><small>Comment t’appelles-tu ?</small>	wordfront de a1 a1-02
+kommen	venir<br><small>/ˈkɔmən/</small><br><br>Wir kommen aus Wien.<br><small>Nous venons de Vienne.</small>	wordfront de a1 a1-03
+aus	de (provenance)<br><small>/aʊ̯s/</small><br><br>Ali kommt aus Bern.<br><small>Ali vient de Berne.</small>	wordfront de a1 a1-03
+woher	d’où<br><small>/voˈheːɐ̯/</small><br><br>Woher kommt Mio?<br><small>D’où vient Mio ?</small>	wordfront de a1 a1-03
+die Stadt	ville<br><small>/ʃtat/</small><br><br>Bonn ist eine Stadt.<br><small>Bonn est une ville.</small>	wordfront de a1 a1-03
+das Land	pays<br><small>/lant/</small><br><br>Peru ist ein Land.<br><small>Le Pérou est un pays.</small>	wordfront de a1 a1-03
+wir	nous<br><small>/viːɐ̯/</small><br><br>Wir kommen aus Oslo.<br><small>Nous venons d’Oslo.</small>	wordfront de a1 a1-03
+sprechen	parler<br><small>/ˈʃpʁɛçn̩/</small><br><br>Du sprichst Polnisch.<br><small>Tu parles polonais.</small>	wordfront de a1 a1-04
+Deutsch	allemand<br><small>/dɔʏ̯tʃ/</small><br><br>Jana spricht Deutsch.<br><small>Jana parle allemand.</small>	wordfront de a1 a1-04
+Englisch	anglais<br><small>/ˈɛŋlɪʃ/</small><br><br>Ben spricht Englisch.<br><small>Ben parle anglais.</small>	wordfront de a1 a1-04
+Französisch	français<br><small>/fʁanˈtsøːzɪʃ/</small><br><br>Ich spreche Französisch.<br><small>Je parle français.</small>	wordfront de a1 a1-04
+auch	aussi<br><small>/aʊ̯x/</small><br><br>Ich spreche auch Italienisch.<br><small>Je parle aussi italien.</small>	wordfront de a1 a1-04
+ein bisschen	un peu<br><small>/aɪ̯n ˈbɪsçən/</small><br><br>Wir sprechen ein bisschen Deutsch.<br><small>Nous parlons un peu allemand.</small>	wordfront de a1 a1-04
+wie	comment<br><small>/viː/</small><br><br>Wie geht es Kim?<br><small>Comment va Kim ?</small>	wordfront de a1 a1-06
+dir	toi (datif)<br><small>/diːɐ̯/</small><br><br>Wie geht es dir heute?<br><small>Comment vas-tu aujourd’hui ?</small>	wordfront de a1 a1-06
+mir	moi (datif)<br><small>/miːɐ̯/</small><br><br>Mir geht es gut.<br><small>Je vais bien.</small>	wordfront de a1 a1-06
+gut	bon ; bien<br><small>/ɡuːt/</small><br><br>Heute geht es Liv gut.<br><small>Liv va bien aujourd’hui.</small>	wordfront de a1 a1-06
+schlecht	mauvais ; mal<br><small>/ʃlɛçt/</small><br><br>Mir geht es heute schlecht.<br><small>Je vais mal aujourd’hui.</small>	wordfront de a1 a1-06
+danke	merci<br><small>/ˈdaŋkə/</small><br><br>Danke, mir geht es gut.<br><small>Merci, je vais bien.</small>	wordfront de a1 a1-06
+das Jahr	année<br><small>/jaːɐ̯/</small><br><br>Ida ist zehn Jahre alt.<br><small>Ida a dix ans.</small>	wordfront de a1 a1-07
+alt	âgé ; vieux<br><small>/alt/</small><br><br>Wie alt ist Tia?<br><small>Quel âge a Tia ?</small>	wordfront de a1 a1-07
+die Nummer	numéro<br><small>/ˈnʊmɐ/</small><br><br>Meine Nummer endet auf zwei.<br><small>Mon numéro se termine par deux.</small>	wordfront de a1 a1-07
+null	zéro<br><small>/nʊl/</small><br><br>Die Nummer beginnt mit null.<br><small>Le numéro commence par zéro.</small>	wordfront de a1 a1-07
+zwei	deux<br><small>/tsvaɪ̯/</small><br><br>Die letzten Ziffern sind zwei, null.<br><small>Les derniers chiffres sont deux, zéro.</small>	wordfront de a1 a1-07
+acht	huit<br><small>/axt/</small><br><br>Pia ist acht Jahre alt.<br><small>Pia a huit ans.</small>	wordfront de a1 a1-07
+zwanzig	vingt<br><small>/ˈtsvantsɪç/</small><br><br>Enno ist zwanzig.<br><small>Enno a vingt ans.</small>	wordfront de a1 a1-07
+die Familie	famille<br><small>/faˈmiːli̯ə/</small><br><br>Meine Familie wohnt in Ulm.<br><small>Ma famille habite à Ulm.</small>	wordfront de a1 a1-08
+die Mutter	mère<br><small>/ˈmʊtɐ/</small><br><br>Meine Mutter heißt Ria.<br><small>Ma mère s’appelle Ria.</small>	wordfront de a1 a1-08
+der Vater	père<br><small>/ˈfaːtɐ/</small><br><br>Mein Vater kommt aus Linz.<br><small>Mon père vient de Linz.</small>	wordfront de a1 a1-08
+das Kind	enfant<br><small>/kɪnt/</small><br><br>Das Kind heißt Ari.<br><small>L’enfant s’appelle Ari.</small>	wordfront de a1 a1-08
+der Bruder	frère<br><small>/ˈbʁuːdɐ/</small><br><br>Mein Bruder ist acht.<br><small>Mon frère a huit ans.</small>	wordfront de a1 a1-08
+die Schwester	sœur<br><small>/ˈʃvɛstɐ/</small><br><br>Meine Schwester spricht Englisch.<br><small>Ma sœur parle anglais.</small>	wordfront de a1 a1-08
+der Beruf	métier<br><small>/bəˈʁuːf/</small><br><br>Was bist du von Beruf?<br><small>Quel est ton métier ?</small>	wordfront de a1 a1-09
+der Koch	cuisinier<br><small>/kɔx/</small><br><br>Mein Vater ist Koch.<br><small>Mon père est cuisinier.</small>	wordfront de a1 a1-09
+die Köchin	cuisinière<br><small>/ˈkœçɪn/</small><br><br>Mila ist Köchin.<br><small>Mila est cuisinière.</small>	wordfront de a1 a1-09
+der Lehrer	enseignant<br><small>/ˈleːʁɐ/</small><br><br>Herr Beck ist Lehrer.<br><small>Monsieur Beck est enseignant.</small>	wordfront de a1 a1-09
+die Lehrerin	enseignante<br><small>/ˈleːʁəʁɪn/</small><br><br>Meine Mutter ist Lehrerin.<br><small>Ma mère est enseignante.</small>	wordfront de a1 a1-09
+arbeiten	travailler<br><small>/ˈaʁbaɪ̯tn̩/</small><br><br>Wir arbeiten in Graz.<br><small>Nous travaillons à Graz.</small>	wordfront de a1 a1-09
+der Kaffee	café<br><small>/ˈkafeː/</small><br><br>Einen Kaffee, bitte.<br><small>Un café, s’il vous plaît.</small>	wordfront de a1 a1-11
+der Tee	thé<br><small>/teː/</small><br><br>Der Tee ist heiß.<br><small>Le thé est chaud.</small>	wordfront de a1 a1-11
+das Wasser	eau<br><small>/ˈvasɐ/</small><br><br>Ein Glas Wasser, bitte.<br><small>Un verre d’eau, s’il vous plaît.</small>	wordfront de a1 a1-11
+die Tasse	tasse<br><small>/ˈtasə/</small><br><br>Ich möchte eine Tasse Tee.<br><small>Je voudrais une tasse de thé.</small>	wordfront de a1 a1-11
+bitte	s’il vous plaît<br><small>/ˈbɪtə/</small><br><br>Wasser, bitte.<br><small>De l’eau, s’il vous plaît.</small>	wordfront de a1 a1-11
+ich möchte	je voudrais<br><small>/ɪç ˈmœçtə/</small><br><br>Ich möchte Wasser, bitte.<br><small>Je voudrais de l’eau, s’il vous plaît.</small>	wordfront de a1 a1-11
+gern	volontiers<br><small>/ɡɛʁn/</small><br><br>Ich trinke gern Tee.<br><small>J’aime boire du thé.</small>	wordfront de a1 a1-12
+lieber	de préférence<br><small>/ˈliːbɐ/</small><br><br>Nora trinkt lieber Wasser.<br><small>Nora préfère boire de l’eau.</small>	wordfront de a1 a1-12
+nicht	ne… pas<br><small>/nɪçt/</small><br><br>Ich koche nicht gern.<br><small>Je n’aime pas cuisiner.</small>	wordfront de a1 a1-12
+trinken	boire<br><small>/ˈtʁɪŋkn̩/</small><br><br>Mia trinkt Tee.<br><small>Mia boit du thé.</small>	wordfront de a1 a1-12
+lesen	lire<br><small>/ˈleːzn̩/</small><br><br>Juri liest gern.<br><small>Juri aime lire.</small>	wordfront de a1 a1-12
+kochen	cuisiner<br><small>/ˈkɔxn̩/</small><br><br>Wir kochen gern.<br><small>Nous aimons cuisiner.</small>	wordfront de a1 a1-12
+die Suppe	soupe<br><small>/ˈzʊpə/</small><br><br>Ich möchte eine Suppe, bitte.<br><small>Je voudrais une soupe, s’il vous plaît.</small>	wordfront de a1 a1-13
+der Salat	salade<br><small>/zaˈlaːt/</small><br><br>Ich möchte einen Salat.<br><small>Je voudrais une salade.</small>	wordfront de a1 a1-13
+das Brot	pain<br><small>/bʁoːt/</small><br><br>Das Brot ist gut.<br><small>Le pain est bon.</small>	wordfront de a1 a1-13
+der Käse	fromage<br><small>/ˈkɛːzə/</small><br><br>Der Käse kommt aus Bern.<br><small>Le fromage vient de Berne.</small>	wordfront de a1 a1-13
+nehmen	prendre<br><small>/ˈneːmən/</small><br><br>Wir nehmen die Suppe.<br><small>Nous prenons la soupe.</small>	wordfront de a1 a1-13
+mit	avec<br><small>/mɪt/</small><br><br>Ein Brot mit Käse, bitte.<br><small>Un pain au fromage, s’il vous plaît.</small>	wordfront de a1 a1-13
+ohne	sans<br><small>/ˈoːnə/</small><br><br>Einen Salat ohne Käse, bitte.<br><small>Une salade sans fromage, s’il vous plaît.</small>	wordfront de a1 a1-13
+der Preis	prix<br><small>/pʁaɪ̯s/</small><br><br>Der Preis ist gut.<br><small>Le prix est bon.</small>	wordfront de a1 a1-14
+der Euro	euro<br><small>/ˈɔɪ̯ʁo/</small><br><br>Ein Tee kostet zwei Euro.<br><small>Un thé coûte deux euros.</small>	wordfront de a1 a1-14
+kosten	coûter<br><small>/ˈkɔstn̩/</small><br><br>Was kosten zwei Kaffee?<br><small>Combien coûtent deux cafés ?</small>	wordfront de a1 a1-14
+wie viel	combien<br><small>/viː ˈfiːl/</small><br><br>Wie viel kostet das Brot?<br><small>Combien coûte le pain ?</small>	wordfront de a1 a1-14
+zahlen	payer<br><small>/ˈtsaːlən/</small><br><br>Ich möchte bitte zahlen.<br><small>Je voudrais payer, s’il vous plaît.</small>	wordfront de a1 a1-14
+bar	en espèces<br><small>/baːɐ̯/</small><br><br>Wir zahlen bar.<br><small>Nous payons en espèces.</small>	wordfront de a1 a1-14
+drei	trois<br><small>/dʁaɪ̯/</small><br><br>Das Wasser kostet drei Euro.<br><small>L’eau coûte trois euros.</small>	wordfront de a1 a1-14
+fünf	cinq<br><small>/fʏnf/</small><br><br>Ich zahle fünf Euro.<br><small>Je paie cinq euros.</small>	wordfront de a1 a1-14
+wohnen	habiter<br><small>/ˈvoːnən/</small><br><br>Wir wohnen in Bonn.<br><small>Nous habitons à Bonn.</small>	wordfront de a1 a1-16
+die Wohnung	appartement<br><small>/ˈvoːnʊŋ/</small><br><br>Meine Wohnung ist klein.<br><small>Mon appartement est petit.</small>	wordfront de a1 a1-16
+das Haus	maison<br><small>/haʊ̯s/</small><br><br>Das Haus ist alt.<br><small>La maison est vieille.</small>	wordfront de a1 a1-16
+die Straße	rue<br><small>/ˈʃtʁaːsə/</small><br><br>Die Straße ist nicht groß.<br><small>La rue n’est pas grande.</small>	wordfront de a1 a1-16
+der Bahnhof	gare<br><small>/ˈbaːnˌhoːf/</small><br><br>Der Bahnhof ist groß.<br><small>La gare est grande.</small>	wordfront de a1 a1-16
+in der Nähe	tout près; à proximité<br><small>/ɪn deːɐ̯ ˈnɛːə/</small><br><br>Der Bahnhof ist in der Nähe.<br><small>La gare est tout près.</small>	wordfront de a1 a1-16
+groß	grand<br><small>/ɡʁoːs/</small><br><br>Die Stadt ist groß.<br><small>La ville est grande.</small>	wordfront de a1 a1-16
+klein	petit<br><small>/klaɪ̯n/</small><br><br>Das Haus ist klein.<br><small>La maison est petite.</small>	wordfront de a1 a1-16
+Entschuldigung	excusez-moi; pardon<br><small>/ɛntˈʃʊldɪɡʊŋ/</small><br><br>Entschuldigung, wo ist der Bahnhof?<br><small>Excusez-moi, où est la gare ?</small>	wordfront de a1 a1-17
+wo	où<br><small>/voː/</small><br><br>Wo wohnst du?<br><small>Où habites-tu ?</small>	wordfront de a1 a1-17
+gehen	aller (à pied)<br><small>/ˈɡeːən/</small><br><br>Wir gehen zum Bahnhof.<br><small>Nous allons à la gare.</small>	wordfront de a1 a1-17
+links	à gauche<br><small>/lɪŋks/</small><br><br>Die Brücke ist links.<br><small>Le pont est à gauche.</small>	wordfront de a1 a1-17
+rechts	à droite<br><small>/ʁɛçts/</small><br><br>Der Bahnhof ist rechts.<br><small>La gare est à droite.</small>	wordfront de a1 a1-17
+geradeaus	tout droit<br><small>/ɡəʁaːdəˈʔaʊ̯s/</small><br><br>Wir gehen geradeaus.<br><small>Nous allons tout droit.</small>	wordfront de a1 a1-17
+die Brücke	pont<br><small>/ˈbʁʏkə/</small><br><br>Die Brücke ist alt.<br><small>Le pont est vieux.</small>	wordfront de a1 a1-17
+die Ecke	coin<br><small>/ˈɛkə/</small><br><br>Das Haus ist an der Ecke.<br><small>La maison est au coin.</small>	wordfront de a1 a1-17
+die Uhr	horloge ; heure (à l’horloge)<br><small>/uːɐ̯/</small><br><br>Es ist acht Uhr.<br><small>Il est huit heures.</small>	wordfront de a1 a1-18
+wie spät	quelle heure (est-il)<br><small>/viː ʃpɛːt/</small><br><br>Wie spät ist es?<br><small>Quelle heure est-il ?</small>	wordfront de a1 a1-18
+halb	et demie (trente minutes avant l’heure suivante)<br><small>/halp/</small><br><br>Es ist halb acht.<br><small>Il est sept heures et demie.</small>	wordfront de a1 a1-18
+das Viertel	quart (d’heure)<br><small>/ˈfɪʁtl̩/</small><br><br>Es ist Viertel nach zwei.<br><small>Il est deux heures et quart.</small>	wordfront de a1 a1-18
+vor	moins (pour l’heure) ; avant<br><small>/foːɐ̯/</small><br><br>Es ist Viertel vor drei.<br><small>Il est trois heures moins le quart.</small>	wordfront de a1 a1-18
+nach	et (pour l’heure) ; après<br><small>/naːx/</small><br><br>Es ist fünf nach acht.<br><small>Il est huit heures cinq.</small>	wordfront de a1 a1-18
+um	à (telle heure)<br><small>/ʊm/</small><br><br>Ich komme um drei Uhr.<br><small>Je viens à trois heures.</small>	wordfront de a1 a1-18
+jetzt	maintenant<br><small>/jɛtst/</small><br><br>Jetzt ist es zwei Uhr.<br><small>Maintenant, il est deux heures.</small>	wordfront de a1 a1-18
+wann	quand<br><small>/van/</small><br><br>Wann kommst du?<br><small>Quand viens-tu ?</small>	wordfront de a1 a1-19
+öffnen	ouvrir<br><small>/ˈœfnən/</small><br><br>Wir öffnen um acht Uhr.<br><small>Nous ouvrons à huit heures.</small>	wordfront de a1 a1-19
+schließen	fermer<br><small>/ˈʃliːsn̩/</small><br><br>Wir schließen um fünf Uhr.<br><small>Nous fermons à cinq heures.</small>	wordfront de a1 a1-19
+geöffnet	ouvert<br><small>/ɡəˈʔœfnət/</small><br><br>Der Bahnhof ist heute geöffnet.<br><small>La gare est ouverte aujourd’hui.</small>	wordfront de a1 a1-19
+das Geschäft	magasin<br><small>/ɡəˈʃɛft/</small><br><br>Das Geschäft ist klein.<br><small>Le magasin est petit.</small>	wordfront de a1 a1-19
+der Montag	lundi<br><small>/ˈmoːntaːk/</small><br><br>Am Montag arbeiten wir.<br><small>Lundi, nous travaillons.</small>	wordfront de a1 a1-19
+der Samstag	samedi<br><small>/ˈzamstaːk/</small><br><br>Am Samstag arbeite ich nicht.<br><small>Samedi, je ne travaille pas.</small>	wordfront de a1 a1-19
+bis	jusqu’à<br><small>/bɪs/</small><br><br>Wir arbeiten bis fünf Uhr.<br><small>Nous travaillons jusqu’à cinq heures.</small>	wordfront de a1 a1-19
+aufstehen	se lever<br><small>/ˈaʊ̯fˌʃteːən/</small><br><br>Ich möchte früh aufstehen.<br><small>Je voudrais me lever tôt.</small>	wordfront de a1 a1-21
+aufwachen	se réveiller<br><small>/ˈaʊ̯fˌvaxn̩/</small><br><br>Ich möchte nicht um fünf Uhr aufwachen.<br><small>Je ne voudrais pas me réveiller à cinq heures.</small>	wordfront de a1 a1-21
+duschen	se doucher<br><small>/ˈduːʃn̩/</small><br><br>Wir duschen morgens.<br><small>Nous nous douchons le matin.</small>	wordfront de a1 a1-21
+sich anziehen	s’habiller<br><small>/zɪç ˈantsiːən/</small><br><br>Ich möchte mich jetzt anziehen.<br><small>Je voudrais m’habiller maintenant.</small>	wordfront de a1 a1-21
+das Frühstück	petit-déjeuner<br><small>/ˈfʁyːʃtʏk/</small><br><br>Das Frühstück ist um acht Uhr.<br><small>Le petit-déjeuner est à huit heures.</small>	wordfront de a1 a1-21
+früh	tôt<br><small>/fʁyː/</small><br><br>Meine Mutter arbeitet früh.<br><small>Ma mère travaille tôt.</small>	wordfront de a1 a1-21
+morgens	le matin<br><small>/ˈmɔʁɡn̩s/</small><br><br>Morgens trinke ich Kaffee.<br><small>Le matin, je bois du café.</small>	wordfront de a1 a1-21
+dann	ensuite; puis<br><small>/dan/</small><br><br>Ich dusche, dann trinke ich Tee.<br><small>Je me douche, puis je bois du thé.</small>	wordfront de a1 a1-21
+die Woche	semaine<br><small>/ˈvɔxə/</small><br><br>Die Woche beginnt am Montag.<br><small>La semaine commence le lundi.</small>	wordfront de a1 a1-22
+der Dienstag	mardi<br><small>/ˈdiːnstaːk/</small><br><br>Am Dienstag arbeite ich bis acht Uhr.<br><small>Mardi, je travaille jusqu’à huit heures.</small>	wordfront de a1 a1-22
+der Mittwoch	mercredi<br><small>/ˈmɪtvɔx/</small><br><br>Heute ist Mittwoch.<br><small>Aujourd’hui, c’est mercredi.</small>	wordfront de a1 a1-22
+der Freitag	vendredi<br><small>/ˈfʁaɪ̯taːk/</small><br><br>Am Freitag kommt mein Bruder.<br><small>Vendredi, mon frère vient.</small>	wordfront de a1 a1-22
+der Kurs	cours<br><small>/kʊʁs/</small><br><br>Der Kurs beginnt um acht Uhr.<br><small>Le cours commence à huit heures.</small>	wordfront de a1 a1-22
+der Nachmittag	après-midi<br><small>/ˈnaːxmɪˌtaːk/</small><br><br>Am Nachmittag lese ich gern.<br><small>L’après-midi, j’aime lire.</small>	wordfront de a1 a1-22
+haben	avoir<br><small>/ˈhaːbn̩/</small><br><br>Wir haben heute einen Kurs.<br><small>Nous avons un cours aujourd’hui.</small>	wordfront de a1 a1-22
+frei	libre<br><small>/fʁaɪ̯/</small><br><br>Am Samstag habe ich frei.<br><small>Samedi, je suis libre.</small>	wordfront de a1 a1-22
+sich treffen	se retrouver; se voir<br><small>/zɪç ˈtʁɛfn̩/</small><br><br>Wir treffen uns um drei Uhr.<br><small>Nous nous retrouvons à trois heures.</small>	wordfront de a1 a1-23
+morgen	demain<br><small>/ˈmɔʁɡn̩/</small><br><br>Ich komme morgen.<br><small>Je viens demain.</small>	wordfront de a1 a1-23
+die Zeit	temps<br><small>/tsaɪ̯t/</small><br><br>Hast du heute Zeit?<br><small>As-tu le temps aujourd’hui ?</small>	wordfront de a1 a1-23
+können	pouvoir<br><small>/ˈkœnən/</small><br><br>Wir können morgen kommen.<br><small>Nous pouvons venir demain.</small>	wordfront de a1 a1-23
+der Park	parc<br><small>/paʁk/</small><br><br>Der Park ist in der Nähe.<br><small>Le parc est tout près.</small>	wordfront de a1 a1-23
+das Kino	cinéma<br><small>/ˈkiːno/</small><br><br>Das Kino öffnet um fünf Uhr.<br><small>Le cinéma ouvre à cinq heures.</small>	wordfront de a1 a1-23
+leider	malheureusement<br><small>/ˈlaɪ̯dɐ/</small><br><br>Ich habe leider keine Zeit.<br><small>Malheureusement, je n’ai pas le temps.</small>	wordfront de a1 a1-23
+die Nachricht	message<br><small>/ˈnaːxʁɪçt/</small><br><br>Ich habe eine Nachricht für Tom.<br><small>J’ai un message pour Tom.</small>	wordfront de a1 a1-24
+anrufen	appeler; téléphoner à<br><small>/ˈanˌʁuːfn̩/</small><br><br>Kannst du mich morgen anrufen?<br><small>Peux-tu m’appeler demain ?</small>	wordfront de a1 a1-24
+zurückrufen	rappeler<br><small>/tsuˈʁʏkˌʁuːfn̩/</small><br><br>Ich kann um fünf Uhr zurückrufen.<br><small>Je peux rappeler à cinq heures.</small>	wordfront de a1 a1-24
+später	plus tard<br><small>/ˈʃpɛːtɐ/</small><br><br>Ich komme später.<br><small>Je viens plus tard.</small>	wordfront de a1 a1-24
+das Handy	téléphone portable<br><small>/ˈhɛndi/</small><br><br>Mein Handy ist alt.<br><small>Mon portable est vieux.</small>	wordfront de a1 a1-24
+mich	me (accusatif)<br><small>/mɪç/</small><br><br>Du kannst mich heute treffen.<br><small>Tu peux me voir aujourd’hui.</small>	wordfront de a1 a1-24
+schreiben	écrire<br><small>/ˈʃʁaɪ̯bn̩/</small><br><br>Wir schreiben eine Nachricht.<br><small>Nous écrivons un message.</small>	wordfront de a1 a1-24
+gestern	hier<br><small>/ˈɡɛstɐn/</small><br><br>Gestern haben wir gespielt.<br><small>Hier, nous avons joué.</small>	wordfront de a1 a1-26
+machen	faire<br><small>/ˈmaxn̩/</small><br><br>Was machen wir heute?<br><small>Que faisons-nous aujourd’hui ?</small>	wordfront de a1 a1-26
+spielen	jouer<br><small>/ˈʃpiːlən/</small><br><br>Die Kinder spielen im Park.<br><small>Les enfants jouent dans le parc.</small>	wordfront de a1 a1-26
+lernen	apprendre; étudier<br><small>/ˈlɛʁnən/</small><br><br>Wir lernen Deutsch.<br><small>Nous apprenons l’allemand.</small>	wordfront de a1 a1-26
+kaufen	acheter<br><small>/ˈkaʊ̯fn̩/</small><br><br>Wir kaufen Brot und Käse.<br><small>Nous achetons du pain et du fromage.</small>	wordfront de a1 a1-26
+besuchen	rendre visite à; visiter<br><small>/bəˈzuːxn̩/</small><br><br>Wir besuchen morgen meine Mutter.<br><small>Nous rendons visite à ma mère demain.</small>	wordfront de a1 a1-26
+der Freund	ami<br><small>/fʁɔɪ̯nt/</small><br><br>Mein Freund wohnt in Wien.<br><small>Mon ami habite à Vienne.</small>	wordfront de a1 a1-26
+zu Hause	à la maison<br><small>/tsu ˈhaʊ̯zə/</small><br><br>Heute bin ich zu Hause.<br><small>Aujourd’hui, je suis à la maison.</small>	wordfront de a1 a1-26
+das Wochenende	week-end<br><small>/ˈvɔxn̩ˌʔɛndə/</small><br><br>Am Wochenende habe ich frei.<br><small>Le week-end, je suis libre.</small>	wordfront de a1 a1-27
+wollen	vouloir<br><small>/ˈvɔlən/</small><br><br>Wir wollen morgen kochen.<br><small>Nous voulons cuisiner demain.</small>	wordfront de a1 a1-27
+bleiben	rester<br><small>/ˈblaɪ̯bn̩/</small><br><br>Wir bleiben heute zu Hause.<br><small>Nous restons à la maison aujourd’hui.</small>	wordfront de a1 a1-27
+fahren	aller (en véhicule); rouler<br><small>/ˈfaːʁən/</small><br><br>Wir fahren morgen nach Wien.<br><small>Nous allons à Vienne demain.</small>	wordfront de a1 a1-27
+der Sonntag	dimanche<br><small>/ˈzɔntaːk/</small><br><br>Am Sonntag ist das Geschäft nicht geöffnet.<br><small>Le dimanche, le magasin n’est pas ouvert.</small>	wordfront de a1 a1-27
+schwimmen	nager<br><small>/ˈʃvɪmən/</small><br><br>Die Kinder schwimmen gern.<br><small>Les enfants aiment nager.</small>	wordfront de a1 a1-27
+zusammen	ensemble<br><small>/tsuˈzamən/</small><br><br>Wir kochen zusammen.<br><small>Nous cuisinons ensemble.</small>	wordfront de a1 a1-27
+finden	trouver<br><small>/ˈfɪndn̩/</small><br><br>Wir finden die Stadt groß.<br><small>Nous trouvons la ville grande.</small>	wordfront de a1 a1-28
+interessant	intéressant<br><small>/ɪntəʁɛˈsant/</small><br><br>Der Kurs ist interessant.<br><small>Le cours est intéressant.</small>	wordfront de a1 a1-28
+langweilig	ennuyeux<br><small>/ˈlaŋvaɪ̯lɪç/</small><br><br>Der Sonntag ist langweilig.<br><small>Le dimanche est ennuyeux.</small>	wordfront de a1 a1-28
+schön	beau; joli<br><small>/ʃøːn/</small><br><br>Der Park ist schön.<br><small>Le parc est beau.</small>	wordfront de a1 a1-28
+der Film	film<br><small>/fɪlm/</small><br><br>Der Film beginnt um acht Uhr.<br><small>Le film commence à huit heures.</small>	wordfront de a1 a1-28
+das Buch	livre<br><small>/buːx/</small><br><br>Ich lese ein Buch.<br><small>Je lis un livre.</small>	wordfront de a1 a1-28
+sehr	très<br><small>/zeːɐ̯/</small><br><br>Das Haus ist sehr alt.<br><small>La maison est très vieille.</small>	wordfront de a1 a1-28
+teuer	cher<br><small>/ˈtɔɪ̯ɐ/</small><br><br>Das Kino ist teuer.<br><small>Le cinéma est cher.</small>	wordfront de a1 a1-28
+die Postkarte	carte postale<br><small>/ˈpɔstˌkaʁtə/</small><br><br>Ich schreibe eine Postkarte.<br><small>J’écris une carte postale.</small>	wordfront de a1 a1-29
+die Reise	voyage<br><small>/ˈʁaɪ̯zə/</small><br><br>Die Reise ist sehr schön.<br><small>Le voyage est très beau.</small>	wordfront de a1 a1-29
+das Meer	mer<br><small>/meːɐ̯/</small><br><br>Wir fahren ans Meer.<br><small>Nous allons à la mer.</small>	wordfront de a1 a1-29
+der Strand	plage<br><small>/ʃtʁant/</small><br><br>Der Strand ist groß.<br><small>La plage est grande.</small>	wordfront de a1 a1-29
+das Wetter	temps (qu’il fait)<br><small>/ˈvɛtɐ/</small><br><br>Das Wetter ist heute schlecht.<br><small>Il fait mauvais aujourd’hui.</small>	wordfront de a1 a1-29
+schicken	envoyer<br><small>/ˈʃɪkn̩/</small><br><br>Wir schicken eine Postkarte.<br><small>Nous envoyons une carte postale.</small>	wordfront de a1 a1-29
+liebe Grüße	amitiés; bises (en fin de message)<br><small>/ˈliːbə ˈɡʁyːsə/</small><br><br>Liebe Grüße aus Wien!<br><small>Amitiés de Vienne !</small>	wordfront de a1 a1-29
+warm	chaud<br><small>/vaʁm/</small><br><br>Das Wasser ist warm.<br><small>L’eau est chaude.</small>	wordfront de a1 a1-29
+das Haar	cheveu<br><small>/haːɐ̯/</small><br><br>Meine Schwester hat lange Haare.<br><small>Ma sœur a les cheveux longs.</small>	wordfront de a2 a2-01
+das Auge	œil<br><small>/ˈaʊ̯ɡə/</small><br><br>Mein Bruder hat braune Augen.<br><small>Mon frère a les yeux marron.</small>	wordfront de a2 a2-01
+kurz	court<br><small>/kʊʁt͡s/</small><br><br>Meine Haare sind kurz.<br><small>J’ai les cheveux courts.</small>	wordfront de a2 a2-01
+lang	long<br><small>/laŋ/</small><br><br>Lea hat lange Haare.<br><small>Lea a les cheveux longs.</small>	wordfront de a2 a2-01
+blau	bleu<br><small>/blaʊ̯/</small><br><br>Die Augen meiner Mutter sind blau.<br><small>Ma mère a les yeux bleus.</small>	wordfront de a2 a2-01
+braun	marron<br><small>/bʁaʊ̯n/</small><br><br>Ich habe braune Haare und blaue Augen.<br><small>J’ai les cheveux bruns et les yeux bleus.</small>	wordfront de a2 a2-01
+freundlich	aimable ; sympathique<br><small>/ˈfʁɔʏ̯ntlɪç/</small><br><br>Unsere Lehrerin ist sehr freundlich.<br><small>Notre professeure est très aimable.</small>	wordfront de a2 a2-01
+ruhig	calme<br><small>/ˈʁuːɪç/</small><br><br>Mein Vater ist ruhig und freundlich.<br><small>Mon père est calme et aimable.</small>	wordfront de a2 a2-01
+es gibt	il y a<br><small>/ɛs ɡɪpt/</small><br><br>Hier in der Nähe gibt es einen Park.<br><small>Il y a un parc près d’ici.</small>	wordfront de a2 a2-02
+der Stadtteil	quartier<br><small>/ˈʃtatˌtaɪ̯l/</small><br><br>Mein Stadtteil ist klein und ruhig.<br><small>Mon quartier est petit et calme.</small>	wordfront de a2 a2-02
+der Markt	marché<br><small>/maʁkt/</small><br><br>Am Samstag gibt es hier einen Markt.<br><small>Il y a un marché ici le samedi.</small>	wordfront de a2 a2-02
+die Apotheke	pharmacie<br><small>/apoˈteːkə/</small><br><br>Gibt es in der Nähe eine Apotheke?<br><small>Y a-t-il une pharmacie à proximité ?</small>	wordfront de a2 a2-02
+das Schwimmbad	piscine publique<br><small>/ˈʃvɪmˌbaːt/</small><br><br>In unserer Stadt gibt es ein Schwimmbad.<br><small>Il y a une piscine municipale dans notre ville.</small>	wordfront de a2 a2-02
+das Café	café<br><small>/kaˈfeː/</small><br><br>Wir treffen uns morgen im Café an der Ecke.<br><small>On se retrouve demain au café du coin.</small>	wordfront de a2 a2-02
+viele	beaucoup de<br><small>/ˈfiːlə/</small><br><br>In meiner Straße gibt es viele Geschäfte.<br><small>Il y a beaucoup de magasins dans ma rue.</small>	wordfront de a2 a2-02
+oft	souvent<br><small>/ɔft/</small><br><br>Am Wochenende gehen wir oft ins Kino.<br><small>Le week-end, nous allons souvent au cinéma.</small>	wordfront de a2 a2-03
+manchmal	parfois<br><small>/ˈmançmaːl/</small><br><br>Morgens trinke ich manchmal Tee.<br><small>Le matin, je bois parfois du thé.</small>	wordfront de a2 a2-03
+nie	jamais<br><small>/niː/</small><br><br>Am Sonntag arbeite ich nie.<br><small>Le dimanche, je ne travaille jamais.</small>	wordfront de a2 a2-03
+immer	toujours<br><small>/ˈɪmɐ/</small><br><br>Morgens stehe ich immer um sieben Uhr auf.<br><small>Le matin, je me lève toujours à sept heures.</small>	wordfront de a2 a2-03
+selten	rarement<br><small>/ˈzɛltən/</small><br><br>Am Wochenende bleiben wir selten zu Hause.<br><small>Le week-end, nous restons rarement à la maison.</small>	wordfront de a2 a2-03
+mittags	le midi<br><small>/ˈmɪtaːks/</small><br><br>Mittags koche ich oft eine Suppe.<br><small>Le midi, je prépare souvent une soupe.</small>	wordfront de a2 a2-03
+abends	le soir<br><small>/ˈaːbənts/</small><br><br>Abends lesen wir manchmal zusammen.<br><small>Le soir, nous lisons parfois ensemble.</small>	wordfront de a2 a2-03
+seit	depuis<br><small>/zaɪ̯t/</small><br><br>Ich arbeite seit drei Jahren in Berlin.<br><small>Je travaille à Berlin depuis trois ans.</small>	wordfront de a2 a2-04
+als	comme ; en tant que<br><small>/als/</small><br><br>Mein Vater arbeitet als Lehrer.<br><small>Mon père travaille comme enseignant.</small>	wordfront de a2 a2-04
+studieren	faire des études supérieures<br><small>/ʃtuˈdiːʁən/</small><br><br>Ich studiere in Köln.<br><small>Je fais mes études à Cologne.</small>	wordfront de a2 a2-04
+die Universität	université<br><small>/univɛʁziˈtɛːt/</small><br><br>Meine Schwester studiert an der Universität Bonn.<br><small>Ma sœur étudie à l’université de Bonn.</small>	wordfront de a2 a2-04
+die Ausbildung	formation professionnelle ; apprentissage<br><small>/ˈaʊ̯sˌbɪldʊŋ/</small><br><br>Mein Bruder macht eine Ausbildung zum Koch.<br><small>Mon frère suit une formation pour devenir cuisinier.</small>	wordfront de a2 a2-04
+das Büro	bureau<br><small>/byˈʁoː/</small><br><br>Wir arbeiten in einem kleinen Büro.<br><small>Nous travaillons dans un petit bureau.</small>	wordfront de a2 a2-04
+der Monat	mois<br><small>/ˈmoːnat/</small><br><br>Ich arbeite seit einem Monat hier.<br><small>Je travaille ici depuis un mois.</small>	wordfront de a2 a2-04
+das Hotel	hôtel<br><small>/hoˈtɛl/</small><br><br>Das Hotel am Park ist sehr ruhig.<br><small>L’hôtel près du parc est très calme.</small>	wordfront de a2 a2-06
+das Zimmer	chambre ; pièce<br><small>/ˈtsɪmɐ/</small><br><br>Das Zimmer kostet achtzig Euro.<br><small>La chambre coûte quatre-vingts euros.</small>	wordfront de a2 a2-06
+das Bett	lit<br><small>/bɛt/</small><br><br>Im Zimmer gibt es zwei Betten.<br><small>Il y a deux lits dans la chambre.</small>	wordfront de a2 a2-06
+günstig	bon marché<br><small>/ˈɡʏnstɪç/</small><br><br>Das Hotel ist günstig und schön.<br><small>L’hôtel est bon marché et agréable.</small>	wordfront de a2 a2-06
+hell	lumineux<br><small>/hɛl/</small><br><br>Das Zimmer ist groß und hell.<br><small>La chambre est grande et lumineuse.</small>	wordfront de a2 a2-06
+bequem	confortable<br><small>/bəˈkveːm/</small><br><br>Das Bett ist sehr bequem.<br><small>Le lit est très confortable.</small>	wordfront de a2 a2-06
+schnell	rapide<br><small>/ʃnɛl/</small><br><br>Meine Schwester schwimmt sehr schnell.<br><small>Ma sœur nage très vite.</small>	wordfront de a2 a2-06
+der Pullover	pull<br><small>/pʊˈloːvɐ/</small><br><br>Wie viel kostet dieser Pullover?<br><small>Combien coûte ce pull ?</small>	wordfront de a2 a2-07
+die Jacke	veste<br><small>/ˈjakə/</small><br><br>Haben Sie diese Jacke auch in Blau?<br><small>Vous avez aussi cette veste en bleu ?</small>	wordfront de a2 a2-07
+das Hemd	chemise<br><small>/hɛmt/</small><br><br>Ich nehme dieses Hemd.<br><small>Je prends cette chemise.</small>	wordfront de a2 a2-07
+die Größe	taille<br><small>/ˈɡʁøːsə/</small><br><br>Haben Sie diesen Pullover in Größe M?<br><small>Vous avez ce pull en taille M ?</small>	wordfront de a2 a2-07
+die Farbe	couleur<br><small>/ˈfaʁbə/</small><br><br>Welche Farben haben Sie?<br><small>Quelles couleurs avez-vous ?</small>	wordfront de a2 a2-07
+rot	rouge<br><small>/ʁoːt/</small><br><br>Diese Jacke ist rot.<br><small>Cette veste est rouge.</small>	wordfront de a2 a2-07
+passen	aller (être à la bonne taille)<br><small>/ˈpasən/</small><br><br>Das Hemd passt mir gut.<br><small>La chemise me va bien.</small>	wordfront de a2 a2-07
+der Frühling	printemps<br><small>/ˈfʁyːlɪŋ/</small><br><br>Im Frühling gehe ich oft in den Park.<br><small>Au printemps, je vais souvent au parc.</small>	wordfront de a2 a2-08
+der Sommer	été<br><small>/ˈzɔmɐ/</small><br><br>Im Sommer gehen wir oft schwimmen.<br><small>En été, nous allons souvent nager.</small>	wordfront de a2 a2-08
+der Herbst	automne<br><small>/hɛʁpst/</small><br><br>Im Herbst regnet es hier oft.<br><small>En automne, il pleut souvent ici.</small>	wordfront de a2 a2-08
+der Winter	hiver<br><small>/ˈvɪntɐ/</small><br><br>Im Winter trinke ich gern Tee.<br><small>En hiver, j’aime boire du thé.</small>	wordfront de a2 a2-08
+regnen	pleuvoir<br><small>/ˈʁeːɡnən/</small><br><br>Leider regnet es jetzt.<br><small>Malheureusement, il pleut maintenant.</small>	wordfront de a2 a2-08
+schneien	neiger<br><small>/ˈʃnaɪ̯ən/</small><br><br>Bei uns schneit es selten.<br><small>Chez nous, il neige rarement.</small>	wordfront de a2 a2-08
+kalt	froid<br><small>/kalt/</small><br><br>Morgens ist es hier sehr kalt.<br><small>Ici, il fait très froid le matin.</small>	wordfront de a2 a2-08
+sonnig	ensoleillé<br><small>/ˈzɔnɪç/</small><br><br>Am Meer ist es oft sonnig.<br><small>Au bord de la mer, il y a souvent du soleil.</small>	wordfront de a2 a2-08
+der Arzt	médecin (homme)<br><small>/aːɐ̯tst/</small><br><br>Ich gehe morgen zum Arzt.<br><small>Je vais chez le médecin demain.</small>	wordfront de a2 a2-09
+der Kopf	tête<br><small>/kɔpf/</small><br><br>Mir tut der Kopf weh.<br><small>J’ai mal à la tête.</small>	wordfront de a2 a2-09
+der Hals	gorge ; cou<br><small>/hals/</small><br><br>Seit gestern tut mir der Hals weh.<br><small>J’ai mal à la gorge depuis hier.</small>	wordfront de a2 a2-09
+das Bein	jambe<br><small>/baɪ̯n/</small><br><br>Mir tun die Beine weh.<br><small>J’ai mal aux jambes.</small>	wordfront de a2 a2-09
+wehtun	faire mal<br><small>/ˈveːˌtuːn/</small><br><br>Was tut weh?<br><small>Où avez-vous mal ?</small>	wordfront de a2 a2-09
+Kopfschmerzen haben	avoir mal à la tête<br><small>/ˈkɔpfˌʃmɛʁtsən ˈhaːbən/</small><br><br>Ich habe seit gestern Kopfschmerzen.<br><small>J’ai mal à la tête depuis hier.</small>	wordfront de a2 a2-09
+schlafen	dormir<br><small>/ˈʃlaːfən/</small><br><br>Schlafen Sie bitte viel.<br><small>Dormez beaucoup, s’il vous plaît.</small>	wordfront de a2 a2-09
+der Zug	train<br><small>/tsuːk/</small><br><br>Wann fährt der Zug nach Berlin?<br><small>Quand part le train pour Berlin ?</small>	wordfront de a2 a2-11
+die Fahrkarte	billet de transport<br><small>/ˈfaːɐ̯ˌkaʁtə/</small><br><br>Ich möchte eine Fahrkarte nach Hamburg.<br><small>Je voudrais un billet pour Hambourg.</small>	wordfront de a2 a2-11
+das Ticket	billet<br><small>/ˈtɪkət/</small><br><br>Wie viel kostet ein Ticket nach Köln?<br><small>Combien coûte un billet pour Cologne ?</small>	wordfront de a2 a2-11
+einfach	aller simple<br><small>/ˈaɪ̯nfax/</small><br><br>Einmal nach Bonn, einfach, bitte.<br><small>Un aller simple pour Bonn, s’il vous plaît.</small>	wordfront de a2 a2-11
+hin und zurück	aller-retour<br><small>/ˌhɪn ʊnt tsuˈʁʏk/</small><br><br>Was kostet die Fahrt nach Leipzig hin und zurück?<br><small>Combien coûte l’aller-retour pour Leipzig ?</small>	wordfront de a2 a2-11
+der Schalter	guichet<br><small>/ˈʃaltɐ/</small><br><br>Ich kaufe meine Fahrkarte am Schalter.<br><small>J’achète mon billet au guichet.</small>	wordfront de a2 a2-11
+das Gleis	voie dans une gare<br><small>/ɡlaɪ̯s/</small><br><br>Der Zug nach Bremen fährt von Gleis drei.<br><small>Le train pour Brême part de la voie trois.</small>	wordfront de a2 a2-11
+der Bus	bus<br><small>/bʊs/</small><br><br>Ich fahre mit dem Bus zur Universität.<br><small>Je vais à l’université en bus.</small>	wordfront de a2 a2-12
+die U-Bahn	métro<br><small>/ˈuːˌbaːn/</small><br><br>Die U-Bahn fährt zum Bahnhof.<br><small>Le métro va à la gare.</small>	wordfront de a2 a2-12
+die Linie	ligne<br><small>/ˈliːni̯ə/</small><br><br>Wir nehmen die Linie 5.<br><small>Nous prenons la ligne 5.</small>	wordfront de a2 a2-12
+die Haltestelle	arrêt de bus ou de tramway<br><small>/ˈhaltəˌʃtɛlə/</small><br><br>Die Haltestelle ist vor der Apotheke.<br><small>L’arrêt est devant la pharmacie.</small>	wordfront de a2 a2-12
+umsteigen	changer de bus ou de train<br><small>/ˈʊmˌʃtaɪ̯ɡən/</small><br><br>Am Bahnhof steigen wir um.<br><small>Nous changeons à la gare.</small>	wordfront de a2 a2-12
+aussteigen	descendre d’un véhicule<br><small>/ˈaʊ̯sˌʃtaɪ̯ɡən/</small><br><br>Hier steigen wir aus.<br><small>Nous descendons ici.</small>	wordfront de a2 a2-12
+zu Fuß	à pied<br><small>/tsuː ˈfuːs/</small><br><br>Ich gehe zu Fuß zum Markt.<br><small>Je vais au marché à pied.</small>	wordfront de a2 a2-12
+buchen	réserver<br><small>/ˈbuːxən/</small><br><br>Ich würde gern ein Zimmer buchen.<br><small>J’aimerais réserver une chambre.</small>	wordfront de a2 a2-13
+die Nacht	nuit<br><small>/naxt/</small><br><br>Wir bleiben zwei Nächte in Bonn.<br><small>Nous restons deux nuits à Bonn.</small>	wordfront de a2 a2-13
+das Einzelzimmer	chambre simple<br><small>/ˈaɪ̯ntsl̩ˌtsɪmɐ/</small><br><br>Hätten Sie noch ein Einzelzimmer frei?<br><small>Auriez-vous encore une chambre simple de libre ?</small>	wordfront de a2 a2-13
+das Doppelzimmer	chambre double<br><small>/ˈdɔpl̩ˌtsɪmɐ/</small><br><br>Wir möchten ein Doppelzimmer mit Frühstück.<br><small>Nous aimerions une chambre double avec petit déjeuner.</small>	wordfront de a2 a2-13
+reservieren	réserver<br><small>/ʁezɛʁˈviːʁən/</small><br><br>Könnten Sie das Zimmer für mich reservieren?<br><small>Pourriez-vous me réserver la chambre ?</small>	wordfront de a2 a2-13
+pro	par<br><small>/pʁoː/</small><br><br>Wie viel kostet das Zimmer pro Nacht?<br><small>Combien coûte la chambre par nuit ?</small>	wordfront de a2 a2-13
+die Bestätigung	confirmation<br><small>/bəˈʃtɛːtɪɡʊŋ/</small><br><br>Könnten Sie mir eine Bestätigung schicken?<br><small>Pourriez-vous m’envoyer une confirmation ?</small>	wordfront de a2 a2-13
+die Einladung	invitation<br><small>/ˈaɪ̯nˌlaːdʊŋ/</small><br><br>Danke für die Einladung!<br><small>Merci pour l’invitation !</small>	wordfront de a2 a2-14
+einladen	inviter<br><small>/ˈaɪ̯nˌlaːdən/</small><br><br>Ich lade dich zum Frühstück ein.<br><small>Je t’invite à prendre le petit-déjeuner.</small>	wordfront de a2 a2-14
+die Party	fête<br><small>/ˈpaːɐ̯ti/</small><br><br>Am Samstag mache ich eine Party.<br><small>J’organise une fête samedi.</small>	wordfront de a2 a2-14
+mitkommen	venir avec quelqu’un<br><small>/ˈmɪtˌkɔmən/</small><br><br>Ja, ich komme gern mit!<br><small>Oui, je viens avec plaisir !</small>	wordfront de a2 a2-14
+müssen	devoir<br><small>/ˈmʏsən/</small><br><br>Ich muss morgen früh aufstehen.<br><small>Je dois me lever tôt demain.</small>	wordfront de a2 a2-14
+zusagen	accepter une invitation ; confirmer sa présence<br><small>/ˈtsuːˌzaːɡən/</small><br><br>Meine Schwester sagt auch zu.<br><small>Ma sœur accepte aussi l’invitation.</small>	wordfront de a2 a2-14
+absagen	décliner une invitation ; prévenir de son absence<br><small>/ˈapˌzaːɡən/</small><br><br>Ich sage für Samstag leider ab.<br><small>Malheureusement, je dois annuler pour samedi.</small>	wordfront de a2 a2-14
+ihn	le (masculin, accusatif)<br><small>/iːn/</small><br><br>Mein Bruder ist da. Möchtest du ihn sprechen?<br><small>Mon frère est là. Tu veux lui parler ?</small>	wordfront de a2 a2-16
+sie	la (féminin, accusatif)<br><small>/ziː/</small><br><br>Meine Mutter arbeitet noch. Ich rufe sie später an.<br><small>Ma mère travaille encore. Je l’appellerai plus tard.</small>	wordfront de a2 a2-16
+es	le ou la (pour un nom neutre à l’accusatif)<br><small>/ɛs/</small><br><br>Wo ist mein Handy? Ich finde es nicht.<br><small>Où est mon portable ? Je ne le trouve pas.</small>	wordfront de a2 a2-16
+hinterlassen	laisser (un message)<br><small>/hɪntɐˈlasən/</small><br><br>Kann ich eine Nachricht hinterlassen?<br><small>Est-ce que je peux laisser un message ?</small>	wordfront de a2 a2-16
+erreichbar	joignable<br><small>/ɛɐ̯ˈʁaɪ̯çbaːɐ̯/</small><br><br>Frau Berger ist heute leider nicht erreichbar.<br><small>Malheureusement, Mme Berger n’est pas joignable aujourd’hui.</small>	wordfront de a2 a2-16
+der Moment	instant ; moment<br><small>/moˈmɛnt/</small><br><br>Einen Moment bitte.<br><small>Un instant, s’il vous plaît.</small>	wordfront de a2 a2-16
+verbinden	mettre en communication<br><small>/fɛɐ̯ˈbɪndən/</small><br><br>Könnten Sie mich bitte mit Frau Berger verbinden?<br><small>Pourriez-vous me passer Mme Berger, s’il vous plaît ?</small>	wordfront de a2 a2-16
+auf Wiederhören	au revoir (au téléphone)<br><small>/aʊ̯f ˈviːdɐˌhøːʁən/</small><br><br>Danke und auf Wiederhören!<br><small>Merci et au revoir !</small>	wordfront de a2 a2-16
+verlieren	perdre<br><small>/fɛɐ̯ˈliːʁən/</small><br><br>Ich habe meine Fahrkarte verloren.<br><small>J’ai perdu mon billet.</small>	wordfront de a2 a2-17
+vergessen	oublier<br><small>/fɛɐ̯ˈɡɛsən/</small><br><br>Ich habe mein Handy zu Hause vergessen.<br><small>J’ai oublié mon portable à la maison.</small>	wordfront de a2 a2-17
+liegen lassen	laisser quelque chose quelque part par oubli<br><small>/ˈliːɡən ˌlasən/</small><br><br>Ich habe mein Buch im Zug liegen lassen.<br><small>J’ai laissé mon livre dans le train.</small>	wordfront de a2 a2-17
+der Schlüssel	clé<br><small>/ˈʃlʏsəl/</small><br><br>Wo ist mein Schlüssel?<br><small>Où est ma clé ?</small>	wordfront de a2 a2-17
+die Tasche	sac<br><small>/ˈtaʃə/</small><br><br>Meine Tasche ist klein und rot.<br><small>Mon sac est petit et rouge.</small>	wordfront de a2 a2-17
+der Rucksack	sac à dos<br><small>/ˈʁʊkˌzak/</small><br><br>Mein Handy ist in meinem Rucksack.<br><small>Mon portable est dans mon sac à dos.</small>	wordfront de a2 a2-17
+das Fundbüro	bureau des objets trouvés<br><small>/ˈfʊntbyˌʁoː/</small><br><br>Entschuldigung, wo ist das Fundbüro?<br><small>Excusez-moi, où est le bureau des objets trouvés ?</small>	wordfront de a2 a2-17
+zuerst	d’abord<br><small>/tsuˈʔeːɐ̯st/</small><br><br>Nehmen Sie zuerst eine Tasse.<br><small>Prenez d’abord une tasse.</small>	wordfront de a2 a2-18
+schneiden	couper<br><small>/ˈʃnaɪ̯dən/</small><br><br>Schneiden Sie bitte das Brot.<br><small>Coupez le pain, s’il vous plaît.</small>	wordfront de a2 a2-18
+die Tomate	tomate<br><small>/toˈmaːtə/</small><br><br>Für den Salat nehmen wir drei Tomaten.<br><small>Nous prenons trois tomates pour la salade.</small>	wordfront de a2 a2-18
+geben	mettre ; ajouter<br><small>/ˈɡeːbən/</small><br><br>Geben Sie den Käse in die Suppe.<br><small>Ajoutez le fromage à la soupe.</small>	wordfront de a2 a2-18
+zum Schluss	pour finir ; à la fin<br><small>/tsʊm ˈʃlʊs/</small><br><br>Geben Sie zum Schluss die Tomaten in den Salat.<br><small>Pour finir, ajoutez les tomates à la salade.</small>	wordfront de a2 a2-18
+drücken	appuyer sur<br><small>/ˈdʁʏkən/</small><br><br>Drücken Sie bitte die rote Taste.<br><small>Appuyez sur le bouton rouge, s’il vous plaît.</small>	wordfront de a2 a2-18
+die Taste	bouton ; touche<br><small>/ˈtastə/</small><br><br>Welche Taste muss ich drücken?<br><small>Sur quel bouton dois-je appuyer ?</small>	wordfront de a2 a2-18
+das Schild	panneau<br><small>/ʃɪlt/</small><br><br>Am Eingang steht ein Schild.<br><small>Il y a un panneau à l’entrée.</small>	wordfront de a2 a2-19
+der Eingang	entrée<br><small>/ˈaɪ̯nɡaŋ/</small><br><br>Der Eingang ist rechts.<br><small>L’entrée est à droite.</small>	wordfront de a2 a2-19
+man	on ; les gens en général<br><small>/man/</small><br><br>Hier muss man eine Fahrkarte kaufen.<br><small>Ici, on doit acheter un billet.</small>	wordfront de a2 a2-19
+dürfen	avoir le droit de<br><small>/ˈdʏʁfn̩/</small><br><br>Hier darf man nicht schwimmen.<br><small>Ici, on n’a pas le droit de nager.</small>	wordfront de a2 a2-19
+verboten	interdit<br><small>/fɛɐ̯ˈboːtn̩/</small><br><br>Schwimmen ist hier verboten.<br><small>Il est interdit de nager ici.</small>	wordfront de a2 a2-19
+benutzen	utiliser<br><small>/bəˈnʊt͡sn̩/</small><br><br>Bitte benutzen Sie den Eingang links.<br><small>Veuillez utiliser l’entrée de gauche.</small>	wordfront de a2 a2-19
+rauchen	fumer<br><small>/ˈʁaʊ̯xn̩/</small><br><br>Bitte nicht rauchen!<br><small>Merci de ne pas fumer !</small>	wordfront de a2 a2-19
+parken	se garer ; stationner<br><small>/ˈpaʁkn̩/</small><br><br>Hier darf man nicht parken.<br><small>Il est interdit de se garer ici.</small>	wordfront de a2 a2-19
+der Ausflug	excursion ; sortie<br><small>/ˈaʊ̯sfluːk/</small><br><br>Am Sonntag haben wir einen Ausflug gemacht.<br><small>Dimanche, nous avons fait une excursion.</small>	wordfront de a2 a2-21
+danach	après ; ensuite<br><small>/daˈnaːx/</small><br><br>Danach sind wir ins Café gegangen.<br><small>Ensuite, nous sommes allés au café.</small>	wordfront de a2 a2-21
+der See	lac<br><small>/zeː/</small><br><br>Wir sind mit dem Bus zum See gefahren.<br><small>Nous sommes allés au lac en bus.</small>	wordfront de a2 a2-21
+das Museum	musée<br><small>/muˈzeːʊm/</small><br><br>Zuerst sind wir ins Museum gegangen.<br><small>Nous sommes d’abord allés au musée.</small>	wordfront de a2 a2-21
+die Altstadt	vieille ville<br><small>/ˈaltʃtat/</small><br><br>Dann sind wir zu Fuß in die Altstadt gegangen.<br><small>Ensuite, nous sommes allés à pied dans la vieille ville.</small>	wordfront de a2 a2-21
+der Wald	forêt ; bois<br><small>/valt/</small><br><br>Der Wald ist in der Nähe vom See.<br><small>La forêt est près du lac.</small>	wordfront de a2 a2-21
+wandern	faire de la randonnée<br><small>/ˈvandɐn/</small><br><br>Wir sind zwei Stunden durch den Wald gewandert.<br><small>Nous avons fait deux heures de randonnée dans la forêt.</small>	wordfront de a2 a2-21
+die Kindheit	enfance<br><small>/ˈkɪntˌhaɪ̯t/</small><br><br>Meine Kindheit war sehr schön.<br><small>J’ai eu une très belle enfance.</small>	wordfront de a2 a2-22
+damals	à l’époque<br><small>/ˈdaːmaːls/</small><br><br>Wir hatten damals kein Handy.<br><small>À l’époque, nous n’avions pas de téléphone portable.</small>	wordfront de a2 a2-22
+der Garten	jardin<br><small>/ˈɡaʁtn̩/</small><br><br>Wir hatten einen großen Garten.<br><small>Nous avions un grand jardin.</small>	wordfront de a2 a2-22
+der Hund	chien<br><small>/hʊnt/</small><br><br>Unser Hund war sehr freundlich.<br><small>Notre chien était très gentil.</small>	wordfront de a2 a2-22
+die Schule	école<br><small>/ˈʃuːlə/</small><br><br>Meine Schule war in der Nähe vom Park.<br><small>Mon école était près du parc.</small>	wordfront de a2 a2-22
+draußen	dehors<br><small>/ˈdʁaʊ̯sn̩/</small><br><br>Nach der Schule waren wir oft draußen.<br><small>Après l’école, nous étions souvent dehors.</small>	wordfront de a2 a2-22
+die Oma	mamie<br><small>/ˈoːma/</small><br><br>Sonntags war ich oft bei meiner Oma.<br><small>Le dimanche, j’étais souvent chez ma mamie.</small>	wordfront de a2 a2-22
+geboren sein	être né<br><small>/ɡəˈboːʁən zaɪ̯n/</small><br><br>Ich bin in Hamburg geboren.<br><small>Je suis né à Hambourg.</small>	wordfront de a2 a2-23
+umziehen	déménager<br><small>/ˈʊmˌtsiːən/</small><br><br>Meine Familie und ich ziehen um.<br><small>Ma famille et moi déménageons.</small>	wordfront de a2 a2-23
+der Abschluss	diplôme ; fin des études<br><small>/ˈapʃlʊs/</small><br><br>Ich habe vor drei Jahren meinen Abschluss gemacht.<br><small>J’ai obtenu mon diplôme il y a trois ans.</small>	wordfront de a2 a2-23
+anfangen	commencer<br><small>/ˈanˌfaŋən/</small><br><br>Im Herbst fängt meine Ausbildung an.<br><small>Ma formation professionnelle commence à l’automne.</small>	wordfront de a2 a2-23
+die Stelle	emploi ; poste<br><small>/ˈʃtɛlə/</small><br><br>Ich habe eine Stelle als Koch gefunden.<br><small>J’ai trouvé un poste de cuisinier.</small>	wordfront de a2 a2-23
+heiraten	se marier<br><small>/ˈhaɪ̯ʁaːtən/</small><br><br>Wir haben im Jahr 2022 geheiratet.<br><small>Nous nous sommes mariés en 2022.</small>	wordfront de a2 a2-23
+schon mal	déjà ; au moins une fois<br><small>/ʃoːn maːl/</small><br><br>Bist du schon mal im Meer geschwommen?<br><small>As-tu déjà nagé dans la mer ?</small>	wordfront de a2 a2-24
+noch nie	jamais jusqu’à présent<br><small>/nɔx niː/</small><br><br>Ich habe noch nie in einem Hotel geschlafen.<br><small>Je n’ai jamais dormi dans un hôtel.</small>	wordfront de a2 a2-24
+zelten	camper sous une tente<br><small>/ˈtsɛltən/</small><br><br>Wir haben schon mal am See gezeltet.<br><small>Nous avons déjà campé au bord du lac.</small>	wordfront de a2 a2-24
+das Zelt	tente<br><small>/tsɛlt/</small><br><br>Unser Zelt ist klein, aber bequem.<br><small>Notre tente est petite mais confortable.</small>	wordfront de a2 a2-24
+fliegen	voler ; prendre l’avion<br><small>/ˈfliːɡən/</small><br><br>Bist du schon mal nach Berlin geflogen?<br><small>As-tu déjà pris l’avion pour Berlin ?</small>	wordfront de a2 a2-24
+das Flugzeug	avion<br><small>/ˈfluːkˌtsɔʏ̯k/</small><br><br>Im Flugzeug kann ich nicht schlafen.<br><small>Je n’arrive pas à dormir en avion.</small>	wordfront de a2 a2-24
+probieren	goûter ; essayer<br><small>/pʁoˈbiːʁən/</small><br><br>Hast du diesen Käse schon mal probiert?<br><small>As-tu déjà goûté ce fromage ?</small>	wordfront de a2 a2-24
+werden	auxiliaire du futur<br><small>/ˈveːɐ̯dən/</small><br><br>Ich werde im Sommer nach Berlin ziehen.<br><small>Je déménagerai à Berlin cet été.</small>	wordfront de a2 a2-26
+nächstes Jahr	l’année prochaine<br><small>/ˈnɛːçstəs ˈjaːɐ̯/</small><br><br>Meine Schwester heiratet nächstes Jahr.<br><small>Ma sœur se marie l’année prochaine.</small>	wordfront de a2 a2-26
+in zwei Jahren	dans deux ans<br><small>/ɪn t͡svaɪ̯ ˈjaːʁən/</small><br><br>In zwei Jahren mache ich meinen Abschluss.<br><small>J’obtiendrai mon diplôme dans deux ans.</small>	wordfront de a2 a2-26
+der Plan	projet ; plan<br><small>/plaːn/</small><br><br>Was sind deine Pläne für den Sommer?<br><small>Quels sont tes projets pour l’été ?</small>	wordfront de a2 a2-26
+planen	prévoir ; organiser<br><small>/ˈplaːnən/</small><br><br>Wir planen eine Reise nach Frankreich.<br><small>Nous préparons un voyage en France.</small>	wordfront de a2 a2-26
+reisen	voyager<br><small>/ˈʁaɪ̯zən/</small><br><br>Nächstes Jahr werden wir zusammen reisen.<br><small>Nous voyagerons ensemble l’année prochaine.</small>	wordfront de a2 a2-26
+bald	bientôt<br><small>/balt/</small><br><br>Ich fange bald meine Ausbildung an.<br><small>Je commence bientôt ma formation professionnelle.</small>	wordfront de a2 a2-26
+warum	pourquoi<br><small>/vaˈʁʊm/</small><br><br>Warum gehst du gern in dieses Café?<br><small>Pourquoi aimes-tu aller dans ce café ?</small>	wordfront de a2 a2-27
+weil	parce que<br><small>/vaɪ̯l/</small><br><br>Ich gehe gern dorthin, weil der Kaffee gut ist.<br><small>J’aime y aller parce que le café est bon.</small>	wordfront de a2 a2-27
+dass	que (pour introduire une proposition)<br><small>/das/</small><br><br>Ich finde, dass der Film zu lang ist.<br><small>Je trouve que le film est trop long.</small>	wordfront de a2 a2-27
+einverstanden	d’accord<br><small>/ˈaɪ̯nfɛɐ̯ˌʃtandn̩/</small><br><br>Ich bin mit deinem Plan einverstanden.<br><small>Je suis d’accord avec ton projet.</small>	wordfront de a2 a2-27
+der Grund	raison<br><small>/ɡʁʊnt/</small><br><br>Der hohe Preis ist ein Grund.<br><small>Le prix élevé est une des raisons.</small>	wordfront de a2 a2-27
+die Meinung	avis ; opinion<br><small>/ˈmaɪ̯nʊŋ/</small><br><br>Was ist deine Meinung zu dem Film?<br><small>Quel est ton avis sur le film ?</small>	wordfront de a2 a2-27
+gemütlich	agréable et chaleureux<br><small>/ɡəˈmyːtlɪç/</small><br><br>Das kleine Café am Park ist sehr gemütlich.<br><small>Le petit café près du parc est très chaleureux.</small>	wordfront de a2 a2-27
+laut	bruyant ; fort<br><small>/laʊ̯t/</small><br><br>Im Café am Bahnhof ist es mir zu laut.<br><small>Je trouve qu’il y a trop de bruit au café près de la gare.</small>	wordfront de a2 a2-27
+es tut mir leid	je suis désolé(e)<br><small>/ɛs tuːt miːɐ̯ laɪ̯t/</small><br><br>Es tut mir leid, dass ich zu spät komme.<br><small>Je suis désolé(e) d’être en retard.</small>	wordfront de a2 a2-28
+kein Problem	pas de problème<br><small>/kaɪ̯n pʁoˈbleːm/</small><br><br>Kein Problem, ich habe Zeit.<br><small>Pas de problème, j’ai le temps.</small>	wordfront de a2 a2-28
+gern geschehen	je vous en prie ; de rien<br><small>/ɡɛʁn ɡəˈʃeːən/</small><br><br>Danke für den Kaffee! – Gern geschehen!<br><small>Merci pour le café ! – De rien !</small>	wordfront de a2 a2-28
+zu spät	trop tard ; en retard<br><small>/tsuː ʃpɛːt/</small><br><br>Ich bin heute zu spät aufgestanden.<br><small>Je me suis levé(e) trop tard aujourd’hui.</small>	wordfront de a2 a2-28
+stören	déranger<br><small>/ˈʃtøːʁən/</small><br><br>Es tut mir leid, dass ich dich störe.<br><small>Je suis désolé(e) de te déranger.</small>	wordfront de a2 a2-28
+das Geschenk	cadeau<br><small>/ɡəˈʃɛŋk/</small><br><br>Danke für das schöne Geschenk!<br><small>Merci pour ce beau cadeau !</small>	wordfront de a2 a2-28
+der Tipp	conseil ; astuce<br><small>/tɪp/</small><br><br>Danke für den Tipp mit dem Hotel!<br><small>Merci pour le conseil au sujet de l’hôtel !</small>	wordfront de a2 a2-28
+die E-Mail	e-mail ; courriel<br><small>/ˈiːmeɪ̯l/</small><br><br>Ich schreibe dir heute eine E-Mail.<br><small>Je t’écris un e-mail aujourd’hui.</small>	wordfront de a2 a2-29
+antworten	répondre<br><small>/ˈʔantvɔʁtən/</small><br><br>Kannst du mir bitte bald antworten?<br><small>Peux-tu me répondre bientôt, s’il te plaît ?</small>	wordfront de a2 a2-29
+die Antwort	réponse<br><small>/ˈʔantvɔʁt/</small><br><br>Danke für deine schnelle Antwort.<br><small>Merci pour ta réponse rapide.</small>	wordfront de a2 a2-29
+das Foto	photo<br><small>/ˈfoːto/</small><br><br>Ich schicke euch ein Foto von unserem Garten.<br><small>Je vous envoie une photo de notre jardin.</small>	wordfront de a2 a2-29
+die Adresse	adresse<br><small>/aˈdʁɛsə/</small><br><br>Hast du schon meine neue Adresse?<br><small>Tu as déjà ma nouvelle adresse ?</small>	wordfront de a2 a2-29
+euch	à vous (plusieurs personnes que l’on tutoie, datif)<br><small>/ɔʏ̯ç/</small><br><br>Wie geht es euch in Hamburg?<br><small>Comment allez-vous à Hambourg ?</small>	wordfront de a2 a2-29
+Ihnen	à vous (forme de politesse, datif)<br><small>/ˈiːnən/</small><br><br>Ich schicke Ihnen morgen die Bestätigung.<br><small>Je vous enverrai la confirmation demain.</small>	wordfront de a2 a2-29
+erzählen	raconter<br><small>/ɛɐ̯ˈtsɛːlən/</small><br><br>Ich erzähle dir jetzt von unserem Ausflug.<br><small>Je vais maintenant te raconter notre excursion.</small>	wordfront de b1 b1-01
+passieren	se passer ; arriver<br><small>/paˈsiːʁən/</small><br><br>Was ist gestern am Bahnhof passiert?<br><small>Que s’est-il passé hier à la gare ?</small>	wordfront de b1 b1-01
+plötzlich	soudain ; tout à coup<br><small>/ˈplœtslɪç/</small><br><br>Plötzlich hat es angefangen zu regnen.<br><small>Tout à coup, il a commencé à pleuvoir.</small>	wordfront de b1 b1-01
+zum Glück	heureusement<br><small>/tsʊm ˈɡlʏk/</small><br><br>Zum Glück hatte ich meine Jacke dabei.<br><small>Heureusement, j’avais ma veste avec moi.</small>	wordfront de b1 b1-01
+der Hunger	faim<br><small>/ˈhʊŋɐ/</small><br><br>Nach dem Ausflug hatten wir großen Hunger.<br><small>Après l’excursion, nous avions très faim.</small>	wordfront de b1 b1-01
+die Pizza	pizza<br><small>/ˈpɪtsa/</small><br><br>Wir haben zusammen eine Pizza mit Tomaten und Käse gemacht.<br><small>Nous avons fait ensemble une pizza aux tomates et au fromage.</small>	wordfront de b1 b1-01
+mitbringen	apporter ; amener<br><small>/ˈmɪtˌbʁɪŋən/</small><br><br>Mein Bruder bringt heute Abend eine Pizza mit.<br><small>Mon frère apporte une pizza ce soir.</small>	wordfront de b1 b1-01
+sich freuen auf	avoir hâte de ; se réjouir à l’avance de<br><small>/zɪç ˈfʁɔʏ̯ən aʊ̯f/</small><br><br>Ich freue mich auf unser Wochenende am Meer.<br><small>J’ai hâte de passer notre week-end au bord de la mer.</small>	wordfront de b1 b1-02
+sich freuen über	se réjouir de ; être content de<br><small>/zɪç ˈfʁɔʏ̯ən ˈyːbɐ/</small><br><br>Meine Mutter freut sich über die Fotos von unserer Reise.<br><small>Ma mère est contente de voir les photos de notre voyage.</small>	wordfront de b1 b1-02
+sich ärgern über	s’énerver à cause de<br><small>/zɪç ˈɛʁɡɐn ˈyːbɐ/</small><br><br>Wir ärgern uns über die hohen Preise im Café.<br><small>Les prix élevés du café nous énervent.</small>	wordfront de b1 b1-02
+sich Sorgen machen um	s’inquiéter pour<br><small>/zɪç ˈzɔʁɡn̩ ˈmaxn̩ ʊm/</small><br><br>Ich mache mir Sorgen um meinen Vater, weil er schlecht schläft.<br><small>Je m’inquiète pour mon père parce qu’il dort mal.</small>	wordfront de b1 b1-02
+überrascht	surpris<br><small>/yːbɐˈʁaʃt/</small><br><br>Ich war überrascht, dass du schon zu Hause warst.<br><small>J’ai été surpris que tu sois déjà à la maison.</small>	wordfront de b1 b1-02
+erleichtert	soulagé<br><small>/ɛɐ̯ˈlaɪ̯çtɐt/</small><br><br>Ich bin erleichtert, dass es dir wieder gut geht.<br><small>Je suis soulagé que tu ailles de nouveau bien.</small>	wordfront de b1 b1-02
+enttäuscht	déçu<br><small>/ɛntˈtɔʏ̯ʃt/</small><br><br>Wir waren enttäuscht, weil wir den Ausflug absagen mussten.<br><small>Nous étions déçus parce que nous avons dû annuler la sortie.</small>	wordfront de b1 b1-02
+abfahren	partir<br><small>/ˈapˌfaːʁən/</small><br><br>Unser Zug fährt ab, aber mein Bruder ist noch im Café.<br><small>Notre train part, mais mon frère est encore au café.</small>	wordfront de b1 b1-03
+ankommen	arriver<br><small>/ˈanˌkɔmən/</small><br><br>Der Bus kommt an, und viele Leute steigen aus.<br><small>Le bus arrive et beaucoup de gens descendent.</small>	wordfront de b1 b1-03
+die Verspätung	retard<br><small>/fɛɐ̯ˈʃpɛːtʊŋ/</small><br><br>Unser Zug hatte zwanzig Minuten Verspätung.<br><small>Notre train avait vingt minutes de retard.</small>	wordfront de b1 b1-03
+der Anschluss	correspondance<br><small>/ˈanʃlʊs/</small><br><br>In Köln hatten wir sofort Anschluss nach Bonn.<br><small>À Cologne, nous avions une correspondance immédiate pour Bonn.</small>	wordfront de b1 b1-03
+verpassen	rater ; manquer<br><small>/fɛɐ̯ˈpasən/</small><br><br>Leider haben wir in Köln unseren Anschluss verpasst.<br><small>Malheureusement, nous avons raté notre correspondance à Cologne.</small>	wordfront de b1 b1-03
+unterwegs	en route ; en chemin<br><small>/ʊntɐˈveːks/</small><br><br>Wir haben unterwegs viele Fotos gemacht.<br><small>Nous avons pris beaucoup de photos en chemin.</small>	wordfront de b1 b1-03
+vorher	avant ; auparavant<br><small>/foːɐ̯ˈheːɐ̯/</small><br><br>Wir sind um acht abgefahren und haben vorher noch gefrühstückt.<br><small>Nous sommes partis à huit heures et nous avons pris le petit-déjeuner avant de partir.</small>	wordfront de b1 b1-03
+die Geschichte	histoire<br><small>/ɡəˈʃɪçtə/</small><br><br>Das Buch erzählt die Geschichte einer Familie aus Berlin.<br><small>Le livre raconte l’histoire d’une famille de Berlin.</small>	wordfront de b1 b1-04
+handeln von	parler de ; avoir pour sujet<br><small>/ˈhandl̩n fɔn/</small><br><br>Der Film handelt von zwei Schwestern.<br><small>Le film raconte l’histoire de deux sœurs.</small>	wordfront de b1 b1-04
+die Hauptfigur	personnage principal<br><small>/ˈhaʊ̯ptfiˌɡuːɐ̯/</small><br><br>Die Hauptfigur ist eine Ärztin, die am Meer wohnt.<br><small>Le personnage principal est une femme médecin qui habite au bord de la mer.</small>	wordfront de b1 b1-04
+suchen	chercher<br><small>/ˈzuːxn̩/</small><br><br>Die Kinder suchen ihren Hund im Wald.<br><small>Les enfants cherchent leur chien dans la forêt.</small>	wordfront de b1 b1-04
+das Ende	fin<br><small>/ˈɛndə/</small><br><br>Am Ende der Geschichte fahren alle zusammen nach Hause.<br><small>À la fin de l’histoire, tout le monde rentre ensemble à la maison.</small>	wordfront de b1 b1-04
+spannend	passionnant ; captivant<br><small>/ˈʃpanənt/</small><br><br>Ich fand den Film bis zum Schluss spannend.<br><small>J’ai trouvé le film captivant jusqu’à la fin.</small>	wordfront de b1 b1-04
+traurig	triste<br><small>/ˈtʁaʊ̯ʁɪç/</small><br><br>Das Ende des Films war sehr traurig.<br><small>La fin du film était très triste.</small>	wordfront de b1 b1-04
+der Traum	rêve<br><small>/tʁaʊ̯m/</small><br><br>Ein Haus am Meer ist mein großer Traum.<br><small>Mon grand rêve, c’est une maison au bord de la mer.</small>	wordfront de b1 b1-06
+der Wunsch	souhait<br><small>/vʊnʃ/</small><br><br>Ich habe nur einen Wunsch: mehr Zeit für meine Familie.<br><small>Je n’ai qu’un souhait : avoir plus de temps pour ma famille.</small>	wordfront de b1 b1-06
+das Ziel	objectif ; but<br><small>/tsiːl/</small><br><br>Mein Ziel ist eine Stelle als Koch in einem großen Hotel.<br><small>Mon objectif est de trouver un poste de cuisinier dans un grand hôtel.</small>	wordfront de b1 b1-06
+hoffen	espérer<br><small>/ˈhɔfn̩/</small><br><br>Ich hoffe, dass ich bald eine Stelle finde.<br><small>J’espère trouver bientôt un emploi.</small>	wordfront de b1 b1-06
+erreichen	atteindre<br><small>/ɛɐ̯ˈʁaɪ̯çn̩/</small><br><br>Ich möchte mein Ziel in zwei Jahren erreichen.<br><small>J’aimerais atteindre mon objectif dans deux ans.</small>	wordfront de b1 b1-06
+sparen	économiser de l’argent<br><small>/ˈʃpaːʁən/</small><br><br>Wir sparen für eine lange Reise ans Meer.<br><small>Nous économisons pour un long voyage au bord de la mer.</small>	wordfront de b1 b1-06
+irgendwann	un jour ; à un moment donné<br><small>/ˈɪʁɡn̩tˌvan/</small><br><br>Ich würde gern irgendwann ein Buch über meine Kindheit schreiben.<br><small>J’aimerais un jour écrire un livre sur mon enfance.</small>	wordfront de b1 b1-06
+heute	aujourd’hui ; de nos jours<br><small>/ˈhɔʏ̯tə/</small><br><br>Heute arbeiten viele Leute von zu Hause aus.<br><small>Aujourd’hui, beaucoup de gens travaillent de chez eux.</small>	wordfront de b1 b1-07
+nicht mehr	ne … plus<br><small>/nɪçt meːɐ̯/</small><br><br>Meine Schwester wohnt nicht mehr in Berlin.<br><small>Ma sœur n’habite plus à Berlin.</small>	wordfront de b1 b1-07
+sich verändern	changer ; se transformer<br><small>/zɪç fɛɐ̯ˈʔɛndɐn/</small><br><br>Unser Stadtteil hat sich verändert.<br><small>Notre quartier a changé.</small>	wordfront de b1 b1-07
+anders	différent<br><small>/ˈandɐs/</small><br><br>Das Leben auf dem Land ist heute anders als früher.<br><small>La vie à la campagne est différente aujourd’hui de ce qu’elle était autrefois.</small>	wordfront de b1 b1-07
+der Alltag	quotidien ; vie quotidienne<br><small>/ˈaltaːk/</small><br><br>Seit dem Umzug ist mein Alltag ruhiger.<br><small>Depuis mon déménagement, mon quotidien est plus calme.</small>	wordfront de b1 b1-07
+das Auto	voiture<br><small>/ˈaʊ̯to/</small><br><br>Wir haben seit einem Jahr kein Auto mehr.<br><small>Cela fait un an que nous n’avons plus de voiture.</small>	wordfront de b1 b1-07
+inzwischen	à présent ; désormais<br><small>/ɪnˈtsvɪʃn̩/</small><br><br>Inzwischen fahre ich jeden Morgen mit dem Bus ins Büro.<br><small>À présent, je vais au bureau en bus tous les matins.</small>	wordfront de b1 b1-07
+sagen	dire<br><small>/ˈzaːɡn̩/</small><br><br>Paul hat gesagt, dass er morgen frei hat.<br><small>Paul a dit qu’il était libre demain.</small>	wordfront de b1 b1-08
+fragen	demander<br><small>/ˈfʁaːɡn̩/</small><br><br>Meine Schwester fragt, ob du am Samstag Zeit hast.<br><small>Ma sœur demande si tu as du temps samedi.</small>	wordfront de b1 b1-08
+ob	si (dans une question indirecte)<br><small>/ɔp/</small><br><br>Tom hat gefragt, ob wir zusammen ins Kino gehen.<br><small>Tom a demandé si on allait au cinéma ensemble.</small>	wordfront de b1 b1-08
+die Frage	question<br><small>/ˈfʁaːɡə/</small><br><br>Ich habe noch eine Frage zu deiner Nachricht.<br><small>J’ai encore une question à propos de ton message.</small>	wordfront de b1 b1-08
+ausrichten	transmettre un message à quelqu’un<br><small>/ˈaʊ̯sˌʁɪçtn̩/</small><br><br>Ich richte Paul aus, dass du später kommst.<br><small>Je dirai à Paul que tu viendras plus tard.</small>	wordfront de b1 b1-08
+weitergeben	transmettre ; faire suivre<br><small>/ˈvaɪ̯tɐˌɡeːbn̩/</small><br><br>Ich gebe deine Nachricht an meine Schwester weiter.<br><small>Je transmettrai ton message à ma sœur.</small>	wordfront de b1 b1-08
+müde	fatigué<br><small>/ˈmyːdə/</small><br><br>Ben sagt, dass er heute sehr müde ist.<br><small>Ben dit qu’il est très fatigué aujourd’hui.</small>	wordfront de b1 b1-08
+die Überraschung	surprise<br><small>/yːbɐˈʁaʃʊŋ/</small><br><br>Dein Besuch war eine schöne Überraschung!<br><small>Ta visite a été une belle surprise !</small>	wordfront de b1 b1-09
+schade	dommage<br><small>/ˈʃaːdə/</small><br><br>Wie schade, dass du nicht zur Party kommen kannst!<br><small>Quel dommage que tu ne puisses pas venir à la fête !</small>	wordfront de b1 b1-09
+toll	super ; formidable<br><small>/tɔl/</small><br><br>Wie toll, dass ihr zusammen nach Spanien reist!<br><small>C’est super que vous partiez ensemble en Espagne !</small>	wordfront de b1 b1-09
+der Glückwunsch	félicitations<br><small>/ˈɡlʏkˌvʊnʃ/</small><br><br>Glückwunsch zur neuen Stelle!<br><small>Félicitations pour ton nouveau poste !</small>	wordfront de b1 b1-09
+herzlich	chaleureux ; sincère<br><small>/ˈhɛʁt͡slɪç/</small><br><br>Herzlichen Glückwunsch zum Abschluss!<br><small>Toutes mes félicitations pour ton diplôme !</small>	wordfront de b1 b1-09
+der Erfolg	succès ; réussite<br><small>/ɛɐ̯ˈfɔlk/</small><br><br>Die Party war ein großer Erfolg.<br><small>La fête a été un grand succès.</small>	wordfront de b1 b1-09
+reklamieren	faire une réclamation au sujet d’un produit ou d’un service<br><small>/ʁeklaˈmiːʁən/</small><br><br>Ich möchte diese Jacke reklamieren.<br><small>Je voudrais faire une réclamation au sujet de cette veste.</small>	wordfront de b1 b1-11
+kaputt	cassé ; abîmé<br><small>/kaˈpʊt/</small><br><br>Mein Handy ist schon nach einer Woche kaputt.<br><small>Mon téléphone est déjà en panne au bout d’une semaine.</small>	wordfront de b1 b1-11
+umtauschen	échanger un article<br><small>/ˈʊmˌtaʊ̯ʃən/</small><br><br>Wir tauschen die Jacke gern um.<br><small>Nous échangeons volontiers la veste.</small>	wordfront de b1 b1-11
+reparieren	réparer<br><small>/ʁepaˈʁiːʁən/</small><br><br>Können Sie mein Handy bis Freitag reparieren?<br><small>Pouvez-vous réparer mon téléphone d’ici vendredi ?</small>	wordfront de b1 b1-11
+die Rechnung	facture ; addition<br><small>/ˈʁɛçnʊŋ/</small><br><br>Auf der Rechnung stehen zwei Doppelzimmer statt eines Einzelzimmers.<br><small>La facture indique deux chambres doubles au lieu d’une chambre simple.</small>	wordfront de b1 b1-11
+falsch	faux ; incorrect<br><small>/falʃ/</small><br><br>Leider ist der Preis auf der Rechnung falsch.<br><small>Malheureusement, le prix indiqué sur la facture est incorrect.</small>	wordfront de b1 b1-11
+der Betrag	montant ; somme<br><small>/bəˈtʁaːk/</small><br><br>Ich habe den Betrag schon gestern bezahlt.<br><small>J’ai déjà payé ce montant hier.</small>	wordfront de b1 b1-11
+erstatten	rembourser<br><small>/ɛɐ̯ˈʃtatən/</small><br><br>Könnten Sie mir bitte den Betrag erstatten?<br><small>Pourriez-vous me rembourser ce montant, s’il vous plaît ?</small>	wordfront de b1 b1-11
+wenn	si<br><small>/vɛn/</small><br><br>Wenn wir den Anschluss verpassen, nehmen wir den nächsten Zug.<br><small>Si nous ratons notre correspondance, nous prendrons le train suivant.</small>	wordfront de b1 b1-12
+ausfallen	être annulé<br><small>/ˈaʊ̯sˌfalən/</small><br><br>Der Zug nach Hamburg fällt heute aus.<br><small>Le train pour Hambourg est annulé aujourd’hui.</small>	wordfront de b1 b1-12
+der Ersatzbus	bus de remplacement<br><small>/ɛɐ̯ˈzatsˌbʊs/</small><br><br>Wo fährt der Ersatzbus nach Bonn ab?<br><small>D’où part le bus de remplacement pour Bonn ?</small>	wordfront de b1 b1-12
+der Flug	vol<br><small>/fluːk/</small><br><br>Unser Flug hat zwei Stunden Verspätung.<br><small>Notre vol a deux heures de retard.</small>	wordfront de b1 b1-12
+der Koffer	valise<br><small>/ˈkɔfɐ/</small><br><br>Mein Koffer ist leider nicht angekommen.<br><small>Malheureusement, ma valise n’est pas arrivée.</small>	wordfront de b1 b1-12
+fehlen	manquer<br><small>/ˈfeːlən/</small><br><br>Meine Tasche ist da, aber mein Koffer fehlt.<br><small>Mon sac est là, mais il manque ma valise.</small>	wordfront de b1 b1-12
+melden	signaler<br><small>/ˈmɛldən/</small><br><br>Wo kann ich melden, dass mein Koffer fehlt?<br><small>Où puis-je signaler que ma valise a disparu ?</small>	wordfront de b1 b1-12
+die Erfahrung	expérience<br><small>/ɛɐ̯ˈfaːʁʊŋ/</small><br><br>Ich habe schon drei Jahre Erfahrung im Hotel.<br><small>J’ai déjà trois ans d’expérience dans l’hôtellerie.</small>	wordfront de b1 b1-13
+die Stärke	point fort<br><small>/ˈʃtɛʁkə/</small><br><br>Was sind Ihre Stärken?<br><small>Quels sont vos points forts ?</small>	wordfront de b1 b1-13
+das Team	équipe<br><small>/tiːm/</small><br><br>Ich arbeite gern im Team.<br><small>J’aime travailler en équipe.</small>	wordfront de b1 b1-13
+der Gast	client d’un hôtel ; invité<br><small>/ɡast/</small><br><br>Viele unserer Gäste kommen aus Frankreich.<br><small>Beaucoup de nos clients viennent de France.</small>	wordfront de b1 b1-13
+beraten	conseiller<br><small>/bəˈʁaːtn̩/</small><br><br>Ich berate unsere Gäste gern auf Englisch.<br><small>J’aime conseiller nos clients en anglais.</small>	wordfront de b1 b1-13
+Lust haben	avoir envie de faire quelque chose<br><small>/lʊst ˈhaːbn̩/</small><br><br>Ich habe Lust, etwas Neues zu lernen.<br><small>J’ai envie d’apprendre quelque chose de nouveau.</small>	wordfront de b1 b1-13
+versuchen	essayer de<br><small>/fɛɐ̯ˈzuːxn̩/</small><br><br>Ich versuche, auf jede E-Mail schnell zu antworten.<br><small>J’essaie de répondre rapidement à chaque e-mail.</small>	wordfront de b1 b1-13
+es macht mir Spaß	ça me plaît ; j’aime faire cela<br><small>/ɛs maxt miːɐ̯ ʃpaːs/</small><br><br>Es macht mir Spaß, für viele Gäste zu kochen.<br><small>J’aime cuisiner pour beaucoup de clients.</small>	wordfront de b1 b1-13
+sollen	devoir faire quelque chose sur conseil ou instruction<br><small>/ˈzɔlən/</small><br><br>Der Arzt sagt, ich soll mehr Wasser trinken.<br><small>Le médecin me dit de boire plus d’eau.</small>	wordfront de b1 b1-14
+husten	tousser<br><small>/ˈhuːstn̩/</small><br><br>Seit Montag huste ich besonders nachts sehr oft.<br><small>Depuis lundi, je tousse très souvent, surtout la nuit.</small>	wordfront de b1 b1-14
+der Schmerz	douleur<br><small>/ʃmɛʁt͡s/</small><br><br>Seit gestern habe ich Schmerzen im linken Bein.<br><small>Depuis hier, j’ai des douleurs à la jambe gauche.</small>	wordfront de b1 b1-14
+stark	fort ; intense<br><small>/ʃtaʁk/</small><br><br>Wie stark sind die Schmerzen heute?<br><small>Quelle est l’intensité de la douleur aujourd’hui ?</small>	wordfront de b1 b1-14
+schwindlig	pris de vertiges<br><small>/ˈʃvɪndlɪç/</small><br><br>Wenn ich zu schnell aufstehe, wird mir schwindlig.<br><small>Quand je me lève trop vite, j’ai la tête qui tourne.</small>	wordfront de b1 b1-14
+sich ausruhen	se reposer<br><small>/zɪç ˈaʊ̯sˌʁuːən/</small><br><br>Nach der Arbeit ruhe ich mich aus.<br><small>Je me repose après le travail.</small>	wordfront de b1 b1-14
+die Tablette	comprimé<br><small>/taˈblɛtə/</small><br><br>Soll ich die Tablette vor oder nach dem Frühstück nehmen?<br><small>Dois-je prendre le comprimé avant ou après le petit-déjeuner ?</small>	wordfront de b1 b1-14
+lassen	faire faire quelque chose<br><small>/ˈlasn̩/</small><br><br>Ich lasse meine Waschmaschine reparieren.<br><small>Je fais réparer ma machine à laver.</small>	wordfront de b1 b1-16
+die Heizung	chauffage<br><small>/ˈhaɪ̯t͡sʊŋ/</small><br><br>Seit gestern wird die Heizung nicht mehr warm.<br><small>Depuis hier, le chauffage ne chauffe plus.</small>	wordfront de b1 b1-16
+der Wasserhahn	robinet<br><small>/ˈvasɐˌhaːn/</small><br><br>Aus dem Wasserhahn kommt nur kaltes Wasser.<br><small>Il ne sort que de l’eau froide du robinet.</small>	wordfront de b1 b1-16
+tropfen	goutter<br><small>/ˈtʁɔp͡fn̩/</small><br><br>Der Wasserhahn tropft schon seit einer Woche.<br><small>Le robinet goutte depuis une semaine déjà.</small>	wordfront de b1 b1-16
+die Waschmaschine	machine à laver<br><small>/ˈvaʃmaˌʃiːnə/</small><br><br>Unsere Waschmaschine ist plötzlich sehr laut.<br><small>Notre machine à laver fait soudain beaucoup de bruit.</small>	wordfront de b1 b1-16
+die Reparatur	réparation<br><small>/ʁepaʁaˈtuːɐ̯/</small><br><br>Wie viel kostet die Reparatur der Heizung?<br><small>Combien coûte la réparation du chauffage ?</small>	wordfront de b1 b1-16
+der Termin	rendez-vous<br><small>/tɛʁˈmiːn/</small><br><br>Hätten Sie morgen noch einen Termin frei?<br><small>Auriez-vous encore un créneau disponible demain ?</small>	wordfront de b1 b1-16
+vereinbaren	convenir de ; fixer<br><small>/fɛɐ̯ˈʔaɪ̯nbaːʁən/</small><br><br>Ich würde gern einen Termin für die Reparatur vereinbaren.<br><small>Je voudrais fixer un rendez-vous pour la réparation.</small>	wordfront de b1 b1-16
+der Vorschlag	suggestion ; proposition<br><small>/ˈfoːɐ̯ˌʃlaːk/</small><br><br>Ich habe einen Vorschlag für unseren Ausflug.<br><small>J’ai une proposition pour notre excursion.</small>	wordfront de b1 b1-17
+die Lösung	solution<br><small>/ˈløːzʊŋ/</small><br><br>Wir müssen zusammen eine Lösung für das Problem finden.<br><small>Nous devons trouver ensemble une solution au problème.</small>	wordfront de b1 b1-17
+die Idee	idée<br><small>/iˈdeː/</small><br><br>Das ist eine gute Idee!<br><small>C’est une bonne idée !</small>	wordfront de b1 b1-17
+verschieben	reporter ; déplacer<br><small>/fɛɐ̯ˈʃiːbən/</small><br><br>Können wir den Termin auf nächste Woche verschieben?<br><small>Pouvons-nous reporter le rendez-vous à la semaine prochaine ?</small>	wordfront de b1 b1-17
+stattdessen	à la place<br><small>/ʃtatˈdɛsn̩/</small><br><br>Das Kino ist geschlossen. Wir könnten stattdessen ins Café gehen.<br><small>Le cinéma est fermé. On pourrait aller au café à la place.</small>	wordfront de b1 b1-17
+Das klingt gut	Ça me paraît bien<br><small>/das klɪŋt ɡuːt/</small><br><br>Das klingt gut, ich bin einverstanden!<br><small>Ça me paraît bien, je suis d’accord !</small>	wordfront de b1 b1-17
+das Formular	formulaire<br><small>/fɔʁmuˈlaːɐ̯/</small><br><br>Könnten Sie mir bitte ein Formular geben?<br><small>Pourriez-vous me donner un formulaire, s’il vous plaît ?</small>	wordfront de b1 b1-18
+die Kopie	copie<br><small>/koˈpiː/</small><br><br>Würden Sie mir bitte eine Kopie der Rechnung schicken?<br><small>Voudriez-vous m’envoyer une copie de la facture, s’il vous plaît ?</small>	wordfront de b1 b1-18
+die Unterschrift	signature<br><small>/ˈʊntɐˌʃʁɪft/</small><br><br>Auf dem Formular fehlt noch Ihre Unterschrift.<br><small>Il manque encore votre signature sur le formulaire.</small>	wordfront de b1 b1-18
+unterschreiben	signer<br><small>/ʊntɐˈʃʁaɪ̯bn̩/</small><br><br>Würden Sie bitte hier unterschreiben?<br><small>Voudriez-vous signer ici, s’il vous plaît ?</small>	wordfront de b1 b1-18
+zeigen	montrer<br><small>/ˈtsaɪ̯ɡn̩/</small><br><br>Könnten Sie mir bitte den Eingang zeigen?<br><small>Pourriez-vous me montrer l’entrée, s’il vous plaît ?</small>	wordfront de b1 b1-18
+erklären	expliquer<br><small>/ɛɐ̯ˈklɛːʁən/</small><br><br>Könnten Sie mir bitte diese Frage erklären?<br><small>Pourriez-vous m’expliquer cette question, s’il vous plaît ?</small>	wordfront de b1 b1-18
+die Zutat	ingrédient<br><small>/ˈtsuːtaːt/</small><br><br>Welche Zutaten brauchen wir für die Pizza?<br><small>De quels ingrédients avons-nous besoin pour la pizza ?</small>	wordfront de b1 b1-19
+der Teig	pâte<br><small>/taɪ̯k/</small><br><br>Den Teig für die Pizza mache ich selbst.<br><small>Je fais moi-même la pâte à pizza.</small>	wordfront de b1 b1-19
+mischen	mélanger<br><small>/ˈmɪʃn̩/</small><br><br>Zuerst werden alle Zutaten gemischt.<br><small>On mélange d’abord tous les ingrédients.</small>	wordfront de b1 b1-19
+kneten	pétrir<br><small>/ˈkneːtn̩/</small><br><br>Der Teig wird zehn Minuten lang geknetet.<br><small>On pétrit la pâte pendant dix minutes.</small>	wordfront de b1 b1-19
+belegen	garnir<br><small>/bəˈleːɡn̩/</small><br><br>Wir belegen die Pizza mit Tomaten und Käse.<br><small>Nous garnissons la pizza de tomates et de fromage.</small>	wordfront de b1 b1-19
+der Ofen	four<br><small>/ˈoːfn̩/</small><br><br>Die Pizza ist schon im Ofen.<br><small>La pizza est déjà dans le four.</small>	wordfront de b1 b1-19
+backen	faire cuire au four<br><small>/ˈbakn̩/</small><br><br>Hier wird jeden Morgen Brot gebacken.<br><small>Ici, on fait cuire du pain tous les matins.</small>	wordfront de b1 b1-19
+meiner Meinung nach	à mon avis<br><small>/ˈmaɪ̯nɐ ˈmaɪ̯nʊŋ naːx/</small><br><br>Meiner Meinung nach ist die U-Bahn zu teuer.<br><small>À mon avis, le métro est trop cher.</small>	wordfront de b1 b1-21
+glauben	penser ; croire<br><small>/ˈɡlaʊ̯bən/</small><br><br>Ich glaube, dass wir zu Hause besser lernen können.<br><small>Je pense que nous pouvons mieux étudier à la maison.</small>	wordfront de b1 b1-21
+der Vorteil	avantage<br><small>/ˈfoːɐ̯ˌtaɪ̯l/</small><br><br>Ein Vorteil ist, dass wir Zeit sparen.<br><small>Un avantage, c’est que nous gagnons du temps.</small>	wordfront de b1 b1-21
+der Nachteil	inconvénient<br><small>/ˈnaːxˌtaɪ̯l/</small><br><br>Der Nachteil ist, dass der Bus nur selten fährt.<br><small>L’inconvénient, c’est que le bus passe rarement.</small>	wordfront de b1 b1-21
+praktisch	pratique<br><small>/ˈpʁaktɪʃ/</small><br><br>Ich finde es praktisch, dass der Markt gleich nebenan ist.<br><small>Je trouve pratique que le marché soit juste à côté.</small>	wordfront de b1 b1-21
+wichtig	important<br><small>/ˈvɪçtɪç/</small><br><br>Mir ist wichtig, dass ich genug Zeit für meine Familie habe.<br><small>Pour moi, il est important d’avoir assez de temps pour ma famille.</small>	wordfront de b1 b1-21
+einerseits	d’un côté<br><small>/ˈaɪ̯nɐˌzaɪ̯t͡s/</small><br><br>Einerseits ist das Hotel günstig, andererseits ist es sehr laut.<br><small>D’un côté, l’hôtel est bon marché, de l’autre, il est très bruyant.</small>	wordfront de b1 b1-22
+andererseits	d’un autre côté<br><small>/ˈandəʁɐˌzaɪ̯t͡s/</small><br><br>Einerseits ist das Auto praktisch, andererseits kostet es viel Geld.<br><small>D’un côté, la voiture est pratique, de l’autre, elle coûte beaucoup d’argent.</small>	wordfront de b1 b1-22
+trotzdem	pourtant ; malgré tout<br><small>/ˈtʁɔt͡sdeːm/</small><br><br>Der Zug ist teuer. Trotzdem nehme ich ihn.<br><small>Le train est cher. Je le prends quand même.</small>	wordfront de b1 b1-22
+obwohl	bien que ; même si<br><small>/ɔpˈvoːl/</small><br><br>Ich möchte hier wohnen, obwohl die Wohnung klein ist.<br><small>Je voudrais habiter ici, même si l’appartement est petit.</small>	wordfront de b1 b1-22
+die Miete	loyer<br><small>/ˈmiːtə/</small><br><br>Die Miete für diese Wohnung ist zu hoch.<br><small>Le loyer de cet appartement est trop élevé.</small>	wordfront de b1 b1-22
+der Arbeitsweg	trajet domicile-travail<br><small>/ˈaʁbaɪ̯t͡sˌveːk/</small><br><br>Ein kurzer Arbeitsweg ist für mich ein großer Vorteil.<br><small>Un trajet court pour aller au travail est un grand avantage pour moi.</small>	wordfront de b1 b1-22
+der Urlaub	vacances ; congé<br><small>/ˈuːɐ̯laʊ̯p/</small><br><br>Dieses Jahr habe ich drei Wochen Urlaub.<br><small>Cette année, j’ai trois semaines de vacances.</small>	wordfront de b1 b1-23
+die Insel	île<br><small>/ˈɪnzl̩/</small><br><br>Meine Schwester wohnt auf einer kleinen Insel im Meer.<br><small>Ma sœur habite sur une petite île en pleine mer.</small>	wordfront de b1 b1-23
+das Boot	bateau ; barque<br><small>/boːt/</small><br><br>Wir sind mit dem Boot zur Insel gefahren.<br><small>Nous sommes allés sur l’île en bateau.</small>	wordfront de b1 b1-23
+mieten	louer<br><small>/ˈmiːtn̩/</small><br><br>Für den Ausflug würde ich ein Boot mieten.<br><small>Je louerais un bateau pour l’excursion.</small>	wordfront de b1 b1-23
+segeln	faire de la voile<br><small>/ˈzeːɡl̩n/</small><br><br>Wenn ich mehr Zeit hätte, würde ich segeln lernen.<br><small>Si j’avais plus de temps, j’apprendrais à faire de la voile.</small>	wordfront de b1 b1-23
+reich	riche<br><small>/ʁaɪ̯ç/</small><br><br>Wenn ich reich wäre, würde ich ein Haus am Meer kaufen.<br><small>Si j’étais riche, j’achèterais une maison au bord de la mer.</small>	wordfront de b1 b1-23
+gewinnen	gagner<br><small>/ɡəˈvɪnən/</small><br><br>Bei diesem Spiel kann man eine Reise gewinnen.<br><small>On peut gagner un voyage à ce jeu.</small>	wordfront de b1 b1-23
+der Ratschlag	conseil<br><small>/ˈʁaːtˌʃlaːk/</small><br><br>Danke für deinen Ratschlag!<br><small>Merci pour ton conseil !</small>	wordfront de b1 b1-24
+sich streiten	se disputer<br><small>/zɪç ˈʃtʁaɪ̯tn̩/</small><br><br>Ich streite mich oft mit meinem Bruder.<br><small>Je me dispute souvent avec mon frère.</small>	wordfront de b1 b1-24
+ehrlich	honnête ; sincère<br><small>/ˈeːɐ̯lɪç/</small><br><br>Du solltest ehrlich sagen, was dich stört.<br><small>Tu devrais dire franchement ce qui te dérange.</small>	wordfront de b1 b1-24
+sich entschuldigen	s’excuser<br><small>/zɪç ɛntˈʃʊldɪɡn̩/</small><br><br>Ich möchte mich bei meiner Schwester entschuldigen.<br><small>J’aimerais m’excuser auprès de ma sœur.</small>	wordfront de b1 b1-24
+nachdenken	réfléchir<br><small>/ˈnaːxˌdɛŋkn̩/</small><br><br>Danke für den Tipp, ich denke darüber nach.<br><small>Merci pour le conseil, je vais y réfléchir.</small>	wordfront de b1 b1-24
+an deiner Stelle	à ta place<br><small>/an ˈdaɪ̯nɐ ˈʃtɛlə/</small><br><br>An deiner Stelle würde ich noch bis morgen warten.<br><small>À ta place, j’attendrais encore jusqu’à demain.</small>	wordfront de b1 b1-24
+Du hast recht	Tu as raison<br><small>/duː hast ʁɛçt/</small><br><br>Du hast recht, ich sollte mit ihm sprechen.<br><small>Tu as raison, je devrais lui parler.</small>	wordfront de b1 b1-24
+die Umwelt	environnement<br><small>/ˈʊmˌvɛlt/</small><br><br>Was können wir für die Umwelt tun?<br><small>Que pouvons-nous faire pour l’environnement ?</small>	wordfront de b1 b1-26
+schützen	protéger<br><small>/ˈʃʏt͡sn̩/</small><br><br>Wir müssen die Wälder in unserer Nähe schützen.<br><small>Nous devons protéger les forêts près de chez nous.</small>	wordfront de b1 b1-26
+der Müll	déchets ; ordures<br><small>/mʏl/</small><br><br>Nach dem Wochenende liegt viel Müll im Park.<br><small>Après le week-end, il y a beaucoup de déchets par terre dans le parc.</small>	wordfront de b1 b1-26
+vermeiden	éviter<br><small>/fɛɐ̯ˈmaɪ̯dn̩/</small><br><br>Wie können wir beim Einkaufen Müll vermeiden?<br><small>Comment pouvons-nous éviter de produire des déchets en faisant nos courses ?</small>	wordfront de b1 b1-26
+trennen	séparer ; trier<br><small>/ˈtʁɛnən/</small><br><br>Zu Hause trennen wir den Müll.<br><small>À la maison, nous trions nos déchets.</small>	wordfront de b1 b1-26
+die Verpackung	emballage<br><small>/fɛɐ̯ˈpakʊŋ/</small><br><br>Auf dem Markt kaufe ich Tomaten ohne Verpackung.<br><small>Au marché, j’achète des tomates sans emballage.</small>	wordfront de b1 b1-26
+der Mülleimer	poubelle<br><small>/ˈmʏlˌʔaɪ̯mɐ/</small><br><br>Am Eingang zum Park fehlt ein Mülleimer.<br><small>Il manque une poubelle à l’entrée du parc.</small>	wordfront de b1 b1-26
+die Zeitung	journal<br><small>/ˈtsaɪ̯tʊŋ/</small><br><br>Ich habe heute in der Zeitung etwas über unsere Brücke gelesen.<br><small>Aujourd’hui, j’ai lu quelque chose sur notre pont dans le journal.</small>	wordfront de b1 b1-27
+der Bericht	reportage ; rapport<br><small>/bəˈʁɪçt/</small><br><br>Der Bericht erklärt, warum die Brücke gesperrt ist.<br><small>Le reportage explique pourquoi le pont est fermé.</small>	wordfront de b1 b1-27
+die Meldung	brève ; information<br><small>/ˈmɛldʊŋ/</small><br><br>Hast du die Meldung über den Bahnhof schon gelesen?<br><small>Tu as déjà lu la brève sur la gare ?</small>	wordfront de b1 b1-27
+die Quelle	source d’information<br><small>/ˈkvɛlə/</small><br><br>Kennst du die Quelle dieser Meldung?<br><small>Tu connais la source de cette information ?</small>	wordfront de b1 b1-27
+angeblich	paraît-il ; soi-disant<br><small>/ˈanɡeːplɪç/</small><br><br>Angeblich dauert die Reparatur nur zwei Tage.<br><small>Il paraît que les réparations ne dureront que deux jours.</small>	wordfront de b1 b1-27
+sperren	fermer à la circulation ; barrer<br><small>/ˈʃpɛʁən/</small><br><br>Die Stadt sperrt die Brücke am Montag für Autos.<br><small>La ville fermera le pont aux voitures lundi.</small>	wordfront de b1 b1-27
+bestätigen	confirmer<br><small>/bəˈʃtɛːtɪɡən/</small><br><br>Die Stadt hat die Meldung noch nicht bestätigt.<br><small>La ville n’a pas encore confirmé l’information.</small>	wordfront de b1 b1-27
+erstens	premièrement ; tout d’abord<br><small>/ˈeːɐ̯stn̩s/</small><br><br>Erstens ist die Wohnung sehr günstig.<br><small>Premièrement, l’appartement est très bon marché.</small>	wordfront de b1 b1-28
+außerdem	de plus ; en outre<br><small>/ˈaʊ̯sɐˌdeːm/</small><br><br>Außerdem liegt die Wohnung in der Nähe vom Bahnhof.<br><small>De plus, l’appartement est près de la gare.</small>	wordfront de b1 b1-28
+deshalb	c’est pourquoi ; pour cette raison<br><small>/ˈdɛsˌhalp/</small><br><br>Deshalb möchte ich die Wohnung mieten.<br><small>C’est pourquoi j’aimerais louer l’appartement.</small>	wordfront de b1 b1-28
+also	donc ; par conséquent<br><small>/ˈalzoː/</small><br><br>Der letzte Bus ist schon weg, also gehen wir zu Fuß.<br><small>Le dernier bus est déjà parti, donc nous y allons à pied.</small>	wordfront de b1 b1-28
+das Argument	argument ; raison pour ou contre quelque chose<br><small>/aʁɡuˈmɛnt/</small><br><br>Der kurze Arbeitsweg ist ein gutes Argument für diese Wohnung.<br><small>Le court trajet pour aller au travail est un bon argument en faveur de cet appartement.</small>	wordfront de b1 b1-28
+überzeugen	convaincre<br><small>/yːbɐˈtsɔʏ̯ɡn̩/</small><br><br>Deine Argumente haben mich überzeugt.<br><small>Tes arguments m’ont convaincu.</small>	wordfront de b1 b1-28
+der Brief	lettre<br><small>/bʁiːf/</small><br><br>Ich schreibe einen Brief an die Schule.<br><small>J’écris une lettre à l’école.</small>	wordfront de b1 b1-29
+der Betreff	objet d’une lettre ou d’un courriel<br><small>/bəˈtʁɛf/</small><br><br>Im Betreff steht die Nummer meiner Rechnung.<br><small>Le numéro de ma facture figure dans l’objet du message.</small>	wordfront de b1 b1-29
+die Anfrage	demande de renseignements<br><small>/ˈanˌfʁaːɡə/</small><br><br>Vielen Dank für Ihre Anfrage zu unseren Kursen.<br><small>Merci beaucoup pour votre demande de renseignements sur nos cours.</small>	wordfront de b1 b1-29
+die Information	information ; renseignement<br><small>/ɪnfɔʁmaˈtsi̯oːn/</small><br><br>Könnten Sie mir bitte Informationen zum Deutschkurs schicken?<br><small>Pourriez-vous m’envoyer des renseignements sur le cours d’allemand ?</small>	wordfront de b1 b1-29
+anbieten	proposer ; offrir<br><small>/ˈanˌbiːtən/</small><br><br>Bieten Sie auch am Abend Deutschkurse an?<br><small>Proposez-vous aussi des cours d’allemand le soir ?</small>	wordfront de b1 b1-29
+vermieten	donner en location<br><small>/fɛɐ̯ˈmiːtən/</small><br><br>Vermieten Sie das Zimmer auch für einen Monat?<br><small>Louez-vous aussi la chambre pour un mois seulement ?</small>	wordfront de b1 b1-29
+Mit freundlichen Grüßen	Cordialement<br><small>/mɪt ˈfʁɔʏ̯ntlɪçən ˈɡʁyːsən/</small><br><br>Mit freundlichen Grüßen Anna Berger<br><small>Cordialement, Anna Berger</small>	wordfront de b1 b1-29

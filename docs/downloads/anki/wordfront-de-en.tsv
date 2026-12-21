@@ -1,0 +1,511 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#deck:Wordfront German
+#tags column:3
+hallo	hello<br><small>/haˈloː/</small><br><br>Hallo, Lale!<br><small>Hello, Lale!</small>	wordfront de a1 a1-01
+guten Morgen	good morning<br><small>/ˌɡuːtn̩ ˈmɔʁɡn̩/</small><br><br>Guten Morgen, Timo!<br><small>Good morning, Timo!</small>	wordfront de a1 a1-01
+guten Tag	good day; hello<br><small>/ˌɡuːtn̩ ˈtaːk/</small><br><br>Guten Tag, Frau Lind!<br><small>Hello, Ms Lind!</small>	wordfront de a1 a1-01
+guten Abend	good evening<br><small>/ˌɡuːtn̩ ˈaːbn̩t/</small><br><br>Guten Abend, Jona!<br><small>Good evening, Jona!</small>	wordfront de a1 a1-01
+tschüss	bye<br><small>/tʃʏs/</small><br><br>Tschüss, Nora!<br><small>Bye, Nora!</small>	wordfront de a1 a1-01
+auf Wiedersehen	goodbye<br><small>/aʊ̯f ˈviːdɐˌzeːən/</small><br><br>Auf Wiedersehen, Herr Dorn!<br><small>Goodbye, Mr Dorn!</small>	wordfront de a1 a1-01
+ich	I<br><small>/ɪç/</small><br><br>Ich bin Tom.<br><small>I am Tom.</small>	wordfront de a1 a1-02
+heißen	to be called<br><small>/ˈhaɪ̯sn̩/</small><br><br>Ich heiße Bo.<br><small>My name is Bo.</small>	wordfront de a1 a1-02
+der Name	name<br><small>/ˈnaːmə/</small><br><br>Mein Name ist Ina.<br><small>My name is Ina.</small>	wordfront de a1 a1-02
+der Vorname	given name<br><small>/ˈfoːɐ̯ˌnaːmə/</small><br><br>Mein Vorname ist Emma.<br><small>My given name is Emma.</small>	wordfront de a1 a1-02
+der Nachname	surname<br><small>/ˈnaːxˌnaːmə/</small><br><br>Mein Nachname ist Grau.<br><small>My surname is Grau.</small>	wordfront de a1 a1-02
+du	you (informal, singular)<br><small>/duː/</small><br><br>Wie heißt du?<br><small>What is your name?</small>	wordfront de a1 a1-02
+kommen	to come<br><small>/ˈkɔmən/</small><br><br>Wir kommen aus Wien.<br><small>We come from Vienna.</small>	wordfront de a1 a1-03
+aus	from<br><small>/aʊ̯s/</small><br><br>Ali kommt aus Bern.<br><small>Ali comes from Bern.</small>	wordfront de a1 a1-03
+woher	from where<br><small>/voˈheːɐ̯/</small><br><br>Woher kommt Mio?<br><small>Where does Mio come from?</small>	wordfront de a1 a1-03
+die Stadt	city<br><small>/ʃtat/</small><br><br>Bonn ist eine Stadt.<br><small>Bonn is a city.</small>	wordfront de a1 a1-03
+das Land	country<br><small>/lant/</small><br><br>Peru ist ein Land.<br><small>Peru is a country.</small>	wordfront de a1 a1-03
+wir	we<br><small>/viːɐ̯/</small><br><br>Wir kommen aus Oslo.<br><small>We come from Oslo.</small>	wordfront de a1 a1-03
+sprechen	to speak<br><small>/ˈʃpʁɛçn̩/</small><br><br>Du sprichst Polnisch.<br><small>You speak Polish.</small>	wordfront de a1 a1-04
+Deutsch	German<br><small>/dɔʏ̯tʃ/</small><br><br>Jana spricht Deutsch.<br><small>Jana speaks German.</small>	wordfront de a1 a1-04
+Englisch	English<br><small>/ˈɛŋlɪʃ/</small><br><br>Ben spricht Englisch.<br><small>Ben speaks English.</small>	wordfront de a1 a1-04
+Französisch	French<br><small>/fʁanˈtsøːzɪʃ/</small><br><br>Ich spreche Französisch.<br><small>I speak French.</small>	wordfront de a1 a1-04
+auch	also<br><small>/aʊ̯x/</small><br><br>Ich spreche auch Italienisch.<br><small>I also speak Italian.</small>	wordfront de a1 a1-04
+ein bisschen	a little<br><small>/aɪ̯n ˈbɪsçən/</small><br><br>Wir sprechen ein bisschen Deutsch.<br><small>We speak a little German.</small>	wordfront de a1 a1-04
+wie	how<br><small>/viː/</small><br><br>Wie geht es Kim?<br><small>How is Kim?</small>	wordfront de a1 a1-06
+dir	you (dative, informal singular)<br><small>/diːɐ̯/</small><br><br>Wie geht es dir heute?<br><small>How are you today?</small>	wordfront de a1 a1-06
+mir	me (dative)<br><small>/miːɐ̯/</small><br><br>Mir geht es gut.<br><small>I am well.</small>	wordfront de a1 a1-06
+gut	good; well<br><small>/ɡuːt/</small><br><br>Heute geht es Liv gut.<br><small>Liv is well today.</small>	wordfront de a1 a1-06
+schlecht	bad; unwell<br><small>/ʃlɛçt/</small><br><br>Mir geht es heute schlecht.<br><small>I feel unwell today.</small>	wordfront de a1 a1-06
+danke	thanks<br><small>/ˈdaŋkə/</small><br><br>Danke, mir geht es gut.<br><small>Thanks, I am well.</small>	wordfront de a1 a1-06
+das Jahr	year<br><small>/jaːɐ̯/</small><br><br>Ida ist zehn Jahre alt.<br><small>Ida is ten years old.</small>	wordfront de a1 a1-07
+alt	old; of a given age<br><small>/alt/</small><br><br>Wie alt ist Tia?<br><small>How old is Tia?</small>	wordfront de a1 a1-07
+die Nummer	number<br><small>/ˈnʊmɐ/</small><br><br>Meine Nummer endet auf zwei.<br><small>My number ends in two.</small>	wordfront de a1 a1-07
+null	zero<br><small>/nʊl/</small><br><br>Die Nummer beginnt mit null.<br><small>The number starts with zero.</small>	wordfront de a1 a1-07
+zwei	two<br><small>/tsvaɪ̯/</small><br><br>Die letzten Ziffern sind zwei, null.<br><small>The final digits are two, zero.</small>	wordfront de a1 a1-07
+acht	eight<br><small>/axt/</small><br><br>Pia ist acht Jahre alt.<br><small>Pia is eight years old.</small>	wordfront de a1 a1-07
+zwanzig	twenty<br><small>/ˈtsvantsɪç/</small><br><br>Enno ist zwanzig.<br><small>Enno is twenty.</small>	wordfront de a1 a1-07
+die Familie	family<br><small>/faˈmiːli̯ə/</small><br><br>Meine Familie wohnt in Ulm.<br><small>My family lives in Ulm.</small>	wordfront de a1 a1-08
+die Mutter	mother<br><small>/ˈmʊtɐ/</small><br><br>Meine Mutter heißt Ria.<br><small>My mother is called Ria.</small>	wordfront de a1 a1-08
+der Vater	father<br><small>/ˈfaːtɐ/</small><br><br>Mein Vater kommt aus Linz.<br><small>My father comes from Linz.</small>	wordfront de a1 a1-08
+das Kind	child<br><small>/kɪnt/</small><br><br>Das Kind heißt Ari.<br><small>The child is called Ari.</small>	wordfront de a1 a1-08
+der Bruder	brother<br><small>/ˈbʁuːdɐ/</small><br><br>Mein Bruder ist acht.<br><small>My brother is eight.</small>	wordfront de a1 a1-08
+die Schwester	sister<br><small>/ˈʃvɛstɐ/</small><br><br>Meine Schwester spricht Englisch.<br><small>My sister speaks English.</small>	wordfront de a1 a1-08
+der Beruf	occupation<br><small>/bəˈʁuːf/</small><br><br>Was bist du von Beruf?<br><small>What do you do for a living?</small>	wordfront de a1 a1-09
+der Koch	cook (man)<br><small>/kɔx/</small><br><br>Mein Vater ist Koch.<br><small>My father is a cook.</small>	wordfront de a1 a1-09
+die Köchin	cook (woman)<br><small>/ˈkœçɪn/</small><br><br>Mila ist Köchin.<br><small>Mila is a cook.</small>	wordfront de a1 a1-09
+der Lehrer	teacher (man)<br><small>/ˈleːʁɐ/</small><br><br>Herr Beck ist Lehrer.<br><small>Mr Beck is a teacher.</small>	wordfront de a1 a1-09
+die Lehrerin	teacher (woman)<br><small>/ˈleːʁəʁɪn/</small><br><br>Meine Mutter ist Lehrerin.<br><small>My mother is a teacher.</small>	wordfront de a1 a1-09
+arbeiten	to work<br><small>/ˈaʁbaɪ̯tn̩/</small><br><br>Wir arbeiten in Graz.<br><small>We work in Graz.</small>	wordfront de a1 a1-09
+der Kaffee	coffee<br><small>/ˈkafeː/</small><br><br>Einen Kaffee, bitte.<br><small>A coffee, please.</small>	wordfront de a1 a1-11
+der Tee	tea<br><small>/teː/</small><br><br>Der Tee ist heiß.<br><small>The tea is hot.</small>	wordfront de a1 a1-11
+das Wasser	water<br><small>/ˈvasɐ/</small><br><br>Ein Glas Wasser, bitte.<br><small>A glass of water, please.</small>	wordfront de a1 a1-11
+die Tasse	cup<br><small>/ˈtasə/</small><br><br>Ich möchte eine Tasse Tee.<br><small>I would like a cup of tea.</small>	wordfront de a1 a1-11
+bitte	please<br><small>/ˈbɪtə/</small><br><br>Wasser, bitte.<br><small>Water, please.</small>	wordfront de a1 a1-11
+ich möchte	I would like<br><small>/ɪç ˈmœçtə/</small><br><br>Ich möchte Wasser, bitte.<br><small>I would like water, please.</small>	wordfront de a1 a1-11
+gern	gladly; with pleasure<br><small>/ɡɛʁn/</small><br><br>Ich trinke gern Tee.<br><small>I like drinking tea.</small>	wordfront de a1 a1-12
+lieber	preferably; rather<br><small>/ˈliːbɐ/</small><br><br>Nora trinkt lieber Wasser.<br><small>Nora prefers drinking water.</small>	wordfront de a1 a1-12
+nicht	not<br><small>/nɪçt/</small><br><br>Ich koche nicht gern.<br><small>I do not like cooking.</small>	wordfront de a1 a1-12
+trinken	to drink<br><small>/ˈtʁɪŋkn̩/</small><br><br>Mia trinkt Tee.<br><small>Mia drinks tea.</small>	wordfront de a1 a1-12
+lesen	to read<br><small>/ˈleːzn̩/</small><br><br>Juri liest gern.<br><small>Juri likes reading.</small>	wordfront de a1 a1-12
+kochen	to cook<br><small>/ˈkɔxn̩/</small><br><br>Wir kochen gern.<br><small>We like cooking.</small>	wordfront de a1 a1-12
+die Suppe	soup<br><small>/ˈzʊpə/</small><br><br>Ich möchte eine Suppe, bitte.<br><small>I would like a soup, please.</small>	wordfront de a1 a1-13
+der Salat	salad<br><small>/zaˈlaːt/</small><br><br>Ich möchte einen Salat.<br><small>I would like a salad.</small>	wordfront de a1 a1-13
+das Brot	bread<br><small>/bʁoːt/</small><br><br>Das Brot ist gut.<br><small>The bread is good.</small>	wordfront de a1 a1-13
+der Käse	cheese<br><small>/ˈkɛːzə/</small><br><br>Der Käse kommt aus Bern.<br><small>The cheese comes from Bern.</small>	wordfront de a1 a1-13
+nehmen	to take; to have (when ordering)<br><small>/ˈneːmən/</small><br><br>Wir nehmen die Suppe.<br><small>We will have the soup.</small>	wordfront de a1 a1-13
+mit	with<br><small>/mɪt/</small><br><br>Ein Brot mit Käse, bitte.<br><small>Bread with cheese, please.</small>	wordfront de a1 a1-13
+ohne	without<br><small>/ˈoːnə/</small><br><br>Einen Salat ohne Käse, bitte.<br><small>A salad without cheese, please.</small>	wordfront de a1 a1-13
+der Preis	price<br><small>/pʁaɪ̯s/</small><br><br>Der Preis ist gut.<br><small>The price is good.</small>	wordfront de a1 a1-14
+der Euro	euro<br><small>/ˈɔɪ̯ʁo/</small><br><br>Ein Tee kostet zwei Euro.<br><small>A tea costs two euros.</small>	wordfront de a1 a1-14
+kosten	to cost<br><small>/ˈkɔstn̩/</small><br><br>Was kosten zwei Kaffee?<br><small>How much are two coffees?</small>	wordfront de a1 a1-14
+wie viel	how much<br><small>/viː ˈfiːl/</small><br><br>Wie viel kostet das Brot?<br><small>How much is the bread?</small>	wordfront de a1 a1-14
+zahlen	to pay<br><small>/ˈtsaːlən/</small><br><br>Ich möchte bitte zahlen.<br><small>I would like to pay, please.</small>	wordfront de a1 a1-14
+bar	in cash<br><small>/baːɐ̯/</small><br><br>Wir zahlen bar.<br><small>We are paying in cash.</small>	wordfront de a1 a1-14
+drei	three<br><small>/dʁaɪ̯/</small><br><br>Das Wasser kostet drei Euro.<br><small>The water costs three euros.</small>	wordfront de a1 a1-14
+fünf	five<br><small>/fʏnf/</small><br><br>Ich zahle fünf Euro.<br><small>I am paying five euros.</small>	wordfront de a1 a1-14
+wohnen	to live (somewhere)<br><small>/ˈvoːnən/</small><br><br>Wir wohnen in Bonn.<br><small>We live in Bonn.</small>	wordfront de a1 a1-16
+die Wohnung	flat; apartment<br><small>/ˈvoːnʊŋ/</small><br><br>Meine Wohnung ist klein.<br><small>My flat is small.</small>	wordfront de a1 a1-16
+das Haus	house<br><small>/haʊ̯s/</small><br><br>Das Haus ist alt.<br><small>The house is old.</small>	wordfront de a1 a1-16
+die Straße	street<br><small>/ˈʃtʁaːsə/</small><br><br>Die Straße ist nicht groß.<br><small>The street is not big.</small>	wordfront de a1 a1-16
+der Bahnhof	railway station<br><small>/ˈbaːnˌhoːf/</small><br><br>Der Bahnhof ist groß.<br><small>The station is big.</small>	wordfront de a1 a1-16
+in der Nähe	nearby; close to<br><small>/ɪn deːɐ̯ ˈnɛːə/</small><br><br>Der Bahnhof ist in der Nähe.<br><small>The station is nearby.</small>	wordfront de a1 a1-16
+groß	big<br><small>/ɡʁoːs/</small><br><br>Die Stadt ist groß.<br><small>The city is big.</small>	wordfront de a1 a1-16
+klein	small<br><small>/klaɪ̯n/</small><br><br>Das Haus ist klein.<br><small>The house is small.</small>	wordfront de a1 a1-16
+Entschuldigung	excuse me; sorry<br><small>/ɛntˈʃʊldɪɡʊŋ/</small><br><br>Entschuldigung, wo ist der Bahnhof?<br><small>Excuse me, where is the station?</small>	wordfront de a1 a1-17
+wo	where<br><small>/voː/</small><br><br>Wo wohnst du?<br><small>Where do you live?</small>	wordfront de a1 a1-17
+gehen	to go; to walk<br><small>/ˈɡeːən/</small><br><br>Wir gehen zum Bahnhof.<br><small>We are going to the station.</small>	wordfront de a1 a1-17
+links	left; on the left<br><small>/lɪŋks/</small><br><br>Die Brücke ist links.<br><small>The bridge is on the left.</small>	wordfront de a1 a1-17
+rechts	right; on the right<br><small>/ʁɛçts/</small><br><br>Der Bahnhof ist rechts.<br><small>The station is on the right.</small>	wordfront de a1 a1-17
+geradeaus	straight ahead<br><small>/ɡəʁaːdəˈʔaʊ̯s/</small><br><br>Wir gehen geradeaus.<br><small>We go straight ahead.</small>	wordfront de a1 a1-17
+die Brücke	bridge<br><small>/ˈbʁʏkə/</small><br><br>Die Brücke ist alt.<br><small>The bridge is old.</small>	wordfront de a1 a1-17
+die Ecke	corner<br><small>/ˈɛkə/</small><br><br>Das Haus ist an der Ecke.<br><small>The house is on the corner.</small>	wordfront de a1 a1-17
+die Uhr	clock; o’clock<br><small>/uːɐ̯/</small><br><br>Es ist acht Uhr.<br><small>It is eight o’clock.</small>	wordfront de a1 a1-18
+wie spät	what time (is it)<br><small>/viː ʃpɛːt/</small><br><br>Wie spät ist es?<br><small>What time is it?</small>	wordfront de a1 a1-18
+halb	half (thirty minutes before the next hour)<br><small>/halp/</small><br><br>Es ist halb acht.<br><small>It is half past seven.</small>	wordfront de a1 a1-18
+das Viertel	quarter (of an hour)<br><small>/ˈfɪʁtl̩/</small><br><br>Es ist Viertel nach zwei.<br><small>It is quarter past two.</small>	wordfront de a1 a1-18
+vor	to (the hour); before<br><small>/foːɐ̯/</small><br><br>Es ist Viertel vor drei.<br><small>It is quarter to three.</small>	wordfront de a1 a1-18
+nach	past (the hour); after<br><small>/naːx/</small><br><br>Es ist fünf nach acht.<br><small>It is five past eight.</small>	wordfront de a1 a1-18
+um	at (a time)<br><small>/ʊm/</small><br><br>Ich komme um drei Uhr.<br><small>I am coming at three o’clock.</small>	wordfront de a1 a1-18
+jetzt	now<br><small>/jɛtst/</small><br><br>Jetzt ist es zwei Uhr.<br><small>It is two o’clock now.</small>	wordfront de a1 a1-18
+wann	when<br><small>/van/</small><br><br>Wann kommst du?<br><small>When are you coming?</small>	wordfront de a1 a1-19
+öffnen	to open<br><small>/ˈœfnən/</small><br><br>Wir öffnen um acht Uhr.<br><small>We open at eight o’clock.</small>	wordfront de a1 a1-19
+schließen	to close<br><small>/ˈʃliːsn̩/</small><br><br>Wir schließen um fünf Uhr.<br><small>We close at five o’clock.</small>	wordfront de a1 a1-19
+geöffnet	open (for business)<br><small>/ɡəˈʔœfnət/</small><br><br>Der Bahnhof ist heute geöffnet.<br><small>The station is open today.</small>	wordfront de a1 a1-19
+das Geschäft	shop<br><small>/ɡəˈʃɛft/</small><br><br>Das Geschäft ist klein.<br><small>The shop is small.</small>	wordfront de a1 a1-19
+der Montag	Monday<br><small>/ˈmoːntaːk/</small><br><br>Am Montag arbeiten wir.<br><small>We work on Monday.</small>	wordfront de a1 a1-19
+der Samstag	Saturday<br><small>/ˈzamstaːk/</small><br><br>Am Samstag arbeite ich nicht.<br><small>I do not work on Saturday.</small>	wordfront de a1 a1-19
+bis	until; to<br><small>/bɪs/</small><br><br>Wir arbeiten bis fünf Uhr.<br><small>We work until five o’clock.</small>	wordfront de a1 a1-19
+aufstehen	to get up<br><small>/ˈaʊ̯fˌʃteːən/</small><br><br>Ich möchte früh aufstehen.<br><small>I would like to get up early.</small>	wordfront de a1 a1-21
+aufwachen	to wake up<br><small>/ˈaʊ̯fˌvaxn̩/</small><br><br>Ich möchte nicht um fünf Uhr aufwachen.<br><small>I do not want to wake up at five o’clock.</small>	wordfront de a1 a1-21
+duschen	to have a shower<br><small>/ˈduːʃn̩/</small><br><br>Wir duschen morgens.<br><small>We shower in the morning.</small>	wordfront de a1 a1-21
+sich anziehen	to get dressed<br><small>/zɪç ˈantsiːən/</small><br><br>Ich möchte mich jetzt anziehen.<br><small>I would like to get dressed now.</small>	wordfront de a1 a1-21
+das Frühstück	breakfast<br><small>/ˈfʁyːʃtʏk/</small><br><br>Das Frühstück ist um acht Uhr.<br><small>Breakfast is at eight o’clock.</small>	wordfront de a1 a1-21
+früh	early<br><small>/fʁyː/</small><br><br>Meine Mutter arbeitet früh.<br><small>My mother works early.</small>	wordfront de a1 a1-21
+morgens	in the morning; every morning<br><small>/ˈmɔʁɡn̩s/</small><br><br>Morgens trinke ich Kaffee.<br><small>In the morning I drink coffee.</small>	wordfront de a1 a1-21
+dann	then<br><small>/dan/</small><br><br>Ich dusche, dann trinke ich Tee.<br><small>I have a shower, then I drink tea.</small>	wordfront de a1 a1-21
+die Woche	week<br><small>/ˈvɔxə/</small><br><br>Die Woche beginnt am Montag.<br><small>The week begins on Monday.</small>	wordfront de a1 a1-22
+der Dienstag	Tuesday<br><small>/ˈdiːnstaːk/</small><br><br>Am Dienstag arbeite ich bis acht Uhr.<br><small>On Tuesday I work until eight o’clock.</small>	wordfront de a1 a1-22
+der Mittwoch	Wednesday<br><small>/ˈmɪtvɔx/</small><br><br>Heute ist Mittwoch.<br><small>Today is Wednesday.</small>	wordfront de a1 a1-22
+der Freitag	Friday<br><small>/ˈfʁaɪ̯taːk/</small><br><br>Am Freitag kommt mein Bruder.<br><small>My brother is coming on Friday.</small>	wordfront de a1 a1-22
+der Kurs	course; class<br><small>/kʊʁs/</small><br><br>Der Kurs beginnt um acht Uhr.<br><small>The class begins at eight o’clock.</small>	wordfront de a1 a1-22
+der Nachmittag	afternoon<br><small>/ˈnaːxmɪˌtaːk/</small><br><br>Am Nachmittag lese ich gern.<br><small>In the afternoon I like to read.</small>	wordfront de a1 a1-22
+haben	to have<br><small>/ˈhaːbn̩/</small><br><br>Wir haben heute einen Kurs.<br><small>We have a class today.</small>	wordfront de a1 a1-22
+frei	free; off (work)<br><small>/fʁaɪ̯/</small><br><br>Am Samstag habe ich frei.<br><small>I am off on Saturday.</small>	wordfront de a1 a1-22
+sich treffen	to meet (up)<br><small>/zɪç ˈtʁɛfn̩/</small><br><br>Wir treffen uns um drei Uhr.<br><small>We are meeting at three o’clock.</small>	wordfront de a1 a1-23
+morgen	tomorrow<br><small>/ˈmɔʁɡn̩/</small><br><br>Ich komme morgen.<br><small>I am coming tomorrow.</small>	wordfront de a1 a1-23
+die Zeit	time<br><small>/tsaɪ̯t/</small><br><br>Hast du heute Zeit?<br><small>Do you have time today?</small>	wordfront de a1 a1-23
+können	can; to be able to<br><small>/ˈkœnən/</small><br><br>Wir können morgen kommen.<br><small>We can come tomorrow.</small>	wordfront de a1 a1-23
+der Park	park<br><small>/paʁk/</small><br><br>Der Park ist in der Nähe.<br><small>The park is nearby.</small>	wordfront de a1 a1-23
+das Kino	cinema<br><small>/ˈkiːno/</small><br><br>Das Kino öffnet um fünf Uhr.<br><small>The cinema opens at five o’clock.</small>	wordfront de a1 a1-23
+leider	unfortunately<br><small>/ˈlaɪ̯dɐ/</small><br><br>Ich habe leider keine Zeit.<br><small>Unfortunately I have no time.</small>	wordfront de a1 a1-23
+die Nachricht	message<br><small>/ˈnaːxʁɪçt/</small><br><br>Ich habe eine Nachricht für Tom.<br><small>I have a message for Tom.</small>	wordfront de a1 a1-24
+anrufen	to call; to phone<br><small>/ˈanˌʁuːfn̩/</small><br><br>Kannst du mich morgen anrufen?<br><small>Can you call me tomorrow?</small>	wordfront de a1 a1-24
+zurückrufen	to call back<br><small>/tsuˈʁʏkˌʁuːfn̩/</small><br><br>Ich kann um fünf Uhr zurückrufen.<br><small>I can call back at five o’clock.</small>	wordfront de a1 a1-24
+später	later<br><small>/ˈʃpɛːtɐ/</small><br><br>Ich komme später.<br><small>I am coming later.</small>	wordfront de a1 a1-24
+das Handy	mobile phone<br><small>/ˈhɛndi/</small><br><br>Mein Handy ist alt.<br><small>My mobile phone is old.</small>	wordfront de a1 a1-24
+mich	me (accusative)<br><small>/mɪç/</small><br><br>Du kannst mich heute treffen.<br><small>You can meet me today.</small>	wordfront de a1 a1-24
+schreiben	to write<br><small>/ˈʃʁaɪ̯bn̩/</small><br><br>Wir schreiben eine Nachricht.<br><small>We are writing a message.</small>	wordfront de a1 a1-24
+gestern	yesterday<br><small>/ˈɡɛstɐn/</small><br><br>Gestern haben wir gespielt.<br><small>Yesterday we played.</small>	wordfront de a1 a1-26
+machen	to do; to make<br><small>/ˈmaxn̩/</small><br><br>Was machen wir heute?<br><small>What are we doing today?</small>	wordfront de a1 a1-26
+spielen	to play<br><small>/ˈʃpiːlən/</small><br><br>Die Kinder spielen im Park.<br><small>The children are playing in the park.</small>	wordfront de a1 a1-26
+lernen	to learn; to study<br><small>/ˈlɛʁnən/</small><br><br>Wir lernen Deutsch.<br><small>We are learning German.</small>	wordfront de a1 a1-26
+kaufen	to buy<br><small>/ˈkaʊ̯fn̩/</small><br><br>Wir kaufen Brot und Käse.<br><small>We are buying bread and cheese.</small>	wordfront de a1 a1-26
+besuchen	to visit<br><small>/bəˈzuːxn̩/</small><br><br>Wir besuchen morgen meine Mutter.<br><small>We are visiting my mother tomorrow.</small>	wordfront de a1 a1-26
+der Freund	friend (male)<br><small>/fʁɔɪ̯nt/</small><br><br>Mein Freund wohnt in Wien.<br><small>My friend lives in Vienna.</small>	wordfront de a1 a1-26
+zu Hause	at home<br><small>/tsu ˈhaʊ̯zə/</small><br><br>Heute bin ich zu Hause.<br><small>Today I am at home.</small>	wordfront de a1 a1-26
+das Wochenende	weekend<br><small>/ˈvɔxn̩ˌʔɛndə/</small><br><br>Am Wochenende habe ich frei.<br><small>I am off at the weekend.</small>	wordfront de a1 a1-27
+wollen	to want (to)<br><small>/ˈvɔlən/</small><br><br>Wir wollen morgen kochen.<br><small>We want to cook tomorrow.</small>	wordfront de a1 a1-27
+bleiben	to stay<br><small>/ˈblaɪ̯bn̩/</small><br><br>Wir bleiben heute zu Hause.<br><small>We are staying at home today.</small>	wordfront de a1 a1-27
+fahren	to go (by vehicle); to drive<br><small>/ˈfaːʁən/</small><br><br>Wir fahren morgen nach Wien.<br><small>We are going to Vienna tomorrow.</small>	wordfront de a1 a1-27
+der Sonntag	Sunday<br><small>/ˈzɔntaːk/</small><br><br>Am Sonntag ist das Geschäft nicht geöffnet.<br><small>The shop is not open on Sunday.</small>	wordfront de a1 a1-27
+schwimmen	to swim<br><small>/ˈʃvɪmən/</small><br><br>Die Kinder schwimmen gern.<br><small>The children like swimming.</small>	wordfront de a1 a1-27
+zusammen	together<br><small>/tsuˈzamən/</small><br><br>Wir kochen zusammen.<br><small>We cook together.</small>	wordfront de a1 a1-27
+finden	to find; to think (something is …)<br><small>/ˈfɪndn̩/</small><br><br>Wir finden die Stadt groß.<br><small>We find the city big.</small>	wordfront de a1 a1-28
+interessant	interesting<br><small>/ɪntəʁɛˈsant/</small><br><br>Der Kurs ist interessant.<br><small>The class is interesting.</small>	wordfront de a1 a1-28
+langweilig	boring<br><small>/ˈlaŋvaɪ̯lɪç/</small><br><br>Der Sonntag ist langweilig.<br><small>Sunday is boring.</small>	wordfront de a1 a1-28
+schön	beautiful; nice<br><small>/ʃøːn/</small><br><br>Der Park ist schön.<br><small>The park is beautiful.</small>	wordfront de a1 a1-28
+der Film	film<br><small>/fɪlm/</small><br><br>Der Film beginnt um acht Uhr.<br><small>The film starts at eight o’clock.</small>	wordfront de a1 a1-28
+das Buch	book<br><small>/buːx/</small><br><br>Ich lese ein Buch.<br><small>I am reading a book.</small>	wordfront de a1 a1-28
+sehr	very<br><small>/zeːɐ̯/</small><br><br>Das Haus ist sehr alt.<br><small>The house is very old.</small>	wordfront de a1 a1-28
+teuer	expensive<br><small>/ˈtɔɪ̯ɐ/</small><br><br>Das Kino ist teuer.<br><small>The cinema is expensive.</small>	wordfront de a1 a1-28
+die Postkarte	postcard<br><small>/ˈpɔstˌkaʁtə/</small><br><br>Ich schreibe eine Postkarte.<br><small>I am writing a postcard.</small>	wordfront de a1 a1-29
+die Reise	trip; journey<br><small>/ˈʁaɪ̯zə/</small><br><br>Die Reise ist sehr schön.<br><small>The trip is very nice.</small>	wordfront de a1 a1-29
+das Meer	sea<br><small>/meːɐ̯/</small><br><br>Wir fahren ans Meer.<br><small>We are going to the sea.</small>	wordfront de a1 a1-29
+der Strand	beach<br><small>/ʃtʁant/</small><br><br>Der Strand ist groß.<br><small>The beach is big.</small>	wordfront de a1 a1-29
+das Wetter	weather<br><small>/ˈvɛtɐ/</small><br><br>Das Wetter ist heute schlecht.<br><small>The weather is bad today.</small>	wordfront de a1 a1-29
+schicken	to send<br><small>/ˈʃɪkn̩/</small><br><br>Wir schicken eine Postkarte.<br><small>We are sending a postcard.</small>	wordfront de a1 a1-29
+liebe Grüße	best wishes; love (closing a message)<br><small>/ˈliːbə ˈɡʁyːsə/</small><br><br>Liebe Grüße aus Wien!<br><small>Best wishes from Vienna!</small>	wordfront de a1 a1-29
+warm	warm<br><small>/vaʁm/</small><br><br>Das Wasser ist warm.<br><small>The water is warm.</small>	wordfront de a1 a1-29
+das Haar	hair<br><small>/haːɐ̯/</small><br><br>Meine Schwester hat lange Haare.<br><small>My sister has long hair.</small>	wordfront de a2 a2-01
+das Auge	eye<br><small>/ˈaʊ̯ɡə/</small><br><br>Mein Bruder hat braune Augen.<br><small>My brother has brown eyes.</small>	wordfront de a2 a2-01
+kurz	short<br><small>/kʊʁt͡s/</small><br><br>Meine Haare sind kurz.<br><small>My hair is short.</small>	wordfront de a2 a2-01
+lang	long<br><small>/laŋ/</small><br><br>Lea hat lange Haare.<br><small>Lea has long hair.</small>	wordfront de a2 a2-01
+blau	blue<br><small>/blaʊ̯/</small><br><br>Die Augen meiner Mutter sind blau.<br><small>My mother’s eyes are blue.</small>	wordfront de a2 a2-01
+braun	brown<br><small>/bʁaʊ̯n/</small><br><br>Ich habe braune Haare und blaue Augen.<br><small>I have brown hair and blue eyes.</small>	wordfront de a2 a2-01
+freundlich	friendly<br><small>/ˈfʁɔʏ̯ntlɪç/</small><br><br>Unsere Lehrerin ist sehr freundlich.<br><small>Our teacher is very friendly.</small>	wordfront de a2 a2-01
+ruhig	quiet; calm<br><small>/ˈʁuːɪç/</small><br><br>Mein Vater ist ruhig und freundlich.<br><small>My father is quiet and friendly.</small>	wordfront de a2 a2-01
+es gibt	there is; there are<br><small>/ɛs ɡɪpt/</small><br><br>Hier in der Nähe gibt es einen Park.<br><small>There is a park near here.</small>	wordfront de a2 a2-02
+der Stadtteil	district; neighbourhood<br><small>/ˈʃtatˌtaɪ̯l/</small><br><br>Mein Stadtteil ist klein und ruhig.<br><small>My neighbourhood is small and quiet.</small>	wordfront de a2 a2-02
+der Markt	market<br><small>/maʁkt/</small><br><br>Am Samstag gibt es hier einen Markt.<br><small>There is a market here on Saturday.</small>	wordfront de a2 a2-02
+die Apotheke	pharmacy<br><small>/apoˈteːkə/</small><br><br>Gibt es in der Nähe eine Apotheke?<br><small>Is there a pharmacy nearby?</small>	wordfront de a2 a2-02
+das Schwimmbad	public swimming pool<br><small>/ˈʃvɪmˌbaːt/</small><br><br>In unserer Stadt gibt es ein Schwimmbad.<br><small>There is a public swimming pool in our town.</small>	wordfront de a2 a2-02
+das Café	café<br><small>/kaˈfeː/</small><br><br>Wir treffen uns morgen im Café an der Ecke.<br><small>We're meeting tomorrow at the café on the corner.</small>	wordfront de a2 a2-02
+viele	many; a lot of<br><small>/ˈfiːlə/</small><br><br>In meiner Straße gibt es viele Geschäfte.<br><small>There are a lot of shops on my street.</small>	wordfront de a2 a2-02
+oft	often<br><small>/ɔft/</small><br><br>Am Wochenende gehen wir oft ins Kino.<br><small>We often go to the cinema at weekends.</small>	wordfront de a2 a2-03
+manchmal	sometimes<br><small>/ˈmançmaːl/</small><br><br>Morgens trinke ich manchmal Tee.<br><small>I sometimes drink tea in the morning.</small>	wordfront de a2 a2-03
+nie	never<br><small>/niː/</small><br><br>Am Sonntag arbeite ich nie.<br><small>I never work on Sundays.</small>	wordfront de a2 a2-03
+immer	always<br><small>/ˈɪmɐ/</small><br><br>Morgens stehe ich immer um sieben Uhr auf.<br><small>I always get up at seven in the morning.</small>	wordfront de a2 a2-03
+selten	rarely<br><small>/ˈzɛltən/</small><br><br>Am Wochenende bleiben wir selten zu Hause.<br><small>We rarely stay at home at weekends.</small>	wordfront de a2 a2-03
+mittags	at midday; around noon<br><small>/ˈmɪtaːks/</small><br><br>Mittags koche ich oft eine Suppe.<br><small>I often make soup at midday.</small>	wordfront de a2 a2-03
+abends	in the evenings<br><small>/ˈaːbənts/</small><br><br>Abends lesen wir manchmal zusammen.<br><small>We sometimes read together in the evenings.</small>	wordfront de a2 a2-03
+seit	since; for (a period continuing until now)<br><small>/zaɪ̯t/</small><br><br>Ich arbeite seit drei Jahren in Berlin.<br><small>I have been working in Berlin for three years.</small>	wordfront de a2 a2-04
+als	as (in a particular job)<br><small>/als/</small><br><br>Mein Vater arbeitet als Lehrer.<br><small>My father works as a teacher.</small>	wordfront de a2 a2-04
+studieren	to study at university<br><small>/ʃtuˈdiːʁən/</small><br><br>Ich studiere in Köln.<br><small>I study at university in Cologne.</small>	wordfront de a2 a2-04
+die Universität	university<br><small>/univɛʁziˈtɛːt/</small><br><br>Meine Schwester studiert an der Universität Bonn.<br><small>My sister studies at the University of Bonn.</small>	wordfront de a2 a2-04
+die Ausbildung	vocational training; apprenticeship<br><small>/ˈaʊ̯sˌbɪldʊŋ/</small><br><br>Mein Bruder macht eine Ausbildung zum Koch.<br><small>My brother is training to become a cook.</small>	wordfront de a2 a2-04
+das Büro	office<br><small>/byˈʁoː/</small><br><br>Wir arbeiten in einem kleinen Büro.<br><small>We work in a small office.</small>	wordfront de a2 a2-04
+der Monat	month<br><small>/ˈmoːnat/</small><br><br>Ich arbeite seit einem Monat hier.<br><small>I have been working here for a month.</small>	wordfront de a2 a2-04
+das Hotel	hotel<br><small>/hoˈtɛl/</small><br><br>Das Hotel am Park ist sehr ruhig.<br><small>The hotel by the park is very quiet.</small>	wordfront de a2 a2-06
+das Zimmer	room<br><small>/ˈtsɪmɐ/</small><br><br>Das Zimmer kostet achtzig Euro.<br><small>The room costs eighty euros.</small>	wordfront de a2 a2-06
+das Bett	bed<br><small>/bɛt/</small><br><br>Im Zimmer gibt es zwei Betten.<br><small>There are two beds in the room.</small>	wordfront de a2 a2-06
+günstig	inexpensive<br><small>/ˈɡʏnstɪç/</small><br><br>Das Hotel ist günstig und schön.<br><small>The hotel is inexpensive and nice.</small>	wordfront de a2 a2-06
+hell	bright; well lit<br><small>/hɛl/</small><br><br>Das Zimmer ist groß und hell.<br><small>The room is large and bright.</small>	wordfront de a2 a2-06
+bequem	comfortable<br><small>/bəˈkveːm/</small><br><br>Das Bett ist sehr bequem.<br><small>The bed is very comfortable.</small>	wordfront de a2 a2-06
+schnell	fast; quick<br><small>/ʃnɛl/</small><br><br>Meine Schwester schwimmt sehr schnell.<br><small>My sister swims very fast.</small>	wordfront de a2 a2-06
+der Pullover	sweater; jumper<br><small>/pʊˈloːvɐ/</small><br><br>Wie viel kostet dieser Pullover?<br><small>How much is this sweater?</small>	wordfront de a2 a2-07
+die Jacke	jacket<br><small>/ˈjakə/</small><br><br>Haben Sie diese Jacke auch in Blau?<br><small>Do you also have this jacket in blue?</small>	wordfront de a2 a2-07
+das Hemd	shirt<br><small>/hɛmt/</small><br><br>Ich nehme dieses Hemd.<br><small>I'll take this shirt.</small>	wordfront de a2 a2-07
+die Größe	size<br><small>/ˈɡʁøːsə/</small><br><br>Haben Sie diesen Pullover in Größe M?<br><small>Do you have this sweater in size M?</small>	wordfront de a2 a2-07
+die Farbe	colour<br><small>/ˈfaʁbə/</small><br><br>Welche Farben haben Sie?<br><small>What colours do you have?</small>	wordfront de a2 a2-07
+rot	red<br><small>/ʁoːt/</small><br><br>Diese Jacke ist rot.<br><small>This jacket is red.</small>	wordfront de a2 a2-07
+passen	to fit<br><small>/ˈpasən/</small><br><br>Das Hemd passt mir gut.<br><small>The shirt fits me well.</small>	wordfront de a2 a2-07
+der Frühling	spring<br><small>/ˈfʁyːlɪŋ/</small><br><br>Im Frühling gehe ich oft in den Park.<br><small>In spring I often go to the park.</small>	wordfront de a2 a2-08
+der Sommer	summer<br><small>/ˈzɔmɐ/</small><br><br>Im Sommer gehen wir oft schwimmen.<br><small>In summer we often go swimming.</small>	wordfront de a2 a2-08
+der Herbst	autumn; fall<br><small>/hɛʁpst/</small><br><br>Im Herbst regnet es hier oft.<br><small>It often rains here in autumn.</small>	wordfront de a2 a2-08
+der Winter	winter<br><small>/ˈvɪntɐ/</small><br><br>Im Winter trinke ich gern Tee.<br><small>I like drinking tea in winter.</small>	wordfront de a2 a2-08
+regnen	to rain<br><small>/ˈʁeːɡnən/</small><br><br>Leider regnet es jetzt.<br><small>Unfortunately, it’s raining now.</small>	wordfront de a2 a2-08
+schneien	to snow<br><small>/ˈʃnaɪ̯ən/</small><br><br>Bei uns schneit es selten.<br><small>It rarely snows where we live.</small>	wordfront de a2 a2-08
+kalt	cold<br><small>/kalt/</small><br><br>Morgens ist es hier sehr kalt.<br><small>It’s very cold here in the mornings.</small>	wordfront de a2 a2-08
+sonnig	sunny<br><small>/ˈzɔnɪç/</small><br><br>Am Meer ist es oft sonnig.<br><small>It’s often sunny by the sea.</small>	wordfront de a2 a2-08
+der Arzt	doctor (male)<br><small>/aːɐ̯tst/</small><br><br>Ich gehe morgen zum Arzt.<br><small>I’m going to the doctor tomorrow.</small>	wordfront de a2 a2-09
+der Kopf	head<br><small>/kɔpf/</small><br><br>Mir tut der Kopf weh.<br><small>My head hurts.</small>	wordfront de a2 a2-09
+der Hals	throat; neck<br><small>/hals/</small><br><br>Seit gestern tut mir der Hals weh.<br><small>I’ve had a sore throat since yesterday.</small>	wordfront de a2 a2-09
+das Bein	leg<br><small>/baɪ̯n/</small><br><br>Mir tun die Beine weh.<br><small>My legs hurt.</small>	wordfront de a2 a2-09
+wehtun	to hurt; to ache<br><small>/ˈveːˌtuːn/</small><br><br>Was tut weh?<br><small>What hurts?</small>	wordfront de a2 a2-09
+Kopfschmerzen haben	to have a headache<br><small>/ˈkɔpfˌʃmɛʁtsən ˈhaːbən/</small><br><br>Ich habe seit gestern Kopfschmerzen.<br><small>I’ve had a headache since yesterday.</small>	wordfront de a2 a2-09
+schlafen	to sleep<br><small>/ˈʃlaːfən/</small><br><br>Schlafen Sie bitte viel.<br><small>Please get plenty of sleep.</small>	wordfront de a2 a2-09
+der Zug	train<br><small>/tsuːk/</small><br><br>Wann fährt der Zug nach Berlin?<br><small>When does the train to Berlin leave?</small>	wordfront de a2 a2-11
+die Fahrkarte	travel ticket<br><small>/ˈfaːɐ̯ˌkaʁtə/</small><br><br>Ich möchte eine Fahrkarte nach Hamburg.<br><small>I'd like a ticket to Hamburg.</small>	wordfront de a2 a2-11
+das Ticket	ticket<br><small>/ˈtɪkət/</small><br><br>Wie viel kostet ein Ticket nach Köln?<br><small>How much is a ticket to Cologne?</small>	wordfront de a2 a2-11
+einfach	one way<br><small>/ˈaɪ̯nfax/</small><br><br>Einmal nach Bonn, einfach, bitte.<br><small>A one-way ticket to Bonn, please.</small>	wordfront de a2 a2-11
+hin und zurück	there and back; round trip<br><small>/ˌhɪn ʊnt tsuˈʁʏk/</small><br><br>Was kostet die Fahrt nach Leipzig hin und zurück?<br><small>How much is a round trip to Leipzig?</small>	wordfront de a2 a2-11
+der Schalter	ticket counter<br><small>/ˈʃaltɐ/</small><br><br>Ich kaufe meine Fahrkarte am Schalter.<br><small>I buy my ticket at the ticket counter.</small>	wordfront de a2 a2-11
+das Gleis	track at a station<br><small>/ɡlaɪ̯s/</small><br><br>Der Zug nach Bremen fährt von Gleis drei.<br><small>The train to Bremen leaves from track three.</small>	wordfront de a2 a2-11
+der Bus	bus<br><small>/bʊs/</small><br><br>Ich fahre mit dem Bus zur Universität.<br><small>I take the bus to university.</small>	wordfront de a2 a2-12
+die U-Bahn	underground; subway<br><small>/ˈuːˌbaːn/</small><br><br>Die U-Bahn fährt zum Bahnhof.<br><small>The subway goes to the train station.</small>	wordfront de a2 a2-12
+die Linie	line; route<br><small>/ˈliːni̯ə/</small><br><br>Wir nehmen die Linie 5.<br><small>We take line 5.</small>	wordfront de a2 a2-12
+die Haltestelle	stop for buses or trams<br><small>/ˈhaltəˌʃtɛlə/</small><br><br>Die Haltestelle ist vor der Apotheke.<br><small>The stop is in front of the pharmacy.</small>	wordfront de a2 a2-12
+umsteigen	to change buses or trains; to transfer<br><small>/ˈʊmˌʃtaɪ̯ɡən/</small><br><br>Am Bahnhof steigen wir um.<br><small>We change at the train station.</small>	wordfront de a2 a2-12
+aussteigen	to get off; to get out<br><small>/ˈaʊ̯sˌʃtaɪ̯ɡən/</small><br><br>Hier steigen wir aus.<br><small>We get off here.</small>	wordfront de a2 a2-12
+zu Fuß	on foot<br><small>/tsuː ˈfuːs/</small><br><br>Ich gehe zu Fuß zum Markt.<br><small>I walk to the market.</small>	wordfront de a2 a2-12
+buchen	to book<br><small>/ˈbuːxən/</small><br><br>Ich würde gern ein Zimmer buchen.<br><small>I’d like to book a room.</small>	wordfront de a2 a2-13
+die Nacht	night<br><small>/naxt/</small><br><br>Wir bleiben zwei Nächte in Bonn.<br><small>We’re staying in Bonn for two nights.</small>	wordfront de a2 a2-13
+das Einzelzimmer	single room<br><small>/ˈaɪ̯ntsl̩ˌtsɪmɐ/</small><br><br>Hätten Sie noch ein Einzelzimmer frei?<br><small>Would you happen to have a single room available?</small>	wordfront de a2 a2-13
+das Doppelzimmer	double room<br><small>/ˈdɔpl̩ˌtsɪmɐ/</small><br><br>Wir möchten ein Doppelzimmer mit Frühstück.<br><small>We’d like a double room with breakfast.</small>	wordfront de a2 a2-13
+reservieren	to reserve<br><small>/ʁezɛʁˈviːʁən/</small><br><br>Könnten Sie das Zimmer für mich reservieren?<br><small>Could you reserve the room for me?</small>	wordfront de a2 a2-13
+pro	per<br><small>/pʁoː/</small><br><br>Wie viel kostet das Zimmer pro Nacht?<br><small>How much does the room cost per night?</small>	wordfront de a2 a2-13
+die Bestätigung	confirmation<br><small>/bəˈʃtɛːtɪɡʊŋ/</small><br><br>Könnten Sie mir eine Bestätigung schicken?<br><small>Could you send me a confirmation?</small>	wordfront de a2 a2-13
+die Einladung	invitation<br><small>/ˈaɪ̯nˌlaːdʊŋ/</small><br><br>Danke für die Einladung!<br><small>Thanks for the invitation!</small>	wordfront de a2 a2-14
+einladen	to invite<br><small>/ˈaɪ̯nˌlaːdən/</small><br><br>Ich lade dich zum Frühstück ein.<br><small>I’m inviting you to breakfast.</small>	wordfront de a2 a2-14
+die Party	party<br><small>/ˈpaːɐ̯ti/</small><br><br>Am Samstag mache ich eine Party.<br><small>I’m having a party on Saturday.</small>	wordfront de a2 a2-14
+mitkommen	to come along<br><small>/ˈmɪtˌkɔmən/</small><br><br>Ja, ich komme gern mit!<br><small>Yes, I’d love to come along!</small>	wordfront de a2 a2-14
+müssen	to have to; must<br><small>/ˈmʏsən/</small><br><br>Ich muss morgen früh aufstehen.<br><small>I have to get up early tomorrow.</small>	wordfront de a2 a2-14
+zusagen	to accept an invitation; to confirm attendance<br><small>/ˈtsuːˌzaːɡən/</small><br><br>Meine Schwester sagt auch zu.<br><small>My sister is accepting the invitation too.</small>	wordfront de a2 a2-14
+absagen	to decline an invitation; to say one cannot attend<br><small>/ˈapˌzaːɡən/</small><br><br>Ich sage für Samstag leider ab.<br><small>I’m afraid I have to cancel for Saturday.</small>	wordfront de a2 a2-14
+ihn	him (accusative)<br><small>/iːn/</small><br><br>Mein Bruder ist da. Möchtest du ihn sprechen?<br><small>My brother is here. Would you like to speak to him?</small>	wordfront de a2 a2-16
+sie	her (accusative)<br><small>/ziː/</small><br><br>Meine Mutter arbeitet noch. Ich rufe sie später an.<br><small>My mother is still working. I'll call her later.</small>	wordfront de a2 a2-16
+es	it (accusative, neuter)<br><small>/ɛs/</small><br><br>Wo ist mein Handy? Ich finde es nicht.<br><small>Where's my phone? I can't find it.</small>	wordfront de a2 a2-16
+hinterlassen	to leave (a message)<br><small>/hɪntɐˈlasən/</small><br><br>Kann ich eine Nachricht hinterlassen?<br><small>Can I leave a message?</small>	wordfront de a2 a2-16
+erreichbar	reachable; available by phone<br><small>/ɛɐ̯ˈʁaɪ̯çbaːɐ̯/</small><br><br>Frau Berger ist heute leider nicht erreichbar.<br><small>Unfortunately, Ms Berger isn't available by phone today.</small>	wordfront de a2 a2-16
+der Moment	moment<br><small>/moˈmɛnt/</small><br><br>Einen Moment bitte.<br><small>One moment, please.</small>	wordfront de a2 a2-16
+verbinden	to put through (on the phone)<br><small>/fɛɐ̯ˈbɪndən/</small><br><br>Könnten Sie mich bitte mit Frau Berger verbinden?<br><small>Could you put me through to Ms Berger, please?</small>	wordfront de a2 a2-16
+auf Wiederhören	goodbye (on the phone)<br><small>/aʊ̯f ˈviːdɐˌhøːʁən/</small><br><br>Danke und auf Wiederhören!<br><small>Thank you and goodbye!</small>	wordfront de a2 a2-16
+verlieren	to lose<br><small>/fɛɐ̯ˈliːʁən/</small><br><br>Ich habe meine Fahrkarte verloren.<br><small>I've lost my ticket.</small>	wordfront de a2 a2-17
+vergessen	to forget<br><small>/fɛɐ̯ˈɡɛsən/</small><br><br>Ich habe mein Handy zu Hause vergessen.<br><small>I left my phone at home.</small>	wordfront de a2 a2-17
+liegen lassen	to leave something behind<br><small>/ˈliːɡən ˌlasən/</small><br><br>Ich habe mein Buch im Zug liegen lassen.<br><small>I left my book on the train.</small>	wordfront de a2 a2-17
+der Schlüssel	key<br><small>/ˈʃlʏsəl/</small><br><br>Wo ist mein Schlüssel?<br><small>Where is my key?</small>	wordfront de a2 a2-17
+die Tasche	bag<br><small>/ˈtaʃə/</small><br><br>Meine Tasche ist klein und rot.<br><small>My bag is small and red.</small>	wordfront de a2 a2-17
+der Rucksack	backpack<br><small>/ˈʁʊkˌzak/</small><br><br>Mein Handy ist in meinem Rucksack.<br><small>My phone is in my backpack.</small>	wordfront de a2 a2-17
+das Fundbüro	lost property office; lost and found<br><small>/ˈfʊntbyˌʁoː/</small><br><br>Entschuldigung, wo ist das Fundbüro?<br><small>Excuse me, where is the lost property office?</small>	wordfront de a2 a2-17
+zuerst	first; first of all<br><small>/tsuˈʔeːɐ̯st/</small><br><br>Nehmen Sie zuerst eine Tasse.<br><small>First, take a cup.</small>	wordfront de a2 a2-18
+schneiden	to cut<br><small>/ˈʃnaɪ̯dən/</small><br><br>Schneiden Sie bitte das Brot.<br><small>Please cut the bread.</small>	wordfront de a2 a2-18
+die Tomate	tomato<br><small>/toˈmaːtə/</small><br><br>Für den Salat nehmen wir drei Tomaten.<br><small>We use three tomatoes for the salad.</small>	wordfront de a2 a2-18
+geben	to put; to add<br><small>/ˈɡeːbən/</small><br><br>Geben Sie den Käse in die Suppe.<br><small>Add the cheese to the soup.</small>	wordfront de a2 a2-18
+zum Schluss	finally; at the end<br><small>/tsʊm ˈʃlʊs/</small><br><br>Geben Sie zum Schluss die Tomaten in den Salat.<br><small>Finally, add the tomatoes to the salad.</small>	wordfront de a2 a2-18
+drücken	to press<br><small>/ˈdʁʏkən/</small><br><br>Drücken Sie bitte die rote Taste.<br><small>Please press the red button.</small>	wordfront de a2 a2-18
+die Taste	button; key<br><small>/ˈtastə/</small><br><br>Welche Taste muss ich drücken?<br><small>Which button do I have to press?</small>	wordfront de a2 a2-18
+das Schild	sign<br><small>/ʃɪlt/</small><br><br>Am Eingang steht ein Schild.<br><small>There is a sign at the entrance.</small>	wordfront de a2 a2-19
+der Eingang	entrance<br><small>/ˈaɪ̯nɡaŋ/</small><br><br>Der Eingang ist rechts.<br><small>The entrance is on the right.</small>	wordfront de a2 a2-19
+man	one; people in general<br><small>/man/</small><br><br>Hier muss man eine Fahrkarte kaufen.<br><small>You have to buy a ticket here.</small>	wordfront de a2 a2-19
+dürfen	to be allowed to<br><small>/ˈdʏʁfn̩/</small><br><br>Hier darf man nicht schwimmen.<br><small>You are not allowed to swim here.</small>	wordfront de a2 a2-19
+verboten	forbidden; prohibited<br><small>/fɛɐ̯ˈboːtn̩/</small><br><br>Schwimmen ist hier verboten.<br><small>Swimming is prohibited here.</small>	wordfront de a2 a2-19
+benutzen	to use<br><small>/bəˈnʊt͡sn̩/</small><br><br>Bitte benutzen Sie den Eingang links.<br><small>Please use the entrance on the left.</small>	wordfront de a2 a2-19
+rauchen	to smoke<br><small>/ˈʁaʊ̯xn̩/</small><br><br>Bitte nicht rauchen!<br><small>Please do not smoke!</small>	wordfront de a2 a2-19
+parken	to park<br><small>/ˈpaʁkn̩/</small><br><br>Hier darf man nicht parken.<br><small>You are not allowed to park here.</small>	wordfront de a2 a2-19
+der Ausflug	outing; day trip<br><small>/ˈaʊ̯sfluːk/</small><br><br>Am Sonntag haben wir einen Ausflug gemacht.<br><small>On Sunday we went on a day trip.</small>	wordfront de a2 a2-21
+danach	afterwards; after that<br><small>/daˈnaːx/</small><br><br>Danach sind wir ins Café gegangen.<br><small>Afterwards we went to a café.</small>	wordfront de a2 a2-21
+der See	lake<br><small>/zeː/</small><br><br>Wir sind mit dem Bus zum See gefahren.<br><small>We went to the lake by bus.</small>	wordfront de a2 a2-21
+das Museum	museum<br><small>/muˈzeːʊm/</small><br><br>Zuerst sind wir ins Museum gegangen.<br><small>First we went to the museum.</small>	wordfront de a2 a2-21
+die Altstadt	old town; historic centre<br><small>/ˈaltʃtat/</small><br><br>Dann sind wir zu Fuß in die Altstadt gegangen.<br><small>Then we walked to the old town.</small>	wordfront de a2 a2-21
+der Wald	forest; woods<br><small>/valt/</small><br><br>Der Wald ist in der Nähe vom See.<br><small>The woods are near the lake.</small>	wordfront de a2 a2-21
+wandern	to hike<br><small>/ˈvandɐn/</small><br><br>Wir sind zwei Stunden durch den Wald gewandert.<br><small>We hiked through the woods for two hours.</small>	wordfront de a2 a2-21
+die Kindheit	childhood<br><small>/ˈkɪntˌhaɪ̯t/</small><br><br>Meine Kindheit war sehr schön.<br><small>My childhood was very happy.</small>	wordfront de a2 a2-22
+damals	back then; at that time<br><small>/ˈdaːmaːls/</small><br><br>Wir hatten damals kein Handy.<br><small>We didn't have a mobile phone back then.</small>	wordfront de a2 a2-22
+der Garten	garden<br><small>/ˈɡaʁtn̩/</small><br><br>Wir hatten einen großen Garten.<br><small>We had a big garden.</small>	wordfront de a2 a2-22
+der Hund	dog<br><small>/hʊnt/</small><br><br>Unser Hund war sehr freundlich.<br><small>Our dog was very friendly.</small>	wordfront de a2 a2-22
+die Schule	school<br><small>/ˈʃuːlə/</small><br><br>Meine Schule war in der Nähe vom Park.<br><small>My school was near the park.</small>	wordfront de a2 a2-22
+draußen	outside; outdoors<br><small>/ˈdʁaʊ̯sn̩/</small><br><br>Nach der Schule waren wir oft draußen.<br><small>We were often outside after school.</small>	wordfront de a2 a2-22
+die Oma	grandma<br><small>/ˈoːma/</small><br><br>Sonntags war ich oft bei meiner Oma.<br><small>I was often at my grandma's on Sundays.</small>	wordfront de a2 a2-22
+geboren sein	to be born<br><small>/ɡəˈboːʁən zaɪ̯n/</small><br><br>Ich bin in Hamburg geboren.<br><small>I was born in Hamburg.</small>	wordfront de a2 a2-23
+umziehen	to move house<br><small>/ˈʊmˌtsiːən/</small><br><br>Meine Familie und ich ziehen um.<br><small>My family and I are moving house.</small>	wordfront de a2 a2-23
+der Abschluss	qualification; graduation<br><small>/ˈapʃlʊs/</small><br><br>Ich habe vor drei Jahren meinen Abschluss gemacht.<br><small>I graduated three years ago.</small>	wordfront de a2 a2-23
+anfangen	to start; to begin<br><small>/ˈanˌfaŋən/</small><br><br>Im Herbst fängt meine Ausbildung an.<br><small>My vocational training starts in the autumn.</small>	wordfront de a2 a2-23
+die Stelle	job; position<br><small>/ˈʃtɛlə/</small><br><br>Ich habe eine Stelle als Koch gefunden.<br><small>I found a job as a cook.</small>	wordfront de a2 a2-23
+heiraten	to get married<br><small>/ˈhaɪ̯ʁaːtən/</small><br><br>Wir haben im Jahr 2022 geheiratet.<br><small>We got married in 2022.</small>	wordfront de a2 a2-23
+schon mal	before; ever (in questions)<br><small>/ʃoːn maːl/</small><br><br>Bist du schon mal im Meer geschwommen?<br><small>Have you ever swum in the sea?</small>	wordfront de a2 a2-24
+noch nie	never before; never so far<br><small>/nɔx niː/</small><br><br>Ich habe noch nie in einem Hotel geschlafen.<br><small>I’ve never slept in a hotel.</small>	wordfront de a2 a2-24
+zelten	to camp in a tent<br><small>/ˈtsɛltən/</small><br><br>Wir haben schon mal am See gezeltet.<br><small>We’ve camped by the lake before.</small>	wordfront de a2 a2-24
+das Zelt	tent<br><small>/tsɛlt/</small><br><br>Unser Zelt ist klein, aber bequem.<br><small>Our tent is small but comfortable.</small>	wordfront de a2 a2-24
+fliegen	to fly<br><small>/ˈfliːɡən/</small><br><br>Bist du schon mal nach Berlin geflogen?<br><small>Have you ever flown to Berlin?</small>	wordfront de a2 a2-24
+das Flugzeug	plane; airplane<br><small>/ˈfluːkˌtsɔʏ̯k/</small><br><br>Im Flugzeug kann ich nicht schlafen.<br><small>I can’t sleep on a plane.</small>	wordfront de a2 a2-24
+probieren	to try; to taste<br><small>/pʁoˈbiːʁən/</small><br><br>Hast du diesen Käse schon mal probiert?<br><small>Have you ever tried this cheese?</small>	wordfront de a2 a2-24
+werden	will (future auxiliary)<br><small>/ˈveːɐ̯dən/</small><br><br>Ich werde im Sommer nach Berlin ziehen.<br><small>I’ll move to Berlin in the summer.</small>	wordfront de a2 a2-26
+nächstes Jahr	next year<br><small>/ˈnɛːçstəs ˈjaːɐ̯/</small><br><br>Meine Schwester heiratet nächstes Jahr.<br><small>My sister is getting married next year.</small>	wordfront de a2 a2-26
+in zwei Jahren	in two years<br><small>/ɪn t͡svaɪ̯ ˈjaːʁən/</small><br><br>In zwei Jahren mache ich meinen Abschluss.<br><small>I’ll graduate in two years.</small>	wordfront de a2 a2-26
+der Plan	plan<br><small>/plaːn/</small><br><br>Was sind deine Pläne für den Sommer?<br><small>What are your plans for the summer?</small>	wordfront de a2 a2-26
+planen	to plan<br><small>/ˈplaːnən/</small><br><br>Wir planen eine Reise nach Frankreich.<br><small>We’re planning a trip to France.</small>	wordfront de a2 a2-26
+reisen	to travel<br><small>/ˈʁaɪ̯zən/</small><br><br>Nächstes Jahr werden wir zusammen reisen.<br><small>We’ll travel together next year.</small>	wordfront de a2 a2-26
+bald	soon<br><small>/balt/</small><br><br>Ich fange bald meine Ausbildung an.<br><small>I’m starting my vocational training soon.</small>	wordfront de a2 a2-26
+warum	why<br><small>/vaˈʁʊm/</small><br><br>Warum gehst du gern in dieses Café?<br><small>Why do you like going to this café?</small>	wordfront de a2 a2-27
+weil	because<br><small>/vaɪ̯l/</small><br><br>Ich gehe gern dorthin, weil der Kaffee gut ist.<br><small>I like going there because the coffee is good.</small>	wordfront de a2 a2-27
+dass	that (introducing a clause)<br><small>/das/</small><br><br>Ich finde, dass der Film zu lang ist.<br><small>I think the film is too long.</small>	wordfront de a2 a2-27
+einverstanden	in agreement<br><small>/ˈaɪ̯nfɛɐ̯ˌʃtandn̩/</small><br><br>Ich bin mit deinem Plan einverstanden.<br><small>I agree with your plan.</small>	wordfront de a2 a2-27
+der Grund	reason<br><small>/ɡʁʊnt/</small><br><br>Der hohe Preis ist ein Grund.<br><small>The high price is one reason.</small>	wordfront de a2 a2-27
+die Meinung	opinion<br><small>/ˈmaɪ̯nʊŋ/</small><br><br>Was ist deine Meinung zu dem Film?<br><small>What's your opinion of the film?</small>	wordfront de a2 a2-27
+gemütlich	cosy; comfortable<br><small>/ɡəˈmyːtlɪç/</small><br><br>Das kleine Café am Park ist sehr gemütlich.<br><small>The little café by the park is very cosy.</small>	wordfront de a2 a2-27
+laut	noisy; loud<br><small>/laʊ̯t/</small><br><br>Im Café am Bahnhof ist es mir zu laut.<br><small>The café by the station is too noisy for me.</small>	wordfront de a2 a2-27
+es tut mir leid	I'm sorry<br><small>/ɛs tuːt miːɐ̯ laɪ̯t/</small><br><br>Es tut mir leid, dass ich zu spät komme.<br><small>I'm sorry I'm late.</small>	wordfront de a2 a2-28
+kein Problem	no problem<br><small>/kaɪ̯n pʁoˈbleːm/</small><br><br>Kein Problem, ich habe Zeit.<br><small>No problem, I have time.</small>	wordfront de a2 a2-28
+gern geschehen	you're welcome<br><small>/ɡɛʁn ɡəˈʃeːən/</small><br><br>Danke für den Kaffee! – Gern geschehen!<br><small>Thanks for the coffee! – You're welcome!</small>	wordfront de a2 a2-28
+zu spät	too late; late<br><small>/tsuː ʃpɛːt/</small><br><br>Ich bin heute zu spät aufgestanden.<br><small>I got up too late today.</small>	wordfront de a2 a2-28
+stören	to disturb; to bother<br><small>/ˈʃtøːʁən/</small><br><br>Es tut mir leid, dass ich dich störe.<br><small>I'm sorry to bother you.</small>	wordfront de a2 a2-28
+das Geschenk	gift; present<br><small>/ɡəˈʃɛŋk/</small><br><br>Danke für das schöne Geschenk!<br><small>Thank you for the lovely gift!</small>	wordfront de a2 a2-28
+der Tipp	tip; piece of advice<br><small>/tɪp/</small><br><br>Danke für den Tipp mit dem Hotel!<br><small>Thanks for the tip about the hotel!</small>	wordfront de a2 a2-28
+die E-Mail	email<br><small>/ˈiːmeɪ̯l/</small><br><br>Ich schreibe dir heute eine E-Mail.<br><small>I'm writing you an email today.</small>	wordfront de a2 a2-29
+antworten	to reply; to answer<br><small>/ˈʔantvɔʁtən/</small><br><br>Kannst du mir bitte bald antworten?<br><small>Could you please reply to me soon?</small>	wordfront de a2 a2-29
+die Antwort	reply; answer<br><small>/ˈʔantvɔʁt/</small><br><br>Danke für deine schnelle Antwort.<br><small>Thanks for your quick reply.</small>	wordfront de a2 a2-29
+das Foto	photo<br><small>/ˈfoːto/</small><br><br>Ich schicke euch ein Foto von unserem Garten.<br><small>I'm sending you a photo of our garden.</small>	wordfront de a2 a2-29
+die Adresse	address<br><small>/aˈdʁɛsə/</small><br><br>Hast du schon meine neue Adresse?<br><small>Do you have my new address yet?</small>	wordfront de a2 a2-29
+euch	to you (informal plural, dative)<br><small>/ɔʏ̯ç/</small><br><br>Wie geht es euch in Hamburg?<br><small>How are you all doing in Hamburg?</small>	wordfront de a2 a2-29
+Ihnen	to you (formal, dative)<br><small>/ˈiːnən/</small><br><br>Ich schicke Ihnen morgen die Bestätigung.<br><small>I'll send you the confirmation tomorrow.</small>	wordfront de a2 a2-29
+erzählen	to tell; to recount<br><small>/ɛɐ̯ˈtsɛːlən/</small><br><br>Ich erzähle dir jetzt von unserem Ausflug.<br><small>I’ll tell you about our outing now.</small>	wordfront de b1 b1-01
+passieren	to happen<br><small>/paˈsiːʁən/</small><br><br>Was ist gestern am Bahnhof passiert?<br><small>What happened at the station yesterday?</small>	wordfront de b1 b1-01
+plötzlich	suddenly<br><small>/ˈplœtslɪç/</small><br><br>Plötzlich hat es angefangen zu regnen.<br><small>Suddenly it started to rain.</small>	wordfront de b1 b1-01
+zum Glück	luckily; fortunately<br><small>/tsʊm ˈɡlʏk/</small><br><br>Zum Glück hatte ich meine Jacke dabei.<br><small>Luckily, I had my jacket with me.</small>	wordfront de b1 b1-01
+der Hunger	hunger<br><small>/ˈhʊŋɐ/</small><br><br>Nach dem Ausflug hatten wir großen Hunger.<br><small>We were very hungry after the outing.</small>	wordfront de b1 b1-01
+die Pizza	pizza<br><small>/ˈpɪtsa/</small><br><br>Wir haben zusammen eine Pizza mit Tomaten und Käse gemacht.<br><small>We made a pizza with tomatoes and cheese together.</small>	wordfront de b1 b1-01
+mitbringen	to bring along<br><small>/ˈmɪtˌbʁɪŋən/</small><br><br>Mein Bruder bringt heute Abend eine Pizza mit.<br><small>My brother is bringing a pizza this evening.</small>	wordfront de b1 b1-01
+sich freuen auf	to look forward to<br><small>/zɪç ˈfʁɔʏ̯ən aʊ̯f/</small><br><br>Ich freue mich auf unser Wochenende am Meer.<br><small>I’m looking forward to our weekend by the sea.</small>	wordfront de b1 b1-02
+sich freuen über	to be pleased about<br><small>/zɪç ˈfʁɔʏ̯ən ˈyːbɐ/</small><br><br>Meine Mutter freut sich über die Fotos von unserer Reise.<br><small>My mother is happy about the photos from our trip.</small>	wordfront de b1 b1-02
+sich ärgern über	to be annoyed about<br><small>/zɪç ˈɛʁɡɐn ˈyːbɐ/</small><br><br>Wir ärgern uns über die hohen Preise im Café.<br><small>We’re annoyed about the high prices at the café.</small>	wordfront de b1 b1-02
+sich Sorgen machen um	to worry about<br><small>/zɪç ˈzɔʁɡn̩ ˈmaxn̩ ʊm/</small><br><br>Ich mache mir Sorgen um meinen Vater, weil er schlecht schläft.<br><small>I’m worried about my father because he isn’t sleeping well.</small>	wordfront de b1 b1-02
+überrascht	surprised<br><small>/yːbɐˈʁaʃt/</small><br><br>Ich war überrascht, dass du schon zu Hause warst.<br><small>I was surprised that you were already home.</small>	wordfront de b1 b1-02
+erleichtert	relieved<br><small>/ɛɐ̯ˈlaɪ̯çtɐt/</small><br><br>Ich bin erleichtert, dass es dir wieder gut geht.<br><small>I’m relieved that you’re feeling well again.</small>	wordfront de b1 b1-02
+enttäuscht	disappointed<br><small>/ɛntˈtɔʏ̯ʃt/</small><br><br>Wir waren enttäuscht, weil wir den Ausflug absagen mussten.<br><small>We were disappointed because we had to cancel the outing.</small>	wordfront de b1 b1-02
+abfahren	to depart; to leave<br><small>/ˈapˌfaːʁən/</small><br><br>Unser Zug fährt ab, aber mein Bruder ist noch im Café.<br><small>Our train is leaving, but my brother is still in the café.</small>	wordfront de b1 b1-03
+ankommen	to arrive<br><small>/ˈanˌkɔmən/</small><br><br>Der Bus kommt an, und viele Leute steigen aus.<br><small>The bus arrives and lots of people get off.</small>	wordfront de b1 b1-03
+die Verspätung	delay<br><small>/fɛɐ̯ˈʃpɛːtʊŋ/</small><br><br>Unser Zug hatte zwanzig Minuten Verspätung.<br><small>Our train was twenty minutes late.</small>	wordfront de b1 b1-03
+der Anschluss	connection; connecting service<br><small>/ˈanʃlʊs/</small><br><br>In Köln hatten wir sofort Anschluss nach Bonn.<br><small>In Cologne we had an immediate connection to Bonn.</small>	wordfront de b1 b1-03
+verpassen	to miss<br><small>/fɛɐ̯ˈpasən/</small><br><br>Leider haben wir in Köln unseren Anschluss verpasst.<br><small>Unfortunately, we missed our connection in Cologne.</small>	wordfront de b1 b1-03
+unterwegs	on the way; en route<br><small>/ʊntɐˈveːks/</small><br><br>Wir haben unterwegs viele Fotos gemacht.<br><small>We took lots of photos on the way.</small>	wordfront de b1 b1-03
+vorher	before that; beforehand<br><small>/foːɐ̯ˈheːɐ̯/</small><br><br>Wir sind um acht abgefahren und haben vorher noch gefrühstückt.<br><small>We left at eight and had breakfast before we set off.</small>	wordfront de b1 b1-03
+die Geschichte	story<br><small>/ɡəˈʃɪçtə/</small><br><br>Das Buch erzählt die Geschichte einer Familie aus Berlin.<br><small>The book tells the story of a family from Berlin.</small>	wordfront de b1 b1-04
+handeln von	to be about<br><small>/ˈhandl̩n fɔn/</small><br><br>Der Film handelt von zwei Schwestern.<br><small>The film is about two sisters.</small>	wordfront de b1 b1-04
+die Hauptfigur	main character<br><small>/ˈhaʊ̯ptfiˌɡuːɐ̯/</small><br><br>Die Hauptfigur ist eine Ärztin, die am Meer wohnt.<br><small>The main character is a doctor who lives by the sea.</small>	wordfront de b1 b1-04
+suchen	to look for<br><small>/ˈzuːxn̩/</small><br><br>Die Kinder suchen ihren Hund im Wald.<br><small>The children are looking for their dog in the forest.</small>	wordfront de b1 b1-04
+das Ende	ending; end<br><small>/ˈɛndə/</small><br><br>Am Ende der Geschichte fahren alle zusammen nach Hause.<br><small>At the end of the story, everyone goes home together.</small>	wordfront de b1 b1-04
+spannend	exciting; gripping<br><small>/ˈʃpanənt/</small><br><br>Ich fand den Film bis zum Schluss spannend.<br><small>I found the film gripping right to the end.</small>	wordfront de b1 b1-04
+traurig	sad<br><small>/ˈtʁaʊ̯ʁɪç/</small><br><br>Das Ende des Films war sehr traurig.<br><small>The ending of the film was very sad.</small>	wordfront de b1 b1-04
+der Traum	dream<br><small>/tʁaʊ̯m/</small><br><br>Ein Haus am Meer ist mein großer Traum.<br><small>A house by the sea is my big dream.</small>	wordfront de b1 b1-06
+der Wunsch	wish<br><small>/vʊnʃ/</small><br><br>Ich habe nur einen Wunsch: mehr Zeit für meine Familie.<br><small>I have just one wish: more time for my family.</small>	wordfront de b1 b1-06
+das Ziel	goal; aim<br><small>/tsiːl/</small><br><br>Mein Ziel ist eine Stelle als Koch in einem großen Hotel.<br><small>My goal is a job as a cook in a large hotel.</small>	wordfront de b1 b1-06
+hoffen	to hope<br><small>/ˈhɔfn̩/</small><br><br>Ich hoffe, dass ich bald eine Stelle finde.<br><small>I hope I find a job soon.</small>	wordfront de b1 b1-06
+erreichen	to achieve; to reach<br><small>/ɛɐ̯ˈʁaɪ̯çn̩/</small><br><br>Ich möchte mein Ziel in zwei Jahren erreichen.<br><small>I’d like to achieve my goal in two years.</small>	wordfront de b1 b1-06
+sparen	to save money<br><small>/ˈʃpaːʁən/</small><br><br>Wir sparen für eine lange Reise ans Meer.<br><small>We’re saving up for a long trip to the seaside.</small>	wordfront de b1 b1-06
+irgendwann	someday; at some point<br><small>/ˈɪʁɡn̩tˌvan/</small><br><br>Ich würde gern irgendwann ein Buch über meine Kindheit schreiben.<br><small>I’d like to write a book about my childhood someday.</small>	wordfront de b1 b1-06
+heute	today; nowadays<br><small>/ˈhɔʏ̯tə/</small><br><br>Heute arbeiten viele Leute von zu Hause aus.<br><small>Nowadays, many people work from home.</small>	wordfront de b1 b1-07
+nicht mehr	no longer; not any more<br><small>/nɪçt meːɐ̯/</small><br><br>Meine Schwester wohnt nicht mehr in Berlin.<br><small>My sister no longer lives in Berlin.</small>	wordfront de b1 b1-07
+sich verändern	to change<br><small>/zɪç fɛɐ̯ˈʔɛndɐn/</small><br><br>Unser Stadtteil hat sich verändert.<br><small>Our neighbourhood has changed.</small>	wordfront de b1 b1-07
+anders	different<br><small>/ˈandɐs/</small><br><br>Das Leben auf dem Land ist heute anders als früher.<br><small>Life in the countryside is different now from what it used to be.</small>	wordfront de b1 b1-07
+der Alltag	everyday life; daily routine<br><small>/ˈaltaːk/</small><br><br>Seit dem Umzug ist mein Alltag ruhiger.<br><small>My daily life has been quieter since the move.</small>	wordfront de b1 b1-07
+das Auto	car<br><small>/ˈaʊ̯to/</small><br><br>Wir haben seit einem Jahr kein Auto mehr.<br><small>We haven’t had a car for a year now.</small>	wordfront de b1 b1-07
+inzwischen	by now; now<br><small>/ɪnˈtsvɪʃn̩/</small><br><br>Inzwischen fahre ich jeden Morgen mit dem Bus ins Büro.<br><small>I now take the bus to the office every morning.</small>	wordfront de b1 b1-07
+sagen	to say; to tell<br><small>/ˈzaːɡn̩/</small><br><br>Paul hat gesagt, dass er morgen frei hat.<br><small>Paul said he has tomorrow off.</small>	wordfront de b1 b1-08
+fragen	to ask<br><small>/ˈfʁaːɡn̩/</small><br><br>Meine Schwester fragt, ob du am Samstag Zeit hast.<br><small>My sister is asking if you have time on Saturday.</small>	wordfront de b1 b1-08
+ob	whether; if<br><small>/ɔp/</small><br><br>Tom hat gefragt, ob wir zusammen ins Kino gehen.<br><small>Tom asked if we were going to the cinema together.</small>	wordfront de b1 b1-08
+die Frage	question<br><small>/ˈfʁaːɡə/</small><br><br>Ich habe noch eine Frage zu deiner Nachricht.<br><small>I have one more question about your message.</small>	wordfront de b1 b1-08
+ausrichten	to give someone a message<br><small>/ˈaʊ̯sˌʁɪçtn̩/</small><br><br>Ich richte Paul aus, dass du später kommst.<br><small>I’ll let Paul know that you’re coming later.</small>	wordfront de b1 b1-08
+weitergeben	to pass on<br><small>/ˈvaɪ̯tɐˌɡeːbn̩/</small><br><br>Ich gebe deine Nachricht an meine Schwester weiter.<br><small>I’ll pass your message on to my sister.</small>	wordfront de b1 b1-08
+müde	tired<br><small>/ˈmyːdə/</small><br><br>Ben sagt, dass er heute sehr müde ist.<br><small>Ben says he’s very tired today.</small>	wordfront de b1 b1-08
+die Überraschung	surprise<br><small>/yːbɐˈʁaʃʊŋ/</small><br><br>Dein Besuch war eine schöne Überraschung!<br><small>Your visit was a lovely surprise!</small>	wordfront de b1 b1-09
+schade	a pity; a shame<br><small>/ˈʃaːdə/</small><br><br>Wie schade, dass du nicht zur Party kommen kannst!<br><small>What a shame you can’t come to the party!</small>	wordfront de b1 b1-09
+toll	great; fantastic<br><small>/tɔl/</small><br><br>Wie toll, dass ihr zusammen nach Spanien reist!<br><small>How great that you’re going to Spain together!</small>	wordfront de b1 b1-09
+der Glückwunsch	congratulation; congratulations<br><small>/ˈɡlʏkˌvʊnʃ/</small><br><br>Glückwunsch zur neuen Stelle!<br><small>Congratulations on your new job!</small>	wordfront de b1 b1-09
+herzlich	heartfelt; warm<br><small>/ˈhɛʁt͡slɪç/</small><br><br>Herzlichen Glückwunsch zum Abschluss!<br><small>Warm congratulations on your graduation!</small>	wordfront de b1 b1-09
+der Erfolg	success; achievement<br><small>/ɛɐ̯ˈfɔlk/</small><br><br>Die Party war ein großer Erfolg.<br><small>The party was a great success.</small>	wordfront de b1 b1-09
+reklamieren	to make a complaint about a product or service<br><small>/ʁeklaˈmiːʁən/</small><br><br>Ich möchte diese Jacke reklamieren.<br><small>I’d like to make a complaint about this jacket.</small>	wordfront de b1 b1-11
+kaputt	broken; damaged<br><small>/kaˈpʊt/</small><br><br>Mein Handy ist schon nach einer Woche kaputt.<br><small>My phone is already broken after just one week.</small>	wordfront de b1 b1-11
+umtauschen	to exchange an item<br><small>/ˈʊmˌtaʊ̯ʃən/</small><br><br>Wir tauschen die Jacke gern um.<br><small>We’ll be happy to exchange the jacket.</small>	wordfront de b1 b1-11
+reparieren	to repair; to fix<br><small>/ʁepaˈʁiːʁən/</small><br><br>Können Sie mein Handy bis Freitag reparieren?<br><small>Can you repair my phone by Friday?</small>	wordfront de b1 b1-11
+die Rechnung	bill; invoice<br><small>/ˈʁɛçnʊŋ/</small><br><br>Auf der Rechnung stehen zwei Doppelzimmer statt eines Einzelzimmers.<br><small>The bill lists two double rooms instead of one single room.</small>	wordfront de b1 b1-11
+falsch	wrong; incorrect<br><small>/falʃ/</small><br><br>Leider ist der Preis auf der Rechnung falsch.<br><small>Unfortunately, the price on the bill is wrong.</small>	wordfront de b1 b1-11
+der Betrag	amount of money; sum<br><small>/bəˈtʁaːk/</small><br><br>Ich habe den Betrag schon gestern bezahlt.<br><small>I already paid the amount yesterday.</small>	wordfront de b1 b1-11
+erstatten	to refund; to reimburse<br><small>/ɛɐ̯ˈʃtatən/</small><br><br>Könnten Sie mir bitte den Betrag erstatten?<br><small>Could you please refund me the amount?</small>	wordfront de b1 b1-11
+wenn	if<br><small>/vɛn/</small><br><br>Wenn wir den Anschluss verpassen, nehmen wir den nächsten Zug.<br><small>If we miss our connection, we’ll take the next train.</small>	wordfront de b1 b1-12
+ausfallen	to be cancelled<br><small>/ˈaʊ̯sˌfalən/</small><br><br>Der Zug nach Hamburg fällt heute aus.<br><small>The train to Hamburg is cancelled today.</small>	wordfront de b1 b1-12
+der Ersatzbus	replacement bus<br><small>/ɛɐ̯ˈzatsˌbʊs/</small><br><br>Wo fährt der Ersatzbus nach Bonn ab?<br><small>Where does the replacement bus to Bonn leave from?</small>	wordfront de b1 b1-12
+der Flug	flight<br><small>/fluːk/</small><br><br>Unser Flug hat zwei Stunden Verspätung.<br><small>Our flight is delayed by two hours.</small>	wordfront de b1 b1-12
+der Koffer	suitcase<br><small>/ˈkɔfɐ/</small><br><br>Mein Koffer ist leider nicht angekommen.<br><small>Unfortunately, my suitcase hasn’t arrived.</small>	wordfront de b1 b1-12
+fehlen	to be missing<br><small>/ˈfeːlən/</small><br><br>Meine Tasche ist da, aber mein Koffer fehlt.<br><small>My bag is here, but my suitcase is missing.</small>	wordfront de b1 b1-12
+melden	to report<br><small>/ˈmɛldən/</small><br><br>Wo kann ich melden, dass mein Koffer fehlt?<br><small>Where can I report that my suitcase is missing?</small>	wordfront de b1 b1-12
+die Erfahrung	experience<br><small>/ɛɐ̯ˈfaːʁʊŋ/</small><br><br>Ich habe schon drei Jahre Erfahrung im Hotel.<br><small>I already have three years of experience working in a hotel.</small>	wordfront de b1 b1-13
+die Stärke	strength; strong point<br><small>/ˈʃtɛʁkə/</small><br><br>Was sind Ihre Stärken?<br><small>What are your strengths?</small>	wordfront de b1 b1-13
+das Team	team<br><small>/tiːm/</small><br><br>Ich arbeite gern im Team.<br><small>I enjoy working in a team.</small>	wordfront de b1 b1-13
+der Gast	guest<br><small>/ɡast/</small><br><br>Viele unserer Gäste kommen aus Frankreich.<br><small>Many of our guests come from France.</small>	wordfront de b1 b1-13
+beraten	to advise; to give advice to<br><small>/bəˈʁaːtn̩/</small><br><br>Ich berate unsere Gäste gern auf Englisch.<br><small>I enjoy advising our guests in English.</small>	wordfront de b1 b1-13
+Lust haben	to feel like doing something; to be keen to do something<br><small>/lʊst ˈhaːbn̩/</small><br><br>Ich habe Lust, etwas Neues zu lernen.<br><small>I’m keen to learn something new.</small>	wordfront de b1 b1-13
+versuchen	to try; to make an effort<br><small>/fɛɐ̯ˈzuːxn̩/</small><br><br>Ich versuche, auf jede E-Mail schnell zu antworten.<br><small>I try to reply to every email quickly.</small>	wordfront de b1 b1-13
+es macht mir Spaß	I enjoy it; it’s fun for me<br><small>/ɛs maxt miːɐ̯ ʃpaːs/</small><br><br>Es macht mir Spaß, für viele Gäste zu kochen.<br><small>I enjoy cooking for a lot of guests.</small>	wordfront de b1 b1-13
+sollen	to be supposed to; should<br><small>/ˈzɔlən/</small><br><br>Der Arzt sagt, ich soll mehr Wasser trinken.<br><small>The doctor says I should drink more water.</small>	wordfront de b1 b1-14
+husten	to cough<br><small>/ˈhuːstn̩/</small><br><br>Seit Montag huste ich besonders nachts sehr oft.<br><small>I’ve been coughing a lot since Monday, especially at night.</small>	wordfront de b1 b1-14
+der Schmerz	pain<br><small>/ʃmɛʁt͡s/</small><br><br>Seit gestern habe ich Schmerzen im linken Bein.<br><small>I’ve had pain in my left leg since yesterday.</small>	wordfront de b1 b1-14
+stark	severe; intense<br><small>/ʃtaʁk/</small><br><br>Wie stark sind die Schmerzen heute?<br><small>How severe is the pain today?</small>	wordfront de b1 b1-14
+schwindlig	dizzy<br><small>/ˈʃvɪndlɪç/</small><br><br>Wenn ich zu schnell aufstehe, wird mir schwindlig.<br><small>I get dizzy if I stand up too quickly.</small>	wordfront de b1 b1-14
+sich ausruhen	to rest<br><small>/zɪç ˈaʊ̯sˌʁuːən/</small><br><br>Nach der Arbeit ruhe ich mich aus.<br><small>I rest after work.</small>	wordfront de b1 b1-14
+die Tablette	tablet; pill<br><small>/taˈblɛtə/</small><br><br>Soll ich die Tablette vor oder nach dem Frühstück nehmen?<br><small>Should I take the tablet before or after breakfast?</small>	wordfront de b1 b1-14
+lassen	to have something done<br><small>/ˈlasn̩/</small><br><br>Ich lasse meine Waschmaschine reparieren.<br><small>I’m having my washing machine repaired.</small>	wordfront de b1 b1-16
+die Heizung	heating system; heater<br><small>/ˈhaɪ̯t͡sʊŋ/</small><br><br>Seit gestern wird die Heizung nicht mehr warm.<br><small>The heating hasn’t been warming up since yesterday.</small>	wordfront de b1 b1-16
+der Wasserhahn	tap; faucet<br><small>/ˈvasɐˌhaːn/</small><br><br>Aus dem Wasserhahn kommt nur kaltes Wasser.<br><small>Only cold water comes out of the tap.</small>	wordfront de b1 b1-16
+tropfen	to drip<br><small>/ˈtʁɔp͡fn̩/</small><br><br>Der Wasserhahn tropft schon seit einer Woche.<br><small>The tap has been dripping for a week now.</small>	wordfront de b1 b1-16
+die Waschmaschine	washing machine<br><small>/ˈvaʃmaˌʃiːnə/</small><br><br>Unsere Waschmaschine ist plötzlich sehr laut.<br><small>Our washing machine is suddenly very noisy.</small>	wordfront de b1 b1-16
+die Reparatur	repair<br><small>/ʁepaʁaˈtuːɐ̯/</small><br><br>Wie viel kostet die Reparatur der Heizung?<br><small>How much does it cost to repair the heating system?</small>	wordfront de b1 b1-16
+der Termin	appointment<br><small>/tɛʁˈmiːn/</small><br><br>Hätten Sie morgen noch einen Termin frei?<br><small>Do you have any appointments available tomorrow?</small>	wordfront de b1 b1-16
+vereinbaren	to arrange; to agree on<br><small>/fɛɐ̯ˈʔaɪ̯nbaːʁən/</small><br><br>Ich würde gern einen Termin für die Reparatur vereinbaren.<br><small>I’d like to arrange an appointment for the repair.</small>	wordfront de b1 b1-16
+der Vorschlag	suggestion; proposal<br><small>/ˈfoːɐ̯ˌʃlaːk/</small><br><br>Ich habe einen Vorschlag für unseren Ausflug.<br><small>I have a suggestion for our outing.</small>	wordfront de b1 b1-17
+die Lösung	solution<br><small>/ˈløːzʊŋ/</small><br><br>Wir müssen zusammen eine Lösung für das Problem finden.<br><small>We need to find a solution to the problem together.</small>	wordfront de b1 b1-17
+die Idee	idea<br><small>/iˈdeː/</small><br><br>Das ist eine gute Idee!<br><small>That’s a good idea!</small>	wordfront de b1 b1-17
+verschieben	to postpone; to reschedule<br><small>/fɛɐ̯ˈʃiːbən/</small><br><br>Können wir den Termin auf nächste Woche verschieben?<br><small>Can we reschedule the appointment for next week?</small>	wordfront de b1 b1-17
+stattdessen	instead<br><small>/ʃtatˈdɛsn̩/</small><br><br>Das Kino ist geschlossen. Wir könnten stattdessen ins Café gehen.<br><small>The cinema is closed. We could go to the café instead.</small>	wordfront de b1 b1-17
+Das klingt gut	That sounds good<br><small>/das klɪŋt ɡuːt/</small><br><br>Das klingt gut, ich bin einverstanden!<br><small>That sounds good, I agree!</small>	wordfront de b1 b1-17
+das Formular	form<br><small>/fɔʁmuˈlaːɐ̯/</small><br><br>Könnten Sie mir bitte ein Formular geben?<br><small>Could you please give me a form?</small>	wordfront de b1 b1-18
+die Kopie	copy<br><small>/koˈpiː/</small><br><br>Würden Sie mir bitte eine Kopie der Rechnung schicken?<br><small>Would you please send me a copy of the bill?</small>	wordfront de b1 b1-18
+die Unterschrift	signature<br><small>/ˈʊntɐˌʃʁɪft/</small><br><br>Auf dem Formular fehlt noch Ihre Unterschrift.<br><small>Your signature is still missing from the form.</small>	wordfront de b1 b1-18
+unterschreiben	to sign<br><small>/ʊntɐˈʃʁaɪ̯bn̩/</small><br><br>Würden Sie bitte hier unterschreiben?<br><small>Would you please sign here?</small>	wordfront de b1 b1-18
+zeigen	to show<br><small>/ˈtsaɪ̯ɡn̩/</small><br><br>Könnten Sie mir bitte den Eingang zeigen?<br><small>Could you please show me the entrance?</small>	wordfront de b1 b1-18
+erklären	to explain<br><small>/ɛɐ̯ˈklɛːʁən/</small><br><br>Könnten Sie mir bitte diese Frage erklären?<br><small>Could you please explain this question to me?</small>	wordfront de b1 b1-18
+die Zutat	ingredient<br><small>/ˈtsuːtaːt/</small><br><br>Welche Zutaten brauchen wir für die Pizza?<br><small>What ingredients do we need for the pizza?</small>	wordfront de b1 b1-19
+der Teig	dough; batter<br><small>/taɪ̯k/</small><br><br>Den Teig für die Pizza mache ich selbst.<br><small>I make the pizza dough myself.</small>	wordfront de b1 b1-19
+mischen	to mix<br><small>/ˈmɪʃn̩/</small><br><br>Zuerst werden alle Zutaten gemischt.<br><small>First, all the ingredients are mixed together.</small>	wordfront de b1 b1-19
+kneten	to knead<br><small>/ˈkneːtn̩/</small><br><br>Der Teig wird zehn Minuten lang geknetet.<br><small>The dough is kneaded for ten minutes.</small>	wordfront de b1 b1-19
+belegen	to top with; to put toppings on<br><small>/bəˈleːɡn̩/</small><br><br>Wir belegen die Pizza mit Tomaten und Käse.<br><small>We top the pizza with tomatoes and cheese.</small>	wordfront de b1 b1-19
+der Ofen	oven<br><small>/ˈoːfn̩/</small><br><br>Die Pizza ist schon im Ofen.<br><small>The pizza is already in the oven.</small>	wordfront de b1 b1-19
+backen	to bake<br><small>/ˈbakn̩/</small><br><br>Hier wird jeden Morgen Brot gebacken.<br><small>Bread is baked here every morning.</small>	wordfront de b1 b1-19
+meiner Meinung nach	in my opinion<br><small>/ˈmaɪ̯nɐ ˈmaɪ̯nʊŋ naːx/</small><br><br>Meiner Meinung nach ist die U-Bahn zu teuer.<br><small>In my opinion, the underground is too expensive.</small>	wordfront de b1 b1-21
+glauben	to think; to believe<br><small>/ˈɡlaʊ̯bən/</small><br><br>Ich glaube, dass wir zu Hause besser lernen können.<br><small>I think we can study better at home.</small>	wordfront de b1 b1-21
+der Vorteil	advantage; benefit<br><small>/ˈfoːɐ̯ˌtaɪ̯l/</small><br><br>Ein Vorteil ist, dass wir Zeit sparen.<br><small>One advantage is that we save time.</small>	wordfront de b1 b1-21
+der Nachteil	disadvantage; drawback<br><small>/ˈnaːxˌtaɪ̯l/</small><br><br>Der Nachteil ist, dass der Bus nur selten fährt.<br><small>The drawback is that the bus runs very infrequently.</small>	wordfront de b1 b1-21
+praktisch	practical; convenient<br><small>/ˈpʁaktɪʃ/</small><br><br>Ich finde es praktisch, dass der Markt gleich nebenan ist.<br><small>I find it convenient that the market is right next door.</small>	wordfront de b1 b1-21
+wichtig	important<br><small>/ˈvɪçtɪç/</small><br><br>Mir ist wichtig, dass ich genug Zeit für meine Familie habe.<br><small>It’s important to me to have enough time for my family.</small>	wordfront de b1 b1-21
+einerseits	on the one hand<br><small>/ˈaɪ̯nɐˌzaɪ̯t͡s/</small><br><br>Einerseits ist das Hotel günstig, andererseits ist es sehr laut.<br><small>On the one hand, the hotel is inexpensive; on the other hand, it’s very noisy.</small>	wordfront de b1 b1-22
+andererseits	on the other hand<br><small>/ˈandəʁɐˌzaɪ̯t͡s/</small><br><br>Einerseits ist das Auto praktisch, andererseits kostet es viel Geld.<br><small>On the one hand, the car is practical; on the other hand, it costs a lot of money.</small>	wordfront de b1 b1-22
+trotzdem	nevertheless; even so<br><small>/ˈtʁɔt͡sdeːm/</small><br><br>Der Zug ist teuer. Trotzdem nehme ich ihn.<br><small>The train is expensive. Even so, I’m taking it.</small>	wordfront de b1 b1-22
+obwohl	although; even though<br><small>/ɔpˈvoːl/</small><br><br>Ich möchte hier wohnen, obwohl die Wohnung klein ist.<br><small>I want to live here even though the flat is small.</small>	wordfront de b1 b1-22
+die Miete	rent<br><small>/ˈmiːtə/</small><br><br>Die Miete für diese Wohnung ist zu hoch.<br><small>The rent for this flat is too high.</small>	wordfront de b1 b1-22
+der Arbeitsweg	commute; journey to work<br><small>/ˈaʁbaɪ̯t͡sˌveːk/</small><br><br>Ein kurzer Arbeitsweg ist für mich ein großer Vorteil.<br><small>A short commute is a big advantage for me.</small>	wordfront de b1 b1-22
+der Urlaub	holiday; time off work<br><small>/ˈuːɐ̯laʊ̯p/</small><br><br>Dieses Jahr habe ich drei Wochen Urlaub.<br><small>I have three weeks’ holiday this year.</small>	wordfront de b1 b1-23
+die Insel	island<br><small>/ˈɪnzl̩/</small><br><br>Meine Schwester wohnt auf einer kleinen Insel im Meer.<br><small>My sister lives on a small island in the sea.</small>	wordfront de b1 b1-23
+das Boot	boat<br><small>/boːt/</small><br><br>Wir sind mit dem Boot zur Insel gefahren.<br><small>We went to the island by boat.</small>	wordfront de b1 b1-23
+mieten	to rent; to hire<br><small>/ˈmiːtn̩/</small><br><br>Für den Ausflug würde ich ein Boot mieten.<br><small>I would rent a boat for the trip.</small>	wordfront de b1 b1-23
+segeln	to sail<br><small>/ˈzeːɡl̩n/</small><br><br>Wenn ich mehr Zeit hätte, würde ich segeln lernen.<br><small>If I had more time, I would learn to sail.</small>	wordfront de b1 b1-23
+reich	rich; wealthy<br><small>/ʁaɪ̯ç/</small><br><br>Wenn ich reich wäre, würde ich ein Haus am Meer kaufen.<br><small>If I were rich, I would buy a house by the sea.</small>	wordfront de b1 b1-23
+gewinnen	to win<br><small>/ɡəˈvɪnən/</small><br><br>Bei diesem Spiel kann man eine Reise gewinnen.<br><small>You can win a trip in this game.</small>	wordfront de b1 b1-23
+der Ratschlag	piece of advice<br><small>/ˈʁaːtˌʃlaːk/</small><br><br>Danke für deinen Ratschlag!<br><small>Thanks for your advice!</small>	wordfront de b1 b1-24
+sich streiten	to argue; to quarrel<br><small>/zɪç ˈʃtʁaɪ̯tn̩/</small><br><br>Ich streite mich oft mit meinem Bruder.<br><small>I often argue with my brother.</small>	wordfront de b1 b1-24
+ehrlich	honest<br><small>/ˈeːɐ̯lɪç/</small><br><br>Du solltest ehrlich sagen, was dich stört.<br><small>You should be honest about what’s bothering you.</small>	wordfront de b1 b1-24
+sich entschuldigen	to apologize<br><small>/zɪç ɛntˈʃʊldɪɡn̩/</small><br><br>Ich möchte mich bei meiner Schwester entschuldigen.<br><small>I’d like to apologize to my sister.</small>	wordfront de b1 b1-24
+nachdenken	to think something over<br><small>/ˈnaːxˌdɛŋkn̩/</small><br><br>Danke für den Tipp, ich denke darüber nach.<br><small>Thanks for the tip. I’ll think it over.</small>	wordfront de b1 b1-24
+an deiner Stelle	in your place; if I were you<br><small>/an ˈdaɪ̯nɐ ˈʃtɛlə/</small><br><br>An deiner Stelle würde ich noch bis morgen warten.<br><small>If I were you, I’d wait until tomorrow.</small>	wordfront de b1 b1-24
+Du hast recht	You’re right<br><small>/duː hast ʁɛçt/</small><br><br>Du hast recht, ich sollte mit ihm sprechen.<br><small>You’re right, I should talk to him.</small>	wordfront de b1 b1-24
+die Umwelt	environment<br><small>/ˈʊmˌvɛlt/</small><br><br>Was können wir für die Umwelt tun?<br><small>What can we do for the environment?</small>	wordfront de b1 b1-26
+schützen	to protect<br><small>/ˈʃʏt͡sn̩/</small><br><br>Wir müssen die Wälder in unserer Nähe schützen.<br><small>We must protect the forests near us.</small>	wordfront de b1 b1-26
+der Müll	rubbish; waste<br><small>/mʏl/</small><br><br>Nach dem Wochenende liegt viel Müll im Park.<br><small>After the weekend, there is a lot of rubbish lying around in the park.</small>	wordfront de b1 b1-26
+vermeiden	to avoid<br><small>/fɛɐ̯ˈmaɪ̯dn̩/</small><br><br>Wie können wir beim Einkaufen Müll vermeiden?<br><small>How can we avoid creating waste when we shop?</small>	wordfront de b1 b1-26
+trennen	to separate; to sort<br><small>/ˈtʁɛnən/</small><br><br>Zu Hause trennen wir den Müll.<br><small>We sort our waste at home.</small>	wordfront de b1 b1-26
+die Verpackung	packaging; wrapper<br><small>/fɛɐ̯ˈpakʊŋ/</small><br><br>Auf dem Markt kaufe ich Tomaten ohne Verpackung.<br><small>At the market, I buy tomatoes without packaging.</small>	wordfront de b1 b1-26
+der Mülleimer	rubbish bin; trash can<br><small>/ˈmʏlˌʔaɪ̯mɐ/</small><br><br>Am Eingang zum Park fehlt ein Mülleimer.<br><small>There’s a rubbish bin missing at the entrance to the park.</small>	wordfront de b1 b1-26
+die Zeitung	newspaper<br><small>/ˈtsaɪ̯tʊŋ/</small><br><br>Ich habe heute in der Zeitung etwas über unsere Brücke gelesen.<br><small>I read something about our bridge in the newspaper today.</small>	wordfront de b1 b1-27
+der Bericht	report<br><small>/bəˈʁɪçt/</small><br><br>Der Bericht erklärt, warum die Brücke gesperrt ist.<br><small>The report explains why the bridge is closed.</small>	wordfront de b1 b1-27
+die Meldung	news item; news bulletin<br><small>/ˈmɛldʊŋ/</small><br><br>Hast du die Meldung über den Bahnhof schon gelesen?<br><small>Have you read the news item about the station yet?</small>	wordfront de b1 b1-27
+die Quelle	source of information<br><small>/ˈkvɛlə/</small><br><br>Kennst du die Quelle dieser Meldung?<br><small>Do you know the source of this news item?</small>	wordfront de b1 b1-27
+angeblich	supposedly; allegedly<br><small>/ˈanɡeːplɪç/</small><br><br>Angeblich dauert die Reparatur nur zwei Tage.<br><small>Supposedly, the repairs will take only two days.</small>	wordfront de b1 b1-27
+sperren	to close off; to block access to<br><small>/ˈʃpɛʁən/</small><br><br>Die Stadt sperrt die Brücke am Montag für Autos.<br><small>The city will close the bridge to cars on Monday.</small>	wordfront de b1 b1-27
+bestätigen	to confirm<br><small>/bəˈʃtɛːtɪɡən/</small><br><br>Die Stadt hat die Meldung noch nicht bestätigt.<br><small>The city has not yet confirmed the news.</small>	wordfront de b1 b1-27
+erstens	firstly; first of all<br><small>/ˈeːɐ̯stn̩s/</small><br><br>Erstens ist die Wohnung sehr günstig.<br><small>Firstly, the flat is very affordable.</small>	wordfront de b1 b1-28
+außerdem	in addition; besides<br><small>/ˈaʊ̯sɐˌdeːm/</small><br><br>Außerdem liegt die Wohnung in der Nähe vom Bahnhof.<br><small>In addition, the flat is near the station.</small>	wordfront de b1 b1-28
+deshalb	for that reason; that’s why<br><small>/ˈdɛsˌhalp/</small><br><br>Deshalb möchte ich die Wohnung mieten.<br><small>That’s why I’d like to rent the flat.</small>	wordfront de b1 b1-28
+also	so; therefore<br><small>/ˈalzoː/</small><br><br>Der letzte Bus ist schon weg, also gehen wir zu Fuß.<br><small>The last bus has already gone, so we’re walking.</small>	wordfront de b1 b1-28
+das Argument	argument; reason for or against something<br><small>/aʁɡuˈmɛnt/</small><br><br>Der kurze Arbeitsweg ist ein gutes Argument für diese Wohnung.<br><small>The short commute is a good argument for choosing this flat.</small>	wordfront de b1 b1-28
+überzeugen	to convince; to persuade<br><small>/yːbɐˈtsɔʏ̯ɡn̩/</small><br><br>Deine Argumente haben mich überzeugt.<br><small>Your arguments convinced me.</small>	wordfront de b1 b1-28
+der Brief	letter<br><small>/bʁiːf/</small><br><br>Ich schreibe einen Brief an die Schule.<br><small>I’m writing a letter to the school.</small>	wordfront de b1 b1-29
+der Betreff	subject line<br><small>/bəˈtʁɛf/</small><br><br>Im Betreff steht die Nummer meiner Rechnung.<br><small>My invoice number is in the subject line.</small>	wordfront de b1 b1-29
+die Anfrage	inquiry; request for information<br><small>/ˈanˌfʁaːɡə/</small><br><br>Vielen Dank für Ihre Anfrage zu unseren Kursen.<br><small>Thank you very much for your inquiry about our courses.</small>	wordfront de b1 b1-29
+die Information	information; piece of information<br><small>/ɪnfɔʁmaˈtsi̯oːn/</small><br><br>Könnten Sie mir bitte Informationen zum Deutschkurs schicken?<br><small>Could you please send me some information about the German course?</small>	wordfront de b1 b1-29
+anbieten	to offer; to provide<br><small>/ˈanˌbiːtən/</small><br><br>Bieten Sie auch am Abend Deutschkurse an?<br><small>Do you also offer German courses in the evening?</small>	wordfront de b1 b1-29
+vermieten	to rent out<br><small>/fɛɐ̯ˈmiːtən/</small><br><br>Vermieten Sie das Zimmer auch für einen Monat?<br><small>Do you also rent out the room for just one month?</small>	wordfront de b1 b1-29
+Mit freundlichen Grüßen	Yours faithfully; kind regards<br><small>/mɪt ˈfʁɔʏ̯ntlɪçən ˈɡʁyːsən/</small><br><br>Mit freundlichen Grüßen Anna Berger<br><small>Yours faithfully, Anna Berger</small>	wordfront de b1 b1-29

@@ -1,0 +1,30 @@
+{
+ "fr": {
+  "engine": "Kokoro",
+  "model": "hexgrad/Kokoro-82M",
+  "modelLicense": "Apache-2.0",
+  "voice": "ff_siwis",
+  "source": "https://huggingface.co/hexgrad/Kokoro-82M/blob/f3ff3571791e39611d31c381e3a41a3af07b4987/README.md"
+ },
+ "en": {
+  "engine": "Kokoro",
+  "model": "hexgrad/Kokoro-82M",
+  "modelLicense": "Apache-2.0",
+  "voice": "af_heart",
+  "source": "https://huggingface.co/hexgrad/Kokoro-82M/blob/f3ff3571791e39611d31c381e3a41a3af07b4987/README.md"
+ },
+ "es": {
+  "engine": "Kokoro",
+  "model": "hexgrad/Kokoro-82M",
+  "modelLicense": "Apache-2.0",
+  "voice": "ef_dora",
+  "source": "https://huggingface.co/hexgrad/Kokoro-82M/blob/f3ff3571791e39611d31c381e3a41a3af07b4987/README.md"
+ },
+ "de": {
+  "engine": "Kokoro",
+  "model": "Thorsten-Voice/Kokoro",
+  "modelLicense": "Apache-2.0",
+  "voice": "thorsten-epoch5",
+  "source": "https://huggingface.co/Thorsten-Voice/Kokoro/blob/734e593d320a3d876bede7020f773dfd481a0cc7/README.md"
+ }
+}

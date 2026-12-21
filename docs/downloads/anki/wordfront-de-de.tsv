@@ -1,0 +1,511 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#deck:Wordfront German
+#tags column:3
+hallo	Gruß beim Ankommen<br><small>/haˈloː/</small><br><br>Hallo, Lale!<br><small>Hallo, Lale!</small>	wordfront de a1 a1-01
+guten Morgen	Gruß am Morgen<br><small>/ˌɡuːtn̩ ˈmɔʁɡn̩/</small><br><br>Guten Morgen, Timo!<br><small>Guten Morgen, Timo!</small>	wordfront de a1 a1-01
+guten Tag	höflicher Gruß am Tag<br><small>/ˌɡuːtn̩ ˈtaːk/</small><br><br>Guten Tag, Frau Lind!<br><small>Guten Tag, Frau Lind!</small>	wordfront de a1 a1-01
+guten Abend	Gruß am Abend<br><small>/ˌɡuːtn̩ ˈaːbn̩t/</small><br><br>Guten Abend, Jona!<br><small>Guten Abend, Jona!</small>	wordfront de a1 a1-01
+tschüss	lockerer Abschiedsgruß<br><small>/tʃʏs/</small><br><br>Tschüss, Nora!<br><small>Tschüss, Nora!</small>	wordfront de a1 a1-01
+auf Wiedersehen	höflicher Abschiedsgruß<br><small>/aʊ̯f ˈviːdɐˌzeːən/</small><br><br>Auf Wiedersehen, Herr Dorn!<br><small>Auf Wiedersehen, Herr Dorn!</small>	wordfront de a1 a1-01
+ich	die Person, die spricht<br><small>/ɪç/</small><br><br>Ich bin Tom.<br><small>Ich bin Tom.</small>	wordfront de a1 a1-02
+heißen	einen bestimmten Namen haben<br><small>/ˈhaɪ̯sn̩/</small><br><br>Ich heiße Bo.<br><small>Ich heiße Bo.</small>	wordfront de a1 a1-02
+der Name	so heißt eine Person<br><small>/ˈnaːmə/</small><br><br>Mein Name ist Ina.<br><small>Mein Name ist Ina.</small>	wordfront de a1 a1-02
+der Vorname	persönlicher Name neben dem Familiennamen<br><small>/ˈfoːɐ̯ˌnaːmə/</small><br><br>Mein Vorname ist Emma.<br><small>Mein Vorname ist Emma.</small>	wordfront de a1 a1-02
+der Nachname	Familienname<br><small>/ˈnaːxˌnaːmə/</small><br><br>Mein Nachname ist Grau.<br><small>Mein Nachname ist Grau.</small>	wordfront de a1 a1-02
+du	vertraute Anrede für eine Person<br><small>/duː/</small><br><br>Wie heißt du?<br><small>Wie heißt du?</small>	wordfront de a1 a1-02
+kommen	sich von einem Ort hierher bewegen<br><small>/ˈkɔmən/</small><br><br>Wir kommen aus Wien.<br><small>Wir kommen aus Wien.</small>	wordfront de a1 a1-03
+aus	zeigt die Herkunft an<br><small>/aʊ̯s/</small><br><br>Ali kommt aus Bern.<br><small>Ali kommt aus Bern.</small>	wordfront de a1 a1-03
+woher	Frage nach der Herkunft<br><small>/voˈheːɐ̯/</small><br><br>Woher kommt Mio?<br><small>Woher kommt Mio?</small>	wordfront de a1 a1-03
+die Stadt	größerer Ort mit vielen Häusern<br><small>/ʃtat/</small><br><br>Bonn ist eine Stadt.<br><small>Bonn ist eine Stadt.</small>	wordfront de a1 a1-03
+das Land	Staat<br><small>/lant/</small><br><br>Peru ist ein Land.<br><small>Peru ist ein Land.</small>	wordfront de a1 a1-03
+wir	ich und mindestens eine weitere Person<br><small>/viːɐ̯/</small><br><br>Wir kommen aus Oslo.<br><small>Wir kommen aus Oslo.</small>	wordfront de a1 a1-03
+sprechen	sich in einer Sprache ausdrücken<br><small>/ˈʃpʁɛçn̩/</small><br><br>Du sprichst Polnisch.<br><small>Du sprichst Polnisch.</small>	wordfront de a1 a1-04
+Deutsch	Sprache, die unter anderem in Deutschland gesprochen wird<br><small>/dɔʏ̯tʃ/</small><br><br>Jana spricht Deutsch.<br><small>Jana spricht Deutsch.</small>	wordfront de a1 a1-04
+Englisch	Sprache, die unter anderem in England gesprochen wird<br><small>/ˈɛŋlɪʃ/</small><br><br>Ben spricht Englisch.<br><small>Ben spricht Englisch.</small>	wordfront de a1 a1-04
+Französisch	Sprache, die unter anderem in Frankreich gesprochen wird<br><small>/fʁanˈtsøːzɪʃ/</small><br><br>Ich spreche Französisch.<br><small>Ich spreche Französisch.</small>	wordfront de a1 a1-04
+auch	ebenfalls<br><small>/aʊ̯x/</small><br><br>Ich spreche auch Italienisch.<br><small>Ich spreche auch Italienisch.</small>	wordfront de a1 a1-04
+ein bisschen	eine kleine Menge<br><small>/aɪ̯n ˈbɪsçən/</small><br><br>Wir sprechen ein bisschen Deutsch.<br><small>Wir sprechen ein bisschen Deutsch.</small>	wordfront de a1 a1-04
+wie	fragt nach der Art oder dem Befinden<br><small>/viː/</small><br><br>Wie geht es Kim?<br><small>Wie geht es Kim?</small>	wordfront de a1 a1-06
+dir	Dativform von du<br><small>/diːɐ̯/</small><br><br>Wie geht es dir heute?<br><small>Wie geht es dir heute?</small>	wordfront de a1 a1-06
+mir	Dativform von ich<br><small>/miːɐ̯/</small><br><br>Mir geht es gut.<br><small>Mir geht es gut.</small>	wordfront de a1 a1-06
+gut	positiv oder gesund<br><small>/ɡuːt/</small><br><br>Heute geht es Liv gut.<br><small>Heute geht es Liv gut.</small>	wordfront de a1 a1-06
+schlecht	nicht gut<br><small>/ʃlɛçt/</small><br><br>Mir geht es heute schlecht.<br><small>Mir geht es heute schlecht.</small>	wordfront de a1 a1-06
+danke	Ausdruck des Dankes<br><small>/ˈdaŋkə/</small><br><br>Danke, mir geht es gut.<br><small>Danke, mir geht es gut.</small>	wordfront de a1 a1-06
+das Jahr	Zeitspanne von zwölf Monaten<br><small>/jaːɐ̯/</small><br><br>Ida ist zehn Jahre alt.<br><small>Ida ist zehn Jahre alt.</small>	wordfront de a1 a1-07
+alt	bezeichnet unter anderem das Lebensalter<br><small>/alt/</small><br><br>Wie alt ist Tia?<br><small>Wie alt ist Tia?</small>	wordfront de a1 a1-07
+die Nummer	Ziffernfolge, etwa am Telefon<br><small>/ˈnʊmɐ/</small><br><br>Meine Nummer endet auf zwei.<br><small>Meine Nummer endet auf zwei.</small>	wordfront de a1 a1-07
+null	die Zahl 0<br><small>/nʊl/</small><br><br>Die Nummer beginnt mit null.<br><small>Die Nummer beginnt mit null.</small>	wordfront de a1 a1-07
+zwei	die Zahl 2<br><small>/tsvaɪ̯/</small><br><br>Die letzten Ziffern sind zwei, null.<br><small>Die letzten Ziffern sind zwei, null.</small>	wordfront de a1 a1-07
+acht	die Zahl 8<br><small>/axt/</small><br><br>Pia ist acht Jahre alt.<br><small>Pia ist acht Jahre alt.</small>	wordfront de a1 a1-07
+zwanzig	die Zahl 20<br><small>/ˈtsvantsɪç/</small><br><br>Enno ist zwanzig.<br><small>Enno ist zwanzig.</small>	wordfront de a1 a1-07
+die Familie	Gruppe von Angehörigen<br><small>/faˈmiːli̯ə/</small><br><br>Meine Familie wohnt in Ulm.<br><small>Meine Familie wohnt in Ulm.</small>	wordfront de a1 a1-08
+die Mutter	weiblicher Elternteil<br><small>/ˈmʊtɐ/</small><br><br>Meine Mutter heißt Ria.<br><small>Meine Mutter heißt Ria.</small>	wordfront de a1 a1-08
+der Vater	männlicher Elternteil<br><small>/ˈfaːtɐ/</small><br><br>Mein Vater kommt aus Linz.<br><small>Mein Vater kommt aus Linz.</small>	wordfront de a1 a1-08
+das Kind	junger Mensch<br><small>/kɪnt/</small><br><br>Das Kind heißt Ari.<br><small>Das Kind heißt Ari.</small>	wordfront de a1 a1-08
+der Bruder	männliches Geschwister<br><small>/ˈbʁuːdɐ/</small><br><br>Mein Bruder ist acht.<br><small>Mein Bruder ist acht.</small>	wordfront de a1 a1-08
+die Schwester	weibliches Geschwister<br><small>/ˈʃvɛstɐ/</small><br><br>Meine Schwester spricht Englisch.<br><small>Meine Schwester spricht Englisch.</small>	wordfront de a1 a1-08
+der Beruf	Arbeit, die jemand beruflich macht<br><small>/bəˈʁuːf/</small><br><br>Was bist du von Beruf?<br><small>Was bist du von Beruf?</small>	wordfront de a1 a1-09
+der Koch	Mann, der beruflich kocht<br><small>/kɔx/</small><br><br>Mein Vater ist Koch.<br><small>Mein Vater ist Koch.</small>	wordfront de a1 a1-09
+die Köchin	Frau, die beruflich kocht<br><small>/ˈkœçɪn/</small><br><br>Mila ist Köchin.<br><small>Mila ist Köchin.</small>	wordfront de a1 a1-09
+der Lehrer	Mann, der unterrichtet<br><small>/ˈleːʁɐ/</small><br><br>Herr Beck ist Lehrer.<br><small>Herr Beck ist Lehrer.</small>	wordfront de a1 a1-09
+die Lehrerin	Frau, die unterrichtet<br><small>/ˈleːʁəʁɪn/</small><br><br>Meine Mutter ist Lehrerin.<br><small>Meine Mutter ist Lehrerin.</small>	wordfront de a1 a1-09
+arbeiten	eine Arbeit ausüben<br><small>/ˈaʁbaɪ̯tn̩/</small><br><br>Wir arbeiten in Graz.<br><small>Wir arbeiten in Graz.</small>	wordfront de a1 a1-09
+der Kaffee	Getränk aus gerösteten Bohnen<br><small>/ˈkafeː/</small><br><br>Einen Kaffee, bitte.<br><small>Einen Kaffee, bitte.</small>	wordfront de a1 a1-11
+der Tee	heißes Getränk aus Blättern<br><small>/teː/</small><br><br>Der Tee ist heiß.<br><small>Der Tee ist heiß.</small>	wordfront de a1 a1-11
+das Wasser	Flüssigkeit zum Trinken<br><small>/ˈvasɐ/</small><br><br>Ein Glas Wasser, bitte.<br><small>Ein Glas Wasser, bitte.</small>	wordfront de a1 a1-11
+die Tasse	Trinkgefäß, meist mit Henkel<br><small>/ˈtasə/</small><br><br>Ich möchte eine Tasse Tee.<br><small>Ich möchte eine Tasse Tee.</small>	wordfront de a1 a1-11
+bitte	macht eine Bitte höflich<br><small>/ˈbɪtə/</small><br><br>Wasser, bitte.<br><small>Wasser, bitte.</small>	wordfront de a1 a1-11
+ich möchte	höflicher Ausdruck für einen Wunsch<br><small>/ɪç ˈmœçtə/</small><br><br>Ich möchte Wasser, bitte.<br><small>Ich möchte Wasser, bitte.</small>	wordfront de a1 a1-11
+gern	mit Freude<br><small>/ɡɛʁn/</small><br><br>Ich trinke gern Tee.<br><small>Ich trinke gern Tee.</small>	wordfront de a1 a1-12
+lieber	mit größerer Vorliebe<br><small>/ˈliːbɐ/</small><br><br>Nora trinkt lieber Wasser.<br><small>Nora trinkt lieber Wasser.</small>	wordfront de a1 a1-12
+nicht	verneint eine Aussage<br><small>/nɪçt/</small><br><br>Ich koche nicht gern.<br><small>Ich koche nicht gern.</small>	wordfront de a1 a1-12
+trinken	ein Getränk zu sich nehmen<br><small>/ˈtʁɪŋkn̩/</small><br><br>Mia trinkt Tee.<br><small>Mia trinkt Tee.</small>	wordfront de a1 a1-12
+lesen	geschriebene Texte aufnehmen<br><small>/ˈleːzn̩/</small><br><br>Juri liest gern.<br><small>Juri liest gern.</small>	wordfront de a1 a1-12
+kochen	Essen zubereiten<br><small>/ˈkɔxn̩/</small><br><br>Wir kochen gern.<br><small>Wir kochen gern.</small>	wordfront de a1 a1-12
+die Suppe	warmes, flüssiges Gericht<br><small>/ˈzʊpə/</small><br><br>Ich möchte eine Suppe, bitte.<br><small>Ich möchte eine Suppe, bitte.</small>	wordfront de a1 a1-13
+der Salat	kaltes Gericht aus Blättern oder Gemüse<br><small>/zaˈlaːt/</small><br><br>Ich möchte einen Salat.<br><small>Ich möchte einen Salat.</small>	wordfront de a1 a1-13
+das Brot	Lebensmittel aus Mehl, im Ofen gebacken<br><small>/bʁoːt/</small><br><br>Das Brot ist gut.<br><small>Das Brot ist gut.</small>	wordfront de a1 a1-13
+der Käse	festes Lebensmittel aus Milch<br><small>/ˈkɛːzə/</small><br><br>Der Käse kommt aus Bern.<br><small>Der Käse kommt aus Bern.</small>	wordfront de a1 a1-13
+nehmen	etwas wählen oder in die Hand holen<br><small>/ˈneːmən/</small><br><br>Wir nehmen die Suppe.<br><small>Wir nehmen die Suppe.</small>	wordfront de a1 a1-13
+mit	zeigt, dass etwas dabei ist<br><small>/mɪt/</small><br><br>Ein Brot mit Käse, bitte.<br><small>Ein Brot mit Käse, bitte.</small>	wordfront de a1 a1-13
+ohne	zeigt, dass etwas fehlt<br><small>/ˈoːnə/</small><br><br>Einen Salat ohne Käse, bitte.<br><small>Einen Salat ohne Käse, bitte.</small>	wordfront de a1 a1-13
+der Preis	so viel Geld kostet etwas<br><small>/pʁaɪ̯s/</small><br><br>Der Preis ist gut.<br><small>Der Preis ist gut.</small>	wordfront de a1 a1-14
+der Euro	Geld in vielen Ländern Europas<br><small>/ˈɔɪ̯ʁo/</small><br><br>Ein Tee kostet zwei Euro.<br><small>Ein Tee kostet zwei Euro.</small>	wordfront de a1 a1-14
+kosten	einen bestimmten Preis haben<br><small>/ˈkɔstn̩/</small><br><br>Was kosten zwei Kaffee?<br><small>Was kosten zwei Kaffee?</small>	wordfront de a1 a1-14
+wie viel	Frage nach Menge oder Preis<br><small>/viː ˈfiːl/</small><br><br>Wie viel kostet das Brot?<br><small>Wie viel kostet das Brot?</small>	wordfront de a1 a1-14
+zahlen	Geld für etwas geben<br><small>/ˈtsaːlən/</small><br><br>Ich möchte bitte zahlen.<br><small>Ich möchte bitte zahlen.</small>	wordfront de a1 a1-14
+bar	mit Münzen oder Scheinen<br><small>/baːɐ̯/</small><br><br>Wir zahlen bar.<br><small>Wir zahlen bar.</small>	wordfront de a1 a1-14
+drei	die Zahl 3<br><small>/dʁaɪ̯/</small><br><br>Das Wasser kostet drei Euro.<br><small>Das Wasser kostet drei Euro.</small>	wordfront de a1 a1-14
+fünf	die Zahl 5<br><small>/fʏnf/</small><br><br>Ich zahle fünf Euro.<br><small>Ich zahle fünf Euro.</small>	wordfront de a1 a1-14
+wohnen	an einem Ort zu Hause sein<br><small>/ˈvoːnən/</small><br><br>Wir wohnen in Bonn.<br><small>Wir wohnen in Bonn.</small>	wordfront de a1 a1-16
+die Wohnung	Räume in einem Haus, in denen man wohnt<br><small>/ˈvoːnʊŋ/</small><br><br>Meine Wohnung ist klein.<br><small>Meine Wohnung ist klein.</small>	wordfront de a1 a1-16
+das Haus	Gebäude zum Wohnen<br><small>/haʊ̯s/</small><br><br>Das Haus ist alt.<br><small>Das Haus ist alt.</small>	wordfront de a1 a1-16
+die Straße	Weg für Autos in einem Ort<br><small>/ˈʃtʁaːsə/</small><br><br>Die Straße ist nicht groß.<br><small>Die Straße ist nicht groß.</small>	wordfront de a1 a1-16
+der Bahnhof	hier halten die Züge<br><small>/ˈbaːnˌhoːf/</small><br><br>Der Bahnhof ist groß.<br><small>Der Bahnhof ist groß.</small>	wordfront de a1 a1-16
+in der Nähe	nicht weit weg<br><small>/ɪn deːɐ̯ ˈnɛːə/</small><br><br>Der Bahnhof ist in der Nähe.<br><small>Der Bahnhof ist in der Nähe.</small>	wordfront de a1 a1-16
+groß	nicht klein<br><small>/ɡʁoːs/</small><br><br>Die Stadt ist groß.<br><small>Die Stadt ist groß.</small>	wordfront de a1 a1-16
+klein	nicht groß<br><small>/klaɪ̯n/</small><br><br>Das Haus ist klein.<br><small>Das Haus ist klein.</small>	wordfront de a1 a1-16
+Entschuldigung	höfliches Wort, bevor man jemanden fragt<br><small>/ɛntˈʃʊldɪɡʊŋ/</small><br><br>Entschuldigung, wo ist der Bahnhof?<br><small>Entschuldigung, wo ist der Bahnhof?</small>	wordfront de a1 a1-17
+wo	Frage nach dem Ort<br><small>/voː/</small><br><br>Wo wohnst du?<br><small>Wo wohnst du?</small>	wordfront de a1 a1-17
+gehen	sich zu Fuß bewegen<br><small>/ˈɡeːən/</small><br><br>Wir gehen zum Bahnhof.<br><small>Wir gehen zum Bahnhof.</small>	wordfront de a1 a1-17
+links	auf der Seite, wo das Herz ist<br><small>/lɪŋks/</small><br><br>Die Brücke ist links.<br><small>Die Brücke ist links.</small>	wordfront de a1 a1-17
+rechts	auf der anderen Seite als links<br><small>/ʁɛçts/</small><br><br>Der Bahnhof ist rechts.<br><small>Der Bahnhof ist rechts.</small>	wordfront de a1 a1-17
+geradeaus	ohne Kurve nach vorn<br><small>/ɡəʁaːdəˈʔaʊ̯s/</small><br><br>Wir gehen geradeaus.<br><small>Wir gehen geradeaus.</small>	wordfront de a1 a1-17
+die Brücke	Bauwerk, das über einen Fluss führt<br><small>/ˈbʁʏkə/</small><br><br>Die Brücke ist alt.<br><small>Die Brücke ist alt.</small>	wordfront de a1 a1-17
+die Ecke	hier treffen sich zwei Straßen<br><small>/ˈɛkə/</small><br><br>Das Haus ist an der Ecke.<br><small>Das Haus ist an der Ecke.</small>	wordfront de a1 a1-17
+die Uhr	zeigt die Zeit; steht auch nach der Stundenzahl<br><small>/uːɐ̯/</small><br><br>Es ist acht Uhr.<br><small>Es ist acht Uhr.</small>	wordfront de a1 a1-18
+wie spät	Frage nach der Uhrzeit<br><small>/viː ʃpɛːt/</small><br><br>Wie spät ist es?<br><small>Wie spät ist es?</small>	wordfront de a1 a1-18
+halb	dreißig Minuten vor der vollen Stunde<br><small>/halp/</small><br><br>Es ist halb acht.<br><small>Es ist halb acht.</small>	wordfront de a1 a1-18
+das Viertel	fünfzehn Minuten<br><small>/ˈfɪʁtl̩/</small><br><br>Es ist Viertel nach zwei.<br><small>Es ist Viertel nach zwei.</small>	wordfront de a1 a1-18
+vor	so viele Minuten fehlen bis zur vollen Stunde<br><small>/foːɐ̯/</small><br><br>Es ist Viertel vor drei.<br><small>Es ist Viertel vor drei.</small>	wordfront de a1 a1-18
+nach	so viele Minuten sind seit der vollen Stunde vorbei<br><small>/naːx/</small><br><br>Es ist fünf nach acht.<br><small>Es ist fünf nach acht.</small>	wordfront de a1 a1-18
+um	steht vor einer Uhrzeit<br><small>/ʊm/</small><br><br>Ich komme um drei Uhr.<br><small>Ich komme um drei Uhr.</small>	wordfront de a1 a1-18
+jetzt	in diesem Moment<br><small>/jɛtst/</small><br><br>Jetzt ist es zwei Uhr.<br><small>Jetzt ist es zwei Uhr.</small>	wordfront de a1 a1-18
+wann	Frage nach der Zeit<br><small>/van/</small><br><br>Wann kommst du?<br><small>Wann kommst du?</small>	wordfront de a1 a1-19
+öffnen	aufmachen<br><small>/ˈœfnən/</small><br><br>Wir öffnen um acht Uhr.<br><small>Wir öffnen um acht Uhr.</small>	wordfront de a1 a1-19
+schließen	zumachen<br><small>/ˈʃliːsn̩/</small><br><br>Wir schließen um fünf Uhr.<br><small>Wir schließen um fünf Uhr.</small>	wordfront de a1 a1-19
+geöffnet	so, dass man hineingehen kann<br><small>/ɡəˈʔœfnət/</small><br><br>Der Bahnhof ist heute geöffnet.<br><small>Der Bahnhof ist heute geöffnet.</small>	wordfront de a1 a1-19
+das Geschäft	hier kann man Sachen kaufen<br><small>/ɡəˈʃɛft/</small><br><br>Das Geschäft ist klein.<br><small>Das Geschäft ist klein.</small>	wordfront de a1 a1-19
+der Montag	erster Tag der Woche<br><small>/ˈmoːntaːk/</small><br><br>Am Montag arbeiten wir.<br><small>Am Montag arbeiten wir.</small>	wordfront de a1 a1-19
+der Samstag	Tag nach dem Freitag<br><small>/ˈzamstaːk/</small><br><br>Am Samstag arbeite ich nicht.<br><small>Am Samstag arbeite ich nicht.</small>	wordfront de a1 a1-19
+bis	zeigt das Ende einer Zeit<br><small>/bɪs/</small><br><br>Wir arbeiten bis fünf Uhr.<br><small>Wir arbeiten bis fünf Uhr.</small>	wordfront de a1 a1-19
+aufstehen	das Bett verlassen<br><small>/ˈaʊ̯fˌʃteːən/</small><br><br>Ich möchte früh aufstehen.<br><small>Ich möchte früh aufstehen.</small>	wordfront de a1 a1-21
+aufwachen	nicht mehr schlafen<br><small>/ˈaʊ̯fˌvaxn̩/</small><br><br>Ich möchte nicht um fünf Uhr aufwachen.<br><small>Ich möchte nicht um fünf Uhr aufwachen.</small>	wordfront de a1 a1-21
+duschen	sich unter fließendem Wasser waschen<br><small>/ˈduːʃn̩/</small><br><br>Wir duschen morgens.<br><small>Wir duschen morgens.</small>	wordfront de a1 a1-21
+sich anziehen	Kleidung auf den Körper tun<br><small>/zɪç ˈantsiːən/</small><br><br>Ich möchte mich jetzt anziehen.<br><small>Ich möchte mich jetzt anziehen.</small>	wordfront de a1 a1-21
+das Frühstück	erstes Essen am Tag<br><small>/ˈfʁyːʃtʏk/</small><br><br>Das Frühstück ist um acht Uhr.<br><small>Das Frühstück ist um acht Uhr.</small>	wordfront de a1 a1-21
+früh	am Anfang des Tages; nicht spät<br><small>/fʁyː/</small><br><br>Meine Mutter arbeitet früh.<br><small>Meine Mutter arbeitet früh.</small>	wordfront de a1 a1-21
+morgens	jeden Tag am Morgen<br><small>/ˈmɔʁɡn̩s/</small><br><br>Morgens trinke ich Kaffee.<br><small>Morgens trinke ich Kaffee.</small>	wordfront de a1 a1-21
+dann	danach<br><small>/dan/</small><br><br>Ich dusche, dann trinke ich Tee.<br><small>Ich dusche, dann trinke ich Tee.</small>	wordfront de a1 a1-21
+die Woche	sieben Tage von Montag bis Sonntag<br><small>/ˈvɔxə/</small><br><br>Die Woche beginnt am Montag.<br><small>Die Woche beginnt am Montag.</small>	wordfront de a1 a1-22
+der Dienstag	Tag nach dem Montag<br><small>/ˈdiːnstaːk/</small><br><br>Am Dienstag arbeite ich bis acht Uhr.<br><small>Am Dienstag arbeite ich bis acht Uhr.</small>	wordfront de a1 a1-22
+der Mittwoch	Tag in der Mitte der Woche<br><small>/ˈmɪtvɔx/</small><br><br>Heute ist Mittwoch.<br><small>Heute ist Mittwoch.</small>	wordfront de a1 a1-22
+der Freitag	Tag vor dem Samstag<br><small>/ˈfʁaɪ̯taːk/</small><br><br>Am Freitag kommt mein Bruder.<br><small>Am Freitag kommt mein Bruder.</small>	wordfront de a1 a1-22
+der Kurs	Unterricht für eine Gruppe<br><small>/kʊʁs/</small><br><br>Der Kurs beginnt um acht Uhr.<br><small>Der Kurs beginnt um acht Uhr.</small>	wordfront de a1 a1-22
+der Nachmittag	Zeit zwischen Mittag und Abend<br><small>/ˈnaːxmɪˌtaːk/</small><br><br>Am Nachmittag lese ich gern.<br><small>Am Nachmittag lese ich gern.</small>	wordfront de a1 a1-22
+haben	etwas besitzen oder bekommen<br><small>/ˈhaːbn̩/</small><br><br>Wir haben heute einen Kurs.<br><small>Wir haben heute einen Kurs.</small>	wordfront de a1 a1-22
+frei	ohne Arbeit oder Termin<br><small>/fʁaɪ̯/</small><br><br>Am Samstag habe ich frei.<br><small>Am Samstag habe ich frei.</small>	wordfront de a1 a1-22
+sich treffen	zusammenkommen<br><small>/zɪç ˈtʁɛfn̩/</small><br><br>Wir treffen uns um drei Uhr.<br><small>Wir treffen uns um drei Uhr.</small>	wordfront de a1 a1-23
+morgen	am Tag nach heute<br><small>/ˈmɔʁɡn̩/</small><br><br>Ich komme morgen.<br><small>Ich komme morgen.</small>	wordfront de a1 a1-23
+die Zeit	Stunden und Tage, die man für etwas hat<br><small>/tsaɪ̯t/</small><br><br>Hast du heute Zeit?<br><small>Hast du heute Zeit?</small>	wordfront de a1 a1-23
+können	die Möglichkeit haben, etwas zu tun<br><small>/ˈkœnən/</small><br><br>Wir können morgen kommen.<br><small>Wir können morgen kommen.</small>	wordfront de a1 a1-23
+der Park	großer Garten in der Stadt<br><small>/paʁk/</small><br><br>Der Park ist in der Nähe.<br><small>Der Park ist in der Nähe.</small>	wordfront de a1 a1-23
+das Kino	hier sieht man Filme<br><small>/ˈkiːno/</small><br><br>Das Kino öffnet um fünf Uhr.<br><small>Das Kino öffnet um fünf Uhr.</small>	wordfront de a1 a1-23
+leider	zeigt, dass man etwas schade findet<br><small>/ˈlaɪ̯dɐ/</small><br><br>Ich habe leider keine Zeit.<br><small>Ich habe leider keine Zeit.</small>	wordfront de a1 a1-23
+die Nachricht	kurze Information für eine Person<br><small>/ˈnaːxʁɪçt/</small><br><br>Ich habe eine Nachricht für Tom.<br><small>Ich habe eine Nachricht für Tom.</small>	wordfront de a1 a1-24
+anrufen	mit dem Telefon Kontakt aufnehmen<br><small>/ˈanˌʁuːfn̩/</small><br><br>Kannst du mich morgen anrufen?<br><small>Kannst du mich morgen anrufen?</small>	wordfront de a1 a1-24
+zurückrufen	nach einem Anruf selbst anrufen<br><small>/tsuˈʁʏkˌʁuːfn̩/</small><br><br>Ich kann um fünf Uhr zurückrufen.<br><small>Ich kann um fünf Uhr zurückrufen.</small>	wordfront de a1 a1-24
+später	nicht jetzt, sondern nach einiger Zeit<br><small>/ˈʃpɛːtɐ/</small><br><br>Ich komme später.<br><small>Ich komme später.</small>	wordfront de a1 a1-24
+das Handy	Telefon, das man bei sich trägt<br><small>/ˈhɛndi/</small><br><br>Mein Handy ist alt.<br><small>Mein Handy ist alt.</small>	wordfront de a1 a1-24
+mich	Akkusativform von ich<br><small>/mɪç/</small><br><br>Du kannst mich heute treffen.<br><small>Du kannst mich heute treffen.</small>	wordfront de a1 a1-24
+schreiben	Wörter auf Papier oder ins Handy bringen<br><small>/ˈʃʁaɪ̯bn̩/</small><br><br>Wir schreiben eine Nachricht.<br><small>Wir schreiben eine Nachricht.</small>	wordfront de a1 a1-24
+gestern	am Tag vor heute<br><small>/ˈɡɛstɐn/</small><br><br>Gestern haben wir gespielt.<br><small>Gestern haben wir gespielt.</small>	wordfront de a1 a1-26
+machen	etwas tun<br><small>/ˈmaxn̩/</small><br><br>Was machen wir heute?<br><small>Was machen wir heute?</small>	wordfront de a1 a1-26
+spielen	etwas zum Spaß tun, zum Beispiel mit einem Ball<br><small>/ˈʃpiːlən/</small><br><br>Die Kinder spielen im Park.<br><small>Die Kinder spielen im Park.</small>	wordfront de a1 a1-26
+lernen	neues Wissen bekommen<br><small>/ˈlɛʁnən/</small><br><br>Wir lernen Deutsch.<br><small>Wir lernen Deutsch.</small>	wordfront de a1 a1-26
+kaufen	für Geld bekommen<br><small>/ˈkaʊ̯fn̩/</small><br><br>Wir kaufen Brot und Käse.<br><small>Wir kaufen Brot und Käse.</small>	wordfront de a1 a1-26
+besuchen	zu einer Person oder an einen Ort gehen<br><small>/bəˈzuːxn̩/</small><br><br>Wir besuchen morgen meine Mutter.<br><small>Wir besuchen morgen meine Mutter.</small>	wordfront de a1 a1-26
+der Freund	Person, die man gut kennt und mag<br><small>/fʁɔɪ̯nt/</small><br><br>Mein Freund wohnt in Wien.<br><small>Mein Freund wohnt in Wien.</small>	wordfront de a1 a1-26
+zu Hause	dort, wo man wohnt<br><small>/tsu ˈhaʊ̯zə/</small><br><br>Heute bin ich zu Hause.<br><small>Heute bin ich zu Hause.</small>	wordfront de a1 a1-26
+das Wochenende	Samstag und Sonntag<br><small>/ˈvɔxn̩ˌʔɛndə/</small><br><br>Am Wochenende habe ich frei.<br><small>Am Wochenende habe ich frei.</small>	wordfront de a1 a1-27
+wollen	einen Plan oder Wunsch haben<br><small>/ˈvɔlən/</small><br><br>Wir wollen morgen kochen.<br><small>Wir wollen morgen kochen.</small>	wordfront de a1 a1-27
+bleiben	nicht weggehen<br><small>/ˈblaɪ̯bn̩/</small><br><br>Wir bleiben heute zu Hause.<br><small>Wir bleiben heute zu Hause.</small>	wordfront de a1 a1-27
+fahren	mit Auto, Zug oder Rad an einen Ort kommen<br><small>/ˈfaːʁən/</small><br><br>Wir fahren morgen nach Wien.<br><small>Wir fahren morgen nach Wien.</small>	wordfront de a1 a1-27
+der Sonntag	Tag nach dem Samstag<br><small>/ˈzɔntaːk/</small><br><br>Am Sonntag ist das Geschäft nicht geöffnet.<br><small>Am Sonntag ist das Geschäft nicht geöffnet.</small>	wordfront de a1 a1-27
+schwimmen	sich im Wasser bewegen<br><small>/ˈʃvɪmən/</small><br><br>Die Kinder schwimmen gern.<br><small>Die Kinder schwimmen gern.</small>	wordfront de a1 a1-27
+zusammen	nicht allein; mit anderen<br><small>/tsuˈzamən/</small><br><br>Wir kochen zusammen.<br><small>Wir kochen zusammen.</small>	wordfront de a1 a1-27
+finden	eine Meinung über etwas haben<br><small>/ˈfɪndn̩/</small><br><br>Wir finden die Stadt groß.<br><small>Wir finden die Stadt groß.</small>	wordfront de a1 a1-28
+interessant	so, dass man mehr wissen möchte<br><small>/ɪntəʁɛˈsant/</small><br><br>Der Kurs ist interessant.<br><small>Der Kurs ist interessant.</small>	wordfront de a1 a1-28
+langweilig	nicht interessant<br><small>/ˈlaŋvaɪ̯lɪç/</small><br><br>Der Sonntag ist langweilig.<br><small>Der Sonntag ist langweilig.</small>	wordfront de a1 a1-28
+schön	angenehm für die Augen oder das Gefühl<br><small>/ʃøːn/</small><br><br>Der Park ist schön.<br><small>Der Park ist schön.</small>	wordfront de a1 a1-28
+der Film	Geschichte in Bildern, zum Beispiel im Kino<br><small>/fɪlm/</small><br><br>Der Film beginnt um acht Uhr.<br><small>Der Film beginnt um acht Uhr.</small>	wordfront de a1 a1-28
+das Buch	viele Seiten mit Text zum Lesen<br><small>/buːx/</small><br><br>Ich lese ein Buch.<br><small>Ich lese ein Buch.</small>	wordfront de a1 a1-28
+sehr	in hohem Maß<br><small>/zeːɐ̯/</small><br><br>Das Haus ist sehr alt.<br><small>Das Haus ist sehr alt.</small>	wordfront de a1 a1-28
+teuer	kostet viel Geld<br><small>/ˈtɔɪ̯ɐ/</small><br><br>Das Kino ist teuer.<br><small>Das Kino ist teuer.</small>	wordfront de a1 a1-28
+die Postkarte	Karte mit Bild, die man mit der Post schickt<br><small>/ˈpɔstˌkaʁtə/</small><br><br>Ich schreibe eine Postkarte.<br><small>Ich schreibe eine Postkarte.</small>	wordfront de a1 a1-29
+die Reise	Fahrt an einen anderen Ort<br><small>/ˈʁaɪ̯zə/</small><br><br>Die Reise ist sehr schön.<br><small>Die Reise ist sehr schön.</small>	wordfront de a1 a1-29
+das Meer	sehr großes Wasser mit Salz<br><small>/meːɐ̯/</small><br><br>Wir fahren ans Meer.<br><small>Wir fahren ans Meer.</small>	wordfront de a1 a1-29
+der Strand	Sand am Meer<br><small>/ʃtʁant/</small><br><br>Der Strand ist groß.<br><small>Der Strand ist groß.</small>	wordfront de a1 a1-29
+das Wetter	Sonne, Regen oder Wind an einem Tag<br><small>/ˈvɛtɐ/</small><br><br>Das Wetter ist heute schlecht.<br><small>Das Wetter ist heute schlecht.</small>	wordfront de a1 a1-29
+schicken	etwas zu einer Person bringen lassen<br><small>/ˈʃɪkn̩/</small><br><br>Wir schicken eine Postkarte.<br><small>Wir schicken eine Postkarte.</small>	wordfront de a1 a1-29
+liebe Grüße	freundlicher Schluss in einer Nachricht<br><small>/ˈliːbə ˈɡʁyːsə/</small><br><br>Liebe Grüße aus Wien!<br><small>Liebe Grüße aus Wien!</small>	wordfront de a1 a1-29
+warm	angenehm, nicht kalt<br><small>/vaʁm/</small><br><br>Das Wasser ist warm.<br><small>Das Wasser ist warm.</small>	wordfront de a1 a1-29
+das Haar	Auf dem Kopf hat man viele davon.<br><small>/haːɐ̯/</small><br><br>Meine Schwester hat lange Haare.<br><small>Meine Schwester hat lange Haare.</small>	wordfront de a2 a2-01
+das Auge	Mit den Augen sieht man.<br><small>/ˈaʊ̯ɡə/</small><br><br>Mein Bruder hat braune Augen.<br><small>Mein Bruder hat braune Augen.</small>	wordfront de a2 a2-01
+kurz	nicht lang<br><small>/kʊʁt͡s/</small><br><br>Meine Haare sind kurz.<br><small>Meine Haare sind kurz.</small>	wordfront de a2 a2-01
+lang	nicht kurz<br><small>/laŋ/</small><br><br>Lea hat lange Haare.<br><small>Lea hat lange Haare.</small>	wordfront de a2 a2-01
+blau	so wie der Himmel bei schönem Wetter<br><small>/blaʊ̯/</small><br><br>Die Augen meiner Mutter sind blau.<br><small>Die Augen meiner Mutter sind blau.</small>	wordfront de a2 a2-01
+braun	so wie Kaffee mit ein bisschen Milch<br><small>/bʁaʊ̯n/</small><br><br>Ich habe braune Haare und blaue Augen.<br><small>Ich habe braune Haare und blaue Augen.</small>	wordfront de a2 a2-01
+freundlich	nett zu anderen Menschen<br><small>/ˈfʁɔʏ̯ntlɪç/</small><br><br>Unsere Lehrerin ist sehr freundlich.<br><small>Unsere Lehrerin ist sehr freundlich.</small>	wordfront de a2 a2-01
+ruhig	nicht laut oder nervös<br><small>/ˈʁuːɪç/</small><br><br>Mein Vater ist ruhig und freundlich.<br><small>Mein Vater ist ruhig und freundlich.</small>	wordfront de a2 a2-01
+es gibt	etwas ist da<br><small>/ɛs ɡɪpt/</small><br><br>Hier in der Nähe gibt es einen Park.<br><small>Hier in der Nähe gibt es einen Park.</small>	wordfront de a2 a2-02
+der Stadtteil	ein Teil einer Stadt<br><small>/ˈʃtatˌtaɪ̯l/</small><br><br>Mein Stadtteil ist klein und ruhig.<br><small>Mein Stadtteil ist klein und ruhig.</small>	wordfront de a2 a2-02
+der Markt	ein Ort mit Ständen, an denen man etwas kaufen kann<br><small>/maʁkt/</small><br><br>Am Samstag gibt es hier einen Markt.<br><small>Am Samstag gibt es hier einen Markt.</small>	wordfront de a2 a2-02
+die Apotheke	ein Geschäft für Medikamente<br><small>/apoˈteːkə/</small><br><br>Gibt es in der Nähe eine Apotheke?<br><small>Gibt es in der Nähe eine Apotheke?</small>	wordfront de a2 a2-02
+das Schwimmbad	ein Ort, an dem man schwimmen kann<br><small>/ˈʃvɪmˌbaːt/</small><br><br>In unserer Stadt gibt es ein Schwimmbad.<br><small>In unserer Stadt gibt es ein Schwimmbad.</small>	wordfront de a2 a2-02
+das Café	ein Ort, an dem man Kaffee trinken und Kuchen essen kann<br><small>/kaˈfeː/</small><br><br>Wir treffen uns morgen im Café an der Ecke.<br><small>Wir treffen uns morgen im Café an der Ecke.</small>	wordfront de a2 a2-02
+viele	mehr als nur ein paar<br><small>/ˈfiːlə/</small><br><br>In meiner Straße gibt es viele Geschäfte.<br><small>In meiner Straße gibt es viele Geschäfte.</small>	wordfront de a2 a2-02
+oft	viele Male<br><small>/ɔft/</small><br><br>Am Wochenende gehen wir oft ins Kino.<br><small>Am Wochenende gehen wir oft ins Kino.</small>	wordfront de a2 a2-03
+manchmal	ab und zu<br><small>/ˈmançmaːl/</small><br><br>Morgens trinke ich manchmal Tee.<br><small>Morgens trinke ich manchmal Tee.</small>	wordfront de a2 a2-03
+nie	kein einziges Mal<br><small>/niː/</small><br><br>Am Sonntag arbeite ich nie.<br><small>Am Sonntag arbeite ich nie.</small>	wordfront de a2 a2-03
+immer	jedes Mal<br><small>/ˈɪmɐ/</small><br><br>Morgens stehe ich immer um sieben Uhr auf.<br><small>Morgens stehe ich immer um sieben Uhr auf.</small>	wordfront de a2 a2-03
+selten	nicht oft<br><small>/ˈzɛltən/</small><br><br>Am Wochenende bleiben wir selten zu Hause.<br><small>Am Wochenende bleiben wir selten zu Hause.</small>	wordfront de a2 a2-03
+mittags	um die Mittagszeit<br><small>/ˈmɪtaːks/</small><br><br>Mittags koche ich oft eine Suppe.<br><small>Mittags koche ich oft eine Suppe.</small>	wordfront de a2 a2-03
+abends	am Abend<br><small>/ˈaːbənts/</small><br><br>Abends lesen wir manchmal zusammen.<br><small>Abends lesen wir manchmal zusammen.</small>	wordfront de a2 a2-03
+seit	von einem Zeitpunkt in der Vergangenheit bis jetzt<br><small>/zaɪ̯t/</small><br><br>Ich arbeite seit drei Jahren in Berlin.<br><small>Ich arbeite seit drei Jahren in Berlin.</small>	wordfront de a2 a2-04
+als	in einem bestimmten Beruf<br><small>/als/</small><br><br>Mein Vater arbeitet als Lehrer.<br><small>Mein Vater arbeitet als Lehrer.</small>	wordfront de a2 a2-04
+studieren	an einer Universität oder Hochschule lernen<br><small>/ʃtuˈdiːʁən/</small><br><br>Ich studiere in Köln.<br><small>Ich studiere in Köln.</small>	wordfront de a2 a2-04
+die Universität	eine Schule, an der man studieren kann<br><small>/univɛʁziˈtɛːt/</small><br><br>Meine Schwester studiert an der Universität Bonn.<br><small>Meine Schwester studiert an der Universität Bonn.</small>	wordfront de a2 a2-04
+die Ausbildung	eine Zeit, in der man einen Beruf lernt<br><small>/ˈaʊ̯sˌbɪldʊŋ/</small><br><br>Mein Bruder macht eine Ausbildung zum Koch.<br><small>Mein Bruder macht eine Ausbildung zum Koch.</small>	wordfront de a2 a2-04
+das Büro	ein Raum, in dem man zum Beispiel am Computer arbeitet<br><small>/byˈʁoː/</small><br><br>Wir arbeiten in einem kleinen Büro.<br><small>Wir arbeiten in einem kleinen Büro.</small>	wordfront de a2 a2-04
+der Monat	ein Teil des Jahres mit 28 bis 31 Tagen<br><small>/ˈmoːnat/</small><br><br>Ich arbeite seit einem Monat hier.<br><small>Ich arbeite seit einem Monat hier.</small>	wordfront de a2 a2-04
+das Hotel	Haus mit Zimmern für Gäste<br><small>/hoˈtɛl/</small><br><br>Das Hotel am Park ist sehr ruhig.<br><small>Das Hotel am Park ist sehr ruhig.</small>	wordfront de a2 a2-06
+das Zimmer	ein Raum in einer Wohnung oder einem Hotel<br><small>/ˈtsɪmɐ/</small><br><br>Das Zimmer kostet achtzig Euro.<br><small>Das Zimmer kostet achtzig Euro.</small>	wordfront de a2 a2-06
+das Bett	Möbel zum Schlafen<br><small>/bɛt/</small><br><br>Im Zimmer gibt es zwei Betten.<br><small>Im Zimmer gibt es zwei Betten.</small>	wordfront de a2 a2-06
+günstig	nicht teuer<br><small>/ˈɡʏnstɪç/</small><br><br>Das Hotel ist günstig und schön.<br><small>Das Hotel ist günstig und schön.</small>	wordfront de a2 a2-06
+hell	mit viel Licht<br><small>/hɛl/</small><br><br>Das Zimmer ist groß und hell.<br><small>Das Zimmer ist groß und hell.</small>	wordfront de a2 a2-06
+bequem	angenehm zum Sitzen oder Liegen<br><small>/bəˈkveːm/</small><br><br>Das Bett ist sehr bequem.<br><small>Das Bett ist sehr bequem.</small>	wordfront de a2 a2-06
+schnell	mit viel Tempo<br><small>/ʃnɛl/</small><br><br>Meine Schwester schwimmt sehr schnell.<br><small>Meine Schwester schwimmt sehr schnell.</small>	wordfront de a2 a2-06
+der Pullover	ein warmes Kleidungsstück für den Oberkörper, meist mit langen Ärmeln<br><small>/pʊˈloːvɐ/</small><br><br>Wie viel kostet dieser Pullover?<br><small>Wie viel kostet dieser Pullover?</small>	wordfront de a2 a2-07
+die Jacke	ein Kleidungsstück für den Oberkörper, das man vorne öffnen kann<br><small>/ˈjakə/</small><br><br>Haben Sie diese Jacke auch in Blau?<br><small>Haben Sie diese Jacke auch in Blau?</small>	wordfront de a2 a2-07
+das Hemd	ein Kleidungsstück für den Oberkörper, meist mit Kragen und Knöpfen<br><small>/hɛmt/</small><br><br>Ich nehme dieses Hemd.<br><small>Ich nehme dieses Hemd.</small>	wordfront de a2 a2-07
+die Größe	Angabe dazu, wie groß oder klein ein Kleidungsstück ist, zum Beispiel M oder L<br><small>/ˈɡʁøːsə/</small><br><br>Haben Sie diesen Pullover in Größe M?<br><small>Haben Sie diesen Pullover in Größe M?</small>	wordfront de a2 a2-07
+die Farbe	zum Beispiel Blau, Braun oder Rot<br><small>/ˈfaʁbə/</small><br><br>Welche Farben haben Sie?<br><small>Welche Farben haben Sie?</small>	wordfront de a2 a2-07
+rot	in der Farbe einer reifen Tomate<br><small>/ʁoːt/</small><br><br>Diese Jacke ist rot.<br><small>Diese Jacke ist rot.</small>	wordfront de a2 a2-07
+passen	die richtige Größe haben<br><small>/ˈpasən/</small><br><br>Das Hemd passt mir gut.<br><small>Das Hemd passt mir gut.</small>	wordfront de a2 a2-07
+der Frühling	die Jahreszeit nach dem Winter<br><small>/ˈfʁyːlɪŋ/</small><br><br>Im Frühling gehe ich oft in den Park.<br><small>Im Frühling gehe ich oft in den Park.</small>	wordfront de a2 a2-08
+der Sommer	die warme Jahreszeit nach dem Frühling<br><small>/ˈzɔmɐ/</small><br><br>Im Sommer gehen wir oft schwimmen.<br><small>Im Sommer gehen wir oft schwimmen.</small>	wordfront de a2 a2-08
+der Herbst	die Jahreszeit zwischen Sommer und Winter<br><small>/hɛʁpst/</small><br><br>Im Herbst regnet es hier oft.<br><small>Im Herbst regnet es hier oft.</small>	wordfront de a2 a2-08
+der Winter	die kalte Jahreszeit nach dem Herbst<br><small>/ˈvɪntɐ/</small><br><br>Im Winter trinke ich gern Tee.<br><small>Im Winter trinke ich gern Tee.</small>	wordfront de a2 a2-08
+regnen	Wasser fällt in Tropfen vom Himmel<br><small>/ˈʁeːɡnən/</small><br><br>Leider regnet es jetzt.<br><small>Leider regnet es jetzt.</small>	wordfront de a2 a2-08
+schneien	Schnee fällt vom Himmel<br><small>/ˈʃnaɪ̯ən/</small><br><br>Bei uns schneit es selten.<br><small>Bei uns schneit es selten.</small>	wordfront de a2 a2-08
+kalt	das Gegenteil von warm<br><small>/kalt/</small><br><br>Morgens ist es hier sehr kalt.<br><small>Morgens ist es hier sehr kalt.</small>	wordfront de a2 a2-08
+sonnig	mit viel Sonne<br><small>/ˈzɔnɪç/</small><br><br>Am Meer ist es oft sonnig.<br><small>Am Meer ist es oft sonnig.</small>	wordfront de a2 a2-08
+der Arzt	ein Mann, der kranken Menschen hilft<br><small>/aːɐ̯tst/</small><br><br>Ich gehe morgen zum Arzt.<br><small>Ich gehe morgen zum Arzt.</small>	wordfront de a2 a2-09
+der Kopf	der Teil des Körpers mit den Augen und dem Mund<br><small>/kɔpf/</small><br><br>Mir tut der Kopf weh.<br><small>Mir tut der Kopf weh.</small>	wordfront de a2 a2-09
+der Hals	der Teil des Körpers zwischen Kopf und Schultern<br><small>/hals/</small><br><br>Seit gestern tut mir der Hals weh.<br><small>Seit gestern tut mir der Hals weh.</small>	wordfront de a2 a2-09
+das Bein	ein Teil des Körpers, mit dem man geht und steht<br><small>/baɪ̯n/</small><br><br>Mir tun die Beine weh.<br><small>Mir tun die Beine weh.</small>	wordfront de a2 a2-09
+wehtun	Schmerzen machen<br><small>/ˈveːˌtuːn/</small><br><br>Was tut weh?<br><small>Was tut weh?</small>	wordfront de a2 a2-09
+Kopfschmerzen haben	Schmerzen im Kopf haben<br><small>/ˈkɔpfˌʃmɛʁtsən ˈhaːbən/</small><br><br>Ich habe seit gestern Kopfschmerzen.<br><small>Ich habe seit gestern Kopfschmerzen.</small>	wordfront de a2 a2-09
+schlafen	im Bett liegen und nicht wach sein<br><small>/ˈʃlaːfən/</small><br><br>Schlafen Sie bitte viel.<br><small>Schlafen Sie bitte viel.</small>	wordfront de a2 a2-09
+der Zug	Verkehrsmittel auf Schienen<br><small>/tsuːk/</small><br><br>Wann fährt der Zug nach Berlin?<br><small>Wann fährt der Zug nach Berlin?</small>	wordfront de a2 a2-11
+die Fahrkarte	Karte für eine Fahrt mit dem Zug oder dem Bus<br><small>/ˈfaːɐ̯ˌkaʁtə/</small><br><br>Ich möchte eine Fahrkarte nach Hamburg.<br><small>Ich möchte eine Fahrkarte nach Hamburg.</small>	wordfront de a2 a2-11
+das Ticket	hier: eine Fahrkarte<br><small>/ˈtɪkət/</small><br><br>Wie viel kostet ein Ticket nach Köln?<br><small>Wie viel kostet ein Ticket nach Köln?</small>	wordfront de a2 a2-11
+einfach	nur hin, nicht zurück<br><small>/ˈaɪ̯nfax/</small><br><br>Einmal nach Bonn, einfach, bitte.<br><small>Einmal nach Bonn, einfach, bitte.</small>	wordfront de a2 a2-11
+hin und zurück	zum Ziel und wieder zurück<br><small>/ˌhɪn ʊnt tsuˈʁʏk/</small><br><br>Was kostet die Fahrt nach Leipzig hin und zurück?<br><small>Was kostet die Fahrt nach Leipzig hin und zurück?</small>	wordfront de a2 a2-11
+der Schalter	hier kann man am Bahnhof Fahrkarten kaufen<br><small>/ˈʃaltɐ/</small><br><br>Ich kaufe meine Fahrkarte am Schalter.<br><small>Ich kaufe meine Fahrkarte am Schalter.</small>	wordfront de a2 a2-11
+das Gleis	hier fährt oder hält der Zug am Bahnhof<br><small>/ɡlaɪ̯s/</small><br><br>Der Zug nach Bremen fährt von Gleis drei.<br><small>Der Zug nach Bremen fährt von Gleis drei.</small>	wordfront de a2 a2-11
+der Bus	großes Fahrzeug für viele Menschen auf der Straße<br><small>/bʊs/</small><br><br>Ich fahre mit dem Bus zur Universität.<br><small>Ich fahre mit dem Bus zur Universität.</small>	wordfront de a2 a2-12
+die U-Bahn	ein Zug, der in der Stadt oft unter der Erde fährt<br><small>/ˈuːˌbaːn/</small><br><br>Die U-Bahn fährt zum Bahnhof.<br><small>Die U-Bahn fährt zum Bahnhof.</small>	wordfront de a2 a2-12
+die Linie	Weg, den ein Bus oder eine Bahn regelmäßig fährt<br><small>/ˈliːni̯ə/</small><br><br>Wir nehmen die Linie 5.<br><small>Wir nehmen die Linie 5.</small>	wordfront de a2 a2-12
+die Haltestelle	Ort, an dem ein Bus oder eine Straßenbahn hält<br><small>/ˈhaltəˌʃtɛlə/</small><br><br>Die Haltestelle ist vor der Apotheke.<br><small>Die Haltestelle ist vor der Apotheke.</small>	wordfront de a2 a2-12
+umsteigen	aus einem Bus oder Zug aussteigen und mit einem anderen weiterfahren<br><small>/ˈʊmˌʃtaɪ̯ɡən/</small><br><br>Am Bahnhof steigen wir um.<br><small>Am Bahnhof steigen wir um.</small>	wordfront de a2 a2-12
+aussteigen	einen Bus, einen Zug oder ein Auto verlassen<br><small>/ˈaʊ̯sˌʃtaɪ̯ɡən/</small><br><br>Hier steigen wir aus.<br><small>Hier steigen wir aus.</small>	wordfront de a2 a2-12
+zu Fuß	ohne Bus, Bahn oder Auto, einfach gehen<br><small>/tsuː ˈfuːs/</small><br><br>Ich gehe zu Fuß zum Markt.<br><small>Ich gehe zu Fuß zum Markt.</small>	wordfront de a2 a2-12
+buchen	zum Beispiel ein Hotelzimmer für eine bestimmte Zeit reservieren<br><small>/ˈbuːxən/</small><br><br>Ich würde gern ein Zimmer buchen.<br><small>Ich würde gern ein Zimmer buchen.</small>	wordfront de a2 a2-13
+die Nacht	die Zeit vom Abend bis zum Morgen<br><small>/naxt/</small><br><br>Wir bleiben zwei Nächte in Bonn.<br><small>Wir bleiben zwei Nächte in Bonn.</small>	wordfront de a2 a2-13
+das Einzelzimmer	ein Zimmer für eine Person<br><small>/ˈaɪ̯ntsl̩ˌtsɪmɐ/</small><br><br>Hätten Sie noch ein Einzelzimmer frei?<br><small>Hätten Sie noch ein Einzelzimmer frei?</small>	wordfront de a2 a2-13
+das Doppelzimmer	ein Zimmer für zwei Personen<br><small>/ˈdɔpl̩ˌtsɪmɐ/</small><br><br>Wir möchten ein Doppelzimmer mit Frühstück.<br><small>Wir möchten ein Doppelzimmer mit Frühstück.</small>	wordfront de a2 a2-13
+reservieren	zum Beispiel ein Zimmer für jemanden frei halten lassen<br><small>/ʁezɛʁˈviːʁən/</small><br><br>Könnten Sie das Zimmer für mich reservieren?<br><small>Könnten Sie das Zimmer für mich reservieren?</small>	wordfront de a2 a2-13
+pro	für jede einzelne Person oder Sache<br><small>/pʁoː/</small><br><br>Wie viel kostet das Zimmer pro Nacht?<br><small>Wie viel kostet das Zimmer pro Nacht?</small>	wordfront de a2 a2-13
+die Bestätigung	hier: eine Nachricht, dass das Zimmer für Sie reserviert ist<br><small>/bəˈʃtɛːtɪɡʊŋ/</small><br><br>Könnten Sie mir eine Bestätigung schicken?<br><small>Könnten Sie mir eine Bestätigung schicken?</small>	wordfront de a2 a2-13
+die Einladung	eine Nachricht mit der Bitte, zu kommen<br><small>/ˈaɪ̯nˌlaːdʊŋ/</small><br><br>Danke für die Einladung!<br><small>Danke für die Einladung!</small>	wordfront de a2 a2-14
+einladen	jemanden bitten, zu kommen<br><small>/ˈaɪ̯nˌlaːdən/</small><br><br>Ich lade dich zum Frühstück ein.<br><small>Ich lade dich zum Frühstück ein.</small>	wordfront de a2 a2-14
+die Party	ein Fest mit Freunden, oft mit Musik<br><small>/ˈpaːɐ̯ti/</small><br><br>Am Samstag mache ich eine Party.<br><small>Am Samstag mache ich eine Party.</small>	wordfront de a2 a2-14
+mitkommen	zusammen mit jemandem gehen oder fahren<br><small>/ˈmɪtˌkɔmən/</small><br><br>Ja, ich komme gern mit!<br><small>Ja, ich komme gern mit!</small>	wordfront de a2 a2-14
+müssen	etwas tun müssen, weil es nötig ist<br><small>/ˈmʏsən/</small><br><br>Ich muss morgen früh aufstehen.<br><small>Ich muss morgen früh aufstehen.</small>	wordfront de a2 a2-14
+zusagen	zu einer Einladung Ja sagen<br><small>/ˈtsuːˌzaːɡən/</small><br><br>Meine Schwester sagt auch zu.<br><small>Meine Schwester sagt auch zu.</small>	wordfront de a2 a2-14
+absagen	sagen, dass man nicht kommen kann<br><small>/ˈapˌzaːɡən/</small><br><br>Ich sage für Samstag leider ab.<br><small>Ich sage für Samstag leider ab.</small>	wordfront de a2 a2-14
+ihn	die Form von er im Akkusativ<br><small>/iːn/</small><br><br>Mein Bruder ist da. Möchtest du ihn sprechen?<br><small>Mein Bruder ist da. Möchtest du ihn sprechen?</small>	wordfront de a2 a2-16
+sie	die Form von sie im Akkusativ für eine Frau<br><small>/ziː/</small><br><br>Meine Mutter arbeitet noch. Ich rufe sie später an.<br><small>Meine Mutter arbeitet noch. Ich rufe sie später an.</small>	wordfront de a2 a2-16
+es	ein Wort für ein Nomen mit das, hier im Akkusativ<br><small>/ɛs/</small><br><br>Wo ist mein Handy? Ich finde es nicht.<br><small>Wo ist mein Handy? Ich finde es nicht.</small>	wordfront de a2 a2-16
+hinterlassen	hier: eine Nachricht für jemanden da lassen<br><small>/hɪntɐˈlasən/</small><br><br>Kann ich eine Nachricht hinterlassen?<br><small>Kann ich eine Nachricht hinterlassen?</small>	wordfront de a2 a2-16
+erreichbar	hier: am Telefon zu sprechen<br><small>/ɛɐ̯ˈʁaɪ̯çbaːɐ̯/</small><br><br>Frau Berger ist heute leider nicht erreichbar.<br><small>Frau Berger ist heute leider nicht erreichbar.</small>	wordfront de a2 a2-16
+der Moment	eine sehr kurze Zeit<br><small>/moˈmɛnt/</small><br><br>Einen Moment bitte.<br><small>Einen Moment bitte.</small>	wordfront de a2 a2-16
+verbinden	am Telefon den Kontakt mit einer anderen Person herstellen<br><small>/fɛɐ̯ˈbɪndən/</small><br><br>Könnten Sie mich bitte mit Frau Berger verbinden?<br><small>Könnten Sie mich bitte mit Frau Berger verbinden?</small>	wordfront de a2 a2-16
+auf Wiederhören	so sagt man am Telefon auf Wiedersehen<br><small>/aʊ̯f ˈviːdɐˌhøːʁən/</small><br><br>Danke und auf Wiederhören!<br><small>Danke und auf Wiederhören!</small>	wordfront de a2 a2-16
+verlieren	etwas nicht mehr haben und nicht wissen, wo es ist<br><small>/fɛɐ̯ˈliːʁən/</small><br><br>Ich habe meine Fahrkarte verloren.<br><small>Ich habe meine Fahrkarte verloren.</small>	wordfront de a2 a2-17
+vergessen	nicht an etwas denken<br><small>/fɛɐ̯ˈɡɛsən/</small><br><br>Ich habe mein Handy zu Hause vergessen.<br><small>Ich habe mein Handy zu Hause vergessen.</small>	wordfront de a2 a2-17
+liegen lassen	etwas an einem Ort vergessen und ohne es gehen<br><small>/ˈliːɡən ˌlasən/</small><br><br>Ich habe mein Buch im Zug liegen lassen.<br><small>Ich habe mein Buch im Zug liegen lassen.</small>	wordfront de a2 a2-17
+der Schlüssel	damit kann man zum Beispiel eine Tür öffnen<br><small>/ˈʃlʏsəl/</small><br><br>Wo ist mein Schlüssel?<br><small>Wo ist mein Schlüssel?</small>	wordfront de a2 a2-17
+die Tasche	darin kann man zum Beispiel ein Buch oder ein Handy mitnehmen<br><small>/ˈtaʃə/</small><br><br>Meine Tasche ist klein und rot.<br><small>Meine Tasche ist klein und rot.</small>	wordfront de a2 a2-17
+der Rucksack	eine Tasche, die man auf dem Rücken trägt<br><small>/ˈʁʊkˌzak/</small><br><br>Mein Handy ist in meinem Rucksack.<br><small>Mein Handy ist in meinem Rucksack.</small>	wordfront de a2 a2-17
+das Fundbüro	ein Büro für Dinge, die andere Leute gefunden haben<br><small>/ˈfʊntbyˌʁoː/</small><br><br>Entschuldigung, wo ist das Fundbüro?<br><small>Entschuldigung, wo ist das Fundbüro?</small>	wordfront de a2 a2-17
+zuerst	ganz am Anfang<br><small>/tsuˈʔeːɐ̯st/</small><br><br>Nehmen Sie zuerst eine Tasse.<br><small>Nehmen Sie zuerst eine Tasse.</small>	wordfront de a2 a2-18
+schneiden	zum Beispiel mit einem Messer aus etwas mehrere Stücke machen<br><small>/ˈʃnaɪ̯dən/</small><br><br>Schneiden Sie bitte das Brot.<br><small>Schneiden Sie bitte das Brot.</small>	wordfront de a2 a2-18
+die Tomate	eine meist rote, runde Frucht für Salate und Suppen<br><small>/toˈmaːtə/</small><br><br>Für den Salat nehmen wir drei Tomaten.<br><small>Für den Salat nehmen wir drei Tomaten.</small>	wordfront de a2 a2-18
+geben	etwas in oder auf etwas anderes tun<br><small>/ˈɡeːbən/</small><br><br>Geben Sie den Käse in die Suppe.<br><small>Geben Sie den Käse in die Suppe.</small>	wordfront de a2 a2-18
+zum Schluss	ganz am Ende<br><small>/tsʊm ˈʃlʊs/</small><br><br>Geben Sie zum Schluss die Tomaten in den Salat.<br><small>Geben Sie zum Schluss die Tomaten in den Salat.</small>	wordfront de a2 a2-18
+drücken	zum Beispiel mit dem Finger auf eine Taste gehen und sie nach unten bewegen<br><small>/ˈdʁʏkən/</small><br><br>Drücken Sie bitte die rote Taste.<br><small>Drücken Sie bitte die rote Taste.</small>	wordfront de a2 a2-18
+die Taste	ein kleiner Teil an einem Gerät, den man mit dem Finger drückt<br><small>/ˈtastə/</small><br><br>Welche Taste muss ich drücken?<br><small>Welche Taste muss ich drücken?</small>	wordfront de a2 a2-18
+das Schild	eine Tafel mit einem Text oder einem Bild zur Information<br><small>/ʃɪlt/</small><br><br>Am Eingang steht ein Schild.<br><small>Am Eingang steht ein Schild.</small>	wordfront de a2 a2-19
+der Eingang	hier geht man in ein Haus oder einen Park<br><small>/ˈaɪ̯nɡaŋ/</small><br><br>Der Eingang ist rechts.<br><small>Der Eingang ist rechts.</small>	wordfront de a2 a2-19
+man	Menschen allgemein, keine bestimmte Person<br><small>/man/</small><br><br>Hier muss man eine Fahrkarte kaufen.<br><small>Hier muss man eine Fahrkarte kaufen.</small>	wordfront de a2 a2-19
+dürfen	die Erlaubnis haben, etwas zu tun<br><small>/ˈdʏʁfn̩/</small><br><br>Hier darf man nicht schwimmen.<br><small>Hier darf man nicht schwimmen.</small>	wordfront de a2 a2-19
+verboten	das darf man nicht machen<br><small>/fɛɐ̯ˈboːtn̩/</small><br><br>Schwimmen ist hier verboten.<br><small>Schwimmen ist hier verboten.</small>	wordfront de a2 a2-19
+benutzen	etwas für einen Zweck nehmen oder verwenden<br><small>/bəˈnʊt͡sn̩/</small><br><br>Bitte benutzen Sie den Eingang links.<br><small>Bitte benutzen Sie den Eingang links.</small>	wordfront de a2 a2-19
+rauchen	zum Beispiel eine Zigarette rauchen<br><small>/ˈʁaʊ̯xn̩/</small><br><br>Bitte nicht rauchen!<br><small>Bitte nicht rauchen!</small>	wordfront de a2 a2-19
+parken	ein Auto für eine Zeit an einem Ort stehen lassen<br><small>/ˈpaʁkn̩/</small><br><br>Hier darf man nicht parken.<br><small>Hier darf man nicht parken.</small>	wordfront de a2 a2-19
+der Ausflug	eine kurze Reise, oft nur für einen Tag<br><small>/ˈaʊ̯sfluːk/</small><br><br>Am Sonntag haben wir einen Ausflug gemacht.<br><small>Am Sonntag haben wir einen Ausflug gemacht.</small>	wordfront de a2 a2-21
+danach	nach dieser Zeit oder dieser Aktivität<br><small>/daˈnaːx/</small><br><br>Danach sind wir ins Café gegangen.<br><small>Danach sind wir ins Café gegangen.</small>	wordfront de a2 a2-21
+der See	eine große Fläche mit Wasser und Land auf allen Seiten<br><small>/zeː/</small><br><br>Wir sind mit dem Bus zum See gefahren.<br><small>Wir sind mit dem Bus zum See gefahren.</small>	wordfront de a2 a2-21
+das Museum	ein Haus, in dem man zum Beispiel alte Dinge oder Bilder sehen kann<br><small>/muˈzeːʊm/</small><br><br>Zuerst sind wir ins Museum gegangen.<br><small>Zuerst sind wir ins Museum gegangen.</small>	wordfront de a2 a2-21
+die Altstadt	der alte Teil einer Stadt<br><small>/ˈaltʃtat/</small><br><br>Dann sind wir zu Fuß in die Altstadt gegangen.<br><small>Dann sind wir zu Fuß in die Altstadt gegangen.</small>	wordfront de a2 a2-21
+der Wald	ein Ort mit vielen Bäumen<br><small>/valt/</small><br><br>Der Wald ist in der Nähe vom See.<br><small>Der Wald ist in der Nähe vom See.</small>	wordfront de a2 a2-21
+wandern	lange zu Fuß durch die Natur gehen<br><small>/ˈvandɐn/</small><br><br>Wir sind zwei Stunden durch den Wald gewandert.<br><small>Wir sind zwei Stunden durch den Wald gewandert.</small>	wordfront de a2 a2-21
+die Kindheit	die Zeit, in der man ein Kind ist<br><small>/ˈkɪntˌhaɪ̯t/</small><br><br>Meine Kindheit war sehr schön.<br><small>Meine Kindheit war sehr schön.</small>	wordfront de a2 a2-22
+damals	zu dieser Zeit in der Vergangenheit<br><small>/ˈdaːmaːls/</small><br><br>Wir hatten damals kein Handy.<br><small>Wir hatten damals kein Handy.</small>	wordfront de a2 a2-22
+der Garten	ein Stück Land am Haus mit Blumen oder Bäumen<br><small>/ˈɡaʁtn̩/</small><br><br>Wir hatten einen großen Garten.<br><small>Wir hatten einen großen Garten.</small>	wordfront de a2 a2-22
+der Hund	ein Tier, das bellt und oft bei Menschen lebt<br><small>/hʊnt/</small><br><br>Unser Hund war sehr freundlich.<br><small>Unser Hund war sehr freundlich.</small>	wordfront de a2 a2-22
+die Schule	ein Ort, an dem Kinder lernen<br><small>/ˈʃuːlə/</small><br><br>Meine Schule war in der Nähe vom Park.<br><small>Meine Schule war in der Nähe vom Park.</small>	wordfront de a2 a2-22
+draußen	nicht im Haus, zum Beispiel im Garten<br><small>/ˈdʁaʊ̯sn̩/</small><br><br>Nach der Schule waren wir oft draußen.<br><small>Nach der Schule waren wir oft draußen.</small>	wordfront de a2 a2-22
+die Oma	die Mutter von meiner Mutter oder meinem Vater<br><small>/ˈoːma/</small><br><br>Sonntags war ich oft bei meiner Oma.<br><small>Sonntags war ich oft bei meiner Oma.</small>	wordfront de a2 a2-22
+geboren sein	zur Welt gekommen sein<br><small>/ɡəˈboːʁən zaɪ̯n/</small><br><br>Ich bin in Hamburg geboren.<br><small>Ich bin in Hamburg geboren.</small>	wordfront de a2 a2-23
+umziehen	in eine andere Wohnung oder ein anderes Haus ziehen<br><small>/ˈʊmˌtsiːən/</small><br><br>Meine Familie und ich ziehen um.<br><small>Meine Familie und ich ziehen um.</small>	wordfront de a2 a2-23
+der Abschluss	das erfolgreiche Ende der Schule oder einer Ausbildung<br><small>/ˈapʃlʊs/</small><br><br>Ich habe vor drei Jahren meinen Abschluss gemacht.<br><small>Ich habe vor drei Jahren meinen Abschluss gemacht.</small>	wordfront de a2 a2-23
+anfangen	beginnen<br><small>/ˈanˌfaŋən/</small><br><br>Im Herbst fängt meine Ausbildung an.<br><small>Im Herbst fängt meine Ausbildung an.</small>	wordfront de a2 a2-23
+die Stelle	eine Arbeit, für die man Geld bekommt<br><small>/ˈʃtɛlə/</small><br><br>Ich habe eine Stelle als Koch gefunden.<br><small>Ich habe eine Stelle als Koch gefunden.</small>	wordfront de a2 a2-23
+heiraten	eine Ehe mit jemandem beginnen<br><small>/ˈhaɪ̯ʁaːtən/</small><br><br>Wir haben im Jahr 2022 geheiratet.<br><small>Wir haben im Jahr 2022 geheiratet.</small>	wordfront de a2 a2-23
+schon mal	schon mindestens einmal<br><small>/ʃoːn maːl/</small><br><br>Bist du schon mal im Meer geschwommen?<br><small>Bist du schon mal im Meer geschwommen?</small>	wordfront de a2 a2-24
+noch nie	bis jetzt kein einziges Mal<br><small>/nɔx niː/</small><br><br>Ich habe noch nie in einem Hotel geschlafen.<br><small>Ich habe noch nie in einem Hotel geschlafen.</small>	wordfront de a2 a2-24
+zelten	draußen in einem Zelt schlafen<br><small>/ˈtsɛltən/</small><br><br>Wir haben schon mal am See gezeltet.<br><small>Wir haben schon mal am See gezeltet.</small>	wordfront de a2 a2-24
+das Zelt	ein Haus aus Stoff für draußen<br><small>/tsɛlt/</small><br><br>Unser Zelt ist klein, aber bequem.<br><small>Unser Zelt ist klein, aber bequem.</small>	wordfront de a2 a2-24
+fliegen	mit dem Flugzeug reisen<br><small>/ˈfliːɡən/</small><br><br>Bist du schon mal nach Berlin geflogen?<br><small>Bist du schon mal nach Berlin geflogen?</small>	wordfront de a2 a2-24
+das Flugzeug	damit kann man durch die Luft reisen<br><small>/ˈfluːkˌtsɔʏ̯k/</small><br><br>Im Flugzeug kann ich nicht schlafen.<br><small>Im Flugzeug kann ich nicht schlafen.</small>	wordfront de a2 a2-24
+probieren	ein bisschen essen oder trinken und sehen, wie es schmeckt<br><small>/pʁoˈbiːʁən/</small><br><br>Hast du diesen Käse schon mal probiert?<br><small>Hast du diesen Käse schon mal probiert?</small>	wordfront de a2 a2-24
+werden	Hilfsverb für die Zukunft<br><small>/ˈveːɐ̯dən/</small><br><br>Ich werde im Sommer nach Berlin ziehen.<br><small>Ich werde im Sommer nach Berlin ziehen.</small>	wordfront de a2 a2-26
+nächstes Jahr	im Jahr nach diesem Jahr<br><small>/ˈnɛːçstəs ˈjaːɐ̯/</small><br><br>Meine Schwester heiratet nächstes Jahr.<br><small>Meine Schwester heiratet nächstes Jahr.</small>	wordfront de a2 a2-26
+in zwei Jahren	zwei Jahre von heute an<br><small>/ɪn t͡svaɪ̯ ˈjaːʁən/</small><br><br>In zwei Jahren mache ich meinen Abschluss.<br><small>In zwei Jahren mache ich meinen Abschluss.</small>	wordfront de a2 a2-26
+der Plan	eine Idee für das, was man machen möchte<br><small>/plaːn/</small><br><br>Was sind deine Pläne für den Sommer?<br><small>Was sind deine Pläne für den Sommer?</small>	wordfront de a2 a2-26
+planen	überlegen, was man wann und wie machen möchte<br><small>/ˈplaːnən/</small><br><br>Wir planen eine Reise nach Frankreich.<br><small>Wir planen eine Reise nach Frankreich.</small>	wordfront de a2 a2-26
+reisen	eine Reise machen<br><small>/ˈʁaɪ̯zən/</small><br><br>Nächstes Jahr werden wir zusammen reisen.<br><small>Nächstes Jahr werden wir zusammen reisen.</small>	wordfront de a2 a2-26
+bald	in kurzer Zeit<br><small>/balt/</small><br><br>Ich fange bald meine Ausbildung an.<br><small>Ich fange bald meine Ausbildung an.</small>	wordfront de a2 a2-26
+warum	aus welchem Grund<br><small>/vaˈʁʊm/</small><br><br>Warum gehst du gern in dieses Café?<br><small>Warum gehst du gern in dieses Café?</small>	wordfront de a2 a2-27
+weil	mit diesem Wort nennt man einen Grund<br><small>/vaɪ̯l/</small><br><br>Ich gehe gern dorthin, weil der Kaffee gut ist.<br><small>Ich gehe gern dorthin, weil der Kaffee gut ist.</small>	wordfront de a2 a2-27
+dass	mit diesem Wort sagt man zum Beispiel, was man denkt<br><small>/das/</small><br><br>Ich finde, dass der Film zu lang ist.<br><small>Ich finde, dass der Film zu lang ist.</small>	wordfront de a2 a2-27
+einverstanden	mit einem Plan oder einer Idee zufrieden<br><small>/ˈaɪ̯nfɛɐ̯ˌʃtandn̩/</small><br><br>Ich bin mit deinem Plan einverstanden.<br><small>Ich bin mit deinem Plan einverstanden.</small>	wordfront de a2 a2-27
+der Grund	die Antwort auf die Frage nach dem Warum<br><small>/ɡʁʊnt/</small><br><br>Der hohe Preis ist ein Grund.<br><small>Der hohe Preis ist ein Grund.</small>	wordfront de a2 a2-27
+die Meinung	was jemand über etwas denkt<br><small>/ˈmaɪ̯nʊŋ/</small><br><br>Was ist deine Meinung zu dem Film?<br><small>Was ist deine Meinung zu dem Film?</small>	wordfront de a2 a2-27
+gemütlich	so angenehm, dass man gern dort bleibt<br><small>/ɡəˈmyːtlɪç/</small><br><br>Das kleine Café am Park ist sehr gemütlich.<br><small>Das kleine Café am Park ist sehr gemütlich.</small>	wordfront de a2 a2-27
+laut	nicht ruhig; mit viel Lärm<br><small>/laʊ̯t/</small><br><br>Im Café am Bahnhof ist es mir zu laut.<br><small>Im Café am Bahnhof ist es mir zu laut.</small>	wordfront de a2 a2-27
+es tut mir leid	Das sagt man, wenn man sich entschuldigt.<br><small>/ɛs tuːt miːɐ̯ laɪ̯t/</small><br><br>Es tut mir leid, dass ich zu spät komme.<br><small>Es tut mir leid, dass ich zu spät komme.</small>	wordfront de a2 a2-28
+kein Problem	Das ist nicht schlimm.<br><small>/kaɪ̯n pʁoˈbleːm/</small><br><br>Kein Problem, ich habe Zeit.<br><small>Kein Problem, ich habe Zeit.</small>	wordfront de a2 a2-28
+gern geschehen	Das sagt man, wenn jemand Danke sagt.<br><small>/ɡɛʁn ɡəˈʃeːən/</small><br><br>Danke für den Kaffee! – Gern geschehen!<br><small>Danke für den Kaffee! – Gern geschehen!</small>	wordfront de a2 a2-28
+zu spät	später als geplant oder richtig<br><small>/tsuː ʃpɛːt/</small><br><br>Ich bin heute zu spät aufgestanden.<br><small>Ich bin heute zu spät aufgestanden.</small>	wordfront de a2 a2-28
+stören	jemanden zum Beispiel beim Arbeiten oder Schlafen nicht in Ruhe lassen<br><small>/ˈʃtøːʁən/</small><br><br>Es tut mir leid, dass ich dich störe.<br><small>Es tut mir leid, dass ich dich störe.</small>	wordfront de a2 a2-28
+das Geschenk	etwas, das man jemandem gibt, um ihm eine Freude zu machen<br><small>/ɡəˈʃɛŋk/</small><br><br>Danke für das schöne Geschenk!<br><small>Danke für das schöne Geschenk!</small>	wordfront de a2 a2-28
+der Tipp	eine gute Idee, die jemandem hilft<br><small>/tɪp/</small><br><br>Danke für den Tipp mit dem Hotel!<br><small>Danke für den Tipp mit dem Hotel!</small>	wordfront de a2 a2-28
+die E-Mail	Nachricht über das Internet<br><small>/ˈiːmeɪ̯l/</small><br><br>Ich schreibe dir heute eine E-Mail.<br><small>Ich schreibe dir heute eine E-Mail.</small>	wordfront de a2 a2-29
+antworten	nach einer Frage oder Nachricht etwas sagen oder schreiben<br><small>/ˈʔantvɔʁtən/</small><br><br>Kannst du mir bitte bald antworten?<br><small>Kannst du mir bitte bald antworten?</small>	wordfront de a2 a2-29
+die Antwort	das, was man auf eine Frage oder Nachricht sagt oder schreibt<br><small>/ˈʔantvɔʁt/</small><br><br>Danke für deine schnelle Antwort.<br><small>Danke für deine schnelle Antwort.</small>	wordfront de a2 a2-29
+das Foto	Bild, das man zum Beispiel mit dem Handy macht<br><small>/ˈfoːto/</small><br><br>Ich schicke euch ein Foto von unserem Garten.<br><small>Ich schicke euch ein Foto von unserem Garten.</small>	wordfront de a2 a2-29
+die Adresse	zum Beispiel Straße, Hausnummer und Stadt<br><small>/aˈdʁɛsə/</small><br><br>Hast du schon meine neue Adresse?<br><small>Hast du schon meine neue Adresse?</small>	wordfront de a2 a2-29
+euch	Form von ihr im Dativ, für mehrere Personen<br><small>/ɔʏ̯ç/</small><br><br>Wie geht es euch in Hamburg?<br><small>Wie geht es euch in Hamburg?</small>	wordfront de a2 a2-29
+Ihnen	höfliche Form von Sie im Dativ<br><small>/ˈiːnən/</small><br><br>Ich schicke Ihnen morgen die Bestätigung.<br><small>Ich schicke Ihnen morgen die Bestätigung.</small>	wordfront de a2 a2-29
+erzählen	jemandem sagen, was passiert ist<br><small>/ɛɐ̯ˈtsɛːlən/</small><br><br>Ich erzähle dir jetzt von unserem Ausflug.<br><small>Ich erzähle dir jetzt von unserem Ausflug.</small>	wordfront de b1 b1-01
+passieren	geschehen<br><small>/paˈsiːʁən/</small><br><br>Was ist gestern am Bahnhof passiert?<br><small>Was ist gestern am Bahnhof passiert?</small>	wordfront de b1 b1-01
+plötzlich	ganz schnell und ohne dass man es erwartet<br><small>/ˈplœtslɪç/</small><br><br>Plötzlich hat es angefangen zu regnen.<br><small>Plötzlich hat es angefangen zu regnen.</small>	wordfront de b1 b1-01
+zum Glück	es ist gut, dass es so gekommen ist<br><small>/tsʊm ˈɡlʏk/</small><br><br>Zum Glück hatte ich meine Jacke dabei.<br><small>Zum Glück hatte ich meine Jacke dabei.</small>	wordfront de b1 b1-01
+der Hunger	das Gefühl, dass man etwas essen möchte<br><small>/ˈhʊŋɐ/</small><br><br>Nach dem Ausflug hatten wir großen Hunger.<br><small>Nach dem Ausflug hatten wir großen Hunger.</small>	wordfront de b1 b1-01
+die Pizza	ein flaches, meist rundes Gericht aus Teig, oft mit Tomaten und Käse<br><small>/ˈpɪtsa/</small><br><br>Wir haben zusammen eine Pizza mit Tomaten und Käse gemacht.<br><small>Wir haben zusammen eine Pizza mit Tomaten und Käse gemacht.</small>	wordfront de b1 b1-01
+mitbringen	etwas oder jemanden zu einem Treffen oder Besuch mitnehmen<br><small>/ˈmɪtˌbʁɪŋən/</small><br><br>Mein Bruder bringt heute Abend eine Pizza mit.<br><small>Mein Bruder bringt heute Abend eine Pizza mit.</small>	wordfront de b1 b1-01
+sich freuen auf	schon jetzt glücklich sein, weil bald etwas Schönes passiert<br><small>/zɪç ˈfʁɔʏ̯ən aʊ̯f/</small><br><br>Ich freue mich auf unser Wochenende am Meer.<br><small>Ich freue mich auf unser Wochenende am Meer.</small>	wordfront de b1 b1-02
+sich freuen über	glücklich sein, weil etwas Schönes da ist oder passiert ist<br><small>/zɪç ˈfʁɔʏ̯ən ˈyːbɐ/</small><br><br>Meine Mutter freut sich über die Fotos von unserer Reise.<br><small>Meine Mutter freut sich über die Fotos von unserer Reise.</small>	wordfront de b1 b1-02
+sich ärgern über	etwas nicht gut finden und deshalb wütend sein<br><small>/zɪç ˈɛʁɡɐn ˈyːbɐ/</small><br><br>Wir ärgern uns über die hohen Preise im Café.<br><small>Wir ärgern uns über die hohen Preise im Café.</small>	wordfront de b1 b1-02
+sich Sorgen machen um	Angst haben, dass jemandem etwas passiert oder etwas schlecht ausgeht<br><small>/zɪç ˈzɔʁɡn̩ ˈmaxn̩ ʊm/</small><br><br>Ich mache mir Sorgen um meinen Vater, weil er schlecht schläft.<br><small>Ich mache mir Sorgen um meinen Vater, weil er schlecht schläft.</small>	wordfront de b1 b1-02
+überrascht	so, dass man denkt: Damit habe ich nicht gerechnet!<br><small>/yːbɐˈʁaʃt/</small><br><br>Ich war überrascht, dass du schon zu Hause warst.<br><small>Ich war überrascht, dass du schon zu Hause warst.</small>	wordfront de b1 b1-02
+erleichtert	wieder ruhig, weil man keine Sorgen mehr hat<br><small>/ɛɐ̯ˈlaɪ̯çtɐt/</small><br><br>Ich bin erleichtert, dass es dir wieder gut geht.<br><small>Ich bin erleichtert, dass es dir wieder gut geht.</small>	wordfront de b1 b1-02
+enttäuscht	traurig, weil etwas nicht so schön ist, wie man es sich vorgestellt hat<br><small>/ɛntˈtɔʏ̯ʃt/</small><br><br>Wir waren enttäuscht, weil wir den Ausflug absagen mussten.<br><small>Wir waren enttäuscht, weil wir den Ausflug absagen mussten.</small>	wordfront de b1 b1-02
+abfahren	eine Fahrt beginnen<br><small>/ˈapˌfaːʁən/</small><br><br>Unser Zug fährt ab, aber mein Bruder ist noch im Café.<br><small>Unser Zug fährt ab, aber mein Bruder ist noch im Café.</small>	wordfront de b1 b1-03
+ankommen	nach einer Fahrt oder Reise am Ziel sein<br><small>/ˈanˌkɔmən/</small><br><br>Der Bus kommt an, und viele Leute steigen aus.<br><small>Der Bus kommt an, und viele Leute steigen aus.</small>	wordfront de b1 b1-03
+die Verspätung	die Zeit, die man zu spät kommt<br><small>/fɛɐ̯ˈʃpɛːtʊŋ/</small><br><br>Unser Zug hatte zwanzig Minuten Verspätung.<br><small>Unser Zug hatte zwanzig Minuten Verspätung.</small>	wordfront de b1 b1-03
+der Anschluss	ein Zug oder Bus, mit dem man nach dem Umsteigen weiterfährt<br><small>/ˈanʃlʊs/</small><br><br>In Köln hatten wir sofort Anschluss nach Bonn.<br><small>In Köln hatten wir sofort Anschluss nach Bonn.</small>	wordfront de b1 b1-03
+verpassen	zu spät kommen und deshalb nicht mitfahren können<br><small>/fɛɐ̯ˈpasən/</small><br><br>Leider haben wir in Köln unseren Anschluss verpasst.<br><small>Leider haben wir in Köln unseren Anschluss verpasst.</small>	wordfront de b1 b1-03
+unterwegs	auf dem Weg von einem Ort zu einem anderen<br><small>/ʊntɐˈveːks/</small><br><br>Wir haben unterwegs viele Fotos gemacht.<br><small>Wir haben unterwegs viele Fotos gemacht.</small>	wordfront de b1 b1-03
+vorher	früher als ein bestimmter Moment<br><small>/foːɐ̯ˈheːɐ̯/</small><br><br>Wir sind um acht abgefahren und haben vorher noch gefrühstückt.<br><small>Wir sind um acht abgefahren und haben vorher noch gefrühstückt.</small>	wordfront de b1 b1-03
+die Geschichte	das, was jemand erzählt oder in einem Buch schreibt<br><small>/ɡəˈʃɪçtə/</small><br><br>Das Buch erzählt die Geschichte einer Familie aus Berlin.<br><small>Das Buch erzählt die Geschichte einer Familie aus Berlin.</small>	wordfront de b1 b1-04
+handeln von	etwas oder jemanden zum Thema haben<br><small>/ˈhandl̩n fɔn/</small><br><br>Der Film handelt von zwei Schwestern.<br><small>Der Film handelt von zwei Schwestern.</small>	wordfront de b1 b1-04
+die Hauptfigur	eine besonders wichtige Person in einer Geschichte<br><small>/ˈhaʊ̯ptfiˌɡuːɐ̯/</small><br><br>Die Hauptfigur ist eine Ärztin, die am Meer wohnt.<br><small>Die Hauptfigur ist eine Ärztin, die am Meer wohnt.</small>	wordfront de b1 b1-04
+suchen	jemanden oder etwas finden wollen<br><small>/ˈzuːxn̩/</small><br><br>Die Kinder suchen ihren Hund im Wald.<br><small>Die Kinder suchen ihren Hund im Wald.</small>	wordfront de b1 b1-04
+das Ende	der letzte Teil einer Geschichte<br><small>/ˈɛndə/</small><br><br>Am Ende der Geschichte fahren alle zusammen nach Hause.<br><small>Am Ende der Geschichte fahren alle zusammen nach Hause.</small>	wordfront de b1 b1-04
+spannend	so interessant, dass man wissen möchte, was als Nächstes passiert<br><small>/ˈʃpanənt/</small><br><br>Ich fand den Film bis zum Schluss spannend.<br><small>Ich fand den Film bis zum Schluss spannend.</small>	wordfront de b1 b1-04
+traurig	unglücklich oder so, dass man weinen möchte<br><small>/ˈtʁaʊ̯ʁɪç/</small><br><br>Das Ende des Films war sehr traurig.<br><small>Das Ende des Films war sehr traurig.</small>	wordfront de b1 b1-04
+der Traum	etwas Schönes, das man sich sehr wünscht<br><small>/tʁaʊ̯m/</small><br><br>Ein Haus am Meer ist mein großer Traum.<br><small>Ein Haus am Meer ist mein großer Traum.</small>	wordfront de b1 b1-06
+der Wunsch	etwas, das man gern hätte oder machen würde<br><small>/vʊnʃ/</small><br><br>Ich habe nur einen Wunsch: mehr Zeit für meine Familie.<br><small>Ich habe nur einen Wunsch: mehr Zeit für meine Familie.</small>	wordfront de b1 b1-06
+das Ziel	etwas, das man erreichen möchte<br><small>/tsiːl/</small><br><br>Mein Ziel ist eine Stelle als Koch in einem großen Hotel.<br><small>Mein Ziel ist eine Stelle als Koch in einem großen Hotel.</small>	wordfront de b1 b1-06
+hoffen	sich etwas wünschen und es für möglich halten<br><small>/ˈhɔfn̩/</small><br><br>Ich hoffe, dass ich bald eine Stelle finde.<br><small>Ich hoffe, dass ich bald eine Stelle finde.</small>	wordfront de b1 b1-06
+erreichen	etwas schaffen, das man sich als Ziel gesetzt hat<br><small>/ɛɐ̯ˈʁaɪ̯çn̩/</small><br><br>Ich möchte mein Ziel in zwei Jahren erreichen.<br><small>Ich möchte mein Ziel in zwei Jahren erreichen.</small>	wordfront de b1 b1-06
+sparen	Geld für später behalten<br><small>/ˈʃpaːʁən/</small><br><br>Wir sparen für eine lange Reise ans Meer.<br><small>Wir sparen für eine lange Reise ans Meer.</small>	wordfront de b1 b1-06
+irgendwann	zu einer Zeit, die man noch nicht genau kennt<br><small>/ˈɪʁɡn̩tˌvan/</small><br><br>Ich würde gern irgendwann ein Buch über meine Kindheit schreiben.<br><small>Ich würde gern irgendwann ein Buch über meine Kindheit schreiben.</small>	wordfront de b1 b1-06
+heute	an diesem Tag oder in der jetzigen Zeit<br><small>/ˈhɔʏ̯tə/</small><br><br>Heute arbeiten viele Leute von zu Hause aus.<br><small>Heute arbeiten viele Leute von zu Hause aus.</small>	wordfront de b1 b1-07
+nicht mehr	früher ja, aber jetzt nicht<br><small>/nɪçt meːɐ̯/</small><br><br>Meine Schwester wohnt nicht mehr in Berlin.<br><small>Meine Schwester wohnt nicht mehr in Berlin.</small>	wordfront de b1 b1-07
+sich verändern	anders werden<br><small>/zɪç fɛɐ̯ˈʔɛndɐn/</small><br><br>Unser Stadtteil hat sich verändert.<br><small>Unser Stadtteil hat sich verändert.</small>	wordfront de b1 b1-07
+anders	nicht so wie vorher oder wie jemand anderes<br><small>/ˈandɐs/</small><br><br>Das Leben auf dem Land ist heute anders als früher.<br><small>Das Leben auf dem Land ist heute anders als früher.</small>	wordfront de b1 b1-07
+der Alltag	das, was man jeden Tag macht und erlebt<br><small>/ˈaltaːk/</small><br><br>Seit dem Umzug ist mein Alltag ruhiger.<br><small>Seit dem Umzug ist mein Alltag ruhiger.</small>	wordfront de b1 b1-07
+das Auto	ein Fahrzeug mit vier Rädern und einem Motor<br><small>/ˈaʊ̯to/</small><br><br>Wir haben seit einem Jahr kein Auto mehr.<br><small>Wir haben seit einem Jahr kein Auto mehr.</small>	wordfront de b1 b1-07
+inzwischen	jetzt, nachdem einige Zeit vergangen ist<br><small>/ɪnˈtsvɪʃn̩/</small><br><br>Inzwischen fahre ich jeden Morgen mit dem Bus ins Büro.<br><small>Inzwischen fahre ich jeden Morgen mit dem Bus ins Büro.</small>	wordfront de b1 b1-07
+sagen	jemandem mit Worten etwas mitteilen<br><small>/ˈzaːɡn̩/</small><br><br>Paul hat gesagt, dass er morgen frei hat.<br><small>Paul hat gesagt, dass er morgen frei hat.</small>	wordfront de b1 b1-08
+fragen	etwas wissen wollen und jemanden um eine Antwort bitten<br><small>/ˈfʁaːɡn̩/</small><br><br>Meine Schwester fragt, ob du am Samstag Zeit hast.<br><small>Meine Schwester fragt, ob du am Samstag Zeit hast.</small>	wordfront de b1 b1-08
+ob	leitet eine indirekte Frage ein, auf die man mit Ja oder Nein antworten kann<br><small>/ɔp/</small><br><br>Tom hat gefragt, ob wir zusammen ins Kino gehen.<br><small>Tom hat gefragt, ob wir zusammen ins Kino gehen.</small>	wordfront de b1 b1-08
+die Frage	etwas, worauf man eine Antwort bekommen möchte<br><small>/ˈfʁaːɡə/</small><br><br>Ich habe noch eine Frage zu deiner Nachricht.<br><small>Ich habe noch eine Frage zu deiner Nachricht.</small>	wordfront de b1 b1-08
+ausrichten	jemandem sagen, was eine andere Person ihm sagen möchte<br><small>/ˈaʊ̯sˌʁɪçtn̩/</small><br><br>Ich richte Paul aus, dass du später kommst.<br><small>Ich richte Paul aus, dass du später kommst.</small>	wordfront de b1 b1-08
+weitergeben	eine Nachricht oder Information an eine andere Person geben<br><small>/ˈvaɪ̯tɐˌɡeːbn̩/</small><br><br>Ich gebe deine Nachricht an meine Schwester weiter.<br><small>Ich gebe deine Nachricht an meine Schwester weiter.</small>	wordfront de b1 b1-08
+müde	so, dass man sich ausruhen oder schlafen möchte<br><small>/ˈmyːdə/</small><br><br>Ben sagt, dass er heute sehr müde ist.<br><small>Ben sagt, dass er heute sehr müde ist.</small>	wordfront de b1 b1-08
+die Überraschung	etwas, mit dem man nicht gerechnet hat<br><small>/yːbɐˈʁaʃʊŋ/</small><br><br>Dein Besuch war eine schöne Überraschung!<br><small>Dein Besuch war eine schöne Überraschung!</small>	wordfront de b1 b1-09
+schade	so, dass man etwas bedauert<br><small>/ˈʃaːdə/</small><br><br>Wie schade, dass du nicht zur Party kommen kannst!<br><small>Wie schade, dass du nicht zur Party kommen kannst!</small>	wordfront de b1 b1-09
+toll	sehr gut oder sehr schön<br><small>/tɔl/</small><br><br>Wie toll, dass ihr zusammen nach Spanien reist!<br><small>Wie toll, dass ihr zusammen nach Spanien reist!</small>	wordfront de b1 b1-09
+der Glückwunsch	Worte, mit denen man zeigt, dass man sich für jemanden freut<br><small>/ˈɡlʏkˌvʊnʃ/</small><br><br>Glückwunsch zur neuen Stelle!<br><small>Glückwunsch zur neuen Stelle!</small>	wordfront de b1 b1-09
+herzlich	sehr freundlich und ehrlich gemeint<br><small>/ˈhɛʁt͡slɪç/</small><br><br>Herzlichen Glückwunsch zum Abschluss!<br><small>Herzlichen Glückwunsch zum Abschluss!</small>	wordfront de b1 b1-09
+der Erfolg	ein gutes Ergebnis, wenn man ein Ziel erreicht hat<br><small>/ɛɐ̯ˈfɔlk/</small><br><br>Die Party war ein großer Erfolg.<br><small>Die Party war ein großer Erfolg.</small>	wordfront de b1 b1-09
+reklamieren	sagen, dass etwas nicht in Ordnung ist, und eine Lösung verlangen<br><small>/ʁeklaˈmiːʁən/</small><br><br>Ich möchte diese Jacke reklamieren.<br><small>Ich möchte diese Jacke reklamieren.</small>	wordfront de b1 b1-11
+kaputt	nicht mehr in Ordnung oder nicht mehr zu benutzen<br><small>/kaˈpʊt/</small><br><br>Mein Handy ist schon nach einer Woche kaputt.<br><small>Mein Handy ist schon nach einer Woche kaputt.</small>	wordfront de b1 b1-11
+umtauschen	etwas ins Geschäft zurückbringen und etwas anderes dafür bekommen<br><small>/ˈʊmˌtaʊ̯ʃən/</small><br><br>Wir tauschen die Jacke gern um.<br><small>Wir tauschen die Jacke gern um.</small>	wordfront de b1 b1-11
+reparieren	etwas wieder in Ordnung bringen, das kaputt ist<br><small>/ʁepaˈʁiːʁən/</small><br><br>Können Sie mein Handy bis Freitag reparieren?<br><small>Können Sie mein Handy bis Freitag reparieren?</small>	wordfront de b1 b1-11
+die Rechnung	ein Dokument, auf dem steht, was man bezahlen muss<br><small>/ˈʁɛçnʊŋ/</small><br><br>Auf der Rechnung stehen zwei Doppelzimmer statt eines Einzelzimmers.<br><small>Auf der Rechnung stehen zwei Doppelzimmer statt eines Einzelzimmers.</small>	wordfront de b1 b1-11
+falsch	nicht richtig<br><small>/falʃ/</small><br><br>Leider ist der Preis auf der Rechnung falsch.<br><small>Leider ist der Preis auf der Rechnung falsch.</small>	wordfront de b1 b1-11
+der Betrag	eine bestimmte Summe Geld<br><small>/bəˈtʁaːk/</small><br><br>Ich habe den Betrag schon gestern bezahlt.<br><small>Ich habe den Betrag schon gestern bezahlt.</small>	wordfront de b1 b1-11
+erstatten	jemandem Geld zurückgeben, das er oder sie bezahlt hat<br><small>/ɛɐ̯ˈʃtatən/</small><br><br>Könnten Sie mir bitte den Betrag erstatten?<br><small>Könnten Sie mir bitte den Betrag erstatten?</small>	wordfront de b1 b1-11
+wenn	für den Fall, dass etwas passiert<br><small>/vɛn/</small><br><br>Wenn wir den Anschluss verpassen, nehmen wir den nächsten Zug.<br><small>Wenn wir den Anschluss verpassen, nehmen wir den nächsten Zug.</small>	wordfront de b1 b1-12
+ausfallen	nicht wie geplant stattfinden oder fahren<br><small>/ˈaʊ̯sˌfalən/</small><br><br>Der Zug nach Hamburg fällt heute aus.<br><small>Der Zug nach Hamburg fällt heute aus.</small>	wordfront de b1 b1-12
+der Ersatzbus	ein Bus, der zum Beispiel statt eines Zuges fährt<br><small>/ɛɐ̯ˈzatsˌbʊs/</small><br><br>Wo fährt der Ersatzbus nach Bonn ab?<br><small>Wo fährt der Ersatzbus nach Bonn ab?</small>	wordfront de b1 b1-12
+der Flug	eine Reise mit dem Flugzeug<br><small>/fluːk/</small><br><br>Unser Flug hat zwei Stunden Verspätung.<br><small>Unser Flug hat zwei Stunden Verspätung.</small>	wordfront de b1 b1-12
+der Koffer	darin nimmt man zum Beispiel Kleidung mit auf eine Reise<br><small>/ˈkɔfɐ/</small><br><br>Mein Koffer ist leider nicht angekommen.<br><small>Mein Koffer ist leider nicht angekommen.</small>	wordfront de b1 b1-12
+fehlen	nicht da sein, obwohl man da sein sollte<br><small>/ˈfeːlən/</small><br><br>Meine Tasche ist da, aber mein Koffer fehlt.<br><small>Meine Tasche ist da, aber mein Koffer fehlt.</small>	wordfront de b1 b1-12
+melden	jemandem offiziell sagen, dass etwas passiert ist<br><small>/ˈmɛldən/</small><br><br>Wo kann ich melden, dass mein Koffer fehlt?<br><small>Wo kann ich melden, dass mein Koffer fehlt?</small>	wordfront de b1 b1-12
+die Erfahrung	das, was man durch die Arbeit oder im Leben gelernt hat<br><small>/ɛɐ̯ˈfaːʁʊŋ/</small><br><br>Ich habe schon drei Jahre Erfahrung im Hotel.<br><small>Ich habe schon drei Jahre Erfahrung im Hotel.</small>	wordfront de b1 b1-13
+die Stärke	etwas, das man besonders gut kann<br><small>/ˈʃtɛʁkə/</small><br><br>Was sind Ihre Stärken?<br><small>Was sind Ihre Stärken?</small>	wordfront de b1 b1-13
+das Team	eine Gruppe von Menschen, die zusammenarbeiten<br><small>/tiːm/</small><br><br>Ich arbeite gern im Team.<br><small>Ich arbeite gern im Team.</small>	wordfront de b1 b1-13
+der Gast	jemand, der zum Beispiel in einem Hotel übernachtet<br><small>/ɡast/</small><br><br>Viele unserer Gäste kommen aus Frankreich.<br><small>Viele unserer Gäste kommen aus Frankreich.</small>	wordfront de b1 b1-13
+beraten	jemandem Tipps geben und bei einer Entscheidung helfen<br><small>/bəˈʁaːtn̩/</small><br><br>Ich berate unsere Gäste gern auf Englisch.<br><small>Ich berate unsere Gäste gern auf Englisch.</small>	wordfront de b1 b1-13
+Lust haben	etwas gern machen wollen<br><small>/lʊst ˈhaːbn̩/</small><br><br>Ich habe Lust, etwas Neues zu lernen.<br><small>Ich habe Lust, etwas Neues zu lernen.</small>	wordfront de b1 b1-13
+versuchen	etwas tun, weil man ein Ziel erreichen möchte<br><small>/fɛɐ̯ˈzuːxn̩/</small><br><br>Ich versuche, auf jede E-Mail schnell zu antworten.<br><small>Ich versuche, auf jede E-Mail schnell zu antworten.</small>	wordfront de b1 b1-13
+es macht mir Spaß	ich mache etwas gern und habe Freude daran<br><small>/ɛs maxt miːɐ̯ ʃpaːs/</small><br><br>Es macht mir Spaß, für viele Gäste zu kochen.<br><small>Es macht mir Spaß, für viele Gäste zu kochen.</small>	wordfront de b1 b1-13
+sollen	jemand sagt, was man tun soll<br><small>/ˈzɔlən/</small><br><br>Der Arzt sagt, ich soll mehr Wasser trinken.<br><small>Der Arzt sagt, ich soll mehr Wasser trinken.</small>	wordfront de b1 b1-14
+husten	plötzlich und laut Luft aus dem Hals stoßen<br><small>/ˈhuːstn̩/</small><br><br>Seit Montag huste ich besonders nachts sehr oft.<br><small>Seit Montag huste ich besonders nachts sehr oft.</small>	wordfront de b1 b1-14
+der Schmerz	das Gefühl, wenn etwas wehtut<br><small>/ʃmɛʁt͡s/</small><br><br>Seit gestern habe ich Schmerzen im linken Bein.<br><small>Seit gestern habe ich Schmerzen im linken Bein.</small>	wordfront de b1 b1-14
+stark	so, dass man etwas sehr deutlich spürt<br><small>/ʃtaʁk/</small><br><br>Wie stark sind die Schmerzen heute?<br><small>Wie stark sind die Schmerzen heute?</small>	wordfront de b1 b1-14
+schwindlig	mit dem Gefühl, dass sich alles dreht<br><small>/ˈʃvɪndlɪç/</small><br><br>Wenn ich zu schnell aufstehe, wird mir schwindlig.<br><small>Wenn ich zu schnell aufstehe, wird mir schwindlig.</small>	wordfront de b1 b1-14
+sich ausruhen	eine Pause machen, um wieder Kraft zu bekommen<br><small>/zɪç ˈaʊ̯sˌʁuːən/</small><br><br>Nach der Arbeit ruhe ich mich aus.<br><small>Nach der Arbeit ruhe ich mich aus.</small>	wordfront de b1 b1-14
+die Tablette	ein kleines, festes Medikament, das man oft mit Wasser nimmt<br><small>/taˈblɛtə/</small><br><br>Soll ich die Tablette vor oder nach dem Frühstück nehmen?<br><small>Soll ich die Tablette vor oder nach dem Frühstück nehmen?</small>	wordfront de b1 b1-14
+lassen	jemanden bitten, etwas für einen zu tun<br><small>/ˈlasn̩/</small><br><br>Ich lasse meine Waschmaschine reparieren.<br><small>Ich lasse meine Waschmaschine reparieren.</small>	wordfront de b1 b1-16
+die Heizung	etwas, das die Wohnung warm macht<br><small>/ˈhaɪ̯t͡sʊŋ/</small><br><br>Seit gestern wird die Heizung nicht mehr warm.<br><small>Seit gestern wird die Heizung nicht mehr warm.</small>	wordfront de b1 b1-16
+der Wasserhahn	etwas, das man aufdreht, wenn man Wasser braucht<br><small>/ˈvasɐˌhaːn/</small><br><br>Aus dem Wasserhahn kommt nur kaltes Wasser.<br><small>Aus dem Wasserhahn kommt nur kaltes Wasser.</small>	wordfront de b1 b1-16
+tropfen	immer wieder einzelne Tropfen Wasser verlieren<br><small>/ˈtʁɔp͡fn̩/</small><br><br>Der Wasserhahn tropft schon seit einer Woche.<br><small>Der Wasserhahn tropft schon seit einer Woche.</small>	wordfront de b1 b1-16
+die Waschmaschine	eine Maschine, mit der man Kleidung wäscht<br><small>/ˈvaʃmaˌʃiːnə/</small><br><br>Unsere Waschmaschine ist plötzlich sehr laut.<br><small>Unsere Waschmaschine ist plötzlich sehr laut.</small>	wordfront de b1 b1-16
+die Reparatur	die Arbeit, die nötig ist, damit etwas wieder funktioniert<br><small>/ʁepaʁaˈtuːɐ̯/</small><br><br>Wie viel kostet die Reparatur der Heizung?<br><small>Wie viel kostet die Reparatur der Heizung?</small>	wordfront de b1 b1-16
+der Termin	eine feste Zeit, zu der man sich trifft oder jemand kommt<br><small>/tɛʁˈmiːn/</small><br><br>Hätten Sie morgen noch einen Termin frei?<br><small>Hätten Sie morgen noch einen Termin frei?</small>	wordfront de b1 b1-16
+vereinbaren	zusammen mit jemandem etwas festlegen<br><small>/fɛɐ̯ˈʔaɪ̯nbaːʁən/</small><br><br>Ich würde gern einen Termin für die Reparatur vereinbaren.<br><small>Ich würde gern einen Termin für die Reparatur vereinbaren.</small>	wordfront de b1 b1-16
+der Vorschlag	eine Idee, die man anderen sagt, damit sie darüber sprechen können<br><small>/ˈfoːɐ̯ˌʃlaːk/</small><br><br>Ich habe einen Vorschlag für unseren Ausflug.<br><small>Ich habe einen Vorschlag für unseren Ausflug.</small>	wordfront de b1 b1-17
+die Lösung	eine Möglichkeit, ein Problem zu lösen<br><small>/ˈløːzʊŋ/</small><br><br>Wir müssen zusammen eine Lösung für das Problem finden.<br><small>Wir müssen zusammen eine Lösung für das Problem finden.</small>	wordfront de b1 b1-17
+die Idee	ein Gedanke darüber, was man machen könnte<br><small>/iˈdeː/</small><br><br>Das ist eine gute Idee!<br><small>Das ist eine gute Idee!</small>	wordfront de b1 b1-17
+verschieben	einen Termin auf einen anderen Tag oder eine andere Uhrzeit legen<br><small>/fɛɐ̯ˈʃiːbən/</small><br><br>Können wir den Termin auf nächste Woche verschieben?<br><small>Können wir den Termin auf nächste Woche verschieben?</small>	wordfront de b1 b1-17
+stattdessen	an der Stelle von etwas anderem<br><small>/ʃtatˈdɛsn̩/</small><br><br>Das Kino ist geschlossen. Wir könnten stattdessen ins Café gehen.<br><small>Das Kino ist geschlossen. Wir könnten stattdessen ins Café gehen.</small>	wordfront de b1 b1-17
+Das klingt gut	So sagt man, dass einem ein Vorschlag gefällt.<br><small>/das klɪŋt ɡuːt/</small><br><br>Das klingt gut, ich bin einverstanden!<br><small>Das klingt gut, ich bin einverstanden!</small>	wordfront de b1 b1-17
+das Formular	ein Blatt mit Fragen und Platz für die Antworten<br><small>/fɔʁmuˈlaːɐ̯/</small><br><br>Könnten Sie mir bitte ein Formular geben?<br><small>Könnten Sie mir bitte ein Formular geben?</small>	wordfront de b1 b1-18
+die Kopie	ein zweites Exemplar mit demselben Text oder Bild<br><small>/koˈpiː/</small><br><br>Würden Sie mir bitte eine Kopie der Rechnung schicken?<br><small>Würden Sie mir bitte eine Kopie der Rechnung schicken?</small>	wordfront de b1 b1-18
+die Unterschrift	der eigene Name, den man mit der Hand unter einen Text schreibt<br><small>/ˈʊntɐˌʃʁɪft/</small><br><br>Auf dem Formular fehlt noch Ihre Unterschrift.<br><small>Auf dem Formular fehlt noch Ihre Unterschrift.</small>	wordfront de b1 b1-18
+unterschreiben	seinen Namen mit der Hand unter einen Text schreiben<br><small>/ʊntɐˈʃʁaɪ̯bn̩/</small><br><br>Würden Sie bitte hier unterschreiben?<br><small>Würden Sie bitte hier unterschreiben?</small>	wordfront de b1 b1-18
+zeigen	etwas so halten oder darauf deuten, dass jemand es sehen kann<br><small>/ˈtsaɪ̯ɡn̩/</small><br><br>Könnten Sie mir bitte den Eingang zeigen?<br><small>Könnten Sie mir bitte den Eingang zeigen?</small>	wordfront de b1 b1-18
+erklären	etwas so beschreiben, dass jemand es versteht<br><small>/ɛɐ̯ˈklɛːʁən/</small><br><br>Könnten Sie mir bitte diese Frage erklären?<br><small>Könnten Sie mir bitte diese Frage erklären?</small>	wordfront de b1 b1-18
+die Zutat	etwas, das man für ein Gericht braucht<br><small>/ˈtsuːtaːt/</small><br><br>Welche Zutaten brauchen wir für die Pizza?<br><small>Welche Zutaten brauchen wir für die Pizza?</small>	wordfront de b1 b1-19
+der Teig	eine Mischung aus Mehl und anderen Zutaten, zum Beispiel für Brot oder Pizza<br><small>/taɪ̯k/</small><br><br>Den Teig für die Pizza mache ich selbst.<br><small>Den Teig für die Pizza mache ich selbst.</small>	wordfront de b1 b1-19
+mischen	verschiedene Dinge zusammengeben und gut miteinander verbinden<br><small>/ˈmɪʃn̩/</small><br><br>Zuerst werden alle Zutaten gemischt.<br><small>Zuerst werden alle Zutaten gemischt.</small>	wordfront de b1 b1-19
+kneten	einen Teig immer wieder drücken und ziehen<br><small>/ˈkneːtn̩/</small><br><br>Der Teig wird zehn Minuten lang geknetet.<br><small>Der Teig wird zehn Minuten lang geknetet.</small>	wordfront de b1 b1-19
+belegen	Zutaten auf etwas legen, zum Beispiel Käse auf ein Brot<br><small>/bəˈleːɡn̩/</small><br><br>Wir belegen die Pizza mit Tomaten und Käse.<br><small>Wir belegen die Pizza mit Tomaten und Käse.</small>	wordfront de b1 b1-19
+der Ofen	ein Gerät, in dem man zum Beispiel Brot oder Pizza backt<br><small>/ˈoːfn̩/</small><br><br>Die Pizza ist schon im Ofen.<br><small>Die Pizza ist schon im Ofen.</small>	wordfront de b1 b1-19
+backen	etwas in einem heißen Ofen zubereiten<br><small>/ˈbakn̩/</small><br><br>Hier wird jeden Morgen Brot gebacken.<br><small>Hier wird jeden Morgen Brot gebacken.</small>	wordfront de b1 b1-19
+meiner Meinung nach	so sehe ich das<br><small>/ˈmaɪ̯nɐ ˈmaɪ̯nʊŋ naːx/</small><br><br>Meiner Meinung nach ist die U-Bahn zu teuer.<br><small>Meiner Meinung nach ist die U-Bahn zu teuer.</small>	wordfront de b1 b1-21
+glauben	denken, dass etwas so ist<br><small>/ˈɡlaʊ̯bən/</small><br><br>Ich glaube, dass wir zu Hause besser lernen können.<br><small>Ich glaube, dass wir zu Hause besser lernen können.</small>	wordfront de b1 b1-21
+der Vorteil	etwas, das an einer Sache gut ist<br><small>/ˈfoːɐ̯ˌtaɪ̯l/</small><br><br>Ein Vorteil ist, dass wir Zeit sparen.<br><small>Ein Vorteil ist, dass wir Zeit sparen.</small>	wordfront de b1 b1-21
+der Nachteil	etwas, das an einer Sache nicht gut ist<br><small>/ˈnaːxˌtaɪ̯l/</small><br><br>Der Nachteil ist, dass der Bus nur selten fährt.<br><small>Der Nachteil ist, dass der Bus nur selten fährt.</small>	wordfront de b1 b1-21
+praktisch	so, dass etwas im Alltag einfacher wird<br><small>/ˈpʁaktɪʃ/</small><br><br>Ich finde es praktisch, dass der Markt gleich nebenan ist.<br><small>Ich finde es praktisch, dass der Markt gleich nebenan ist.</small>	wordfront de b1 b1-21
+wichtig	von großer Bedeutung<br><small>/ˈvɪçtɪç/</small><br><br>Mir ist wichtig, dass ich genug Zeit für meine Familie habe.<br><small>Mir ist wichtig, dass ich genug Zeit für meine Familie habe.</small>	wordfront de b1 b1-21
+einerseits	auf der einen Seite; so nennt man den ersten von zwei verschiedenen Aspekten<br><small>/ˈaɪ̯nɐˌzaɪ̯t͡s/</small><br><br>Einerseits ist das Hotel günstig, andererseits ist es sehr laut.<br><small>Einerseits ist das Hotel günstig, andererseits ist es sehr laut.</small>	wordfront de b1 b1-22
+andererseits	auf der anderen Seite; so nennt man einen zweiten, anderen Aspekt<br><small>/ˈandəʁɐˌzaɪ̯t͡s/</small><br><br>Einerseits ist das Auto praktisch, andererseits kostet es viel Geld.<br><small>Einerseits ist das Auto praktisch, andererseits kostet es viel Geld.</small>	wordfront de b1 b1-22
+trotzdem	auch wenn etwas dagegen spricht<br><small>/ˈtʁɔt͡sdeːm/</small><br><br>Der Zug ist teuer. Trotzdem nehme ich ihn.<br><small>Der Zug ist teuer. Trotzdem nehme ich ihn.</small>	wordfront de b1 b1-22
+obwohl	zeigt, dass etwas anders ist, als man erwartet<br><small>/ɔpˈvoːl/</small><br><br>Ich möchte hier wohnen, obwohl die Wohnung klein ist.<br><small>Ich möchte hier wohnen, obwohl die Wohnung klein ist.</small>	wordfront de b1 b1-22
+die Miete	das Geld, das man jeden Monat für eine Wohnung oder ein Haus zahlt<br><small>/ˈmiːtə/</small><br><br>Die Miete für diese Wohnung ist zu hoch.<br><small>Die Miete für diese Wohnung ist zu hoch.</small>	wordfront de b1 b1-22
+der Arbeitsweg	der Weg von zu Hause zur Arbeit<br><small>/ˈaʁbaɪ̯t͡sˌveːk/</small><br><br>Ein kurzer Arbeitsweg ist für mich ein großer Vorteil.<br><small>Ein kurzer Arbeitsweg ist für mich ein großer Vorteil.</small>	wordfront de b1 b1-22
+der Urlaub	freie Zeit, in der man nicht arbeiten muss und sich erholen kann<br><small>/ˈuːɐ̯laʊ̯p/</small><br><br>Dieses Jahr habe ich drei Wochen Urlaub.<br><small>Dieses Jahr habe ich drei Wochen Urlaub.</small>	wordfront de b1 b1-23
+die Insel	ein Stück Land, um das herum überall Wasser ist<br><small>/ˈɪnzl̩/</small><br><br>Meine Schwester wohnt auf einer kleinen Insel im Meer.<br><small>Meine Schwester wohnt auf einer kleinen Insel im Meer.</small>	wordfront de b1 b1-23
+das Boot	ein kleines Fahrzeug, mit dem man auf dem Wasser fahren kann<br><small>/boːt/</small><br><br>Wir sind mit dem Boot zur Insel gefahren.<br><small>Wir sind mit dem Boot zur Insel gefahren.</small>	wordfront de b1 b1-23
+mieten	Geld dafür zahlen, dass man etwas eine Zeit lang benutzen darf<br><small>/ˈmiːtn̩/</small><br><br>Für den Ausflug würde ich ein Boot mieten.<br><small>Für den Ausflug würde ich ein Boot mieten.</small>	wordfront de b1 b1-23
+segeln	mit einem Boot fahren, das der Wind bewegt<br><small>/ˈzeːɡl̩n/</small><br><br>Wenn ich mehr Zeit hätte, würde ich segeln lernen.<br><small>Wenn ich mehr Zeit hätte, würde ich segeln lernen.</small>	wordfront de b1 b1-23
+reich	so, dass man sehr viel Geld hat<br><small>/ʁaɪ̯ç/</small><br><br>Wenn ich reich wäre, würde ich ein Haus am Meer kaufen.<br><small>Wenn ich reich wäre, würde ich ein Haus am Meer kaufen.</small>	wordfront de b1 b1-23
+gewinnen	bei einem Spiel oder einem Wettbewerb etwas bekommen, weil man Glück hat oder besonders gut ist<br><small>/ɡəˈvɪnən/</small><br><br>Bei diesem Spiel kann man eine Reise gewinnen.<br><small>Bei diesem Spiel kann man eine Reise gewinnen.</small>	wordfront de b1 b1-23
+der Ratschlag	ein Tipp, was jemand bei einem Problem tun kann<br><small>/ˈʁaːtˌʃlaːk/</small><br><br>Danke für deinen Ratschlag!<br><small>Danke für deinen Ratschlag!</small>	wordfront de b1 b1-24
+sich streiten	mit jemandem über etwas sprechen und dabei ärgerlich werden<br><small>/zɪç ˈʃtʁaɪ̯tn̩/</small><br><br>Ich streite mich oft mit meinem Bruder.<br><small>Ich streite mich oft mit meinem Bruder.</small>	wordfront de b1 b1-24
+ehrlich	so, dass man sagt, was man wirklich denkt oder fühlt<br><small>/ˈeːɐ̯lɪç/</small><br><br>Du solltest ehrlich sagen, was dich stört.<br><small>Du solltest ehrlich sagen, was dich stört.</small>	wordfront de b1 b1-24
+sich entschuldigen	jemandem sagen, dass einem etwas leidtut<br><small>/zɪç ɛntˈʃʊldɪɡn̩/</small><br><br>Ich möchte mich bei meiner Schwester entschuldigen.<br><small>Ich möchte mich bei meiner Schwester entschuldigen.</small>	wordfront de b1 b1-24
+nachdenken	sich Zeit nehmen und etwas genau überlegen, zum Beispiel eine Lösung<br><small>/ˈnaːxˌdɛŋkn̩/</small><br><br>Danke für den Tipp, ich denke darüber nach.<br><small>Danke für den Tipp, ich denke darüber nach.</small>	wordfront de b1 b1-24
+an deiner Stelle	wenn ich in deiner Situation wäre<br><small>/an ˈdaɪ̯nɐ ˈʃtɛlə/</small><br><br>An deiner Stelle würde ich noch bis morgen warten.<br><small>An deiner Stelle würde ich noch bis morgen warten.</small>	wordfront de b1 b1-24
+Du hast recht	Ich finde auch, dass das stimmt.<br><small>/duː hast ʁɛçt/</small><br><br>Du hast recht, ich sollte mit ihm sprechen.<br><small>Du hast recht, ich sollte mit ihm sprechen.</small>	wordfront de b1 b1-24
+die Umwelt	die Natur um uns herum, zum Beispiel die Luft, das Wasser und die Wälder<br><small>/ˈʊmˌvɛlt/</small><br><br>Was können wir für die Umwelt tun?<br><small>Was können wir für die Umwelt tun?</small>	wordfront de b1 b1-26
+schützen	dafür sorgen, dass jemandem oder etwas nichts Schlimmes passiert<br><small>/ˈʃʏt͡sn̩/</small><br><br>Wir müssen die Wälder in unserer Nähe schützen.<br><small>Wir müssen die Wälder in unserer Nähe schützen.</small>	wordfront de b1 b1-26
+der Müll	Dinge, die man nicht mehr braucht und wegwirft<br><small>/mʏl/</small><br><br>Nach dem Wochenende liegt viel Müll im Park.<br><small>Nach dem Wochenende liegt viel Müll im Park.</small>	wordfront de b1 b1-26
+vermeiden	etwas tun, damit etwas nicht passiert oder entsteht<br><small>/fɛɐ̯ˈmaɪ̯dn̩/</small><br><br>Wie können wir beim Einkaufen Müll vermeiden?<br><small>Wie können wir beim Einkaufen Müll vermeiden?</small>	wordfront de b1 b1-26
+trennen	Dinge, die zusammen sind, in verschiedene Gruppen teilen<br><small>/ˈtʁɛnən/</small><br><br>Zu Hause trennen wir den Müll.<br><small>Zu Hause trennen wir den Müll.</small>	wordfront de b1 b1-26
+die Verpackung	das Material, das beim Verkauf um eine Ware herum ist<br><small>/fɛɐ̯ˈpakʊŋ/</small><br><br>Auf dem Markt kaufe ich Tomaten ohne Verpackung.<br><small>Auf dem Markt kaufe ich Tomaten ohne Verpackung.</small>	wordfront de b1 b1-26
+der Mülleimer	ein Behälter, in den man Müll wirft<br><small>/ˈmʏlˌʔaɪ̯mɐ/</small><br><br>Am Eingang zum Park fehlt ein Mülleimer.<br><small>Am Eingang zum Park fehlt ein Mülleimer.</small>	wordfront de b1 b1-26
+die Zeitung	etwas, das man liest, um zu erfahren, was passiert ist<br><small>/ˈtsaɪ̯tʊŋ/</small><br><br>Ich habe heute in der Zeitung etwas über unsere Brücke gelesen.<br><small>Ich habe heute in der Zeitung etwas über unsere Brücke gelesen.</small>	wordfront de b1 b1-27
+der Bericht	ein Text oder ein Beitrag, der erklärt, was passiert ist<br><small>/bəˈʁɪçt/</small><br><br>Der Bericht erklärt, warum die Brücke gesperrt ist.<br><small>Der Bericht erklärt, warum die Brücke gesperrt ist.</small>	wordfront de b1 b1-27
+die Meldung	eine kurze Nachricht über etwas, das gerade passiert ist<br><small>/ˈmɛldʊŋ/</small><br><br>Hast du die Meldung über den Bahnhof schon gelesen?<br><small>Hast du die Meldung über den Bahnhof schon gelesen?</small>	wordfront de b1 b1-27
+die Quelle	eine Person oder ein Text, von der oder dem eine Information kommt<br><small>/ˈkvɛlə/</small><br><br>Kennst du die Quelle dieser Meldung?<br><small>Kennst du die Quelle dieser Meldung?</small>	wordfront de b1 b1-27
+angeblich	so sagen es andere, aber man weiß nicht, ob es stimmt<br><small>/ˈanɡeːplɪç/</small><br><br>Angeblich dauert die Reparatur nur zwei Tage.<br><small>Angeblich dauert die Reparatur nur zwei Tage.</small>	wordfront de b1 b1-27
+sperren	dafür sorgen, dass niemand einen Weg oder eine Straße benutzen darf<br><small>/ˈʃpɛʁən/</small><br><br>Die Stadt sperrt die Brücke am Montag für Autos.<br><small>Die Stadt sperrt die Brücke am Montag für Autos.</small>	wordfront de b1 b1-27
+bestätigen	sagen, dass eine Information richtig ist<br><small>/bəˈʃtɛːtɪɡən/</small><br><br>Die Stadt hat die Meldung noch nicht bestätigt.<br><small>Die Stadt hat die Meldung noch nicht bestätigt.</small>	wordfront de b1 b1-27
+erstens	so nennt man den ersten von mehreren Punkten<br><small>/ˈeːɐ̯stn̩s/</small><br><br>Erstens ist die Wohnung sehr günstig.<br><small>Erstens ist die Wohnung sehr günstig.</small>	wordfront de b1 b1-28
+außerdem	so nennt man noch einen Punkt oder Grund<br><small>/ˈaʊ̯sɐˌdeːm/</small><br><br>Außerdem liegt die Wohnung in der Nähe vom Bahnhof.<br><small>Außerdem liegt die Wohnung in der Nähe vom Bahnhof.</small>	wordfront de b1 b1-28
+deshalb	aus diesem Grund<br><small>/ˈdɛsˌhalp/</small><br><br>Deshalb möchte ich die Wohnung mieten.<br><small>Deshalb möchte ich die Wohnung mieten.</small>	wordfront de b1 b1-28
+also	so zeigt man, was aus den genannten Gründen folgt<br><small>/ˈalzoː/</small><br><br>Der letzte Bus ist schon weg, also gehen wir zu Fuß.<br><small>Der letzte Bus ist schon weg, also gehen wir zu Fuß.</small>	wordfront de b1 b1-28
+das Argument	ein Grund, der für oder gegen etwas spricht<br><small>/aʁɡuˈmɛnt/</small><br><br>Der kurze Arbeitsweg ist ein gutes Argument für diese Wohnung.<br><small>Der kurze Arbeitsweg ist ein gutes Argument für diese Wohnung.</small>	wordfront de b1 b1-28
+überzeugen	jemanden mit guten Gründen dazu bringen, eine Meinung zu teilen<br><small>/yːbɐˈtsɔʏ̯ɡn̩/</small><br><br>Deine Argumente haben mich überzeugt.<br><small>Deine Argumente haben mich überzeugt.</small>	wordfront de b1 b1-28
+der Brief	eine Nachricht, die man auf Papier schreibt und schickt<br><small>/bʁiːf/</small><br><br>Ich schreibe einen Brief an die Schule.<br><small>Ich schreibe einen Brief an die Schule.</small>	wordfront de b1 b1-29
+der Betreff	eine kurze Angabe zum Thema eines Briefes oder einer E-Mail<br><small>/bəˈtʁɛf/</small><br><br>Im Betreff steht die Nummer meiner Rechnung.<br><small>Im Betreff steht die Nummer meiner Rechnung.</small>	wordfront de b1 b1-29
+die Anfrage	eine Frage, mit der man um Informationen bittet<br><small>/ˈanˌfʁaːɡə/</small><br><br>Vielen Dank für Ihre Anfrage zu unseren Kursen.<br><small>Vielen Dank für Ihre Anfrage zu unseren Kursen.</small>	wordfront de b1 b1-29
+die Information	etwas, das man über ein Thema erfährt<br><small>/ɪnfɔʁmaˈtsi̯oːn/</small><br><br>Könnten Sie mir bitte Informationen zum Deutschkurs schicken?<br><small>Könnten Sie mir bitte Informationen zum Deutschkurs schicken?</small>	wordfront de b1 b1-29
+anbieten	anderen die Möglichkeit geben, etwas zu bekommen oder zu machen<br><small>/ˈanˌbiːtən/</small><br><br>Bieten Sie auch am Abend Deutschkurse an?<br><small>Bieten Sie auch am Abend Deutschkurse an?</small>	wordfront de b1 b1-29
+vermieten	jemandem zum Beispiel eine Wohnung geben und dafür Miete bekommen<br><small>/fɛɐ̯ˈmiːtən/</small><br><br>Vermieten Sie das Zimmer auch für einen Monat?<br><small>Vermieten Sie das Zimmer auch für einen Monat?</small>	wordfront de b1 b1-29
+Mit freundlichen Grüßen	ein höflicher Gruß am Ende eines formellen Briefes oder einer E-Mail<br><small>/mɪt ˈfʁɔʏ̯ntlɪçən ˈɡʁyːsən/</small><br><br>Mit freundlichen Grüßen Anna Berger<br><small>Mit freundlichen Grüßen Anna Berger</small>	wordfront de b1 b1-29

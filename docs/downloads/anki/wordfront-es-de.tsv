@@ -1,0 +1,511 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#deck:Wordfront Spanish
+#tags column:3
+hola	hallo<br><small>/ˈola/</small><br><br>¡Hola, Ana!<br><small>Hallo, Ana!</small>	wordfront es a1 a1-01
+buenos días	guten Morgen<br><small>/ˈbwenos ˈdi.as/</small><br><br>Buenos días, Luis.<br><small>Guten Morgen, Luis.</small>	wordfront es a1 a1-01
+buenas tardes	guten Tag (nachmittags)<br><small>/ˈbwenas ˈtaɾdes/</small><br><br>Buenas tardes, Eva.<br><small>Guten Tag, Eva.</small>	wordfront es a1 a1-01
+buenas noches	guten Abend; gute Nacht<br><small>/ˈbwenas ˈnotʃes/</small><br><br>Buenas noches, Omar.<br><small>Gute Nacht, Omar.</small>	wordfront es a1 a1-01
+adiós	auf Wiedersehen<br><small>/aˈdjos/</small><br><br>¡Adiós, Rita!<br><small>Auf Wiedersehen, Rita!</small>	wordfront es a1 a1-01
+hasta luego	bis später<br><small>/ˈasta ˈlweɡo/</small><br><br>Hasta luego, Leo.<br><small>Bis später, Leo.</small>	wordfront es a1 a1-01
+el nombre	Vorname<br><small>/ˈnombɾe/</small><br><br>Mi nombre es Rosa.<br><small>Mein Vorname ist Rosa.</small>	wordfront es a1 a1-02
+el apellido	Nachname<br><small>/apeˈʝido/</small><br><br>Mi apellido es Lago.<br><small>Mein Nachname ist Lago.</small>	wordfront es a1 a1-02
+llamarse	heißen<br><small>/ʝaˈmaɾse/</small><br><br>Me llamo Sol.<br><small>Ich heiße Sol.</small>	wordfront es a1 a1-02
+mi	mein, meine (vor einem Nomen im Singular)<br><small>/mi/</small><br><br>¿Mi apellido? Ríos.<br><small>Mein Nachname? Ríos.</small>	wordfront es a1 a1-02
+yo	ich<br><small>/ʝo/</small><br><br>Yo me llamo Luz.<br><small>Ich heiße Luz.</small>	wordfront es a1 a1-02
+ser	sein (Identität)<br><small>/seɾ/</small><br><br>Soy Nico.<br><small>Ich bin Nico.</small>	wordfront es a1 a1-02
+de	aus, von<br><small>/de/</small><br><br>Soy de Lima.<br><small>Ich komme aus Lima.</small>	wordfront es a1 a1-03
+la ciudad	Stadt<br><small>/sjuˈdad/</small><br><br>Mi ciudad es Quito.<br><small>Meine Stadt ist Quito.</small>	wordfront es a1 a1-03
+el país	Land<br><small>/paˈis/</small><br><br>Mi país es Perú.<br><small>Mein Land ist Peru.</small>	wordfront es a1 a1-03
+aquí	hier<br><small>/aˈki/</small><br><br>Soy de aquí.<br><small>Ich bin von hier.</small>	wordfront es a1 a1-03
+México	Mexiko<br><small>/ˈmexiko/</small><br><br>Mar es de México.<br><small>Mar kommt aus Mexiko.</small>	wordfront es a1 a1-03
+Chile	Chile<br><small>/ˈtʃile/</small><br><br>Leo es de Chile.<br><small>Leo kommt aus Chile.</small>	wordfront es a1 a1-03
+hablar	sprechen<br><small>/aˈblaɾ/</small><br><br>Hablo español.<br><small>Ich spreche Spanisch.</small>	wordfront es a1 a1-04
+el español	Spanisch<br><small>/espaˈɲol/</small><br><br>Luz habla español.<br><small>Luz spricht Spanisch.</small>	wordfront es a1 a1-04
+el inglés	Englisch<br><small>/inˈɡles/</small><br><br>Hablo un poco de inglés.<br><small>Ich spreche ein wenig Englisch.</small>	wordfront es a1 a1-04
+el francés	Französisch<br><small>/fɾanˈses/</small><br><br>Nora habla francés.<br><small>Nora spricht Französisch.</small>	wordfront es a1 a1-04
+un poco de	ein wenig<br><small>/un ˈpoko de/</small><br><br>Hablo un poco de francés.<br><small>Ich spreche ein wenig Französisch.</small>	wordfront es a1 a1-04
+y	und<br><small>/i/</small><br><br>Hablo inglés y francés.<br><small>Ich spreche Englisch und Französisch.</small>	wordfront es a1 a1-04
+cómo	wie<br><small>/ˈkomo/</small><br><br>¿Cómo estás, Luz?<br><small>Wie geht es dir, Luz?</small>	wordfront es a1 a1-06
+estar	sich befinden; sein (Zustand)<br><small>/esˈtaɾ/</small><br><br>Estoy bien.<br><small>Mir geht es gut.</small>	wordfront es a1 a1-06
+bien	gut<br><small>/bjen/</small><br><br>Estoy bien, gracias.<br><small>Mir geht es gut, danke.</small>	wordfront es a1 a1-06
+mal	schlecht<br><small>/mal/</small><br><br>Hoy estoy mal.<br><small>Mir geht es heute schlecht.</small>	wordfront es a1 a1-06
+gracias	danke<br><small>/ˈɡɾasjas/</small><br><br>¡Gracias, Inés!<br><small>Danke, Inés!</small>	wordfront es a1 a1-06
+hoy	heute<br><small>/oi/</small><br><br>Hoy estoy bien.<br><small>Heute geht es mir gut.</small>	wordfront es a1 a1-06
+tener	haben<br><small>/teˈneɾ/</small><br><br>Tengo veinte años.<br><small>Ich bin zwanzig Jahre alt.</small>	wordfront es a1 a1-07
+el año	Jahr<br><small>/ˈaɲo/</small><br><br>Tiene treinta años.<br><small>Diese Person ist dreißig Jahre alt.</small>	wordfront es a1 a1-07
+el número	Nummer, Zahl<br><small>/ˈnumeɾo/</small><br><br>Mi número termina en cero.<br><small>Meine Nummer endet auf Null.</small>	wordfront es a1 a1-07
+el teléfono	Telefon<br><small>/teˈlefono/</small><br><br>Mi número de teléfono termina en dos.<br><small>Meine Telefonnummer endet auf Zwei.</small>	wordfront es a1 a1-07
+veinte	zwanzig<br><small>/ˈbeinte/</small><br><br>Paz tiene veinte años.<br><small>Paz ist zwanzig Jahre alt.</small>	wordfront es a1 a1-07
+treinta	dreißig<br><small>/ˈtɾeinta/</small><br><br>Tengo treinta años.<br><small>Ich bin dreißig Jahre alt.</small>	wordfront es a1 a1-07
+cero	null<br><small>/ˈseɾo/</small><br><br>Cero, dos, cero.<br><small>Null, zwei, null.</small>	wordfront es a1 a1-07
+dos	zwei<br><small>/dos/</small><br><br>Dos, cero, dos.<br><small>Zwei, null, zwei.</small>	wordfront es a1 a1-07
+la familia	Familie<br><small>/faˈmilja/</small><br><br>Esta es mi familia.<br><small>Das ist meine Familie.</small>	wordfront es a1 a1-08
+la hermana	Schwester<br><small>/eɾˈmana/</small><br><br>Mi hermana se llama Noa.<br><small>Meine Schwester heißt Noa.</small>	wordfront es a1 a1-08
+el hermano	Bruder<br><small>/eɾˈmano/</small><br><br>Mi hermano es Leo.<br><small>Mein Bruder ist Leo.</small>	wordfront es a1 a1-08
+la madre	Mutter<br><small>/ˈmadɾe/</small><br><br>Mi madre se llama Vera.<br><small>Meine Mutter heißt Vera.</small>	wordfront es a1 a1-08
+el padre	Vater<br><small>/ˈpadɾe/</small><br><br>Mi padre se llama Tomás.<br><small>Mein Vater heißt Tomás.</small>	wordfront es a1 a1-08
+este	dieser hier; feminin esta<br><small>/ˈeste/</small><br><br>Este es mi hermano.<br><small>Das ist mein Bruder.</small>	wordfront es a1 a1-08
+la médica	Ärztin<br><small>/ˈmedika/</small><br><br>Rosa es médica.<br><small>Rosa ist Ärztin.</small>	wordfront es a1 a1-09
+el médico	Arzt<br><small>/ˈmediko/</small><br><br>Pablo es médico.<br><small>Pablo ist Arzt.</small>	wordfront es a1 a1-09
+la profesora	Lehrerin<br><small>/pɾofeˈsoɾa/</small><br><br>Mi madre es profesora.<br><small>Meine Mutter ist Lehrerin.</small>	wordfront es a1 a1-09
+el profesor	Lehrer<br><small>/pɾofeˈsoɾ/</small><br><br>Mi padre es profesor.<br><small>Mein Vater ist Lehrer.</small>	wordfront es a1 a1-09
+el estudiante	Studierende oder Studierender (el oder la estudiante)<br><small>/estuˈdjante/</small><br><br>Inés es estudiante.<br><small>Inés studiert.</small>	wordfront es a1 a1-09
+el trabajo	Arbeit, Stelle<br><small>/tɾaˈbaxo/</small><br><br>Mi trabajo es enseñar.<br><small>Meine Arbeit ist das Unterrichten.</small>	wordfront es a1 a1-09
+el café	Kaffee<br><small>/kaˈfe/</small><br><br>Un café, por favor.<br><small>Einen Kaffee, bitte.</small>	wordfront es a1 a1-11
+el té	Tee<br><small>/te/</small><br><br>Un té para mí.<br><small>Einen Tee für mich.</small>	wordfront es a1 a1-11
+la leche	Milch<br><small>/ˈletʃe/</small><br><br>Quisiera café con leche.<br><small>Ich hätte gern einen Milchkaffee.</small>	wordfront es a1 a1-11
+con	mit<br><small>/kon/</small><br><br>Un té con leche.<br><small>Ein Tee mit Milch.</small>	wordfront es a1 a1-11
+por favor	bitte<br><small>/poɾ faˈboɾ/</small><br><br>Un café con leche, por favor.<br><small>Einen Milchkaffee, bitte.</small>	wordfront es a1 a1-11
+quisiera	ich hätte gern<br><small>/kiˈsjeɾa/</small><br><br>Quisiera un té.<br><small>Ich hätte gern einen Tee.</small>	wordfront es a1 a1-11
+gustar	gefallen<br><small>/ɡusˈtaɾ/</small><br><br>Me gusta leer.<br><small>Ich lese gern.</small>	wordfront es a1 a1-12
+leer	lesen<br><small>/leˈeɾ/</small><br><br>Me gusta leer por la tarde.<br><small>Ich lese nachmittags gern.</small>	wordfront es a1 a1-12
+bailar	tanzen<br><small>/baiˈlaɾ/</small><br><br>Me gusta bailar.<br><small>Ich tanze gern.</small>	wordfront es a1 a1-12
+no	nicht<br><small>/no/</small><br><br>No me gusta el té.<br><small>Ich mag Tee nicht.</small>	wordfront es a1 a1-12
+el libro	Buch<br><small>/ˈlibɾo/</small><br><br>Me gustan los libros.<br><small>Ich mag Bücher.</small>	wordfront es a1 a1-12
+la manzana	Apfel<br><small>/manˈsana/</small><br><br>Me gustan las manzanas.<br><small>Ich mag Äpfel.</small>	wordfront es a1 a1-12
+la sopa	Suppe<br><small>/ˈsopa/</small><br><br>Quisiera una sopa, por favor.<br><small>Ich hätte gern eine Suppe, bitte.</small>	wordfront es a1 a1-13
+la ensalada	Salat<br><small>/ensaˈlada/</small><br><br>Me gusta la ensalada.<br><small>Ich mag Salat.</small>	wordfront es a1 a1-13
+el pan	Brot<br><small>/pan/</small><br><br>Un poco de pan, por favor.<br><small>Etwas Brot, bitte.</small>	wordfront es a1 a1-13
+el queso	Käse<br><small>/ˈkeso/</small><br><br>Me gusta el pan con queso.<br><small>Ich mag Brot mit Käse.</small>	wordfront es a1 a1-13
+el pollo	Hähnchen<br><small>/ˈpoʝo/</small><br><br>Me gusta la sopa de pollo.<br><small>Ich mag Hühnersuppe.</small>	wordfront es a1 a1-13
+el arroz	Reis<br><small>/aˈros/</small><br><br>Quisiera pollo con arroz.<br><small>Ich hätte gern Hähnchen mit Reis.</small>	wordfront es a1 a1-13
+sin	ohne<br><small>/sin/</small><br><br>Un café sin leche, por favor.<br><small>Einen Kaffee ohne Milch, bitte.</small>	wordfront es a1 a1-13
+cuánto	wie viel<br><small>/ˈkwanto/</small><br><br>¿Cuánto es, por favor?<br><small>Wie viel macht das, bitte?</small>	wordfront es a1 a1-14
+costar	kosten<br><small>/kosˈtaɾ/</small><br><br>El té cuesta diez pesos.<br><small>Der Tee kostet zehn Pesos.</small>	wordfront es a1 a1-14
+el precio	Preis<br><small>/ˈpɾesjo/</small><br><br>¿Cuál es el precio del pan?<br><small>Wie hoch ist der Preis für das Brot?</small>	wordfront es a1 a1-14
+el peso	Peso (Währung)<br><small>/ˈpeso/</small><br><br>Son veinte pesos.<br><small>Das macht zwanzig Pesos.</small>	wordfront es a1 a1-14
+la cuenta	Rechnung<br><small>/ˈkwenta/</small><br><br>La cuenta, por favor.<br><small>Die Rechnung, bitte.</small>	wordfront es a1 a1-14
+pagar	bezahlen<br><small>/paˈɡaɾ/</small><br><br>Quisiera pagar, por favor.<br><small>Ich möchte bitte zahlen.</small>	wordfront es a1 a1-14
+en efectivo	bar<br><small>/en efekˈtibo/</small><br><br>Hoy pago en efectivo.<br><small>Heute zahle ich bar.</small>	wordfront es a1 a1-14
+diez	zehn<br><small>/djes/</small><br><br>Tengo diez pesos.<br><small>Ich habe zehn Pesos.</small>	wordfront es a1 a1-14
+vivir	wohnen<br><small>/biˈbiɾ/</small><br><br>Vivo en Chile.<br><small>Ich wohne in Chile.</small>	wordfront es a1 a1-16
+la casa	Haus<br><small>/ˈkasa/</small><br><br>Mi casa está aquí.<br><small>Mein Haus ist hier.</small>	wordfront es a1 a1-16
+el apartamento	Wohnung<br><small>/apaɾtaˈmento/</small><br><br>Tengo un apartamento en la ciudad.<br><small>Ich habe eine Wohnung in der Stadt.</small>	wordfront es a1 a1-16
+la calle	Straße<br><small>/ˈkaʝe/</small><br><br>Vivo en la calle Luna.<br><small>Ich wohne in der Luna-Straße.</small>	wordfront es a1 a1-16
+en	in<br><small>/en/</small><br><br>Mi familia está en México.<br><small>Meine Familie ist in Mexiko.</small>	wordfront es a1 a1-16
+cerca de	in der Nähe von<br><small>/ˈseɾka de/</small><br><br>El café está cerca de mi casa.<br><small>Das Café ist in der Nähe von meinem Haus.</small>	wordfront es a1 a1-16
+la estación	Bahnhof<br><small>/estaˈsjon/</small><br><br>La estación está aquí.<br><small>Der Bahnhof ist hier.</small>	wordfront es a1 a1-16
+dónde	wo<br><small>/ˈdonde/</small><br><br>¿Dónde está el café?<br><small>Wo ist das Café?</small>	wordfront es a1 a1-17
+girar	abbiegen<br><small>/xiˈɾaɾ/</small><br><br>Gire aquí, por favor.<br><small>Biegen Sie bitte hier ab.</small>	wordfront es a1 a1-17
+seguir	weitergehen<br><small>/seˈɡiɾ/</small><br><br>Siga hasta la estación.<br><small>Gehen Sie weiter bis zum Bahnhof.</small>	wordfront es a1 a1-17
+a la izquierda	nach links; links<br><small>/a la isˈkjeɾda/</small><br><br>La estación está a la izquierda.<br><small>Der Bahnhof ist links.</small>	wordfront es a1 a1-17
+a la derecha	nach rechts; rechts<br><small>/a la deˈɾetʃa/</small><br><br>Mi casa está a la derecha.<br><small>Mein Haus ist rechts.</small>	wordfront es a1 a1-17
+todo recto	geradeaus<br><small>/ˈtodo ˈrekto/</small><br><br>El café está todo recto.<br><small>Das Café ist geradeaus.</small>	wordfront es a1 a1-17
+el puente	Brücke<br><small>/ˈpwente/</small><br><br>El puente está cerca de la estación.<br><small>Die Brücke ist in der Nähe vom Bahnhof.</small>	wordfront es a1 a1-17
+la esquina	Straßenecke<br><small>/esˈkina/</small><br><br>El café está en la esquina.<br><small>Das Café ist an der Ecke.</small>	wordfront es a1 a1-17
+la hora	Stunde; Uhrzeit<br><small>/ˈoɾa/</small><br><br>¿Qué hora es, por favor?<br><small>Wie spät ist es, bitte?</small>	wordfront es a1 a1-18
+el minuto	Minute<br><small>/miˈnuto/</small><br><br>Tengo diez minutos.<br><small>Ich habe zehn Minuten.</small>	wordfront es a1 a1-18
+y cuarto	Viertel nach<br><small>/i ˈkwaɾto/</small><br><br>Son las dos y cuarto.<br><small>Es ist Viertel nach zwei.</small>	wordfront es a1 a1-18
+y media	… Uhr dreißig<br><small>/i ˈmedja/</small><br><br>Son las tres y media.<br><small>Es ist halb vier.</small>	wordfront es a1 a1-18
+el mediodía	Mittag<br><small>/medjoˈdi.a/</small><br><br>Es mediodía.<br><small>Es ist Mittag.</small>	wordfront es a1 a1-18
+la medianoche	Mitternacht<br><small>/medjaˈnotʃe/</small><br><br>Es medianoche.<br><small>Es ist Mitternacht.</small>	wordfront es a1 a1-18
+tres	drei<br><small>/tɾes/</small><br><br>Tengo tres hermanos.<br><small>Ich habe drei Brüder.</small>	wordfront es a1 a1-18
+ocho	acht<br><small>/ˈotʃo/</small><br><br>Son las ocho.<br><small>Es ist acht Uhr.</small>	wordfront es a1 a1-18
+abrir	öffnen<br><small>/aˈbɾiɾ/</small><br><br>El café abre hoy.<br><small>Das Café öffnet heute.</small>	wordfront es a1 a1-19
+cerrar	schließen<br><small>/seˈraɾ/</small><br><br>La estación cierra a medianoche.<br><small>Der Bahnhof schließt um Mitternacht.</small>	wordfront es a1 a1-19
+el horario	Öffnungszeiten<br><small>/oˈɾaɾjo/</small><br><br>¿Cuál es el horario del café?<br><small>Wie sind die Öffnungszeiten des Cafés?</small>	wordfront es a1 a1-19
+el lunes	Montag<br><small>/ˈlunes/</small><br><br>El lunes tengo trabajo.<br><small>Am Montag habe ich Arbeit.</small>	wordfront es a1 a1-19
+el sábado	Samstag<br><small>/ˈsabado/</small><br><br>El sábado no tengo trabajo.<br><small>Am Samstag habe ich keine Arbeit.</small>	wordfront es a1 a1-19
+la tarde	Nachmittag<br><small>/ˈtaɾde/</small><br><br>El café cierra por la tarde.<br><small>Das Café schließt am Nachmittag.</small>	wordfront es a1 a1-19
+la noche	Nacht; Abend<br><small>/ˈnotʃe/</small><br><br>Son las diez de la noche.<br><small>Es ist zehn Uhr abends.</small>	wordfront es a1 a1-19
+despertarse	aufwachen<br><small>/despeɾˈtaɾse/</small><br><br>Me despierto a las ocho.<br><small>Ich wache um acht Uhr auf.</small>	wordfront es a1 a1-21
+levantarse	aufstehen<br><small>/lebanˈtaɾse/</small><br><br>Me levanto a las ocho y media.<br><small>Ich stehe um halb neun auf.</small>	wordfront es a1 a1-21
+ducharse	duschen<br><small>/duˈtʃaɾse/</small><br><br>Me ducho por la noche.<br><small>Ich dusche abends.</small>	wordfront es a1 a1-21
+vestirse	sich anziehen<br><small>/besˈtiɾse/</small><br><br>Me visto en diez minutos.<br><small>Ich ziehe mich in zehn Minuten an.</small>	wordfront es a1 a1-21
+desayunar	frühstücken<br><small>/desaʝuˈnaɾ/</small><br><br>Desayuno pan con queso.<br><small>Ich frühstücke Brot mit Käse.</small>	wordfront es a1 a1-21
+temprano	früh<br><small>/temˈpɾano/</small><br><br>Hoy desayuno temprano.<br><small>Heute frühstücke ich früh.</small>	wordfront es a1 a1-21
+después	danach<br><small>/desˈpwes/</small><br><br>Después leo un libro.<br><small>Danach lese ich ein Buch.</small>	wordfront es a1 a1-21
+por la mañana	morgens; am Vormittag<br><small>/poɾ la maˈɲana/</small><br><br>Por la mañana estoy en casa.<br><small>Morgens bin ich zu Hause.</small>	wordfront es a1 a1-21
+la semana	Woche<br><small>/seˈmana/</small><br><br>Esta semana estoy en México.<br><small>Diese Woche bin ich in Mexiko.</small>	wordfront es a1 a1-22
+el día	Tag<br><small>/ˈdi.a/</small><br><br>¿Qué día es hoy?<br><small>Welcher Tag ist heute?</small>	wordfront es a1 a1-22
+la clase	Unterricht; Kurs<br><small>/ˈklase/</small><br><br>Hoy tengo clase de español.<br><small>Heute habe ich Spanischunterricht.</small>	wordfront es a1 a1-22
+el martes	Dienstag<br><small>/ˈmaɾtes/</small><br><br>Hoy es martes.<br><small>Heute ist Dienstag.</small>	wordfront es a1 a1-22
+el miércoles	Mittwoch<br><small>/ˈmjeɾkoles/</small><br><br>El miércoles estoy en casa.<br><small>Am Mittwoch bin ich zu Hause.</small>	wordfront es a1 a1-22
+el jueves	Donnerstag<br><small>/ˈxwebes/</small><br><br>Mi clase es el jueves.<br><small>Mein Kurs ist am Donnerstag.</small>	wordfront es a1 a1-22
+el viernes	Freitag<br><small>/ˈbjeɾnes/</small><br><br>Me gustan los viernes.<br><small>Ich mag Freitage.</small>	wordfront es a1 a1-22
+el domingo	Sonntag<br><small>/doˈminɡo/</small><br><br>Los domingos estoy con mi familia.<br><small>Sonntags bin ich bei meiner Familie.</small>	wordfront es a1 a1-22
+quedar	sich verabreden<br><small>/keˈdaɾ/</small><br><br>¿Quedamos el sábado?<br><small>Treffen wir uns am Samstag?</small>	wordfront es a1 a1-23
+cuándo	wann<br><small>/ˈkwando/</small><br><br>¿Cuándo tienes clase?<br><small>Wann hast du Unterricht?</small>	wordfront es a1 a1-23
+mañana	morgen<br><small>/maˈɲana/</small><br><br>Mañana tengo clase de inglés.<br><small>Morgen habe ich Englischunterricht.</small>	wordfront es a1 a1-23
+poder	können<br><small>/poˈdeɾ/</small><br><br>¿Puedes el lunes?<br><small>Kannst du am Montag?</small>	wordfront es a1 a1-23
+libre	frei<br><small>/ˈlibɾe/</small><br><br>El domingo estoy libre.<br><small>Am Sonntag habe ich frei.</small>	wordfront es a1 a1-23
+la cita	Termin<br><small>/ˈsita/</small><br><br>Tengo una cita a las diez.<br><small>Ich habe um zehn Uhr einen Termin.</small>	wordfront es a1 a1-23
+de acuerdo	einverstanden<br><small>/de aˈkweɾdo/</small><br><br>De acuerdo, hasta mañana.<br><small>Einverstanden, bis morgen.</small>	wordfront es a1 a1-23
+el mensaje	Nachricht<br><small>/menˈsaxe/</small><br><br>Tengo un mensaje de Ana.<br><small>Ich habe eine Nachricht von Ana.</small>	wordfront es a1 a1-24
+dejar	hinterlassen<br><small>/deˈxaɾ/</small><br><br>¿Puedo dejar un mensaje?<br><small>Kann ich eine Nachricht hinterlassen?</small>	wordfront es a1 a1-24
+llamar	anrufen<br><small>/ʝaˈmaɾ/</small><br><br>Mañana llamo a mi madre.<br><small>Morgen rufe ich meine Mutter an.</small>	wordfront es a1 a1-24
+llegar	ankommen<br><small>/ʝeˈɡaɾ/</small><br><br>Llego a casa a las ocho.<br><small>Ich komme um acht Uhr nach Hause.</small>	wordfront es a1 a1-24
+más tarde	später<br><small>/mas ˈtaɾde/</small><br><br>Desayuno más tarde.<br><small>Ich frühstücke später.</small>	wordfront es a1 a1-24
+para	für<br><small>/ˈpaɾa/</small><br><br>Este libro es para Ana.<br><small>Dieses Buch ist für Ana.</small>	wordfront es a1 a1-24
+ahora	jetzt<br><small>/aˈoɾa/</small><br><br>Ahora estoy en clase.<br><small>Ich bin jetzt im Unterricht.</small>	wordfront es a1 a1-24
+ayer	gestern<br><small>/aˈʝeɾ/</small><br><br>Ayer llamé a mi padre.<br><small>Gestern habe ich meinen Vater angerufen.</small>	wordfront es a1 a1-26
+anoche	gestern Abend<br><small>/aˈnotʃe/</small><br><br>Anoche hablé con mi hermana.<br><small>Gestern Abend habe ich mit meiner Schwester gesprochen.</small>	wordfront es a1 a1-26
+trabajar	arbeiten<br><small>/tɾabaˈxaɾ/</small><br><br>Ayer trabajé en casa.<br><small>Gestern habe ich zu Hause gearbeitet.</small>	wordfront es a1 a1-26
+comer	essen<br><small>/koˈmeɾ/</small><br><br>Ayer comí arroz.<br><small>Gestern habe ich Reis gegessen.</small>	wordfront es a1 a1-26
+comprar	kaufen<br><small>/komˈpɾaɾ/</small><br><br>Ayer compré un libro.<br><small>Gestern habe ich ein Buch gekauft.</small>	wordfront es a1 a1-26
+ir	gehen<br><small>/iɾ/</small><br><br>Anoche fui a casa de Ana.<br><small>Gestern Abend bin ich zu Ana gegangen.</small>	wordfront es a1 a1-26
+el mercado	Markt<br><small>/meɾˈkado/</small><br><br>El mercado abre a las ocho.<br><small>Der Markt öffnet um acht Uhr.</small>	wordfront es a1 a1-26
+el fin de semana	Wochenende<br><small>/fin de seˈmana/</small><br><br>El fin de semana no tengo clase.<br><small>Am Wochenende habe ich keinen Unterricht.</small>	wordfront es a1 a1-27
+el plan	Plan<br><small>/plan/</small><br><br>Tengo un plan para el sábado.<br><small>Ich habe einen Plan für Samstag.</small>	wordfront es a1 a1-27
+visitar	besuchen<br><small>/bisiˈtaɾ/</small><br><br>Mañana visito a mi madre.<br><small>Morgen besuche ich meine Mutter.</small>	wordfront es a1 a1-27
+descansar	sich ausruhen<br><small>/deskanˈsaɾ/</small><br><br>Los domingos descanso en casa.<br><small>Sonntags ruhe ich mich zu Hause aus.</small>	wordfront es a1 a1-27
+el amigo	Freund; feminin amiga<br><small>/aˈmiɡo/</small><br><br>Leo es mi amigo.<br><small>Leo ist mein Freund.</small>	wordfront es a1 a1-27
+el parque	Park<br><small>/ˈpaɾke/</small><br><br>Me gusta leer en el parque.<br><small>Ich lese gern im Park.</small>	wordfront es a1 a1-27
+la playa	Strand<br><small>/ˈplaʝa/</small><br><br>Me gusta la playa.<br><small>Ich mag den Strand.</small>	wordfront es a1 a1-27
+creer	glauben; meinen<br><small>/kɾeˈeɾ/</small><br><br>Creo que hoy es martes.<br><small>Ich glaube, heute ist Dienstag.</small>	wordfront es a1 a1-28
+la película	Film<br><small>/peˈlikula/</small><br><br>Esta película es de México.<br><small>Dieser Film kommt aus Mexiko.</small>	wordfront es a1 a1-28
+interesante	interessant<br><small>/inteɾeˈsante/</small><br><br>Mi trabajo es interesante.<br><small>Meine Arbeit ist interessant.</small>	wordfront es a1 a1-28
+aburrido	langweilig<br><small>/abuˈrido/</small><br><br>El domingo es un día aburrido.<br><small>Der Sonntag ist ein langweiliger Tag.</small>	wordfront es a1 a1-28
+bonito	hübsch; schön<br><small>/boˈnito/</small><br><br>El parque es bonito.<br><small>Der Park ist schön.</small>	wordfront es a1 a1-28
+fácil	leicht; einfach<br><small>/ˈfasil/</small><br><br>El inglés es fácil.<br><small>Englisch ist leicht.</small>	wordfront es a1 a1-28
+difícil	schwierig<br><small>/diˈfisil/</small><br><br>El francés es difícil.<br><small>Französisch ist schwierig.</small>	wordfront es a1 a1-28
+muy	sehr<br><small>/mui/</small><br><br>Estoy muy bien, gracias.<br><small>Mir geht es sehr gut, danke.</small>	wordfront es a1 a1-28
+querido	lieber; feminin querida<br><small>/keˈɾido/</small><br><br>Querida Eva: Estoy en México.<br><small>Liebe Eva, ich bin in Mexiko.</small>	wordfront es a1 a1-29
+la postal	Postkarte<br><small>/posˈtal/</small><br><br>Tengo una postal de Chile.<br><small>Ich habe eine Postkarte aus Chile.</small>	wordfront es a1 a1-29
+el viaje	Reise<br><small>/ˈbjaxe/</small><br><br>El viaje a México es muy bonito.<br><small>Die Reise nach Mexiko ist sehr schön.</small>	wordfront es a1 a1-29
+el hotel	Hotel<br><small>/oˈtel/</small><br><br>El hotel está cerca de la playa.<br><small>Das Hotel ist in der Nähe vom Strand.</small>	wordfront es a1 a1-29
+el sol	Sonne<br><small>/sol/</small><br><br>Me gusta el sol.<br><small>Ich mag die Sonne.</small>	wordfront es a1 a1-29
+el calor	Hitze; Wärme<br><small>/kaˈloɾ/</small><br><br>No me gusta el calor.<br><small>Ich mag die Hitze nicht.</small>	wordfront es a1 a1-29
+el abrazo	Umarmung (auch als Briefschluss)<br><small>/aˈbɾaso/</small><br><br>Un abrazo para mi hermano.<br><small>Eine Umarmung für meinen Bruder.</small>	wordfront es a1 a1-29
+alto	groß<br><small>/ˈalto/</small><br><br>Mi hermana es muy alta.<br><small>Meine Schwester ist sehr groß.</small>	wordfront es a2 a2-01
+simpático	sympathisch; freundlich<br><small>/simˈpatiko/</small><br><br>Mi profesor de español es muy simpático.<br><small>Mein Spanischlehrer ist sehr sympathisch.</small>	wordfront es a2 a2-01
+tranquilo	ruhig; gelassen<br><small>/tɾanˈkilo/</small><br><br>Mi padre es tranquilo y simpático.<br><small>Mein Vater ist ruhig und freundlich.</small>	wordfront es a2 a2-01
+el pelo	Haar; Haare<br><small>/ˈpelo/</small><br><br>Mi madre tiene el pelo oscuro.<br><small>Meine Mutter hat dunkle Haare.</small>	wordfront es a2 a2-01
+el ojo	Auge<br><small>/ˈoxo/</small><br><br>Mi hermano tiene los ojos oscuros.<br><small>Mein Bruder hat dunkle Augen.</small>	wordfront es a2 a2-01
+corto	kurz<br><small>/ˈkoɾto/</small><br><br>Tengo el pelo corto.<br><small>Ich habe kurze Haare.</small>	wordfront es a2 a2-01
+oscuro	dunkel<br><small>/osˈkuɾo/</small><br><br>Ana tiene el pelo corto y oscuro.<br><small>Ana hat kurze, dunkle Haare.</small>	wordfront es a2 a2-01
+el barrio	Stadtviertel<br><small>/ˈbarjo/</small><br><br>Mi barrio es muy tranquilo.<br><small>Mein Stadtviertel ist sehr ruhig.</small>	wordfront es a2 a2-02
+el centro	Stadtzentrum<br><small>/ˈsentɾo/</small><br><br>El hotel está en el centro de la ciudad.<br><small>Das Hotel liegt im Stadtzentrum.</small>	wordfront es a2 a2-02
+la plaza	Platz<br><small>/ˈplasa/</small><br><br>Hay una plaza muy bonita cerca de mi casa.<br><small>In der Nähe meines Hauses gibt es einen sehr schönen Platz.</small>	wordfront es a2 a2-02
+la tienda	Geschäft; Laden<br><small>/ˈtjenda/</small><br><br>Las tiendas de mi calle abren a las diez.<br><small>Die Geschäfte in meiner Straße öffnen um zehn Uhr.</small>	wordfront es a2 a2-02
+el museo	Museum<br><small>/muˈseo/</small><br><br>En mi ciudad hay dos museos muy interesantes.<br><small>In meiner Stadt gibt es zwei sehr interessante Museen.</small>	wordfront es a2 a2-02
+el tráfico	Verkehr<br><small>/ˈtɾafiko/</small><br><br>Por la mañana hay mucho tráfico en el centro.<br><small>Morgens gibt es im Stadtzentrum viel Verkehr.</small>	wordfront es a2 a2-02
+la gente	Leute; Menschen<br><small>/ˈxente/</small><br><br>Hoy hay mucha gente en el mercado.<br><small>Heute sind viele Leute auf dem Markt.</small>	wordfront es a2 a2-02
+mucho	viel; viele<br><small>/ˈmutʃo/</small><br><br>Hay muchos parques en mi ciudad.<br><small>In meiner Stadt gibt es viele Parks.</small>	wordfront es a2 a2-02
+soler	etwas gewöhnlich tun<br><small>/soˈleɾ/</small><br><br>Suelo desayunar a las ocho.<br><small>Ich frühstücke normalerweise um acht Uhr.</small>	wordfront es a2 a2-03
+a menudo	oft<br><small>/a meˈnudo/</small><br><br>Voy al mercado a menudo.<br><small>Ich gehe oft auf den Markt.</small>	wordfront es a2 a2-03
+a veces	manchmal<br><small>/a ˈbeses/</small><br><br>A veces trabajo en casa.<br><small>Ich arbeite manchmal zu Hause.</small>	wordfront es a2 a2-03
+nunca	nie<br><small>/ˈnunka/</small><br><br>Nunca trabajo los domingos.<br><small>Ich arbeite sonntags nie.</small>	wordfront es a2 a2-03
+siempre	immer<br><small>/ˈsjempɾe/</small><br><br>Siempre me levanto temprano.<br><small>Ich stehe immer früh auf.</small>	wordfront es a2 a2-03
+caminar	zu Fuß gehen<br><small>/kamiˈnaɾ/</small><br><br>Camino por el parque con mi hermana.<br><small>Ich gehe mit meiner Schwester im Park spazieren.</small>	wordfront es a2 a2-03
+cenar	zu Abend essen<br><small>/seˈnaɾ/</small><br><br>Cenamos a las ocho y media.<br><small>Wir essen um halb neun zu Abend.</small>	wordfront es a2 a2-03
+estudiar	lernen; studieren<br><small>/estuˈdjaɾ/</small><br><br>Estudio inglés por la mañana.<br><small>Ich lerne morgens Englisch.</small>	wordfront es a2 a2-04
+la universidad	Universität<br><small>/unibeɾsiˈdad/</small><br><br>Mi hermano estudia en la universidad.<br><small>Mein Bruder studiert an der Universität.</small>	wordfront es a2 a2-04
+la medicina	Medizin<br><small>/mediˈsina/</small><br><br>Estudio medicina en Chile.<br><small>Ich studiere Medizin in Chile.</small>	wordfront es a2 a2-04
+la empresa	Unternehmen<br><small>/emˈpɾesa/</small><br><br>Trabajo en una empresa del centro.<br><small>Ich arbeite bei einem Unternehmen in der Innenstadt.</small>	wordfront es a2 a2-04
+la oficina	Büro<br><small>/ofiˈsina/</small><br><br>Mi oficina está cerca de la estación.<br><small>Mein Büro ist in der Nähe des Bahnhofs.</small>	wordfront es a2 a2-04
+el mes	Monat<br><small>/mes/</small><br><br>Trabajo aquí desde hace tres meses.<br><small>Ich arbeite seit drei Monaten hier.</small>	wordfront es a2 a2-04
+desde hace	seit (einer bestimmten Zeit)<br><small>/ˈdesde ˈase/</small><br><br>Soy profesora desde hace ocho años.<br><small>Ich bin seit acht Jahren Lehrerin.</small>	wordfront es a2 a2-04
+más	mehr<br><small>/mas/</small><br><br>Mi hermano es más alto que yo.<br><small>Mein Bruder ist größer als ich.</small>	wordfront es a2 a2-06
+menos	weniger<br><small>/ˈmenos/</small><br><br>Esta película es menos interesante que el libro.<br><small>Dieser Film ist weniger interessant als das Buch.</small>	wordfront es a2 a2-06
+tan	genauso (bei Vergleichen)<br><small>/tan/</small><br><br>Mi barrio es tan tranquilo como el tuyo.<br><small>Mein Viertel ist genauso ruhig wie deins.</small>	wordfront es a2 a2-06
+mejor	besser<br><small>/meˈxoɾ/</small><br><br>Este café es mejor que el del hotel.<br><small>Dieser Kaffee ist besser als der im Hotel.</small>	wordfront es a2 a2-06
+barato	günstig; billig<br><small>/baˈɾato/</small><br><br>El café del mercado es muy barato.<br><small>Der Kaffee auf dem Markt ist sehr günstig.</small>	wordfront es a2 a2-06
+caro	teuer<br><small>/ˈkaɾo/</small><br><br>Las casas del centro son muy caras.<br><small>Die Häuser im Stadtzentrum sind sehr teuer.</small>	wordfront es a2 a2-06
+cómodo	bequem; komfortabel<br><small>/ˈkomodo/</small><br><br>Este apartamento es muy cómodo.<br><small>Diese Wohnung ist sehr komfortabel.</small>	wordfront es a2 a2-06
+la camisa	Hemd<br><small>/kaˈmisa/</small><br><br>Quisiera una camisa para el trabajo.<br><small>Ich hätte gern ein Hemd für die Arbeit.</small>	wordfront es a2 a2-07
+el vestido	Kleid<br><small>/besˈtido/</small><br><br>¿Cuánto cuesta este vestido?<br><small>Wie viel kostet dieses Kleid?</small>	wordfront es a2 a2-07
+el zapato	Schuh<br><small>/saˈpato/</small><br><br>Estos zapatos son muy cómodos.<br><small>Diese Schuhe sind sehr bequem.</small>	wordfront es a2 a2-07
+la talla	Kleidergröße<br><small>/ˈtaʝa/</small><br><br>¿Tiene este vestido en la talla M?<br><small>Haben Sie dieses Kleid in Größe M?</small>	wordfront es a2 a2-07
+el color	Farbe<br><small>/koˈloɾ/</small><br><br>¿En qué colores tiene esta camisa?<br><small>In welchen Farben haben Sie dieses Hemd?</small>	wordfront es a2 a2-07
+blanco	weiß<br><small>/ˈblanko/</small><br><br>Para el trabajo, suelo comprar camisas blancas.<br><small>Für die Arbeit kaufe ich meistens weiße Hemden.</small>	wordfront es a2 a2-07
+negro	schwarz<br><small>/ˈneɡɾo/</small><br><br>Quisiera estos zapatos negros, por favor.<br><small>Ich hätte gern diese schwarzen Schuhe, bitte.</small>	wordfront es a2 a2-07
+rojo	rot<br><small>/ˈroxo/</small><br><br>Me gusta mucho este vestido rojo.<br><small>Dieses rote Kleid gefällt mir sehr gut.</small>	wordfront es a2 a2-07
+el tiempo	Wetter<br><small>/ˈtjempo/</small><br><br>¿Qué tiempo hace hoy?<br><small>Wie ist das Wetter heute?</small>	wordfront es a2 a2-08
+el frío	Kälte<br><small>/ˈfɾi.o/</small><br><br>Por la mañana hace mucho frío.<br><small>Morgens ist es sehr kalt.</small>	wordfront es a2 a2-08
+llover	regnen<br><small>/ʝoˈbeɾ/</small><br><br>Aquí llueve a menudo.<br><small>Hier regnet es oft.</small>	wordfront es a2 a2-08
+nevar	schneien<br><small>/neˈbaɾ/</small><br><br>En mi ciudad nunca nieva.<br><small>In meiner Stadt schneit es nie.</small>	wordfront es a2 a2-08
+la primavera	Frühling<br><small>/pɾimaˈbeɾa/</small><br><br>En primavera suelo caminar por el parque.<br><small>Im Frühling gehe ich meistens im Park spazieren.</small>	wordfront es a2 a2-08
+el verano	Sommer<br><small>/beˈɾano/</small><br><br>En verano hace mucho calor aquí.<br><small>Im Sommer ist es hier sehr heiß.</small>	wordfront es a2 a2-08
+el otoño	Herbst<br><small>/oˈtoɲo/</small><br><br>En otoño llueve mucho en mi ciudad.<br><small>Im Herbst regnet es in meiner Stadt viel.</small>	wordfront es a2 a2-08
+el invierno	Winter<br><small>/inˈbjeɾno/</small><br><br>En invierno a veces nieva aquí.<br><small>Im Winter schneit es hier manchmal.</small>	wordfront es a2 a2-08
+doler	wehtun; schmerzen<br><small>/doˈleɾ/</small><br><br>Me duele la cabeza desde esta mañana.<br><small>Seit heute Morgen tut mir der Kopf weh.</small>	wordfront es a2 a2-09
+la cabeza	Kopf<br><small>/kaˈbesa/</small><br><br>Hoy me duele mucho la cabeza.<br><small>Heute tut mir der Kopf sehr weh.</small>	wordfront es a2 a2-09
+la garganta	Hals; Rachen<br><small>/ɡaɾˈɡanta/</small><br><br>Me duele la garganta y no puedo hablar bien.<br><small>Mein Hals tut weh und ich kann nicht gut sprechen.</small>	wordfront es a2 a2-09
+la espalda	Rücken<br><small>/esˈpalda/</small><br><br>A veces me duele la espalda después del trabajo.<br><small>Manchmal tut mir nach der Arbeit der Rücken weh.</small>	wordfront es a2 a2-09
+la pierna	Bein<br><small>/ˈpjeɾna/</small><br><br>Me duelen las piernas después de caminar mucho.<br><small>Nach langem Gehen tun mir die Beine weh.</small>	wordfront es a2 a2-09
+el pie	Fuß<br><small>/pje/</small><br><br>Con estos zapatos me duelen los pies.<br><small>In diesen Schuhen tun mir die Füße weh.</small>	wordfront es a2 a2-09
+la fiebre	Fieber<br><small>/ˈfjebɾe/</small><br><br>Tengo fiebre desde anoche.<br><small>Ich habe seit gestern Abend Fieber.</small>	wordfront es a2 a2-09
+deber	sollen<br><small>/deˈbeɾ/</small><br><br>Debe descansar en casa dos días.<br><small>Sie sollten sich zwei Tage zu Hause ausruhen.</small>	wordfront es a2 a2-09
+el tren	Zug<br><small>/tɾen/</small><br><br>El tren llega a las ocho y media.<br><small>Der Zug kommt um halb neun an.</small>	wordfront es a2 a2-11
+el billete	Fahrkarte<br><small>/biˈʝete/</small><br><br>¿Cuánto cuesta un billete de tren a Madrid?<br><small>Wie viel kostet eine Zugfahrkarte nach Madrid?</small>	wordfront es a2 a2-11
+salir	abfahren<br><small>/saˈliɾ/</small><br><br>El tren sale a las tres y cuarto.<br><small>Der Zug fährt um Viertel nach drei ab.</small>	wordfront es a2 a2-11
+de ida	für die einfache Fahrt<br><small>/de ˈida/</small><br><br>Quisiera un billete de ida a Toledo.<br><small>Ich hätte gern eine einfache Fahrkarte nach Toledo.</small>	wordfront es a2 a2-11
+de ida y vuelta	für die Hin- und Rückfahrt<br><small>/de ˈida i ˈbwelta/</small><br><br>Quería dos billetes de ida y vuelta, por favor.<br><small>Ich hätte bitte gern zwei Fahrkarten für die Hin- und Rückfahrt.</small>	wordfront es a2 a2-11
+la taquilla	Fahrkartenschalter<br><small>/taˈkiʝa/</small><br><br>¿A qué hora abre la taquilla de la estación?<br><small>Um wie viel Uhr öffnet der Fahrkartenschalter am Bahnhof?</small>	wordfront es a2 a2-11
+el andén	Bahnsteig<br><small>/anˈden/</small><br><br>El tren a Sevilla sale del andén dos.<br><small>Der Zug nach Sevilla fährt von Bahnsteig zwei ab.</small>	wordfront es a2 a2-11
+tomar	nehmen (Verkehrsmittel)<br><small>/toˈmaɾ/</small><br><br>Tomo el tren para ir al trabajo.<br><small>Ich nehme den Zug zur Arbeit.</small>	wordfront es a2 a2-12
+el autobús	Bus<br><small>/awtoˈbus/</small><br><br>Voy a la universidad en autobús.<br><small>Ich fahre mit dem Bus zur Universität.</small>	wordfront es a2 a2-12
+el metro	U-Bahn<br><small>/ˈmetɾo/</small><br><br>¿Dónde puedo tomar el metro?<br><small>Wo kann ich die U-Bahn nehmen?</small>	wordfront es a2 a2-12
+la línea	Linie<br><small>/ˈlinea/</small><br><br>¿Qué línea tomo para ir al centro?<br><small>Welche Linie nehme ich, um ins Stadtzentrum zu kommen?</small>	wordfront es a2 a2-12
+la parada	Haltestelle<br><small>/paˈɾada/</small><br><br>La parada de autobús está cerca del hotel.<br><small>Die Bushaltestelle ist in der Nähe des Hotels.</small>	wordfront es a2 a2-12
+cambiar	wechseln; umsteigen<br><small>/kamˈbjaɾ/</small><br><br>¿Dónde tengo que cambiar de línea?<br><small>Wo muss ich die Linie wechseln?</small>	wordfront es a2 a2-12
+bajar	aussteigen<br><small>/baˈxaɾ/</small><br><br>Bajo en la parada del museo.<br><small>Ich steige an der Haltestelle beim Museum aus.</small>	wordfront es a2 a2-12
+a pie	zu Fuß<br><small>/a ˈpje/</small><br><br>Voy a pie de la estación al hotel.<br><small>Ich gehe zu Fuß vom Bahnhof zum Hotel.</small>	wordfront es a2 a2-12
+reservar	buchen; reservieren<br><small>/reseɾˈbaɾ/</small><br><br>Quisiera reservar una habitación para el sábado.<br><small>Ich möchte ein Zimmer für Samstag buchen.</small>	wordfront es a2 a2-13
+la habitación	Zimmer<br><small>/abitaˈsjon/</small><br><br>¿Tiene una habitación libre para esta noche?<br><small>Haben Sie für heute Nacht ein Zimmer frei?</small>	wordfront es a2 a2-13
+individual	für eine Person; Einzel-<br><small>/indibiˈdwal/</small><br><br>Querría una habitación individual para dos noches.<br><small>Ich hätte gern ein Einzelzimmer für zwei Nächte.</small>	wordfront es a2 a2-13
+doble	für zwei Personen; Doppel-<br><small>/ˈdoble/</small><br><br>¿Cuánto cuesta una habitación doble?<br><small>Wie viel kostet ein Doppelzimmer?</small>	wordfront es a2 a2-13
+la cama	Bett<br><small>/ˈkama/</small><br><br>La habitación tiene dos camas individuales.<br><small>Das Zimmer hat zwei Einzelbetten.</small>	wordfront es a2 a2-13
+el desayuno	Frühstück<br><small>/desaˈʝuno/</small><br><br>Quisiera una habitación con desayuno.<br><small>Ich hätte gern ein Zimmer mit Frühstück.</small>	wordfront es a2 a2-13
+la reserva	Buchung; Reservierung<br><small>/reˈseɾba/</small><br><br>Tengo una reserva para tres noches.<br><small>Ich habe eine Reservierung für drei Nächte.</small>	wordfront es a2 a2-13
+confirmar	bestätigen<br><small>/konfiɾˈmaɾ/</small><br><br>¿Podría confirmar mi reserva, por favor?<br><small>Könnten Sie bitte meine Buchung bestätigen?</small>	wordfront es a2 a2-13
+la invitación	Einladung<br><small>/inbitaˈsjon/</small><br><br>Gracias por la invitación.<br><small>Danke für die Einladung.</small>	wordfront es a2 a2-14
+la fiesta	Feier; Party<br><small>/ˈfjesta/</small><br><br>La fiesta es el sábado en mi casa.<br><small>Die Party ist am Samstag bei mir zu Hause.</small>	wordfront es a2 a2-14
+venir	kommen<br><small>/beˈniɾ/</small><br><br>¿Puedes venir a mi casa mañana?<br><small>Kannst du morgen zu mir nach Hause kommen?</small>	wordfront es a2 a2-14
+conmigo	mit mir<br><small>/konˈmiɡo/</small><br><br>¿Quieres cenar conmigo el viernes?<br><small>Möchtest du am Freitag mit mir zu Abend essen?</small>	wordfront es a2 a2-14
+claro	natürlich; klar<br><small>/ˈklaɾo/</small><br><br>¡Claro! Me gusta bailar.<br><small>Klar! Ich tanze gern.</small>	wordfront es a2 a2-14
+lo siento	es tut mir leid<br><small>/lo ˈsjento/</small><br><br>Lo siento, hoy no puedo salir.<br><small>Es tut mir leid, ich kann heute nicht ausgehen.</small>	wordfront es a2 a2-14
+porque	weil<br><small>/ˈpoɾke/</small><br><br>No puedo ir porque tengo clase.<br><small>Ich kann nicht hingehen, weil ich Unterricht habe.</small>	wordfront es a2 a2-14
+otro día	an einem anderen Tag<br><small>/ˈotɾo ˈdi.a/</small><br><br>¿Podemos quedar otro día?<br><small>Können wir uns an einem anderen Tag treffen?</small>	wordfront es a2 a2-14
+¿De parte de quién?	Wer ist am Apparat?<br><small>/de ˈpaɾte de ˈkjen/</small><br><br>Buenos días. ¿De parte de quién?<br><small>Guten Morgen. Wer ist am Apparat?</small>	wordfront es a2 a2-16
+ocupado	beschäftigt<br><small>/okuˈpado/</small><br><br>El médico está ocupado ahora.<br><small>Der Arzt ist gerade beschäftigt.</small>	wordfront es a2 a2-16
+la reunión	Besprechung<br><small>/rewˈnjon/</small><br><br>Ana está en una reunión.<br><small>Ana ist in einer Besprechung.</small>	wordfront es a2 a2-16
+anotar	notieren<br><small>/anoˈtaɾ/</small><br><br>¿Anoto su número de teléfono?<br><small>Soll ich Ihre Telefonnummer notieren?</small>	wordfront es a2 a2-16
+la llamada	Anruf<br><small>/ʝaˈmada/</small><br><br>Tengo una llamada de mi hermana.<br><small>Ich habe einen Anruf von meiner Schwester.</small>	wordfront es a2 a2-16
+devolver	zurückgeben; einen Anruf erwidern<br><small>/debolˈbeɾ/</small><br><br>¿Puede devolver la llamada esta tarde?<br><small>Können Sie heute Nachmittag zurückrufen?</small>	wordfront es a2 a2-16
+luego	später<br><small>/ˈlweɡo/</small><br><br>Lo llamo luego.<br><small>Ich rufe ihn später an.</small>	wordfront es a2 a2-16
+perder	verlieren<br><small>/peɾˈdeɾ/</small><br><br>Ayer perdí mi teléfono en el metro.<br><small>Gestern habe ich mein Handy in der U-Bahn verloren.</small>	wordfront es a2 a2-17
+olvidar	vergessen<br><small>/olbiˈdaɾ/</small><br><br>Olvidé mi libro en casa.<br><small>Ich habe mein Buch zu Hause vergessen.</small>	wordfront es a2 a2-17
+la mochila	Rucksack<br><small>/moˈtʃila/</small><br><br>Mi mochila es negra y roja.<br><small>Mein Rucksack ist schwarz und rot.</small>	wordfront es a2 a2-17
+la cartera	Geldbörse<br><small>/kaɾˈteɾa/</small><br><br>Dejé mi cartera en el hotel.<br><small>Ich habe meine Geldbörse im Hotel gelassen.</small>	wordfront es a2 a2-17
+la llave	Schlüssel<br><small>/ˈʝabe/</small><br><br>Perdí la llave de mi habitación.<br><small>Ich habe meinen Zimmerschlüssel verloren.</small>	wordfront es a2 a2-17
+el pasaporte	Reisepass<br><small>/pasaˈpoɾte/</small><br><br>¿Tienes tu pasaporte en la mochila?<br><small>Hast du deinen Reisepass im Rucksack?</small>	wordfront es a2 a2-17
+encontrar	finden<br><small>/enkonˈtɾaɾ/</small><br><br>No encuentro mi cartera.<br><small>Ich finde meine Geldbörse nicht.</small>	wordfront es a2 a2-17
+primero	zuerst<br><small>/pɾiˈmeɾo/</small><br><br>Primero corta el pan.<br><small>Schneide zuerst das Brot.</small>	wordfront es a2 a2-18
+cortar	schneiden<br><small>/koɾˈtaɾ/</small><br><br>Corta la manzana en dos.<br><small>Schneide den Apfel in zwei Hälften.</small>	wordfront es a2 a2-18
+poner	stellen; legen<br><small>/poˈneɾ/</small><br><br>Pon el queso en el pan.<br><small>Lege den Käse auf das Brot.</small>	wordfront es a2 a2-18
+añadir	hinzufügen<br><small>/aɲaˈdiɾ/</small><br><br>Añade un poco de leche al café.<br><small>Gib etwas Milch in den Kaffee.</small>	wordfront es a2 a2-18
+al final	zum Schluss<br><small>/al fiˈnal/</small><br><br>Al final añade el queso.<br><small>Gib zum Schluss den Käse dazu.</small>	wordfront es a2 a2-18
+la taza	Tasse<br><small>/ˈtasa/</small><br><br>Pon la taza aquí, por favor.<br><small>Stell die Tasse bitte hierhin.</small>	wordfront es a2 a2-18
+el botón	Knopf; Taste<br><small>/boˈton/</small><br><br>El botón rojo está a la derecha.<br><small>Der rote Knopf ist rechts.</small>	wordfront es a2 a2-18
+pulsar	drücken<br><small>/pulˈsaɾ/</small><br><br>Pulsa el botón negro.<br><small>Drücke den schwarzen Knopf.</small>	wordfront es a2 a2-18
+el aviso	Hinweis; Mitteilung<br><small>/aˈbiso/</small><br><br>Hay un aviso en la puerta del museo.<br><small>An der Tür des Museums hängt ein Hinweis.</small>	wordfront es a2 a2-19
+la entrada	Eingang<br><small>/enˈtɾada/</small><br><br>La entrada del museo está a la derecha.<br><small>Der Eingang des Museums ist rechts.</small>	wordfront es a2 a2-19
+la salida	Ausgang<br><small>/saˈlida/</small><br><br>La salida está cerca de la taquilla.<br><small>Der Ausgang ist in der Nähe des Fahrkartenschalters.</small>	wordfront es a2 a2-19
+la puerta	Tür<br><small>/ˈpweɾta/</small><br><br>Hay que cerrar la puerta al salir.<br><small>Beim Hinausgehen muss man die Tür schließen.</small>	wordfront es a2 a2-19
+entrar	hineingehen; betreten<br><small>/enˈtɾaɾ/</small><br><br>No se puede entrar con comida.<br><small>Man darf kein Essen mit hineinbringen.</small>	wordfront es a2 a2-19
+fumar	rauchen<br><small>/fuˈmaɾ/</small><br><br>No se puede fumar en el tren.<br><small>Im Zug darf man nicht rauchen.</small>	wordfront es a2 a2-19
+prohibido	verboten<br><small>/pɾoiˈbido/</small><br><br>Prohibido comer en el museo.<br><small>Essen im Museum verboten.</small>	wordfront es a2 a2-19
+hacer	machen; tun<br><small>/aˈseɾ/</small><br><br>Ayer hice una excursión con mi familia.<br><small>Gestern habe ich mit meiner Familie einen Ausflug gemacht.</small>	wordfront es a2 a2-21
+ver	sehen; anschauen<br><small>/beɾ/</small><br><br>Anoche vi una película muy interesante.<br><small>Gestern Abend habe ich einen sehr interessanten Film gesehen.</small>	wordfront es a2 a2-21
+la excursión	Ausflug<br><small>/ekskuɾˈsjon/</small><br><br>El sábado hice una excursión al lago.<br><small>Am Samstag habe ich einen Ausflug zum See gemacht.</small>	wordfront es a2 a2-21
+la foto	Foto<br><small>/ˈfoto/</small><br><br>Hice una foto del puente.<br><small>Ich habe ein Foto von der Brücke gemacht.</small>	wordfront es a2 a2-21
+el lago	See<br><small>/ˈlaɡo/</small><br><br>El lago está cerca de la ciudad.<br><small>Der See liegt in der Nähe der Stadt.</small>	wordfront es a2 a2-21
+el barco	Boot; Schiff<br><small>/ˈbaɾko/</small><br><br>Vi dos barcos en el lago.<br><small>Ich habe zwei Boote auf dem See gesehen.</small>	wordfront es a2 a2-21
+el pato	Ente<br><small>/ˈpato/</small><br><br>En el parque vi tres patos.<br><small>Im Park habe ich drei Enten gesehen.</small>	wordfront es a2 a2-21
+la infancia	Kindheit<br><small>/inˈfansja/</small><br><br>Mi infancia en Chile fue muy bonita.<br><small>Meine Kindheit in Chile war sehr schön.</small>	wordfront es a2 a2-22
+pequeño	klein; jung<br><small>/peˈkeɲo/</small><br><br>Cuando era pequeño, vivía cerca de la playa.<br><small>Als ich klein war, wohnte ich in der Nähe des Strandes.</small>	wordfront es a2 a2-22
+jugar	spielen<br><small>/xuˈɡaɾ/</small><br><br>Los sábados jugaba con mis amigos en el parque.<br><small>Samstags spielte ich mit meinen Freunden im Park.</small>	wordfront es a2 a2-22
+la pelota	Ball<br><small>/peˈlota/</small><br><br>Mi hermano tenía una pelota roja.<br><small>Mein Bruder hatte einen roten Ball.</small>	wordfront es a2 a2-22
+el patio	Hof; Schulhof<br><small>/ˈpatjo/</small><br><br>En verano cenábamos en el patio de casa.<br><small>Im Sommer aßen wir abends im Hof zu Hause.</small>	wordfront es a2 a2-22
+la escuela	Schule<br><small>/esˈkwela/</small><br><br>Mi escuela estaba cerca de la plaza.<br><small>Meine Schule war in der Nähe des Platzes.</small>	wordfront es a2 a2-22
+la bicicleta	Fahrrad<br><small>/bisiˈkleta/</small><br><br>Antes iba a la escuela en bicicleta.<br><small>Früher fuhr ich mit dem Fahrrad zur Schule.</small>	wordfront es a2 a2-22
+nacer	geboren werden<br><small>/naˈseɾ/</small><br><br>Nací en México en 1995.<br><small>Ich wurde 1995 in Mexiko geboren.</small>	wordfront es a2 a2-23
+mudarse	umziehen<br><small>/muˈdaɾse/</small><br><br>Me mudé a Madrid hace tres años.<br><small>Ich bin vor drei Jahren nach Madrid gezogen.</small>	wordfront es a2 a2-23
+empezar	anfangen<br><small>/empeˈsaɾ/</small><br><br>Empecé a estudiar medicina en 2018.<br><small>Ich habe 2018 angefangen, Medizin zu studieren.</small>	wordfront es a2 a2-23
+terminar	beenden<br><small>/teɾmiˈnaɾ/</small><br><br>Terminé mis estudios en 2020.<br><small>Ich habe 2020 meine Ausbildung abgeschlossen.</small>	wordfront es a2 a2-23
+el estudio	Lernen; Ausbildung oder Studium (meist im Plural)<br><small>/esˈtudjo/</small><br><br>Empecé mis estudios de medicina en Chile.<br><small>Ich habe mein Medizinstudium in Chile begonnen.</small>	wordfront es a2 a2-23
+graduarse	einen Abschluss machen<br><small>/ɡɾaˈdwaɾse/</small><br><br>Me gradué de la universidad en 2021.<br><small>Ich habe 2021 meinen Universitätsabschluss gemacht.</small>	wordfront es a2 a2-23
+el empleo	Arbeitsstelle; Job<br><small>/emˈpleo/</small><br><br>Encontré un empleo en una empresa de Madrid.<br><small>Ich habe eine Stelle bei einem Unternehmen in Madrid gefunden.</small>	wordfront es a2 a2-23
+alguna vez	schon einmal<br><small>/alˈɡuna ˈbes/</small><br><br>¿Has visitado alguna vez México?<br><small>Hast du schon einmal Mexiko besucht?</small>	wordfront es a2 a2-24
+viajar	reisen<br><small>/bjaˈxaɾ/</small><br><br>He viajado a Chile con mi familia.<br><small>Ich bin mit meiner Familie nach Chile gereist.</small>	wordfront es a2 a2-24
+el avión	Flugzeug<br><small>/aˈbjon/</small><br><br>Mi hermano nunca ha viajado en avión.<br><small>Mein Bruder ist noch nie mit dem Flugzeug gereist.</small>	wordfront es a2 a2-24
+nadar	schwimmen<br><small>/naˈdaɾ/</small><br><br>¿Has nadado alguna vez en un lago?<br><small>Bist du schon einmal in einem See geschwommen?</small>	wordfront es a2 a2-24
+el mar	Meer<br><small>/maɾ/</small><br><br>Me gusta nadar en el mar.<br><small>Ich schwimme gern im Meer.</small>	wordfront es a2 a2-24
+probar	probieren; kosten<br><small>/pɾoˈbaɾ/</small><br><br>Nunca he probado este queso.<br><small>Ich habe diesen Käse noch nie probiert.</small>	wordfront es a2 a2-24
+la paella	Paella; ein spanisches Reisgericht<br><small>/paˈeʝa/</small><br><br>He comido paella en Madrid.<br><small>Ich habe in Madrid Paella gegessen.</small>	wordfront es a2 a2-24
+dentro de	in (einer bestimmten Zeit)<br><small>/ˈdentɾo de/</small><br><br>Voy a empezar las clases dentro de dos semanas.<br><small>In zwei Wochen fange ich mit dem Unterricht an.</small>	wordfront es a2 a2-26
+el año que viene	nächstes Jahr<br><small>/el ˈaɲo ke ˈbjene/</small><br><br>Estudiaré medicina el año que viene.<br><small>Nächstes Jahr werde ich Medizin studieren.</small>	wordfront es a2 a2-26
+pronto	bald<br><small>/ˈpɾonto/</small><br><br>Mi hermana va a terminar sus estudios pronto.<br><small>Meine Schwester wird bald ihr Studium abschließen.</small>	wordfront es a2 a2-26
+casarse	heiraten<br><small>/kaˈsaɾse/</small><br><br>Ana y Luis van a casarse en verano.<br><small>Ana und Luis wollen im Sommer heiraten.</small>	wordfront es a2 a2-26
+la boda	Hochzeit<br><small>/ˈboda/</small><br><br>La boda será en la playa.<br><small>Die Hochzeit wird am Strand stattfinden.</small>	wordfront es a2 a2-26
+organizar	organisieren<br><small>/oɾɡaniˈsaɾ/</small><br><br>Vamos a organizar una fiesta para toda la familia.<br><small>Wir werden eine Feier für die ganze Familie organisieren.</small>	wordfront es a2 a2-26
+ahorrar	Geld sparen<br><small>/aoˈraɾ/</small><br><br>Voy a ahorrar para un viaje a México.<br><small>Ich werde für eine Reise nach Mexiko sparen.</small>	wordfront es a2 a2-26
+parecer	scheinen<br><small>/paɾeˈseɾ/</small><br><br>Me parece que este hotel es muy caro.<br><small>Ich finde, dass dieses Hotel sehr teuer ist.</small>	wordfront es a2 a2-27
+la opinión	Meinung<br><small>/opiˈnjon/</small><br><br>En mi opinión, el tren es más cómodo.<br><small>Meiner Meinung nach ist der Zug bequemer.</small>	wordfront es a2 a2-27
+el ruido	Lärm; Geräusch<br><small>/ˈrwido/</small><br><br>No me gusta el ruido del tráfico.<br><small>Ich mag den Verkehrslärm nicht.</small>	wordfront es a2 a2-27
+ruidoso	laut; lärmend<br><small>/rwiˈdoso/</small><br><br>Esta calle es muy ruidosa por la noche.<br><small>Diese Straße ist nachts sehr laut.</small>	wordfront es a2 a2-27
+demasiado	zu; zu viel<br><small>/demaˈsjado/</small><br><br>Estos zapatos son demasiado caros.<br><small>Diese Schuhe sind zu teuer.</small>	wordfront es a2 a2-27
+agradable	angenehm<br><small>/aɡɾaˈdable/</small><br><br>Me gusta caminar aquí porque es un lugar agradable.<br><small>Ich gehe hier gern spazieren, weil es ein angenehmer Ort ist.</small>	wordfront es a2 a2-27
+la ayuda	Hilfe<br><small>/aˈʝuda/</small><br><br>Muchas gracias por tu ayuda.<br><small>Vielen Dank für deine Hilfe.</small>	wordfront es a2 a2-28
+esperar	warten<br><small>/espeˈɾaɾ/</small><br><br>Gracias por esperar aquí conmigo.<br><small>Danke, dass du hier mit mir wartest.</small>	wordfront es a2 a2-28
+perdonar	verzeihen; entschuldigen<br><small>/peɾdoˈnaɾ/</small><br><br>Perdona por llamar tan temprano.<br><small>Entschuldige, dass ich so früh anrufe.</small>	wordfront es a2 a2-28
+el retraso	Verspätung<br><small>/reˈtɾaso/</small><br><br>Perdona por el retraso de esta mañana.<br><small>Entschuldige die Verspätung heute Morgen.</small>	wordfront es a2 a2-28
+la paciencia	Geduld<br><small>/paˈsjensja/</small><br><br>Gracias por tu paciencia, Ana.<br><small>Danke für deine Geduld, Ana.</small>	wordfront es a2 a2-28
+de nada	gern geschehen<br><small>/de ˈnada/</small><br><br>—Gracias por el café. —De nada.<br><small>„Danke für den Kaffee.“ „Gern geschehen.“</small>	wordfront es a2 a2-28
+no pasa nada	macht nichts; kein Problem<br><small>/no ˈpasa ˈnada/</small><br><br>—Perdona por el ruido. —No pasa nada.<br><small>„Entschuldige den Lärm.“ „Macht nichts.“</small>	wordfront es a2 a2-28
+el correo electrónico	E-Mail<br><small>/koˈreo elekˈtɾoniko/</small><br><br>Hoy tengo dos correos electrónicos de mi hermana.<br><small>Heute habe ich zwei E-Mails von meiner Schwester.</small>	wordfront es a2 a2-29
+escribir	schreiben<br><small>/eskɾiˈbiɾ/</small><br><br>Te escribo desde México.<br><small>Ich schreibe dir aus Mexiko.</small>	wordfront es a2 a2-29
+contar	erzählen<br><small>/konˈtaɾ/</small><br><br>Quiero contarte algo interesante.<br><small>Ich möchte dir etwas Interessantes erzählen.</small>	wordfront es a2 a2-29
+la noticia	Neuigkeit<br><small>/noˈtisja/</small><br><br>¡Tengo una buena noticia!<br><small>Ich habe eine gute Nachricht!</small>	wordfront es a2 a2-29
+enviar	schicken<br><small>/enˈbjaɾ/</small><br><br>Te envío una foto de mi nueva casa.<br><small>Ich schicke dir ein Foto von meinem neuen Zuhause.</small>	wordfront es a2 a2-29
+responder	antworten<br><small>/responˈdeɾ/</small><br><br>¿Puedes responder a mi correo esta semana?<br><small>Kannst du diese Woche auf meine E-Mail antworten?</small>	wordfront es a2 a2-29
+la respuesta	Antwort<br><small>/resˈpwesta/</small><br><br>Espero tu respuesta.<br><small>Ich freue mich auf deine Antwort.</small>	wordfront es a2 a2-29
+de repente	plötzlich<br><small>/de reˈpente/</small><br><br>De repente, empezó a llover.<br><small>Plötzlich fing es an zu regnen.</small>	wordfront es b1 b1-01
+oír	hören<br><small>/oˈiɾ/</small><br><br>Anoche oí un ruido en la calle.<br><small>Gestern Abend hörte ich ein Geräusch auf der Straße.</small>	wordfront es b1 b1-01
+el grito	Schrei<br><small>/ˈɡɾito/</small><br><br>Oí un grito cerca de la estación.<br><small>Ich hörte einen Schrei in der Nähe des Bahnhofs.</small>	wordfront es b1 b1-01
+aparecer	auftauchen; erscheinen<br><small>/apaɾeˈseɾ/</small><br><br>De repente, apareció mi hermano en la puerta.<br><small>Plötzlich stand mein Bruder in der Tür.</small>	wordfront es b1 b1-01
+el perro	Hund<br><small>/ˈpero/</small><br><br>Un perro pequeño jugaba con una pelota en el parque.<br><small>Ein kleiner Hund spielte im Park mit einem Ball.</small>	wordfront es b1 b1-01
+correr	laufen; rennen<br><small>/koˈrer/</small><br><br>Corrí hasta la parada, pero perdí el autobús.<br><small>Ich rannte zur Haltestelle, aber ich verpasste den Bus.</small>	wordfront es b1 b1-01
+el susto	Schreck<br><small>/ˈsusto/</small><br><br>¡Qué susto! No te vi entrar.<br><small>Was für ein Schreck! Ich habe dich gar nicht hereinkommen sehen.</small>	wordfront es b1 b1-01
+contento	froh; zufrieden<br><small>/konˈtento/</small><br><br>Estoy muy contenta porque mi hermana viene mañana.<br><small>Ich bin sehr froh, weil meine Schwester morgen kommt.</small>	wordfront es b1 b1-02
+sorprendido	überrascht<br><small>/soɾpɾenˈdido/</small><br><br>Estamos sorprendidos por la noticia de tu boda.<br><small>Wir sind überrascht über die Nachricht von deiner Hochzeit.</small>	wordfront es b1 b1-02
+preocupado	besorgt<br><small>/pɾeokuˈpado/</small><br><br>Estoy preocupada porque mi hijo tiene fiebre.<br><small>Ich bin besorgt, weil mein Sohn Fieber hat.</small>	wordfront es b1 b1-02
+enojado	wütend; verärgert<br><small>/enoˈxado/</small><br><br>Mi hermano está enojado conmigo porque perdí sus llaves.<br><small>Mein Bruder ist wütend auf mich, weil ich seine Schlüssel verloren habe.</small>	wordfront es b1 b1-02
+nervioso	nervös; unruhig<br><small>/neɾˈbjoso/</small><br><br>Hablar por teléfono en inglés me pone nervioso.<br><small>Auf Englisch zu telefonieren macht mich nervös.</small>	wordfront es b1 b1-02
+triste	traurig<br><small>/ˈtɾiste/</small><br><br>Ver las fotos de mi perro me pone triste.<br><small>Die Fotos von meinem Hund zu sehen macht mich traurig.</small>	wordfront es b1 b1-02
+alegrar	jemanden freuen; jemandem Freude machen<br><small>/aleˈɡɾaɾ/</small><br><br>Me alegra poder pasar el fin de semana contigo.<br><small>Ich freue mich, dass ich das Wochenende mit dir verbringen kann.</small>	wordfront es b1 b1-02
+ya	schon; bereits<br><small>/ˈʝa/</small><br><br>Cuando llamaste, ya habíamos salido de casa.<br><small>Als du angerufen hast, waren wir schon von zu Hause losgegangen.</small>	wordfront es b1 b1-03
+antes	vorher; früher<br><small>/ˈantes/</small><br><br>El tren había salido diez minutos antes.<br><small>Der Zug war zehn Minuten vorher abgefahren.</small>	wordfront es b1 b1-03
+la maleta	Koffer<br><small>/maˈleta/</small><br><br>Dejamos las maletas en el hotel y fuimos a la playa.<br><small>Wir ließen die Koffer im Hotel und gingen zum Strand.</small>	wordfront es b1 b1-03
+el destino	Reiseziel<br><small>/desˈtino/</small><br><br>Al final, llegamos a nuestro destino a medianoche.<br><small>Schließlich erreichten wir unser Reiseziel um Mitternacht.</small>	wordfront es b1 b1-03
+el trayecto	Strecke; Fahrt<br><small>/tɾaˈʝekto/</small><br><br>Durante el trayecto en tren, vimos el mar.<br><small>Während der Zugfahrt sahen wir das Meer.</small>	wordfront es b1 b1-03
+el pasajero	Fahrgast; Passagier<br><small>/pasaˈxeɾo/</small><br><br>Los pasajeros esperaban en el andén.<br><small>Die Fahrgäste warteten auf dem Bahnsteig.</small>	wordfront es b1 b1-03
+subir	einsteigen; an Bord gehen<br><small>/suˈbiɾ/</small><br><br>Subimos al autobús con las maletas.<br><small>Wir stiegen mit den Koffern in den Bus.</small>	wordfront es b1 b1-03
+la historia	Geschichte<br><small>/isˈtoɾja/</small><br><br>El libro cuenta la historia de dos hermanas.<br><small>Das Buch erzählt die Geschichte von zwei Schwestern.</small>	wordfront es b1 b1-04
+el protagonista	Hauptfigur<br><small>/pɾotaɡoˈnista/</small><br><br>La protagonista es una profesora que vive cerca del mar.<br><small>Die Hauptfigur ist eine Lehrerin, die am Meer wohnt.</small>	wordfront es b1 b1-04
+el secreto	Geheimnis<br><small>/seˈkɾeto/</small><br><br>Su hermano tiene un secreto que nunca cuenta.<br><small>Ihr Bruder hat ein Geheimnis, das er nie verrät.</small>	wordfront es b1 b1-04
+descubrir	entdecken; herausfinden<br><small>/deskuˈbɾiɾ/</small><br><br>Al final, Ana descubre quién es su padre.<br><small>Am Ende findet Ana heraus, wer ihr Vater ist.</small>	wordfront es b1 b1-04
+la carta	Brief<br><small>/ˈkaɾta/</small><br><br>En una maleta encuentra una carta de su madre.<br><small>In einem Koffer findet sie einen Brief von ihrer Mutter.</small>	wordfront es b1 b1-04
+la escena	Szene<br><small>/eˈsena/</small><br><br>Me gustó mucho la escena del tren.<br><small>Die Szene im Zug hat mir sehr gut gefallen.</small>	wordfront es b1 b1-04
+emocionar	berühren; bewegen<br><small>/emosjoˈnaɾ/</small><br><br>Me emocionó la escena en la que las hermanas se abrazan.<br><small>Die Szene, in der sich die Schwestern umarmen, hat mich berührt.</small>	wordfront es b1 b1-04
+el sueño	Traum; Wunschtraum<br><small>/ˈsweɲo/</small><br><br>Mi sueño es vivir cerca del mar.<br><small>Mein Traum ist es, am Meer zu leben.</small>	wordfront es b1 b1-06
+la meta	Ziel<br><small>/ˈmeta/</small><br><br>Mi meta para este año es hablar mejor español.<br><small>Mein Ziel für dieses Jahr ist es, besser Spanisch zu sprechen.</small>	wordfront es b1 b1-06
+cumplir	erfüllen; verwirklichen<br><small>/kumˈpliɾ/</small><br><br>Espero cumplir mi sueño de viajar a Chile.<br><small>Ich hoffe, mir meinen Traum von einer Reise nach Chile zu erfüllen.</small>	wordfront es b1 b1-06
+alcanzar	erreichen<br><small>/alkanˈsaɾ/</small><br><br>Para alcanzar mi meta, estudio inglés todos los días.<br><small>Um mein Ziel zu erreichen, lerne ich jeden Tag Englisch.</small>	wordfront es b1 b1-06
+aprender	lernen<br><small>/apɾenˈdeɾ/</small><br><br>Me gustaría aprender a nadar para disfrutar más del mar.<br><small>Ich würde gern schwimmen lernen, um das Meer mehr genießen zu können.</small>	wordfront es b1 b1-06
+enseñar	unterrichten; beibringen<br><small>/enseˈɲaɾ/</small><br><br>Querría enseñar español en una escuela de mi barrio.<br><small>Ich würde gern an einer Schule in meinem Viertel Spanisch unterrichten.</small>	wordfront es b1 b1-06
+el cambio	Veränderung<br><small>/ˈkambjo/</small><br><br>Este año ha habido muchos cambios en mi vida.<br><small>Dieses Jahr hat sich in meinem Leben viel verändert.</small>	wordfront es b1 b1-07
+la rutina	Tagesablauf; Routine<br><small>/ruˈtina/</small><br><br>Mi rutina ha cambiado desde que trabajo en casa.<br><small>Mein Tagesablauf hat sich geändert, seit ich zu Hause arbeite.</small>	wordfront es b1 b1-07
+el hábito	Gewohnheit<br><small>/ˈabito/</small><br><br>Ahora tengo el hábito de caminar después de cenar.<br><small>Jetzt habe ich die Gewohnheit, nach dem Abendessen spazieren zu gehen.</small>	wordfront es b1 b1-07
+lejos de	weit entfernt von<br><small>/ˈlexos de/</small><br><br>Antes vivíamos lejos de la estación.<br><small>Früher wohnten wir weit vom Bahnhof entfernt.</small>	wordfront es b1 b1-07
+tardar	Zeit brauchen<br><small>/taɾˈdaɾ/</small><br><br>Antes tardaba una hora en llegar al trabajo.<br><small>Früher brauchte ich eine Stunde bis zur Arbeit.</small>	wordfront es b1 b1-07
+necesitar	brauchen<br><small>/nesesiˈtaɾ/</small><br><br>Ahora trabajo en casa y ya no necesito el autobús.<br><small>Jetzt arbeite ich zu Hause und brauche den Bus nicht mehr.</small>	wordfront es b1 b1-07
+ya no	nicht mehr<br><small>/ʝa ˈno/</small><br><br>Mi hermana ya no vive en esta ciudad.<br><small>Meine Schwester wohnt nicht mehr in dieser Stadt.</small>	wordfront es b1 b1-07
+decir	sagen; mitteilen<br><small>/deˈsiɾ/</small><br><br>Luis dice que llega a las ocho.<br><small>Luis sagt, dass er um acht Uhr ankommt.</small>	wordfront es b1 b1-08
+preguntar	fragen<br><small>/pɾeɡunˈtaɾ/</small><br><br>Mi hermana preguntó si tenías tiempo.<br><small>Meine Schwester hat gefragt, ob du Zeit hattest.</small>	wordfront es b1 b1-08
+si	ob<br><small>/si/</small><br><br>Pedro pregunta si la tienda está abierta.<br><small>Pedro fragt, ob das Geschäft geöffnet ist.</small>	wordfront es b1 b1-08
+el recado	auszurichtende Nachricht<br><small>/reˈkado/</small><br><br>Tu madre llamó y dejó un recado para ti.<br><small>Deine Mutter hat angerufen und eine Nachricht für dich hinterlassen.</small>	wordfront es b1 b1-08
+el compañero	Kollege; Mitschüler<br><small>/kompaˈɲeɾo/</small><br><br>Un compañero de trabajo dejó un mensaje para ti.<br><small>Ein Arbeitskollege hat eine Nachricht für dich hinterlassen.</small>	wordfront es b1 b1-08
+urgente	dringend<br><small>/uɾˈxente/</small><br><br>La médica dijo que la llamada era urgente.<br><small>Die Ärztin sagte, dass der Anruf dringend war.</small>	wordfront es b1 b1-08
+repetir	wiederholen<br><small>/repeˈtiɾ/</small><br><br>¿Puedes repetir el número de teléfono, por favor?<br><small>Kannst du bitte die Telefonnummer wiederholen?</small>	wordfront es b1 b1-08
+la sorpresa	Überraschung<br><small>/soɾˈpɾesa/</small><br><br>¡Qué sorpresa! Creía que estabas en México.<br><small>Was für eine Überraschung! Ich dachte, du wärst in Mexiko.</small>	wordfront es b1 b1-09
+la pena	Bedauern; Traurigkeit<br><small>/ˈpena/</small><br><br>¡Qué pena! ¿Ya no puedes venir a la boda?<br><small>Wie schade! Kannst du jetzt doch nicht zur Hochzeit kommen?</small>	wordfront es b1 b1-09
+la alegría	Freude<br><small>/aleˈɡɾia/</small><br><br>¡Qué alegría! ¡Vamos a trabajar en la misma oficina!<br><small>Wie schön! Wir werden im selben Büro arbeiten!</small>	wordfront es b1 b1-09
+el alivio	Erleichterung<br><small>/aˈlibjo/</small><br><br>¡Qué alivio! ¡Ya encontraron a mi perro!<br><small>Was für eine Erleichterung! Sie haben meinen Hund gefunden!</small>	wordfront es b1 b1-09
+la suerte	Glück<br><small>/ˈsweɾte/</small><br><br>¡Qué suerte! Encontraste un apartamento cerca del trabajo.<br><small>Was für ein Glück! Du hast eine Wohnung in der Nähe deiner Arbeit gefunden.</small>	wordfront es b1 b1-09
+increíble	unglaublich<br><small>/inkɾeˈible/</small><br><br>¡Qué increíble! ¿Aprendiste español en seis meses?<br><small>Wie unglaublich! Du hast in sechs Monaten Spanisch gelernt?</small>	wordfront es b1 b1-09
+la reclamación	Reklamation; Beschwerde<br><small>/reklamaˈsjon/</small><br><br>Quisiera hacer una reclamación sobre mi reserva.<br><small>Ich möchte mich über meine Buchung beschweren.</small>	wordfront es b1 b1-11
+el defecto	Mangel; Fehler<br><small>/deˈfekto/</small><br><br>Esta camisa tiene un defecto en la espalda.<br><small>Dieses Hemd hat am Rücken einen Fehler.</small>	wordfront es b1 b1-11
+funcionar	funktionieren<br><small>/funsjoˈnaɾ/</small><br><br>El botón del teléfono ya no funciona.<br><small>Die Taste am Telefon funktioniert nicht mehr.</small>	wordfront es b1 b1-11
+reparar	reparieren<br><small>/repaˈɾaɾ/</small><br><br>¿Cuánto tardan en reparar una bicicleta?<br><small>Wie lange brauchen Sie, um ein Fahrrad zu reparieren?</small>	wordfront es b1 b1-11
+el reembolso	Rückerstattung<br><small>/reemˈbolso/</small><br><br>Prefiero un reembolso porque ya no necesito el teléfono.<br><small>Ich hätte lieber eine Rückerstattung, weil ich das Telefon nicht mehr brauche.</small>	wordfront es b1 b1-11
+el recibo	Quittung; Kassenbon<br><small>/reˈsibo/</small><br><br>Aquí tiene el recibo de la compra.<br><small>Hier ist der Kassenbon für den Einkauf.</small>	wordfront es b1 b1-11
+cobrar	berechnen; in Rechnung stellen<br><small>/koˈbɾaɾ/</small><br><br>Me cobraron dos veces el desayuno.<br><small>Mir wurde das Frühstück zweimal berechnet.</small>	wordfront es b1 b1-11
+cancelar	absagen; streichen<br><small>/kanseˈlaɾ/</small><br><br>Han cancelado el tren de las diez.<br><small>Der Zug um zehn Uhr wurde gestrichen.</small>	wordfront es b1 b1-12
+el vuelo	Flug<br><small>/ˈbwelo/</small><br><br>¿A qué hora sale el próximo vuelo a México?<br><small>Wann geht der nächste Flug nach Mexiko?</small>	wordfront es b1 b1-12
+el equipaje	Gepäck<br><small>/ekiˈpaxe/</small><br><br>Mi equipaje no ha llegado en este vuelo.<br><small>Mein Gepäck ist mit diesem Flug nicht angekommen.</small>	wordfront es b1 b1-12
+el mostrador	Schalter<br><small>/mostɾaˈdoɾ/</small><br><br>¿Dónde está el mostrador de la aerolínea?<br><small>Wo ist der Schalter der Fluggesellschaft?</small>	wordfront es b1 b1-12
+la aerolínea	Fluggesellschaft<br><small>/aeɾoˈlinea/</small><br><br>La aerolínea me ha ofrecido otro vuelo para mañana.<br><small>Die Fluggesellschaft hat mir für morgen einen anderen Flug angeboten.</small>	wordfront es b1 b1-12
+la conexión	Anschluss; Anschlussverbindung<br><small>/konekˈsjon/</small><br><br>Perdí la conexión porque el avión llegó con retraso.<br><small>Ich habe meinen Anschluss verpasst, weil das Flugzeug Verspätung hatte.</small>	wordfront es b1 b1-12
+avisar	benachrichtigen; Bescheid geben<br><small>/abiˈsaɾ/</small><br><br>¿Me pueden avisar por teléfono si encuentran mi maleta?<br><small>Können Sie mich telefonisch benachrichtigen, wenn Sie meinen Koffer finden?</small>	wordfront es b1 b1-12
+la entrevista	Vorstellungsgespräch; Interview<br><small>/entɾeˈbista/</small><br><br>Mañana tengo una entrevista de trabajo en un hotel.<br><small>Morgen habe ich ein Vorstellungsgespräch in einem Hotel.</small>	wordfront es b1 b1-13
+el puesto	Stelle; Position<br><small>/ˈpwesto/</small><br><br>¿Por qué quiere este puesto?<br><small>Warum möchten Sie diese Stelle haben?</small>	wordfront es b1 b1-13
+la experiencia	Erfahrung; Berufserfahrung<br><small>/ekspeˈɾjensja/</small><br><br>Tengo tres años de experiencia en hoteles.<br><small>Ich habe drei Jahre Berufserfahrung in der Hotellerie.</small>	wordfront es b1 b1-13
+llevar	etwas seit einer bestimmten Zeit tun<br><small>/ʝeˈbaɾ/</small><br><br>Llevo dos años trabajando en esta empresa.<br><small>Ich arbeite seit zwei Jahren in diesem Unternehmen.</small>	wordfront es b1 b1-13
+saber	etwas können; wissen, wie man etwas macht<br><small>/saˈbeɾ/</small><br><br>Sé organizar reuniones y escribir correos electrónicos en inglés.<br><small>Ich kann Besprechungen organisieren und E-Mails auf Englisch schreiben.</small>	wordfront es b1 b1-13
+atender	bedienen; betreuen<br><small>/atenˈdeɾ/</small><br><br>Me gusta atender a los clientes por teléfono.<br><small>Ich betreue Kunden gern am Telefon.</small>	wordfront es b1 b1-13
+el cliente	Kunde<br><small>/ˈkljente/</small><br><br>Los clientes del hotel a menudo preguntan por el desayuno.<br><small>Die Hotelgäste fragen oft nach dem Frühstück.</small>	wordfront es b1 b1-13
+interesar	interessieren<br><small>/inteɾeˈsaɾ/</small><br><br>Me interesa este puesto porque me gusta trabajar con gente.<br><small>Diese Stelle interessiert mich, weil ich gern mit Menschen arbeite.</small>	wordfront es b1 b1-13
+la tos	Husten<br><small>/tos/</small><br><br>Tengo mucha tos por la noche desde hace tres días.<br><small>Seit drei Tagen habe ich nachts starken Husten.</small>	wordfront es b1 b1-14
+el dolor	Schmerz<br><small>/doˈloɾ/</small><br><br>El dolor de espalda empezó ayer por la tarde.<br><small>Die Rückenschmerzen haben gestern Nachmittag angefangen.</small>	wordfront es b1 b1-14
+mareado	schwindelig<br><small>/maɾeˈado/</small><br><br>Esta mañana me levanté y estaba un poco mareada.<br><small>Als ich heute Morgen aufstand, war mir ein bisschen schwindelig.</small>	wordfront es b1 b1-14
+la pastilla	Tablette<br><small>/pasˈtiʝa/</small><br><br>¿Tengo que tomar la pastilla antes o después de desayunar?<br><small>Muss ich die Tablette vor oder nach dem Frühstück einnehmen?</small>	wordfront es b1 b1-14
+beber	trinken<br><small>/beˈbeɾ/</small><br><br>Me duele la garganta cuando bebo algo frío.<br><small>Mir tut der Hals weh, wenn ich etwas Kaltes trinke.</small>	wordfront es b1 b1-14
+el agua	Wasser<br><small>/ˈaɡwa/</small><br><br>La médica me dijo que debía beber más agua.<br><small>Die Ärztin sagte mir, ich sollte mehr Wasser trinken.</small>	wordfront es b1 b1-14
+volver	zurückkommen; zurückgehen<br><small>/bolˈbeɾ/</small><br><br>¿Cuándo tengo que volver a ver al médico?<br><small>Wann muss ich wieder zum Arzt gehen?</small>	wordfront es b1 b1-14
+la lavadora	Waschmaschine<br><small>/labaˈdoɾa/</small><br><br>La lavadora hace mucho ruido y pierde agua.<br><small>Die Waschmaschine macht viel Lärm und verliert Wasser.</small>	wordfront es b1 b1-16
+el técnico	Techniker<br><small>/ˈtekniko/</small><br><br>El técnico puede venir mañana a las diez.<br><small>Der Techniker kann morgen um zehn Uhr kommen.</small>	wordfront es b1 b1-16
+la fuga	Leck<br><small>/ˈfuɡa/</small><br><br>Hay una fuga de agua cerca de la lavadora.<br><small>In der Nähe der Waschmaschine gibt es ein Wasserleck.</small>	wordfront es b1 b1-16
+el grifo	Wasserhahn<br><small>/ˈɡɾifo/</small><br><br>Cerré el grifo, pero todavía sale agua.<br><small>Ich habe den Wasserhahn zugedreht, aber es kommt immer noch Wasser heraus.</small>	wordfront es b1 b1-16
+gotear	tropfen<br><small>/ɡoteˈaɾ/</small><br><br>El grifo lleva dos días goteando.<br><small>Der Wasserhahn tropft seit zwei Tagen.</small>	wordfront es b1 b1-16
+revisar	überprüfen<br><small>/rebiˈsaɾ/</small><br><br>¿Podría revisar la lavadora esta tarde?<br><small>Könnten Sie sich heute Nachmittag die Waschmaschine ansehen?</small>	wordfront es b1 b1-16
+el presupuesto	Kostenvoranschlag<br><small>/pɾesuˈpwesto/</small><br><br>¿Me puede enviar el presupuesto por correo electrónico?<br><small>Können Sie mir den Kostenvoranschlag per E-Mail schicken?</small>	wordfront es b1 b1-16
+la solución	Lösung<br><small>/soluˈsjon/</small><br><br>Creo que hay una solución más fácil.<br><small>Ich glaube, es gibt eine einfachere Lösung.</small>	wordfront es b1 b1-17
+la propuesta	Vorschlag<br><small>/pɾoˈpwesta/</small><br><br>Me gusta tu propuesta, pero necesito más tiempo.<br><small>Dein Vorschlag gefällt mir, aber ich brauche mehr Zeit.</small>	wordfront es b1 b1-17
+repartir	aufteilen; verteilen<br><small>/repaɾˈtiɾ/</small><br><br>Podríamos repartir el trabajo entre los dos.<br><small>Wir könnten die Arbeit unter uns beiden aufteilen.</small>	wordfront es b1 b1-17
+la tarea	Aufgabe<br><small>/taˈɾea/</small><br><br>¿Qué tareas tenemos que terminar hoy?<br><small>Welche Aufgaben müssen wir heute erledigen?</small>	wordfront es b1 b1-17
+aplazar	verschieben<br><small>/aplaˈsaɾ/</small><br><br>¿Por qué no aplazamos la reunión hasta el jueves?<br><small>Warum verschieben wir die Besprechung nicht auf Donnerstag?</small>	wordfront es b1 b1-17
+la idea	Idee<br><small>/iˈdea/</small><br><br>Me parece una buena idea.<br><small>Das finde ich eine gute Idee.</small>	wordfront es b1 b1-17
+aceptar	annehmen; akzeptieren<br><small>/asepˈtaɾ/</small><br><br>Mis compañeros aceptaron la propuesta de Ana.<br><small>Meine Kollegen haben Anas Vorschlag angenommen.</small>	wordfront es b1 b1-17
+importar	stören; etwas ausmachen<br><small>/impoɾˈtaɾ/</small><br><br>¿Le importaría esperar unos minutos?<br><small>Würde es Ihnen etwas ausmachen, ein paar Minuten zu warten?</small>	wordfront es b1 b1-18
+indicar	angeben; zeigen; mitteilen<br><small>/indiˈkaɾ/</small><br><br>¿Me podría indicar dónde está la oficina?<br><small>Könnten Sie mir sagen, wo das Büro ist?</small>	wordfront es b1 b1-18
+el formulario	Formular<br><small>/foɾmuˈlaɾjo/</small><br><br>En este formulario hay que escribir el nombre y el apellido.<br><small>Auf diesem Formular muss man den Vor- und Nachnamen eintragen.</small>	wordfront es b1 b1-18
+firmar	unterschreiben<br><small>/fiɾˈmaɾ/</small><br><br>Tiene que firmar al final del formulario.<br><small>Sie müssen am Ende des Formulars unterschreiben.</small>	wordfront es b1 b1-18
+la copia	Kopie<br><small>/ˈkopja/</small><br><br>¿Podría enviarme una copia del recibo por correo electrónico?<br><small>Könnten Sie mir eine Kopie des Belegs per E-Mail schicken?</small>	wordfront es b1 b1-18
+el documento	Dokument; Unterlage<br><small>/dokuˈmento/</small><br><br>¿Qué documentos necesito para la entrevista?<br><small>Welche Unterlagen brauche ich für das Vorstellungsgespräch?</small>	wordfront es b1 b1-18
+fabricar	herstellen<br><small>/fabɾiˈkaɾ/</small><br><br>En esta empresa se fabrican cuadernos.<br><small>In diesem Unternehmen werden Hefte hergestellt.</small>	wordfront es b1 b1-19
+el papel	Papier<br><small>/paˈpel/</small><br><br>Para hacer estas postales se necesita papel blanco.<br><small>Für diese Postkarten braucht man weißes Papier.</small>	wordfront es b1 b1-19
+la hoja	Blatt Papier<br><small>/ˈoxa/</small><br><br>Primero se cortan las hojas de papel.<br><small>Zuerst werden die Papierblätter zugeschnitten.</small>	wordfront es b1 b1-19
+el cuaderno	Heft; Notizbuch<br><small>/kwaˈdeɾno/</small><br><br>En este cuaderno anoto las palabras nuevas.<br><small>In diesem Heft notiere ich mir neue Wörter.</small>	wordfront es b1 b1-19
+la tapa	Buchdeckel; Heftdeckel<br><small>/ˈtapa/</small><br><br>Mi cuaderno tiene una foto del mar en la tapa.<br><small>Auf dem Umschlag meines Hefts ist ein Foto vom Meer.</small>	wordfront es b1 b1-19
+juntar	zusammenlegen; zusammentragen<br><small>/xunˈtaɾ/</small><br><br>Después se juntan las hojas de cada cuaderno.<br><small>Danach werden die Blätter für jedes Heft zusammengelegt.</small>	wordfront es b1 b1-19
+pegar	kleben; aufkleben<br><small>/peˈɡaɾ/</small><br><br>Al final se pega una foto en la tapa.<br><small>Zum Schluss wird ein Foto auf den Umschlag geklebt.</small>	wordfront es b1 b1-19
+vender	verkaufen<br><small>/benˈdeɾ/</small><br><br>Estos cuadernos se venden en la tienda del museo.<br><small>Diese Hefte werden im Museumsladen verkauft.</small>	wordfront es b1 b1-19
+la ventaja	Vorteil<br><small>/benˈtaxa/</small><br><br>Una ventaja de trabajar en casa es que ahorras tiempo.<br><small>Ein Vorteil der Arbeit von zu Hause aus ist, dass man Zeit spart.</small>	wordfront es b1 b1-21
+la desventaja	Nachteil<br><small>/desbenˈtaxa/</small><br><br>Una desventaja de vivir en el centro es el ruido.<br><small>Ein Nachteil des Lebens im Stadtzentrum ist der Lärm.</small>	wordfront es b1 b1-21
+la opción	Möglichkeit; Option<br><small>/opˈsjon/</small><br><br>Creo que el tren es la mejor opción para este viaje.<br><small>Ich glaube, der Zug ist für diese Reise die beste Wahl.</small>	wordfront es b1 b1-21
+práctico	praktisch<br><small>/ˈpɾaktiko/</small><br><br>Es muy práctico vivir cerca de la estación.<br><small>Es ist sehr praktisch, in der Nähe des Bahnhofs zu wohnen.</small>	wordfront es b1 b1-21
+útil	nützlich; hilfreich<br><small>/ˈutil/</small><br><br>Creo que este libro es útil para aprender español.<br><small>Ich glaube, dieses Buch ist hilfreich beim Spanischlernen.</small>	wordfront es b1 b1-21
+seguro	sicher; ungefährlich<br><small>/seˈɡuɾo/</small><br><br>No creo que sea seguro caminar por aquí de noche.<br><small>Ich glaube nicht, dass es sicher ist, hier nachts zu Fuß zu gehen.</small>	wordfront es b1 b1-21
+por un lado	einerseits<br><small>/poɾ un ˈlado/</small><br><br>Por un lado, vivir en el centro es muy práctico.<br><small>Einerseits ist es sehr praktisch, im Stadtzentrum zu wohnen.</small>	wordfront es b1 b1-22
+por otro	andererseits<br><small>/poɾ ˈotɾo/</small><br><br>Por otro, hay mucho ruido por la noche.<br><small>Andererseits ist es nachts sehr laut.</small>	wordfront es b1 b1-22
+sin embargo	jedoch; allerdings<br><small>/sin emˈbaɾɡo/</small><br><br>La casa es bonita. Sin embargo, está lejos del trabajo.<br><small>Das Haus ist schön. Allerdings ist es weit von der Arbeit entfernt.</small>	wordfront es b1 b1-22
+aunque	obwohl; auch wenn<br><small>/ˈaunke/</small><br><br>Aunque el apartamento es pequeño, tiene mucha luz.<br><small>Obwohl die Wohnung klein ist, ist sie sehr hell.</small>	wordfront es b1 b1-22
+el alquiler	Miete<br><small>/alkiˈleɾ/</small><br><br>El alquiler de este apartamento es demasiado caro.<br><small>Die Miete für diese Wohnung ist zu hoch.</small>	wordfront es b1 b1-22
+el espacio	Platz; Raum<br><small>/esˈpasjo/</small><br><br>En esta habitación hay espacio para dos camas.<br><small>In diesem Zimmer ist Platz für zwei Betten.</small>	wordfront es b1 b1-22
+compartir	teilen; gemeinsam nutzen<br><small>/kompaɾˈtiɾ/</small><br><br>Compartir un apartamento con una amiga me ayuda a ahorrar.<br><small>Eine Wohnung mit einer Freundin zu teilen hilft mir, Geld zu sparen.</small>	wordfront es b1 b1-22
+imaginar	sich vorstellen<br><small>/imaxiˈnaɾ/</small><br><br>A veces imagino que vivo cerca del mar.<br><small>Manchmal stelle ich mir vor, am Meer zu wohnen.</small>	wordfront es b1 b1-23
+la situación	Situation; Lage<br><small>/sitwaˈsjon/</small><br><br>¿Qué harías tú en mi situación?<br><small>Was würdest du in meiner Situation tun?</small>	wordfront es b1 b1-23
+el dinero	Geld<br><small>/diˈneɾo/</small><br><br>Necesito ahorrar más dinero para el viaje.<br><small>Ich muss mehr Geld für die Reise sparen.</small>	wordfront es b1 b1-23
+ganar	gewinnen<br><small>/ɡaˈnaɾ/</small><br><br>¿Qué harías si ganaras un viaje a México?<br><small>Was würdest du tun, wenn du eine Reise nach Mexiko gewinnen würdest?</small>	wordfront es b1 b1-23
+el premio	Preis; Auszeichnung<br><small>/ˈpɾemjo/</small><br><br>El primer premio es una semana en la playa.<br><small>Der erste Preis ist eine Woche am Strand.</small>	wordfront es b1 b1-23
+elegir	wählen; aussuchen<br><small>/eleˈxiɾ/</small><br><br>Si pudiera elegir, trabajaría por la mañana.<br><small>Wenn ich wählen könnte, würde ich vormittags arbeiten.</small>	wordfront es b1 b1-23
+el consejo	Rat; Ratschlag<br><small>/konˈsexo/</small><br><br>Gracias por el consejo. Voy a hablar con Ana.<br><small>Danke für den Rat. Ich werde mit Ana sprechen.</small>	wordfront es b1 b1-24
+en tu lugar	an deiner Stelle<br><small>/en tu luˈɡaɾ/</small><br><br>Yo, en tu lugar, esperaría hasta mañana.<br><small>Ich würde an deiner Stelle bis morgen warten.</small>	wordfront es b1 b1-24
+tener razón	recht haben<br><small>/teˈneɾ raˈson/</small><br><br>Tienes razón. Necesito descansar un poco.<br><small>Du hast recht. Ich muss mich ein bisschen ausruhen.</small>	wordfront es b1 b1-24
+con calma	in Ruhe; ruhig<br><small>/kon ˈkalma/</small><br><br>Deberías hablar con él con calma.<br><small>Du solltest in Ruhe mit ihm sprechen.</small>	wordfront es b1 b1-24
+discutir	sich streiten<br><small>/diskuˈtiɾ/</small><br><br>Ayer discutí con mi hermana por el dinero.<br><small>Gestern habe ich mich mit meiner Schwester wegen des Geldes gestritten.</small>	wordfront es b1 b1-24
+escuchar	zuhören<br><small>/eskuˈtʃaɾ/</small><br><br>Primero deberías escuchar a tu amigo.<br><small>Du solltest zuerst deinem Freund zuhören.</small>	wordfront es b1 b1-24
+pedir disculpas	sich entschuldigen<br><small>/peˈdiɾ disˈkulpas/</small><br><br>Quiero pedir disculpas por lo que dije ayer.<br><small>Ich möchte mich für das entschuldigen, was ich gestern gesagt habe.</small>	wordfront es b1 b1-24
+el medio ambiente	Umwelt<br><small>/ˈmedjo amˈbjente/</small><br><br>¿Qué podemos hacer en casa para proteger el medio ambiente?<br><small>Was können wir zu Hause tun, um die Umwelt zu schützen?</small>	wordfront es b1 b1-26
+proteger	schützen<br><small>/pɾoteˈxeɾ/</small><br><br>Es importante proteger los lagos de nuestro país.<br><small>Es ist wichtig, die Seen unseres Landes zu schützen.</small>	wordfront es b1 b1-26
+la contaminación	Umweltverschmutzung<br><small>/kontaminaˈsjon/</small><br><br>Me preocupa la contaminación del aire en nuestra ciudad.<br><small>Die Luftverschmutzung in unserer Stadt macht mir Sorgen.</small>	wordfront es b1 b1-26
+reducir	verringern; reduzieren<br><small>/reduˈsiɾ/</small><br><br>Hay que reducir el tráfico en el centro.<br><small>Man muss den Verkehr im Stadtzentrum reduzieren.</small>	wordfront es b1 b1-26
+reciclar	recyceln; wiederverwerten<br><small>/resiˈklaɾ/</small><br><br>En nuestra oficina reciclamos todo el papel.<br><small>In unserem Büro recyceln wir das gesamte Papier.</small>	wordfront es b1 b1-26
+el plástico	Plastik; Kunststoff<br><small>/ˈplastiko/</small><br><br>Hay demasiado plástico en el mar.<br><small>Im Meer gibt es zu viel Plastik.</small>	wordfront es b1 b1-26
+la basura	Müll; Abfall<br><small>/baˈsuɾa/</small><br><br>Después del fin de semana hay mucha basura en la playa.<br><small>Nach dem Wochenende liegt viel Müll am Strand.</small>	wordfront es b1 b1-26
+separar	trennen; sortieren<br><small>/sepaˈɾaɾ/</small><br><br>En casa separamos el papel del plástico.<br><small>Zu Hause trennen wir Papier von Plastik.</small>	wordfront es b1 b1-26
+según	laut; nach Angaben von<br><small>/seˈɡun/</small><br><br>Según el periódico, mañana cambia el horario del metro.<br><small>Laut der Zeitung ändert sich morgen der Fahrplan der U-Bahn.</small>	wordfront es b1 b1-27
+la radio	Radio; Rundfunk<br><small>/ˈradjo/</small><br><br>Esta mañana escuché las noticias en la radio.<br><small>Heute Morgen habe ich die Nachrichten im Radio gehört.</small>	wordfront es b1 b1-27
+el periódico	Zeitung<br><small>/peˈɾjodiko/</small><br><br>Leí la noticia en el periódico de hoy.<br><small>Ich habe die Meldung in der heutigen Zeitung gelesen.</small>	wordfront es b1 b1-27
+la fuente	Informationsquelle<br><small>/ˈfwente/</small><br><br>¿Cuál es la fuente de esta noticia?<br><small>Was ist die Quelle dieser Meldung?</small>	wordfront es b1 b1-27
+el titular	Schlagzeile; Überschrift<br><small>/tituˈlaɾ/</small><br><br>Solo leí el titular, no la noticia completa.<br><small>Ich habe nur die Schlagzeile gelesen, nicht die ganze Meldung.</small>	wordfront es b1 b1-27
+la huelga	Streik<br><small>/ˈwelɡa/</small><br><br>Hoy no hay autobuses porque hay una huelga.<br><small>Heute fahren wegen eines Streiks keine Busse.</small>	wordfront es b1 b1-27
+durar	dauern<br><small>/duˈɾaɾ/</small><br><br>La huelga del año pasado duró una semana.<br><small>Der Streik im letzten Jahr dauerte eine Woche.</small>	wordfront es b1 b1-27
+en primer lugar	erstens; zunächst<br><small>/en pɾiˈmeɾ luˈɡaɾ/</small><br><br>En primer lugar, necesitamos más espacio para trabajar.<br><small>Zunächst brauchen wir mehr Platz zum Arbeiten.</small>	wordfront es b1 b1-28
+además	außerdem; darüber hinaus<br><small>/adeˈmas/</small><br><br>El hotel es barato y, además, está cerca de la playa.<br><small>Das Hotel ist günstig und liegt außerdem in der Nähe des Strandes.</small>	wordfront es b1 b1-28
+por eso	deshalb; deswegen<br><small>/poɾ ˈeso/</small><br><br>Hay mucho tráfico. Por eso voy al trabajo en metro.<br><small>Es gibt viel Verkehr. Deshalb fahre ich mit der U-Bahn zur Arbeit.</small>	wordfront es b1 b1-28
+por lo tanto	folglich; daher<br><small>/poɾ lo ˈtanto/</small><br><br>El tren no sale hoy. Por lo tanto, debemos cambiar el plan.<br><small>Der Zug fährt heute nicht. Daher müssen wir den Plan ändern.</small>	wordfront es b1 b1-28
+el argumento	Argument; Begründung<br><small>/aɾɡuˈmento/</small><br><br>El precio es un buen argumento para elegir este hotel.<br><small>Der Preis ist ein gutes Argument für die Wahl dieses Hotels.</small>	wordfront es b1 b1-28
+la conclusión	Schlussfolgerung; Fazit<br><small>/konkluˈsjon/</small><br><br>Después de escuchar los argumentos, llegamos a la misma conclusión.<br><small>Nachdem wir uns die Argumente angehört hatten, kamen wir zum selben Schluss.</small>	wordfront es b1 b1-28
+estimado	sehr geehrt (in einer formellen Anrede)<br><small>/estiˈmado/</small><br><br>Estimada señora López: Le escribo para confirmar mi cita.<br><small>Sehr geehrte Frau López, ich schreibe Ihnen, um meinen Termin zu bestätigen.</small>	wordfront es b1 b1-29
+el señor	Herr<br><small>/seˈɲoɾ/</small><br><br>El señor García me envió el formulario.<br><small>Herr García hat mir das Formular geschickt.</small>	wordfront es b1 b1-29
+la señora	Frau (Anrede)<br><small>/seˈɲoɾa/</small><br><br>La señora Torres respondió a mi correo electrónico.<br><small>Frau Torres hat auf meine E-Mail geantwortet.</small>	wordfront es b1 b1-29
+solicitar	beantragen; um etwas bitten<br><small>/solisiˈtaɾ/</small><br><br>Quisiera solicitar una copia del documento.<br><small>Ich möchte um eine Kopie des Dokuments bitten.</small>	wordfront es b1 b1-29
+la información	Information; Auskunft<br><small>/infoɾmaˈsjon/</small><br><br>¿Podría enviarme más información sobre los horarios?<br><small>Könnten Sie mir weitere Informationen zu den Zeiten schicken?</small>	wordfront es b1 b1-29
+el curso	Kurs<br><small>/ˈkuɾso/</small><br><br>El curso de español empieza el lunes.<br><small>Der Spanischkurs beginnt am Montag.</small>	wordfront es b1 b1-29
+atentamente	mit freundlichen Grüßen<br><small>/atentaˈmente/</small><br><br>Gracias por su ayuda. Atentamente, Ana Ruiz<br><small>Vielen Dank für Ihre Hilfe. Mit freundlichen Grüßen Ana Ruiz</small>	wordfront es b1 b1-29

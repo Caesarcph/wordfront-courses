@@ -1,0 +1,490 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#deck:Wordfront French
+#tags column:3
+bonjour	hola (durante el día)<br><small>/bɔ̃.ʒuʁ/</small><br><br>Bonjour, madame !<br><small>¡Buenos días, señora!</small>	wordfront fr a1 a1-01
+salut	hola; adiós (informal)<br><small>/sa.ly/</small><br><br>Salut, Lise !<br><small>¡Hola, Lise!</small>	wordfront fr a1 a1-01
+bonsoir	buenas tardes o buenas noches al llegar<br><small>/bɔ̃.swaʁ/</small><br><br>Bonsoir, Arthur.<br><small>Buenas noches, Arthur.</small>	wordfront fr a1 a1-01
+au revoir	adiós<br><small>/o ʁə.vwaʁ/</small><br><br>Au revoir et merci !<br><small>¡Adiós y gracias!</small>	wordfront fr a1 a1-01
+à bientôt	hasta pronto<br><small>/a bjɛ̃.to/</small><br><br>À bientôt, Luc.<br><small>Hasta pronto, Luc.</small>	wordfront fr a1 a1-01
+merci	gracias<br><small>/mɛʁ.si/</small><br><br>Merci, Lise !<br><small>¡Gracias, Lise!</small>	wordfront fr a1 a1-01
+le prénom	nombre de pila<br><small>/pʁe.nɔ̃/</small><br><br>Mon prénom est Maël.<br><small>Mi nombre es Maël.</small>	wordfront fr a1 a1-02
+le nom	nombre; apellido<br><small>/nɔ̃/</small><br><br>Quel est ton nom ?<br><small>¿Cómo te llamas?</small>	wordfront fr a1 a1-02
+s’appeler	llamarse<br><small>/sa.ple/</small><br><br>Je m’appelle Ninon.<br><small>Me llamo Ninon.</small>	wordfront fr a1 a1-02
+moi	yo (forma tónica)<br><small>/mwa/</small><br><br>Moi, c’est Naïm.<br><small>Yo soy Naïm.</small>	wordfront fr a1 a1-02
+la fiche	ficha<br><small>/fiʃ/</small><br><br>Voici ma fiche.<br><small>Aquí está mi ficha.</small>	wordfront fr a1 a1-02
+le nom de famille	apellido<br><small>/nɔ̃ də fa.mij/</small><br><br>Mon nom de famille est Diallo.<br><small>Mi apellido es Diallo.</small>	wordfront fr a1 a1-02
+venir	venir<br><small>/və.niʁ/</small><br><br>Je viens de Lille.<br><small>Vengo de Lille.</small>	wordfront fr a1 a1-03
+le pays	país<br><small>/pe.i/</small><br><br>Mon pays, c’est le Maroc.<br><small>Mi país es Marruecos.</small>	wordfront fr a1 a1-03
+la ville	ciudad<br><small>/vil/</small><br><br>Lyon est une ville.<br><small>Lyon es una ciudad.</small>	wordfront fr a1 a1-03
+de	de; desde<br><small>/də/</small><br><br>Mila vient de Dijon.<br><small>Mila viene de Dijon.</small>	wordfront fr a1 a1-03
+la France	Francia<br><small>/fʁɑ̃s/</small><br><br>Elle vient de France.<br><small>Ella viene de Francia.</small>	wordfront fr a1 a1-03
+le Maroc	Marruecos<br><small>/ma.ʁɔk/</small><br><br>Il vient du Maroc.<br><small>Él viene de Marruecos.</small>	wordfront fr a1 a1-03
+parler	hablar<br><small>/paʁ.le/</small><br><br>Je parle avec Ana.<br><small>Hablo con Ana.</small>	wordfront fr a1 a1-04
+le français	francés<br><small>/fʁɑ̃.sɛ/</small><br><br>Tu parles français ?<br><small>¿Hablas francés?</small>	wordfront fr a1 a1-04
+l’anglais	inglés<br><small>/ɑ̃.ɡlɛ/</small><br><br>Mina parle anglais.<br><small>Mina habla inglés.</small>	wordfront fr a1 a1-04
+la langue	idioma<br><small>/lɑ̃ɡ/</small><br><br>Je parle deux langues.<br><small>Hablo dos idiomas.</small>	wordfront fr a1 a1-04
+un peu	un poco<br><small>/œ̃ pø/</small><br><br>Je parle un peu anglais.<br><small>Hablo un poco de inglés.</small>	wordfront fr a1 a1-04
+et	y<br><small>/e/</small><br><br>Toi et moi, on parle français.<br><small>Tú y yo hablamos francés.</small>	wordfront fr a1 a1-04
+comment	cómo<br><small>/kɔ.mɑ̃/</small><br><br>Comment ça va ?<br><small>¿Cómo va todo?</small>	wordfront fr a1 a1-06
+aller	ir; encontrarse de cierto modo<br><small>/a.le/</small><br><br>Ce matin, je vais bien.<br><small>Esta mañana estoy bien.</small>	wordfront fr a1 a1-06
+bien	bien<br><small>/bjɛ̃/</small><br><br>Ça va bien, merci.<br><small>Estoy bien, gracias.</small>	wordfront fr a1 a1-06
+mal	mal<br><small>/mal/</small><br><br>Aujourd’hui, ça va mal.<br><small>Hoy no me encuentro bien.</small>	wordfront fr a1 a1-06
+aujourd’hui	hoy<br><small>/o.ʒuʁ.dɥi/</small><br><br>Tu vas bien aujourd’hui ?<br><small>¿Estás bien hoy?</small>	wordfront fr a1 a1-06
+vous	usted; ustedes; vosotros<br><small>/vu/</small><br><br>Et vous, comment allez-vous ?<br><small>Y usted, ¿cómo está?</small>	wordfront fr a1 a1-06
+l’âge	edad<br><small>/aʒ/</small><br><br>Quel âge as-tu ?<br><small>¿Qué edad tienes?</small>	wordfront fr a1 a1-07
+un an	año (también de edad)<br><small>/ɑ̃/</small><br><br>Ma sœur a douze ans.<br><small>Mi hermana tiene doce años.</small>	wordfront fr a1 a1-07
+avoir	tener<br><small>/a.vwaʁ/</small><br><br>J’ai un téléphone.<br><small>Tengo un teléfono.</small>	wordfront fr a1 a1-07
+le téléphone	teléfono<br><small>/te.le.fɔn/</small><br><br>Voici mon téléphone.<br><small>Aquí está mi teléfono.</small>	wordfront fr a1 a1-07
+le numéro	número (identificador)<br><small>/ny.me.ʁo/</small><br><br>Tu as mon numéro ?<br><small>¿Tienes mi número?</small>	wordfront fr a1 a1-07
+vingt	veinte<br><small>/vɛ̃/</small><br><br>Il a vingt ans.<br><small>Tiene veinte años.</small>	wordfront fr a1 a1-07
+soixante	sesenta<br><small>/swa.sɑ̃t/</small><br><br>Elle a soixante ans.<br><small>Tiene sesenta años.</small>	wordfront fr a1 a1-07
+zéro	cero<br><small>/ze.ʁo/</small><br><br>Mon numéro commence par zéro six.<br><small>Mi número empieza por cero seis.</small>	wordfront fr a1 a1-07
+le frère	hermano<br><small>/fʁɛʁ/</small><br><br>Mon frère s’appelle Tom.<br><small>Mi hermano se llama Tom.</small>	wordfront fr a1 a1-08
+la sœur	hermana<br><small>/sœʁ/</small><br><br>Ma sœur habite à Lille.<br><small>Mi hermana vive en Lille.</small>	wordfront fr a1 a1-08
+la mère	madre<br><small>/mɛʁ/</small><br><br>Ma mère parle anglais.<br><small>Mi madre habla inglés.</small>	wordfront fr a1 a1-08
+le père	padre<br><small>/pɛʁ/</small><br><br>Mon père vient de Brest.<br><small>Mi padre viene de Brest.</small>	wordfront fr a1 a1-08
+un ami	amigo<br><small>/a.mi/</small><br><br>Voici mon ami Félix.<br><small>Este es mi amigo Félix.</small>	wordfront fr a1 a1-08
+un parent	progenitor; pariente<br><small>/pa.ʁɑ̃/</small><br><br>Mes parents vont bien.<br><small>Mis padres están bien.</small>	wordfront fr a1 a1-08
+le métier	profesión; oficio<br><small>/me.tje/</small><br><br>Quel est votre métier ?<br><small>¿Cuál es su profesión?</small>	wordfront fr a1 a1-09
+une étudiante	estudiante universitaria<br><small>/e.ty.djɑ̃t/</small><br><br>Lina est étudiante.<br><small>Lina es estudiante universitaria.</small>	wordfront fr a1 a1-09
+le boulanger	panadero<br><small>/bu.lɑ̃.ʒe/</small><br><br>Mon père est boulanger.<br><small>Mi padre es panadero.</small>	wordfront fr a1 a1-09
+une infirmière	enfermera<br><small>/ɛ̃.fiʁ.mjɛʁ/</small><br><br>Inès est infirmière.<br><small>Inès es enfermera.</small>	wordfront fr a1 a1-09
+le professeur	profesor (aquí en masculino)<br><small>/pʁɔ.fɛ.sœʁ/</small><br><br>Simon est professeur de musique.<br><small>Simon es profesor de música.</small>	wordfront fr a1 a1-09
+travailler	trabajar<br><small>/tʁa.va.je/</small><br><br>Nous travaillons à Lyon.<br><small>Trabajamos en Lyon.</small>	wordfront fr a1 a1-09
+le café	café (bebida)<br><small>/ka.fe/</small><br><br>Un café pour moi, merci.<br><small>Un café para mí, gracias.</small>	wordfront fr a1 a1-11
+le thé	té<br><small>/te/</small><br><br>Le thé est chaud.<br><small>El té está caliente.</small>	wordfront fr a1 a1-11
+l’eau	agua<br><small>/o/</small><br><br>De l’eau, s’il vous plaît.<br><small>Agua, por favor.</small>	wordfront fr a1 a1-11
+la tasse	taza<br><small>/tas/</small><br><br>Je voudrais une tasse de thé.<br><small>Quisiera una taza de té.</small>	wordfront fr a1 a1-11
+vouloir	querer<br><small>/vu.lwaʁ/</small><br><br>Je voudrais un café.<br><small>Quisiera un café.</small>	wordfront fr a1 a1-11
+s’il vous plaît	por favor (forma de cortesía)<br><small>/sil vu plɛ/</small><br><br>Deux thés, s’il vous plaît.<br><small>Dos tés, por favor.</small>	wordfront fr a1 a1-11
+aimer	gustar; querer<br><small>/e.me/</small><br><br>J’aime les promenades.<br><small>Me gustan los paseos.</small>	wordfront fr a1 a1-12
+préférer	preferir<br><small>/pʁe.fe.ʁe/</small><br><br>Je préfère le thé.<br><small>Prefiero el té.</small>	wordfront fr a1 a1-12
+la musique	música<br><small>/my.zik/</small><br><br>Ma sœur aime la musique.<br><small>A mi hermana le gusta la música.</small>	wordfront fr a1 a1-12
+lire	leer<br><small>/liʁ/</small><br><br>Après le café, je lis.<br><small>Después del café, leo.</small>	wordfront fr a1 a1-12
+chanter	cantar<br><small>/ʃɑ̃.te/</small><br><br>On chante ensemble.<br><small>Cantamos juntos.</small>	wordfront fr a1 a1-12
+beaucoup	mucho<br><small>/bo.ku/</small><br><br>J’aime beaucoup lire.<br><small>Me gusta mucho leer.</small>	wordfront fr a1 a1-12
+la soupe	sopa<br><small>/sup/</small><br><br>La soupe est chaude.<br><small>La sopa está caliente.</small>	wordfront fr a1 a1-13
+le pain	pan<br><small>/pɛ̃/</small><br><br>Il reste du pain ?<br><small>¿Queda pan?</small>	wordfront fr a1 a1-13
+la salade	ensalada<br><small>/sa.lad/</small><br><br>Une petite salade, s’il vous plaît.<br><small>Una ensalada pequeña, por favor.</small>	wordfront fr a1 a1-13
+le sandwich	bocadillo; sándwich<br><small>/sɑ̃.dwitʃ/</small><br><br>Deux sandwichs, s’il vous plaît.<br><small>Dos bocadillos, por favor.</small>	wordfront fr a1 a1-13
+le fromage	queso<br><small>/fʁɔ.maʒ/</small><br><br>Il y a du fromage dans le sandwich.<br><small>El bocadillo lleva queso.</small>	wordfront fr a1 a1-13
+sans	sin<br><small>/sɑ̃/</small><br><br>Ma soupe sans fromage, s’il vous plaît.<br><small>Mi sopa sin queso, por favor.</small>	wordfront fr a1 a1-13
+le prix	precio<br><small>/pʁi/</small><br><br>Le prix est écrit ici.<br><small>El precio está escrito aquí.</small>	wordfront fr a1 a1-14
+l’euro	euro<br><small>/ø.ʁo/</small><br><br>J’ai quatre euros.<br><small>Tengo cuatro euros.</small>	wordfront fr a1 a1-14
+coûter	costar<br><small>/ku.te/</small><br><br>La salade coûte six euros.<br><small>La ensalada cuesta seis euros.</small>	wordfront fr a1 a1-14
+combien	cuánto<br><small>/kɔ̃.bjɛ̃/</small><br><br>Le pain coûte combien ?<br><small>¿Cuánto cuesta el pan?</small>	wordfront fr a1 a1-14
+en espèces	en efectivo<br><small>/ɑ̃.nɛs.pɛs/</small><br><br>Je peux payer en espèces ?<br><small>¿Puedo pagar en efectivo?</small>	wordfront fr a1 a1-14
+la monnaie	cambio<br><small>/mɔ.nɛ/</small><br><br>Voici votre monnaie.<br><small>Aquí tiene su cambio.</small>	wordfront fr a1 a1-14
+la rue	calle<br><small>/ʁy/</small><br><br>Ma rue est calme.<br><small>Mi calle es tranquila.</small>	wordfront fr a1 a1-16
+l’appartement	piso; apartamento<br><small>/a.paʁ.tə.mɑ̃/</small><br><br>Nous habitons dans un petit appartement.<br><small>Vivimos en un apartamento pequeño.</small>	wordfront fr a1 a1-16
+la maison	casa<br><small>/mɛ.zɔ̃/</small><br><br>Cette maison a deux portes.<br><small>Esta casa tiene dos puertas.</small>	wordfront fr a1 a1-16
+habiter	vivir; residir<br><small>/a.bi.te/</small><br><br>Ma sœur habite à Lyon.<br><small>Mi hermana vive en Lyon.</small>	wordfront fr a1 a1-16
+près de	cerca de<br><small>/pʁɛ də/</small><br><br>J’habite près de la gare.<br><small>Vivo cerca de la estación.</small>	wordfront fr a1 a1-16
+la gare	estación<br><small>/ɡaʁ/</small><br><br>La gare est dans cette rue.<br><small>La estación está en esta calle.</small>	wordfront fr a1 a1-16
+à gauche	a la izquierda<br><small>/a ɡoʃ/</small><br><br>Le chemin part à gauche.<br><small>El camino va hacia la izquierda.</small>	wordfront fr a1 a1-17
+à droite	a la derecha<br><small>/a dʁwat/</small><br><br>Ma maison est à droite de la gare.<br><small>Mi casa está a la derecha de la estación.</small>	wordfront fr a1 a1-17
+tout droit	todo recto<br><small>/tu dʁwa/</small><br><br>Allez tout droit à partir d’ici.<br><small>Siga todo recto desde aquí.</small>	wordfront fr a1 a1-17
+tourner	girar<br><small>/tuʁ.ne/</small><br><br>Tournez à la maison blanche.<br><small>Gire al llegar a la casa blanca.</small>	wordfront fr a1 a1-17
+le pont	puente<br><small>/pɔ̃/</small><br><br>Nous sommes sur le pont.<br><small>Estamos en el puente.</small>	wordfront fr a1 a1-17
+le coin	esquina<br><small>/kwɛ̃/</small><br><br>Il y a un café au coin de la rue.<br><small>Hay una cafetería en la esquina.</small>	wordfront fr a1 a1-17
+l’heure	hora<br><small>/œʁ/</small><br><br>Nous avons une heure.<br><small>Tenemos una hora.</small>	wordfront fr a1 a1-18
+la minute	minuto<br><small>/mi.nyt/</small><br><br>Il reste cinq minutes.<br><small>Quedan cinco minutos.</small>	wordfront fr a1 a1-18
+le quart	cuarto; cuarto de hora<br><small>/kaʁ/</small><br><br>Il est deux heures et quart.<br><small>Son las dos y cuarto.</small>	wordfront fr a1 a1-18
+et demie	media hora al dar la hora<br><small>/e də.mi/</small><br><br>Il est cinq heures et demie.<br><small>Son las cinco y media.</small>	wordfront fr a1 a1-18
+le midi	mediodía<br><small>/mi.di/</small><br><br>Nous mangeons à midi.<br><small>Comemos al mediodía.</small>	wordfront fr a1 a1-18
+le minuit	medianoche<br><small>/mi.nɥi/</small><br><br>Il est minuit maintenant.<br><small>Ahora es medianoche.</small>	wordfront fr a1 a1-18
+ouvrir	abrir<br><small>/u.vʁiʁ/</small><br><br>Le café ouvre à huit heures du matin.<br><small>La cafetería abre a las ocho de la mañana.</small>	wordfront fr a1 a1-19
+fermer	cerrar<br><small>/fɛʁ.me/</small><br><br>La gare ferme le soir.<br><small>La estación cierra por la tarde.</small>	wordfront fr a1 a1-19
+le matin	mañana<br><small>/ma.tɛ̃/</small><br><br>Je bois du thé le matin.<br><small>Tomo té por la mañana.</small>	wordfront fr a1 a1-19
+le soir	tarde; noche<br><small>/swaʁ/</small><br><br>Nous lisons le soir.<br><small>Leemos por la tarde.</small>	wordfront fr a1 a1-19
+le lundi	lunes<br><small>/lœ̃.di/</small><br><br>Le café est ouvert lundi.<br><small>La cafetería abre el lunes.</small>	wordfront fr a1 a1-19
+le samedi	sábado<br><small>/sam.di/</small><br><br>Nous sommes à la maison samedi.<br><small>Estamos en casa el sábado.</small>	wordfront fr a1 a1-19
+se réveiller	despertarse<br><small>/sə ʁe.vɛ.je/</small><br><br>Je me réveille à six heures.<br><small>Me despierto a las seis.</small>	wordfront fr a1 a1-21
+se lever	levantarse<br><small>/sə lə.ve/</small><br><br>Je me lève tôt le matin.<br><small>Me levanto temprano por la mañana.</small>	wordfront fr a1 a1-21
+la douche	ducha<br><small>/duʃ/</small><br><br>Je prends une douche le matin.<br><small>Me ducho por la mañana.</small>	wordfront fr a1 a1-21
+se doucher	ducharse<br><small>/sə du.ʃe/</small><br><br>Elle se douche vite.<br><small>Ella se ducha rápido.</small>	wordfront fr a1 a1-21
+s’habiller	vestirse<br><small>/sa.bi.je/</small><br><br>Il s’habille vite.<br><small>Él se viste rápido.</small>	wordfront fr a1 a1-21
+le petit-déjeuner	desayuno<br><small>/pə.ti.de.ʒœ.ne/</small><br><br>Je prends mon petit-déjeuner.<br><small>Tomo mi desayuno.</small>	wordfront fr a1 a1-21
+ensuite	luego; después<br><small>/ɑ̃.sɥit/</small><br><br>Ensuite, je bois un café.<br><small>Luego, bebo un café.</small>	wordfront fr a1 a1-21
+le mardi	martes<br><small>/maʁ.di/</small><br><br>Le cours est mardi.<br><small>La clase es el martes.</small>	wordfront fr a1 a1-22
+le mercredi	miércoles<br><small>/mɛʁ.kʁə.di/</small><br><br>Mon cours est mercredi.<br><small>Mi clase es el miércoles.</small>	wordfront fr a1 a1-22
+le jeudi	jueves<br><small>/ʒø.di/</small><br><br>Le cours est jeudi matin.<br><small>La clase es el jueves por la mañana.</small>	wordfront fr a1 a1-22
+le vendredi	viernes<br><small>/vɑ̃.dʁə.di/</small><br><br>Le cours est vendredi.<br><small>La clase es el viernes.</small>	wordfront fr a1 a1-22
+l’horaire	horario<br><small>/ɔ.ʁɛʁ/</small><br><br>Mon horaire est simple.<br><small>Mi horario es sencillo.</small>	wordfront fr a1 a1-22
+le cours	clase; curso<br><small>/kuʁ/</small><br><br>Le cours commence à neuf heures.<br><small>La clase empieza a las nueve.</small>	wordfront fr a1 a1-22
+l’après-midi	tarde<br><small>/a.pʁɛ.mi.di/</small><br><br>Le cours est mercredi après-midi.<br><small>La clase es el miércoles por la tarde.</small>	wordfront fr a1 a1-22
+le rendez-vous	cita acordada<br><small>/ʁɑ̃.de.vu/</small><br><br>J’ai un rendez-vous demain.<br><small>Tengo una cita mañana.</small>	wordfront fr a1 a1-23
+demain	mañana<br><small>/də.mɛ̃/</small><br><br>On se voit demain matin.<br><small>Nos vemos mañana por la mañana.</small>	wordfront fr a1 a1-23
+quand	cuándo<br><small>/kɑ̃/</small><br><br>Quand on se voit ?<br><small>¿Cuándo nos vemos?</small>	wordfront fr a1 a1-23
+proposer	proponer<br><small>/pʁɔ.po.ze/</small><br><br>Je propose demain à midi.<br><small>Propongo mañana al mediodía.</small>	wordfront fr a1 a1-23
+le jour	día<br><small>/ʒuʁ/</small><br><br>Quel jour on se voit ?<br><small>¿Qué día nos vemos?</small>	wordfront fr a1 a1-23
+la semaine	semana<br><small>/sə.mɛn/</small><br><br>Cette semaine, je travaille samedi.<br><small>Esta semana trabajo el sábado.</small>	wordfront fr a1 a1-23
+où	dónde<br><small>/u/</small><br><br>Où on se voit ?<br><small>¿Dónde nos vemos?</small>	wordfront fr a1 a1-23
+laisser	dejar<br><small>/le.se/</small><br><br>Je laisse un message pour Noé.<br><small>Dejo un mensaje para Noé.</small>	wordfront fr a1 a1-24
+le message	mensaje<br><small>/me.saʒ/</small><br><br>Je laisse un message pour ma sœur.<br><small>Dejo un mensaje para mi hermana.</small>	wordfront fr a1 a1-24
+pour	para<br><small>/puʁ/</small><br><br>C’est un message pour Noé.<br><small>Es un mensaje para Noé.</small>	wordfront fr a1 a1-24
+rappeler	volver a llamar<br><small>/ʁa.pə.le/</small><br><br>Je vais rappeler Noé demain.<br><small>Volveré a llamar a Noé mañana.</small>	wordfront fr a1 a1-24
+répondre	responder<br><small>/ʁe.pɔ̃dʁ/</small><br><br>Je peux répondre demain.<br><small>Puedo responder mañana.</small>	wordfront fr a1 a1-24
+absent	ausente<br><small>/ap.sɑ̃/</small><br><br>Noé est absent aujourd’hui.<br><small>Noé está ausente hoy.</small>	wordfront fr a1 a1-24
+occupé	ocupado<br><small>/ɔ.ky.pe/</small><br><br>Je suis occupé ce matin.<br><small>Estoy ocupado esta mañana.</small>	wordfront fr a1 a1-24
+hier	ayer<br><small>/jɛʁ/</small><br><br>Hier, j’ai mangé à la maison.<br><small>Ayer comí en casa.</small>	wordfront fr a1 a1-26
+regarder	mirar<br><small>/ʁə.ɡaʁ.de/</small><br><br>Hier, j’ai regardé un film.<br><small>Ayer, vi una película.</small>	wordfront fr a1 a1-26
+manger	comer<br><small>/mɑ̃.ʒe/</small><br><br>Hier, j’ai mangé une soupe.<br><small>Ayer, comí una sopa.</small>	wordfront fr a1 a1-26
+acheter	comprar<br><small>/aʃ.te/</small><br><br>Elle a acheté un sandwich hier.<br><small>Ella compró un sándwich ayer.</small>	wordfront fr a1 a1-26
+visiter	visitar<br><small>/vi.zi.te/</small><br><br>Hier, nous avons visité la gare.<br><small>Ayer, visitamos la estación.</small>	wordfront fr a1 a1-26
+jouer	jugar<br><small>/ʒwe/</small><br><br>Hier soir, j’ai joué avec mon frère.<br><small>Anoche jugué con mi hermano.</small>	wordfront fr a1 a1-26
+le film	película<br><small>/film/</small><br><br>J’ai regardé le film hier.<br><small>Vi la película ayer.</small>	wordfront fr a1 a1-26
+le week-end	el fin de semana<br><small>/wi.kɛnd/</small><br><br>Le week-end, je reste à la maison.<br><small>El fin de semana, me quedo en casa.</small>	wordfront fr a1 a1-27
+le dimanche	el domingo<br><small>/di.mɑ̃ʃ/</small><br><br>Dimanche, je vais au parc.<br><small>El domingo, voy al parque.</small>	wordfront fr a1 a1-27
+le projet	un plan; un proyecto<br><small>/pʁɔ.ʒɛ/</small><br><br>Mon projet est simple.<br><small>Mi plan es sencillo.</small>	wordfront fr a1 a1-27
+la promenade	un paseo<br><small>/pʁɔ.mə.nad/</small><br><br>Je fais une promenade au parc.<br><small>Doy un paseo en el parque.</small>	wordfront fr a1 a1-27
+se reposer	descansar<br><small>/sə ʁə.po.ze/</small><br><br>Je vais me reposer dimanche.<br><small>Voy a descansar el domingo.</small>	wordfront fr a1 a1-27
+rester	quedarse<br><small>/ʁɛs.te/</small><br><br>Je reste à la maison samedi.<br><small>Me quedo en casa el sábado.</small>	wordfront fr a1 a1-27
+le parc	un parque<br><small>/paʁk/</small><br><br>Le parc est près de la maison.<br><small>El parque está cerca de la casa.</small>	wordfront fr a1 a1-27
+le marché	un mercado<br><small>/maʁ.ʃe/</small><br><br>Je vais au marché samedi.<br><small>Voy al mercado el sábado.</small>	wordfront fr a1 a1-27
+l’opinion	opinión<br><small>/ɔ.pi.njɔ̃/</small><br><br>C’est mon opinion.<br><small>Es mi opinión.</small>	wordfront fr a1 a1-28
+penser	pensar<br><small>/pɑ̃.se/</small><br><br>Je pense que le livre est intéressant.<br><small>Creo que el libro es interesante.</small>	wordfront fr a1 a1-28
+trouver	encontrar; parecer<br><small>/tʁu.ve/</small><br><br>Je trouve ce film intéressant.<br><small>Encuentro esta película interesante.</small>	wordfront fr a1 a1-28
+intéressant	interesante<br><small>/ɛ̃.te.ʁɛ.sɑ̃/</small><br><br>Ce livre est intéressant.<br><small>Este libro es interesante.</small>	wordfront fr a1 a1-28
+ennuyeux	aburrido<br><small>/ɑ̃.nɥi.jø/</small><br><br>Ce film est ennuyeux.<br><small>Esta película es aburrida.</small>	wordfront fr a1 a1-28
+facile	fácil<br><small>/fa.sil/</small><br><br>Ce travail est facile.<br><small>Este trabajo es fácil.</small>	wordfront fr a1 a1-28
+difficile	difícil<br><small>/di.fi.sil/</small><br><br>Ce travail est difficile.<br><small>Este trabajo es difícil.</small>	wordfront fr a1 a1-28
+la carte postale	tarjeta postal<br><small>/kaʁt pɔs.tal/</small><br><br>J’envoie une carte postale à Noé.<br><small>Envío una tarjeta postal a Noé.</small>	wordfront fr a1 a1-29
+le voyage	viaje<br><small>/vwa.jaʒ/</small><br><br>Je suis en voyage à Nice.<br><small>Estoy de viaje en Niza.</small>	wordfront fr a1 a1-29
+le soleil	sol<br><small>/sɔ.lɛj/</small><br><br>Le soleil est beau aujourd’hui.<br><small>El sol está bonito hoy.</small>	wordfront fr a1 a1-29
+la plage	playa<br><small>/plaʒ/</small><br><br>La plage est près de la mer.<br><small>La playa está cerca del mar.</small>	wordfront fr a1 a1-29
+la mer	mar<br><small>/mɛʁ/</small><br><br>La mer est calme aujourd’hui.<br><small>El mar está tranquilo hoy.</small>	wordfront fr a1 a1-29
+envoyer	enviar<br><small>/ɑ̃.vwa.je/</small><br><br>Je vais envoyer une carte postale.<br><small>Voy a enviar una tarjeta postal.</small>	wordfront fr a1 a1-29
+beau	bonito<br><small>/bo/</small><br><br>Le soleil est beau le matin.<br><small>El sol está bonito por la mañana.</small>	wordfront fr a1 a1-29
+grand	alto<br><small>/ɡʁɑ̃/</small><br><br>Ma sœur est grande.<br><small>Mi hermana es alta.</small>	wordfront fr a2 a2-01
+le cheveu	un pelo; en plural, el cabello<br><small>/ʃə.vø/</small><br><br>Mon père a les cheveux bruns.<br><small>Mi padre tiene el pelo castaño.</small>	wordfront fr a2 a2-01
+l’œil	ojo<br><small>/œj/</small><br><br>Ma mère a les yeux bleus.<br><small>Mi madre tiene los ojos azules.</small>	wordfront fr a2 a2-01
+bleu	azul<br><small>/blø/</small><br><br>Mon frère et moi, nous avons les yeux bleus.<br><small>Mi hermano y yo tenemos los ojos azules.</small>	wordfront fr a2 a2-01
+brun	castaño oscuro; de pelo castaño oscuro<br><small>/bʁœ̃/</small><br><br>Léa a les cheveux bruns et les yeux bleus.<br><small>Léa tiene el pelo castaño oscuro y los ojos azules.</small>	wordfront fr a2 a2-01
+court	corto<br><small>/kuʁ/</small><br><br>J’ai les cheveux courts.<br><small>Tengo el pelo corto.</small>	wordfront fr a2 a2-01
+sérieux	serio; responsable<br><small>/se.ʁjø/</small><br><br>C’est une étudiante sérieuse.<br><small>Es una estudiante responsable.</small>	wordfront fr a2 a2-01
+généreux	generoso<br><small>/ʒe.ne.ʁø/</small><br><br>Mon ami Paul est très généreux.<br><small>Mi amigo Paul es muy generoso.</small>	wordfront fr a2 a2-01
+le quartier	barrio<br><small>/kaʁ.tje/</small><br><br>J’habite dans un quartier près de la gare.<br><small>Vivo en un barrio cerca de la estación.</small>	wordfront fr a2 a2-02
+le magasin	tienda<br><small>/ma.ɡa.zɛ̃/</small><br><br>Les magasins de ma rue ferment à sept heures du soir.<br><small>Las tiendas de mi calle cierran a las siete de la tarde.</small>	wordfront fr a2 a2-02
+la boulangerie	panadería<br><small>/bu.lɑ̃ʒ.ʁi/</small><br><br>Il y a une boulangerie au coin de ma rue.<br><small>Hay una panadería en la esquina de mi calle.</small>	wordfront fr a2 a2-02
+la pharmacie	farmacia<br><small>/faʁ.ma.si/</small><br><br>La pharmacie est à droite de la boulangerie.<br><small>La farmacia está a la derecha de la panadería.</small>	wordfront fr a2 a2-02
+la bibliothèque	biblioteca<br><small>/bi.bli.jɔ.tɛk/</small><br><br>Le mercredi, je vais lire à la bibliothèque.<br><small>Los miércoles voy a leer a la biblioteca.</small>	wordfront fr a2 a2-02
+la piscine	piscina<br><small>/pi.sin/</small><br><br>Il n’y a pas de piscine près de chez moi.<br><small>No hay piscina cerca de mi casa.</small>	wordfront fr a2 a2-02
+la circulation	tráfico<br><small>/siʁ.ky.la.sjɔ̃/</small><br><br>Le matin, il y a beaucoup de circulation dans ma rue.<br><small>Por la mañana hay mucho tráfico en mi calle.</small>	wordfront fr a2 a2-02
+toujours	siempre<br><small>/tu.ʒuʁ/</small><br><br>Je prends toujours mon petit-déjeuner à la maison.<br><small>Siempre desayuno en casa.</small>	wordfront fr a2 a2-03
+souvent	a menudo<br><small>/su.vɑ̃/</small><br><br>Le samedi, nous allons souvent au marché.<br><small>Los sábados vamos a menudo al mercado.</small>	wordfront fr a2 a2-03
+parfois	a veces<br><small>/paʁ.fwa/</small><br><br>Je regarde parfois un film avec ma sœur.<br><small>A veces veo una película con mi hermana.</small>	wordfront fr a2 a2-03
+rarement	rara vez<br><small>/ʁaʁ.mɑ̃/</small><br><br>Mon frère va rarement à la piscine.<br><small>Mi hermano rara vez va a la piscina.</small>	wordfront fr a2 a2-03
+jamais	nunca<br><small>/ʒa.mɛ/</small><br><br>Je ne travaille jamais le dimanche.<br><small>Nunca trabajo los domingos.</small>	wordfront fr a2 a2-03
+tôt	temprano<br><small>/to/</small><br><br>Ma mère se réveille toujours tôt.<br><small>Mi madre siempre se despierta temprano.</small>	wordfront fr a2 a2-03
+tard	tarde<br><small>/taʁ/</small><br><br>Le week-end, je me lève parfois tard.<br><small>Los fines de semana a veces me levanto tarde.</small>	wordfront fr a2 a2-03
+depuis	desde; desde hace<br><small>/də.pɥi/</small><br><br>Je travaille ici depuis trois ans.<br><small>Trabajo aquí desde hace tres años.</small>	wordfront fr a2 a2-04
+le mois	mes<br><small>/mwa/</small><br><br>Ma sœur travaille à la pharmacie depuis six mois.<br><small>Mi hermana trabaja en la farmacia desde hace seis meses.</small>	wordfront fr a2 a2-04
+l’entreprise	empresa<br><small>/ɑ̃.tʁə.pʁiz/</small><br><br>Je travaille dans une petite entreprise à Lyon.<br><small>Trabajo en una pequeña empresa en Lyon.</small>	wordfront fr a2 a2-04
+le bureau	oficina; despacho<br><small>/by.ʁo/</small><br><br>Notre bureau est près de la gare.<br><small>Nuestra oficina está cerca de la estación.</small>	wordfront fr a2 a2-04
+étudier	estudiar<br><small>/e.ty.dje/</small><br><br>J’étudie le français et l’anglais.<br><small>Estudio francés e inglés.</small>	wordfront fr a2 a2-04
+l’université	universidad<br><small>/y.ni.vɛʁ.si.te/</small><br><br>Mon frère étudie à l’université de Lille.<br><small>Mi hermano estudia en la Universidad de Lille.</small>	wordfront fr a2 a2-04
+le droit	derecho como materia de estudio<br><small>/dʁwa/</small><br><br>J’aime beaucoup mes cours de droit.<br><small>Me gustan mucho mis clases de derecho.</small>	wordfront fr a2 a2-04
+le stage	período de prácticas<br><small>/staʒ/</small><br><br>Je fais un stage de deux mois dans une entreprise.<br><small>Hago unas prácticas de dos meses en una empresa.</small>	wordfront fr a2 a2-04
+plus	más; en mayor grado<br><small>/ply/</small><br><br>Mon frère est plus grand que moi.<br><small>Mi hermano es más alto que yo.</small>	wordfront fr a2 a2-06
+moins	menos; en menor grado<br><small>/mwɛ̃/</small><br><br>Ce cours est moins difficile que le cours de français.<br><small>Este curso es menos difícil que el curso de francés.</small>	wordfront fr a2 a2-06
+aussi	tan; en el mismo grado<br><small>/o.si/</small><br><br>Ma sœur est aussi sérieuse que mon frère.<br><small>Mi hermana es tan seria como mi hermano.</small>	wordfront fr a2 a2-06
+meilleur	mejor en calidad o sabor<br><small>/mɛ.jœʁ/</small><br><br>La soupe de ma mère est meilleure que cette soupe.<br><small>La sopa de mi madre está más rica que esta sopa.</small>	wordfront fr a2 a2-06
+cher	caro; de precio alto<br><small>/ʃɛʁ/</small><br><br>Cette maison est moins chère que notre appartement.<br><small>Esta casa es menos cara que nuestro apartamento.</small>	wordfront fr a2 a2-06
+calme	tranquilo; con poco ruido<br><small>/kalm/</small><br><br>Le quartier du parc est plus calme que le quartier de la gare.<br><small>El barrio del parque es más tranquilo que el barrio de la estación.</small>	wordfront fr a2 a2-06
+confortable	cómodo; confortable<br><small>/kɔ̃.fɔʁ.tabl/</small><br><br>Notre appartement est aussi confortable que cette maison.<br><small>Nuestro apartamento es tan cómodo como esta casa.</small>	wordfront fr a2 a2-06
+le pantalon	pantalón<br><small>/pɑ̃.ta.lɔ̃/</small><br><br>Ce pantalon bleu est très confortable.<br><small>Este pantalón azul es muy cómodo.</small>	wordfront fr a2 a2-07
+la veste	chaqueta<br><small>/vɛst/</small><br><br>Combien coûte cette veste noire ?<br><small>¿Cuánto cuesta esta chaqueta negra?</small>	wordfront fr a2 a2-07
+l’ensemble	conjunto de ropa<br><small>/ɑ̃.sɑ̃bl/</small><br><br>Cet ensemble bleu coûte soixante euros.<br><small>Este conjunto azul cuesta sesenta euros.</small>	wordfront fr a2 a2-07
+la taille	talla de ropa<br><small>/taj/</small><br><br>Vous avez ce pantalon en taille 40 ?<br><small>¿Tiene este pantalón en la talla 40?</small>	wordfront fr a2 a2-07
+la couleur	color<br><small>/ku.lœʁ/</small><br><br>Vous préférez quelle couleur ?<br><small>¿Qué color prefiere?</small>	wordfront fr a2 a2-07
+noir	negro<br><small>/nwaʁ/</small><br><br>Je préfère la veste noire.<br><small>Prefiero la chaqueta negra.</small>	wordfront fr a2 a2-07
+essayer	probarse una prenda<br><small>/ɛ.se.je/</small><br><br>Je peux essayer cette veste, s’il vous plaît ?<br><small>¿Puedo probarme esta chaqueta, por favor?</small>	wordfront fr a2 a2-07
+prendre	llevarse algo al comprar<br><small>/pʁɑ̃dʁ/</small><br><br>Je prends ce pantalon noir, merci.<br><small>Me llevo este pantalón negro, gracias.</small>	wordfront fr a2 a2-07
+chaud	caliente; caluroso<br><small>/ʃo/</small><br><br>Il fait chaud cet après-midi.<br><small>Hace calor esta tarde.</small>	wordfront fr a2 a2-08
+froid	frío<br><small>/fʁwa/</small><br><br>Il fait froid ce matin, je prends ma veste.<br><small>Hace frío esta mañana, así que me llevo la chaqueta.</small>	wordfront fr a2 a2-08
+pleuvoir	llover<br><small>/plø.vwaʁ/</small><br><br>Il pleut depuis ce matin.<br><small>Llueve desde esta mañana.</small>	wordfront fr a2 a2-08
+neiger	nevar<br><small>/nɛ.ʒe/</small><br><br>Regarde, il neige !<br><small>¡Mira, está nevando!</small>	wordfront fr a2 a2-08
+le printemps	primavera<br><small>/pʁɛ̃.tɑ̃/</small><br><br>Au printemps, il fait souvent beau ici.<br><small>En primavera suele hacer buen tiempo aquí.</small>	wordfront fr a2 a2-08
+l’été	verano<br><small>/e.te/</small><br><br>En été, nous allons souvent à la plage.<br><small>En verano vamos a menudo a la playa.</small>	wordfront fr a2 a2-08
+l’automne	otoño<br><small>/o.tɔn/</small><br><br>En automne, il pleut beaucoup dans ma ville.<br><small>En otoño llueve mucho en mi ciudad.</small>	wordfront fr a2 a2-08
+l’hiver	invierno<br><small>/i.vɛʁ/</small><br><br>En hiver, il neige parfois à Paris.<br><small>En invierno a veces nieva en París.</small>	wordfront fr a2 a2-08
+le médecin	médico<br><small>/med.sɛ̃/</small><br><br>J’ai rendez-vous chez le médecin cet après-midi.<br><small>Tengo cita con el médico esta tarde.</small>	wordfront fr a2 a2-09
+la gorge	garganta<br><small>/ɡɔʁʒ/</small><br><br>J’ai mal à la gorge quand je parle.<br><small>Me duele la garganta cuando hablo.</small>	wordfront fr a2 a2-09
+la tête	cabeza<br><small>/tɛt/</small><br><br>J’ai souvent mal à la tête le soir.<br><small>A menudo me duele la cabeza por la noche.</small>	wordfront fr a2 a2-09
+le dos	espalda<br><small>/do/</small><br><br>Mon père a mal au dos depuis une semaine.<br><small>A mi padre le duele la espalda desde hace una semana.</small>	wordfront fr a2 a2-09
+la jambe	pierna<br><small>/ʒɑ̃b/</small><br><br>J’ai mal à la jambe droite.<br><small>Me duele la pierna derecha.</small>	wordfront fr a2 a2-09
+la fièvre	fiebre<br><small>/fjɛvʁ/</small><br><br>Vous avez de la fièvre depuis quand ?<br><small>¿Desde cuándo tiene fiebre?</small>	wordfront fr a2 a2-09
+boire	beber<br><small>/bwaʁ/</small><br><br>Vous devez boire beaucoup d’eau.<br><small>Debe beber mucha agua.</small>	wordfront fr a2 a2-09
+le billet	billete<br><small>/bi.jɛ/</small><br><br>Je voudrais un billet pour Lyon, s’il vous plaît.<br><small>Quisiera un billete para Lyon, por favor.</small>	wordfront fr a2 a2-11
+le train	tren<br><small>/tʁɛ̃/</small><br><br>Je prends le train pour Paris demain matin.<br><small>Mañana por la mañana tomo el tren a París.</small>	wordfront fr a2 a2-11
+un aller simple	billete de ida<br><small>/a.le sɛ̃pl/</small><br><br>Je voudrais un aller simple pour Lille.<br><small>Quisiera un billete de ida a Lille.</small>	wordfront fr a2 a2-11
+un aller-retour	billete de ida y vuelta<br><small>/a.le ʁə.tuʁ/</small><br><br>Combien coûte un aller-retour pour Bordeaux ?<br><small>¿Cuánto cuesta un billete de ida y vuelta a Burdeos?</small>	wordfront fr a2 a2-11
+partir	salir; partir<br><small>/paʁ.tiʁ/</small><br><br>Le train pour Nantes part à neuf heures.<br><small>El tren a Nantes sale a las nueve.</small>	wordfront fr a2 a2-11
+le guichet	taquilla<br><small>/ɡi.ʃɛ/</small><br><br>J’achète mon billet au guichet de la gare.<br><small>Compro mi billete en la taquilla de la estación.</small>	wordfront fr a2 a2-11
+le bus	autobús<br><small>/bys/</small><br><br>Je vais au bureau en bus.<br><small>Voy a la oficina en autobús.</small>	wordfront fr a2 a2-12
+le métro	metro<br><small>/me.tʁo/</small><br><br>Nous prenons le métro pour aller à l’université.<br><small>Vamos en metro a la universidad.</small>	wordfront fr a2 a2-12
+la ligne	línea de autobús o de metro<br><small>/liɲ/</small><br><br>Quelle ligne de métro prenez-vous ?<br><small>¿Qué línea de metro toma usted?</small>	wordfront fr a2 a2-12
+l’arrêt	parada de autobús<br><small>/a.ʁɛ/</small><br><br>L’arrêt de bus est près de la pharmacie.<br><small>La parada de autobús está cerca de la farmacia.</small>	wordfront fr a2 a2-12
+changer	hacer transbordo; cambiar de línea<br><small>/ʃɑ̃.ʒe/</small><br><br>Je change de ligne à Nation.<br><small>Cambio de línea en Nation.</small>	wordfront fr a2 a2-12
+descendre	bajarse de un autobús o de un tren<br><small>/de.sɑ̃dʁ/</small><br><br>Vous descendez à quel arrêt ?<br><small>¿En qué parada se baja usted?</small>	wordfront fr a2 a2-12
+à pied	a pie<br><small>/a pje/</small><br><br>Je vais à pied de la gare au bureau.<br><small>Voy a pie de la estación a la oficina.</small>	wordfront fr a2 a2-12
+l’hôtel	hotel<br><small>/o.tɛl/</small><br><br>Notre hôtel est près de la gare.<br><small>Nuestro hotel está cerca de la estación.</small>	wordfront fr a2 a2-13
+la chambre	habitación<br><small>/ʃɑ̃bʁ/</small><br><br>Je voudrais une chambre calme, s’il vous plaît.<br><small>Quisiera una habitación tranquila, por favor.</small>	wordfront fr a2 a2-13
+réserver	reservar<br><small>/ʁe.zɛʁ.ve/</small><br><br>Je voudrais réserver une chambre pour samedi.<br><small>Quisiera reservar una habitación para el sábado.</small>	wordfront fr a2 a2-13
+la nuit	noche<br><small>/nɥi/</small><br><br>Nous restons trois nuits à l’hôtel.<br><small>Nos quedamos tres noches en el hotel.</small>	wordfront fr a2 a2-13
+disponible	disponible<br><small>/dis.pɔ.nibl/</small><br><br>Vous avez une chambre disponible pour ce soir ?<br><small>¿Tienen una habitación disponible para esta noche?</small>	wordfront fr a2 a2-13
+le lit	cama<br><small>/li/</small><br><br>Dans cette chambre, il y a deux lits.<br><small>En esta habitación hay dos camas.</small>	wordfront fr a2 a2-13
+l’invitation	invitación<br><small>/ɛ̃.vi.ta.sjɔ̃/</small><br><br>Merci pour ton invitation !<br><small>¡Gracias por tu invitación!</small>	wordfront fr a2 a2-14
+pouvoir	poder<br><small>/pu.vwaʁ/</small><br><br>Tu peux venir samedi soir ?<br><small>¿Puedes venir el sábado por la noche?</small>	wordfront fr a2 a2-14
+devoir	tener que hacer algo<br><small>/də.vwaʁ/</small><br><br>Je dois travailler demain matin.<br><small>Tengo que trabajar mañana por la mañana.</small>	wordfront fr a2 a2-14
+dîner	cenar<br><small>/di.ne/</small><br><br>Tu veux dîner chez moi vendredi ?<br><small>¿Quieres cenar en mi casa el viernes?</small>	wordfront fr a2 a2-14
+avec plaisir	con mucho gusto<br><small>/a.vɛk plɛ.ziʁ/</small><br><br>Oui, avec plaisir !<br><small>¡Sí, con mucho gusto!</small>	wordfront fr a2 a2-14
+désolé	arrepentido; apenado<br><small>/de.zɔ.le/</small><br><br>Je suis désolé, je ne peux pas venir.<br><small>Lo siento, no puedo ir.</small>	wordfront fr a2 a2-14
+une autre fois	en otra ocasión<br><small>/yn otʁ fwa/</small><br><br>On peut dîner ensemble une autre fois.<br><small>Podemos cenar juntos en otra ocasión.</small>	wordfront fr a2 a2-14
+allô	¿diga? (al teléfono)<br><small>/a.lo/</small><br><br>Allô, je voudrais parler à Madame Martin, s’il vous plaît.<br><small>Hola, quisiera hablar con la señora Martin, por favor.</small>	wordfront fr a2 a2-16
+l’appel	llamada telefónica<br><small>/a.pɛl/</small><br><br>Merci pour votre appel.<br><small>Gracias por su llamada.</small>	wordfront fr a2 a2-16
+patienter	esperar un momento<br><small>/pa.sjɑ̃.te/</small><br><br>Vous pouvez patienter une minute ?<br><small>¿Puede esperar un minuto?</small>	wordfront fr a2 a2-16
+passer	pasar a alguien al teléfono<br><small>/pɑ.se/</small><br><br>Je vous passe ma sœur.<br><small>Le paso a mi hermana.</small>	wordfront fr a2 a2-16
+noter	anotar; apuntar<br><small>/nɔ.te/</small><br><br>Je note votre nom et votre numéro.<br><small>Anoto su nombre y su número.</small>	wordfront fr a2 a2-16
+le répondeur	contestador automático<br><small>/ʁe.pɔ̃.dœʁ/</small><br><br>Je laisse un message sur le répondeur de Paul.<br><small>Dejo un mensaje en el contestador de Paul.</small>	wordfront fr a2 a2-16
+perdre	perder algo<br><small>/pɛʁdʁ/</small><br><br>J’ai perdu mon téléphone dans le métro.<br><small>Perdí mi teléfono en el metro.</small>	wordfront fr a2 a2-17
+oublier	olvidarse de llevar algo<br><small>/u.bli.je/</small><br><br>Ma sœur a oublié sa veste au café.<br><small>Mi hermana se dejó la chaqueta en la cafetería.</small>	wordfront fr a2 a2-17
+le sac	bolso; bolsa<br><small>/sak/</small><br><br>J’ai laissé mon sac à la bibliothèque.<br><small>Dejé mi bolso en la biblioteca.</small>	wordfront fr a2 a2-17
+la clé	llave<br><small>/kle/</small><br><br>Vous avez trouvé mes clés de maison ?<br><small>¿Ha encontrado mis llaves de casa?</small>	wordfront fr a2 a2-17
+le portefeuille	cartera; billetera<br><small>/pɔʁ.tə.fœj/</small><br><br>Mon portefeuille est dans mon sac noir.<br><small>Mi cartera está en mi bolso negro.</small>	wordfront fr a2 a2-17
+le parapluie	paraguas<br><small>/pa.ʁa.plɥi/</small><br><br>J’ai oublié mon parapluie dans le train hier soir.<br><small>Anoche me dejé el paraguas en el tren.</small>	wordfront fr a2 a2-17
+retrouver	volver a encontrar algo perdido<br><small>/ʁə.tʁu.ve/</small><br><br>J’ai retrouvé mes clés dans ma veste.<br><small>Encontré las llaves que había perdido en mi chaqueta.</small>	wordfront fr a2 a2-17
+couper	cortar<br><small>/ku.pe/</small><br><br>Coupez le pain en deux.<br><small>Corte el pan por la mitad.</small>	wordfront fr a2 a2-18
+ajouter	añadir<br><small>/a.ʒu.te/</small><br><br>Ajoutez un peu de fromage à la soupe.<br><small>Añada un poco de queso a la sopa.</small>	wordfront fr a2 a2-18
+mettre	poner; colocar<br><small>/mɛtʁ/</small><br><br>Mettez le fromage sur le pain.<br><small>Ponga el queso sobre el pan.</small>	wordfront fr a2 a2-18
+d’abord	primero; para empezar<br><small>/da.bɔʁ/</small><br><br>D’abord, prenez une tasse.<br><small>Primero, coja una taza.</small>	wordfront fr a2 a2-18
+puis	luego; después<br><small>/pɥi/</small><br><br>Prenez le pain, puis coupez-le en deux.<br><small>Coja el pan y luego córtelo por la mitad.</small>	wordfront fr a2 a2-18
+enfin	por último; finalmente<br><small>/ɑ̃.fɛ̃/</small><br><br>Enfin, ajoutez la salade.<br><small>Por último, añada la lechuga.</small>	wordfront fr a2 a2-18
+le bouton	botón de una máquina<br><small>/bu.tɔ̃/</small><br><br>Le bouton bleu est à droite.<br><small>El botón azul está a la derecha.</small>	wordfront fr a2 a2-18
+appuyer	pulsar; presionar<br><small>/a.pɥi.je/</small><br><br>Appuyez sur le bouton bleu.<br><small>Pulse el botón azul.</small>	wordfront fr a2 a2-18
+l’avis	aviso escrito<br><small>/a.vi/</small><br><br>Il y a un avis à l’entrée de la bibliothèque.<br><small>Hay un aviso en la entrada de la biblioteca.</small>	wordfront fr a2 a2-19
+la fermeture	cierre<br><small>/fɛʁ.mə.tyʁ/</small><br><br>La fermeture de la piscine est prévue pour lundi.<br><small>El cierre de la piscina está previsto para el lunes.</small>	wordfront fr a2 a2-19
+l’entrée	entrada<br><small>/ɑ̃.tʁe/</small><br><br>L’entrée du magasin est à gauche.<br><small>La entrada de la tienda está a la izquierda.</small>	wordfront fr a2 a2-19
+la sortie	salida<br><small>/sɔʁ.ti/</small><br><br>La sortie est près du guichet.<br><small>La salida está cerca de la taquilla.</small>	wordfront fr a2 a2-19
+entrer	entrar<br><small>/ɑ̃.tʁe/</small><br><br>Ne pas entrer dans ce bureau.<br><small>No entrar en esta oficina.</small>	wordfront fr a2 a2-19
+sortir	salir<br><small>/sɔʁ.tiʁ/</small><br><br>Il faut sortir de la piscine à dix-huit heures.<br><small>Hay que salir de la piscina a las seis de la tarde.</small>	wordfront fr a2 a2-19
+interdit	prohibido<br><small>/ɛ̃.tɛʁ.di/</small><br><br>Il est interdit de manger dans la bibliothèque.<br><small>Está prohibido comer en la biblioteca.</small>	wordfront fr a2 a2-19
+fumer	fumar<br><small>/fy.me/</small><br><br>Interdit de fumer dans le train.<br><small>Prohibido fumar en el tren.</small>	wordfront fr a2 a2-19
+la journée	día; jornada<br><small>/ʒuʁ.ne/</small><br><br>Nous avons passé une belle journée à la mer.<br><small>Pasamos un día estupendo junto al mar.</small>	wordfront fr a2 a2-21
+le musée	museo<br><small>/my.ze/</small><br><br>D’abord, nous sommes allés au musée.<br><small>Primero, fuimos al museo.</small>	wordfront fr a2 a2-21
+le château	castillo<br><small>/ʃɑ.to/</small><br><br>Ensuite, nous avons visité le château.<br><small>Después, visitamos el castillo.</small>	wordfront fr a2 a2-21
+le lac	lago<br><small>/lak/</small><br><br>Ma sœur est allée au lac avec une amie.<br><small>Mi hermana fue al lago con una amiga.</small>	wordfront fr a2 a2-21
+arriver	llegar<br><small>/a.ʁi.ve/</small><br><br>Nous sommes arrivés au château à dix heures.<br><small>Llegamos al castillo a las diez.</small>	wordfront fr a2 a2-21
+marcher	caminar<br><small>/maʁ.ʃe/</small><br><br>Nous avons marché près du lac.<br><small>Caminamos cerca del lago.</small>	wordfront fr a2 a2-21
+rentrer	volver a casa<br><small>/ʁɑ̃.tʁe/</small><br><br>Enfin, Léa est rentrée à la maison.<br><small>Por último, Léa volvió a casa.</small>	wordfront fr a2 a2-21
+la photo	foto<br><small>/fɔ.to/</small><br><br>J’ai pris une photo du château.<br><small>Hice una foto del castillo.</small>	wordfront fr a2 a2-21
+l’enfance	infancia<br><small>/ɑ̃.fɑ̃s/</small><br><br>Voici une photo de mon enfance.<br><small>Aquí tienes una foto de mi infancia.</small>	wordfront fr a2 a2-22
+petit	pequeño; de corta edad<br><small>/pə.ti/</small><br><br>Quand j’étais petit, j’habitais près de la mer.<br><small>Cuando era pequeño, vivía cerca del mar.</small>	wordfront fr a2 a2-22
+l’école	escuela<br><small>/e.kɔl/</small><br><br>Mon école était près de la maison.<br><small>Mi escuela estaba cerca de casa.</small>	wordfront fr a2 a2-22
+le village	pueblo; aldea<br><small>/vi.laʒ/</small><br><br>J’habitais dans un village près d’un lac.<br><small>Vivía en un pueblo cerca de un lago.</small>	wordfront fr a2 a2-22
+le jardin	jardín<br><small>/ʒaʁ.dɛ̃/</small><br><br>Notre maison avait un grand jardin.<br><small>Nuestra casa tenía un jardín grande.</small>	wordfront fr a2 a2-22
+le ballon	balón<br><small>/ba.lɔ̃/</small><br><br>Après l’école, je jouais au ballon avec mon frère.<br><small>Después de clase, jugaba al balón con mi hermano.</small>	wordfront fr a2 a2-22
+le vélo	bicicleta<br><small>/ve.lo/</small><br><br>À huit ans, j’avais un vélo bleu.<br><small>A los ocho años, tenía una bicicleta azul.</small>	wordfront fr a2 a2-22
+naître	nacer<br><small>/nɛtʁ/</small><br><br>Je suis née en 1998 à Lyon.<br><small>Nací en Lyon en 1998.</small>	wordfront fr a2 a2-23
+déménager	mudarse de casa<br><small>/de.me.na.ʒe/</small><br><br>Nous avons déménagé à Paris il y a trois ans.<br><small>Nos mudamos a París hace tres años.</small>	wordfront fr a2 a2-23
+le lycée	centro de educación secundaria superior en Francia<br><small>/li.se/</small><br><br>Je suis entrée au lycée en 2013.<br><small>Empecé el bachillerato en 2013.</small>	wordfront fr a2 a2-23
+le diplôme	diploma; título académico<br><small>/di.plom/</small><br><br>J’ai obtenu mon diplôme de droit en 2020.<br><small>Obtuve mi título de Derecho en 2020.</small>	wordfront fr a2 a2-23
+obtenir	obtener; conseguir<br><small>/ɔp.tə.niʁ/</small><br><br>Ma sœur a obtenu son diplôme il y a un an.<br><small>Mi hermana obtuvo su diploma hace un año.</small>	wordfront fr a2 a2-23
+commencer	empezar; comenzar<br><small>/kɔ.mɑ̃.se/</small><br><br>J’ai commencé à travailler en 2021.<br><small>Empecé a trabajar en 2021.</small>	wordfront fr a2 a2-23
+l’emploi	empleo; puesto de trabajo<br><small>/ɑ̃.plwa/</small><br><br>J’ai trouvé mon premier emploi dans une boulangerie.<br><small>Encontré mi primer empleo en una panadería.</small>	wordfront fr a2 a2-23
+déjà	ya; alguna vez en preguntas<br><small>/de.ʒa/</small><br><br>Tu as déjà visité ce château ?<br><small>¿Has visitado alguna vez este castillo?</small>	wordfront fr a2 a2-24
+l’avion	avión<br><small>/a.vjɔ̃/</small><br><br>Ma sœur a déjà pris l’avion pour aller au Maroc.<br><small>Mi hermana ya ha ido en avión a Marruecos.</small>	wordfront fr a2 a2-24
+le bateau	barco<br><small>/ba.to/</small><br><br>Je n’ai jamais pris le bateau.<br><small>Nunca he viajado en barco.</small>	wordfront fr a2 a2-24
+voyager	viajar<br><small>/vwa.ja.ʒe/</small><br><br>Nous avons déjà voyagé en train en France.<br><small>Ya hemos viajado en tren por Francia.</small>	wordfront fr a2 a2-24
+nager	nadar<br><small>/na.ʒe/</small><br><br>Vous avez déjà nagé dans la mer ?<br><small>¿Ha nadado alguna vez en el mar?</small>	wordfront fr a2 a2-24
+goûter	probar un alimento o una bebida<br><small>/ɡu.te/</small><br><br>Je n’ai jamais goûté ce fromage.<br><small>Nunca he probado este queso.</small>	wordfront fr a2 a2-24
+la formation	curso de formación<br><small>/fɔʁ.ma.sjɔ̃/</small><br><br>Je commencerai une formation en septembre.<br><small>Empezaré un curso de formación en septiembre.</small>	wordfront fr a2 a2-26
+finir	terminar<br><small>/fi.niʁ/</small><br><br>Nous finirons notre stage dans trois semaines.<br><small>Terminaremos nuestras prácticas dentro de tres semanas.</small>	wordfront fr a2 a2-26
+l’examen	examen<br><small>/ɛɡ.za.mɛ̃/</small><br><br>Je passerai mon examen de français dans un mois.<br><small>Haré mi examen de francés dentro de un mes.</small>	wordfront fr a2 a2-26
+préparer	preparar<br><small>/pʁe.pa.ʁe/</small><br><br>Demain, je préparerai mon examen avec une amie.<br><small>Mañana prepararé mi examen con una amiga.</small>	wordfront fr a2 a2-26
+réussir	tener éxito; aprobar un examen<br><small>/ʁe.y.siʁ/</small><br><br>Tu réussiras ton examen de français !<br><small>¡Aprobarás tu examen de francés!</small>	wordfront fr a2 a2-26
+organiser	organizar<br><small>/ɔʁ.ɡa.ni.ze/</small><br><br>Nous organiserons un voyage en France cet été.<br><small>Organizaremos un viaje a Francia este verano.</small>	wordfront fr a2 a2-26
+la fête	fiesta<br><small>/fɛt/</small><br><br>Dans deux semaines, nous ferons une fête à la maison.<br><small>Dentro de dos semanas haremos una fiesta en casa.</small>	wordfront fr a2 a2-26
+parce que	porque<br><small>/paʁs kə/</small><br><br>J’aime ce quartier parce que les magasins sont près de chez moi.<br><small>Me gusta este barrio porque las tiendas están cerca de mi casa.</small>	wordfront fr a2 a2-27
+car	porque; ya que<br><small>/kaʁ/</small><br><br>Je préfère le train, car il est plus confortable.<br><small>Prefiero el tren porque es más cómodo.</small>	wordfront fr a2 a2-27
+d’accord	de acuerdo<br><small>/da.kɔʁ/</small><br><br>Je suis d’accord avec toi.<br><small>Estoy de acuerdo contigo.</small>	wordfront fr a2 a2-27
+la raison	razón; motivo<br><small>/ʁɛ.zɔ̃/</small><br><br>Je préfère ce quartier pour une raison simple : il est calme.<br><small>Prefiero este barrio por una razón sencilla: es tranquilo.</small>	wordfront fr a2 a2-27
+pourquoi	por qué<br><small>/puʁ.kwa/</small><br><br>Pourquoi tu n’aimes pas ce film ?<br><small>¿Por qué no te gusta esta película?</small>	wordfront fr a2 a2-27
+bruyant	ruidoso<br><small>/bʁɥi.jɑ̃/</small><br><br>Je trouve ce café trop bruyant.<br><small>Esta cafetería me parece demasiado ruidosa.</small>	wordfront fr a2 a2-27
+pratique	práctico; cómodo<br><small>/pʁa.tik/</small><br><br>Le métro est pratique pour aller au bureau.<br><small>El metro es práctico para ir a la oficina.</small>	wordfront fr a2 a2-27
+l’aide	ayuda<br><small>/ɛd/</small><br><br>Merci pour votre aide !<br><small>¡Gracias por su ayuda!</small>	wordfront fr a2 a2-28
+le cadeau	regalo<br><small>/ka.do/</small><br><br>Merci pour ce beau cadeau !<br><small>¡Gracias por este bonito regalo!</small>	wordfront fr a2 a2-28
+attendre	esperar<br><small>/a.tɑ̃dʁ/</small><br><br>Merci de m’attendre à la gare.<br><small>Gracias por esperarme en la estación.</small>	wordfront fr a2 a2-28
+déranger	molestar; interrumpir<br><small>/de.ʁɑ̃.ʒe/</small><br><br>Désolé de vous déranger si tôt.<br><small>Perdone que le moleste tan temprano.</small>	wordfront fr a2 a2-28
+de rien	de nada<br><small>/də ʁjɛ̃/</small><br><br>— Merci pour le café ! — De rien !<br><small>— ¡Gracias por el café! — ¡De nada!</small>	wordfront fr a2 a2-28
+ce n’est pas grave	no pasa nada; no es grave<br><small>/sə nɛ pa ɡʁav/</small><br><br>— Désolée, j’ai oublié le pain. — Ce n’est pas grave !<br><small>— Perdona, se me ha olvidado el pan. — ¡No pasa nada!</small>	wordfront fr a2 a2-28
+l’e-mail	correo electrónico<br><small>/i.mɛl/</small><br><br>J’ai envoyé un e-mail à ma sœur hier.<br><small>Ayer le envié un correo electrónico a mi hermana.</small>	wordfront fr a2 a2-29
+écrire	escribir<br><small>/e.kʁiʁ/</small><br><br>Je t’écris de Lyon.<br><small>Te escribo desde Lyon.</small>	wordfront fr a2 a2-29
+donner de ses nouvelles	dar noticias de uno mismo<br><small>/dɔ.ne də se nu.vɛl/</small><br><br>Je t’écris pour te donner de mes nouvelles.<br><small>Te escribo para contarte cómo me va.</small>	wordfront fr a2 a2-29
+la réponse	respuesta<br><small>/ʁe.pɔ̃s/</small><br><br>Merci pour ta réponse !<br><small>¡Gracias por tu respuesta!</small>	wordfront fr a2 a2-29
+espérer	esperar; tener la esperanza de<br><small>/ɛs.pe.ʁe/</small><br><br>J’espère que tu vas bien.<br><small>Espero que estés bien.</small>	wordfront fr a2 a2-29
+la bise	beso en la mejilla; en plural, despedida cariñosa<br><small>/biz/</small><br><br>Bises à toute la famille !<br><small>¡Besos a toda la familia!</small>	wordfront fr a2 a2-29
+soudain	de repente<br><small>/su.dɛ̃/</small><br><br>Je marchais dans la rue et soudain, il a commencé à pleuvoir.<br><small>Iba caminando por la calle y de repente empezó a llover.</small>	wordfront fr b1 b1-01
+entendre	oír<br><small>/ɑ̃.tɑ̃dʁ/</small><br><br>Hier soir, j’ai entendu de la musique dans la rue.<br><small>Anoche oí música en la calle.</small>	wordfront fr b1 b1-01
+le bruit	ruido<br><small>/bʁɥi/</small><br><br>J’ai entendu un grand bruit dans la chambre de mon frère.<br><small>Oí un ruido fuerte en la habitación de mi hermano.</small>	wordfront fr b1 b1-01
+tomber	caer; caerse<br><small>/tɔ̃.be/</small><br><br>Mon téléphone est tombé de mon sac quand je suis descendu du bus.<br><small>Se me cayó el teléfono del bolso cuando bajé del autobús.</small>	wordfront fr b1 b1-01
+glisser	resbalar<br><small>/ɡli.se/</small><br><br>Il neigeait et j’ai glissé devant la gare.<br><small>Estaba nevando y resbalé delante de la estación.</small>	wordfront fr b1 b1-01
+sonner	sonar<br><small>/sɔ.ne/</small><br><br>Nous regardions un film quand le téléphone a sonné.<br><small>Estábamos viendo una película cuando sonó el teléfono.</small>	wordfront fr b1 b1-01
+content	contento; alegre<br><small>/kɔ̃.tɑ̃/</small><br><br>Je suis contente de travailler avec ma sœur.<br><small>Estoy contenta de trabajar con mi hermana.</small>	wordfront fr b1 b1-02
+surpris	sorprendido<br><small>/syʁ.pʁi/</small><br><br>J’étais surpris de voir mon professeur dans le train.<br><small>Me sorprendió ver a mi profesor en el tren.</small>	wordfront fr b1 b1-02
+inquiet	preocupado; inquieto<br><small>/ɛ̃.kjɛ/</small><br><br>Je me sens inquiète parce que mon fils ne répond pas au téléphone.<br><small>Me siento preocupada porque mi hijo no contesta al teléfono.</small>	wordfront fr b1 b1-02
+nerveux	nervioso<br><small>/nɛʁ.vø/</small><br><br>Avant un examen, je me sens toujours un peu nerveux.<br><small>Antes de un examen, siempre me siento un poco nervioso.</small>	wordfront fr b1 b1-02
+soulagé	aliviado<br><small>/su.la.ʒe/</small><br><br>Nous sommes soulagés : nous avons retrouvé nos clés.<br><small>Estamos aliviados: hemos encontrado las llaves.</small>	wordfront fr b1 b1-02
+en colère	enfadado; enojado<br><small>/ɑ̃ kɔ.lɛʁ/</small><br><br>Paul est en colère parce que j’ai perdu son téléphone.<br><small>Paul está enfadado porque he perdido su teléfono.</small>	wordfront fr b1 b1-02
+se sentir	sentirse<br><small>/sə sɑ̃.tiʁ/</small><br><br>Comment tu te sens après ton premier jour au bureau ?<br><small>¿Cómo te sientes después de tu primer día en la oficina?</small>	wordfront fr b1 b1-02
+le trajet	trayecto<br><small>/tʁa.ʒɛ/</small><br><br>Pendant le trajet, nous avons regardé les photos de notre voyage.<br><small>Durante el trayecto, miramos las fotos de nuestro viaje.</small>	wordfront fr b1 b1-03
+le quai	andén<br><small>/ke/</small><br><br>Mon frère nous attendait sur le quai de la gare.<br><small>Mi hermano nos esperaba en el andén de la estación.</small>	wordfront fr b1 b1-03
+le retard	retraso<br><small>/ʁə.taʁ/</small><br><br>Notre train avait vingt minutes de retard au départ de Lyon.<br><small>Nuestro tren salió de Lyon con veinte minutos de retraso.</small>	wordfront fr b1 b1-03
+la correspondance	conexión; enlace<br><small>/kɔ.ʁɛs.pɔ̃.dɑ̃s/</small><br><br>À Lyon, nous avions dix minutes pour prendre notre correspondance.<br><small>En Lyon, teníamos diez minutos para tomar nuestro enlace.</small>	wordfront fr b1 b1-03
+rater	perder un tren, un autobús o un avión<br><small>/ʁa.te/</small><br><br>Nous avons raté le dernier bus et nous sommes rentrés à pied.<br><small>Perdimos el último autobús y volvimos a casa a pie.</small>	wordfront fr b1 b1-03
+la veille	víspera; día anterior<br><small>/vɛj/</small><br><br>Nous sommes partis samedi et nous avions préparé nos sacs la veille.<br><small>Salimos el sábado y habíamos preparado las maletas el día anterior.</small>	wordfront fr b1 b1-03
+le roman	novela<br><small>/ʁɔ.mɑ̃/</small><br><br>Je lis un roman qui raconte la vie de deux sœurs.<br><small>Estoy leyendo una novela que cuenta la vida de dos hermanas.</small>	wordfront fr b1 b1-04
+raconter	contar; narrar<br><small>/ʁa.kɔ̃.te/</small><br><br>Le film raconte le voyage d’un père et de sa fille.<br><small>La película cuenta el viaje de un padre y su hija.</small>	wordfront fr b1 b1-04
+l’histoire	historia; relato<br><small>/is.twaʁ/</small><br><br>L’histoire commence un matin d’hiver dans un petit village.<br><small>La historia empieza una mañana de invierno en un pueblo pequeño.</small>	wordfront fr b1 b1-04
+le personnage	personaje<br><small>/pɛʁ.sɔ.naʒ/</small><br><br>Mon personnage préféré est une infirmière qui travaille la nuit.<br><small>Mi personaje favorito es una enfermera que trabaja de noche.</small>	wordfront fr b1 b1-04
+la scène	escena<br><small>/sɛn/</small><br><br>J’aime beaucoup la scène où les deux amis chantent dans le train.<br><small>Me gusta mucho la escena en la que los dos amigos cantan en el tren.</small>	wordfront fr b1 b1-04
+la fin	final; desenlace<br><small>/fɛ̃/</small><br><br>À la fin du roman, les deux frères rentrent chez eux.<br><small>Al final de la novela, los dos hermanos vuelven a casa.</small>	wordfront fr b1 b1-04
+émouvant	conmovedor; emotivo<br><small>/e.mu.vɑ̃/</small><br><br>J’ai trouvé la fin du film très émouvante.<br><small>El final de la película me pareció muy emotivo.</small>	wordfront fr b1 b1-04
+résumer	resumir<br><small>/ʁe.zy.me/</small><br><br>Tu peux me résumer le film sans raconter la fin ?<br><small>¿Puedes resumirme la película sin contarme el final?</small>	wordfront fr b1 b1-04
+le rêve	sueño<br><small>/ʁɛv/</small><br><br>Mon rêve, c’est de faire le tour du monde en bateau.<br><small>Mi sueño es dar la vuelta al mundo en barco.</small>	wordfront fr b1 b1-06
+l’espoir	esperanza<br><small>/ɛs.pwaʁ/</small><br><br>J’ai bon espoir de trouver un emploi dans ma ville.<br><small>Tengo muchas esperanzas de encontrar trabajo en mi ciudad.</small>	wordfront fr b1 b1-06
+l’objectif	objetivo<br><small>/ɔb.ʒɛk.tif/</small><br><br>Mon objectif cette année, c’est de réussir mon examen de français.<br><small>Mi objetivo este año es aprobar el examen de francés.</small>	wordfront fr b1 b1-06
+l’ambition	ambición<br><small>/ɑ̃.bi.sjɔ̃/</small><br><br>Ma sœur a l’ambition de créer son entreprise.<br><small>Mi hermana tiene la ambición de crear su propia empresa.</small>	wordfront fr b1 b1-06
+devenir	llegar a ser; convertirse en<br><small>/də.və.niʁ/</small><br><br>Je voudrais devenir professeur de français et travailler au Maroc.<br><small>Me gustaría ser profesor de francés y trabajar en Marruecos.</small>	wordfront fr b1 b1-06
+réaliser	hacer realidad; cumplir<br><small>/ʁe.a.li.ze/</small><br><br>À soixante ans, mon père a réalisé son rêve : il a ouvert une boulangerie.<br><small>A los sesenta años, mi padre hizo realidad su sueño: abrió una panadería.</small>	wordfront fr b1 b1-06
+un jour	algún día<br><small>/œ̃ ʒuʁ/</small><br><br>J’espère un jour habiter près de la mer.<br><small>Espero vivir algún día cerca del mar.</small>	wordfront fr b1 b1-06
+avant	antes<br><small>/a.vɑ̃/</small><br><br>Avant, je travaillais dans une petite entreprise près de la gare.<br><small>Antes trabajaba en una pequeña empresa cerca de la estación.</small>	wordfront fr b1 b1-07
+maintenant	ahora<br><small>/mɛ̃t.nɑ̃/</small><br><br>Mes parents habitent maintenant dans un village près de la mer.<br><small>Mis padres viven ahora en un pueblo cerca del mar.</small>	wordfront fr b1 b1-07
+le changement	cambio<br><small>/ʃɑ̃ʒ.mɑ̃/</small><br><br>Mon nouveau travail a été un grand changement pour toute la famille.<br><small>Mi nuevo trabajo supuso un gran cambio para toda la familia.</small>	wordfront fr b1 b1-07
+l’habitude	costumbre; hábito<br><small>/a.bi.tyd/</small><br><br>Depuis mon déménagement, j’ai changé mes habitudes.<br><small>Desde que me mudé, he cambiado mis hábitos.</small>	wordfront fr b1 b1-07
+la voiture	coche; automóvil<br><small>/vwa.tyʁ/</small><br><br>Je ne prends plus la voiture pour aller au bureau.<br><small>Ya no voy en coche a la oficina.</small>	wordfront fr b1 b1-07
+l’usine	fábrica<br><small>/y.zin/</small><br><br>Avant, beaucoup de gens du village travaillaient dans cette usine.<br><small>Antes, mucha gente del pueblo trabajaba en esta fábrica.</small>	wordfront fr b1 b1-07
+dire	decir<br><small>/diʁ/</small><br><br>Paul dit qu’il est encore au bureau.<br><small>Paul dice que todavía está en la oficina.</small>	wordfront fr b1 b1-08
+demander	preguntar<br><small>/də.mɑ̃.de/</small><br><br>Ma sœur demande si tu viens dîner ce soir.<br><small>Mi hermana pregunta si vienes a cenar esta noche.</small>	wordfront fr b1 b1-08
+si	si<br><small>/si/</small><br><br>Le médecin a demandé si j’avais encore de la fièvre.<br><small>El médico preguntó si todavía tenía fiebre.</small>	wordfront fr b1 b1-08
+transmettre	transmitir; hacer llegar<br><small>/tʁɑ̃s.mɛtʁ/</small><br><br>Tu peux transmettre ce message à ton frère ?<br><small>¿Puedes transmitirle este mensaje a tu hermano?</small>	wordfront fr b1 b1-08
+confirmer	confirmar<br><small>/kɔ̃.fiʁ.me/</small><br><br>L’hôtel confirme que la chambre est disponible.<br><small>El hotel confirma que la habitación está disponible.</small>	wordfront fr b1 b1-08
+la réunion	reunión<br><small>/ʁe.y.njɔ̃/</small><br><br>La réunion commence à neuf heures au bureau.<br><small>La reunión empieza a las nueve en la oficina.</small>	wordfront fr b1 b1-08
+la nouvelle	noticia<br><small>/nu.vɛl/</small><br><br>J’ai une bonne nouvelle pour toi : j’ai obtenu le poste !<br><small>Tengo una buena noticia para ti: ¡he conseguido el puesto!</small>	wordfront fr b1 b1-09
+la surprise	sorpresa<br><small>/syʁ.pʁiz/</small><br><br>Tu rentres déjà de voyage ? Quelle surprise !<br><small>¿Ya has vuelto de viaje? ¡Qué sorpresa!</small>	wordfront fr b1 b1-09
+le soulagement	alivio<br><small>/su.laʒ.mɑ̃/</small><br><br>Le médecin dit que tout va bien. Quel soulagement !<br><small>El médico dice que todo va bien. ¡Qué alivio!</small>	wordfront fr b1 b1-09
+triste	triste<br><small>/tʁist/</small><br><br>Je suis triste de te voir partir si tôt.<br><small>Me da tristeza verte marchar tan pronto.</small>	wordfront fr b1 b1-09
+quel dommage	qué pena<br><small>/kɛl dɔ.maʒ/</small><br><br>Ah, quel dommage ! On ne pourra pas dîner ensemble samedi.<br><small>¡Ah, qué pena! No podremos cenar juntos el sábado.</small>	wordfront fr b1 b1-09
+félicitations	felicidades; enhorabuena<br><small>/fe.li.si.ta.sjɔ̃/</small><br><br>Tu as obtenu ton diplôme ? Félicitations !<br><small>¿Has obtenido el diploma? ¡Enhorabuena!</small>	wordfront fr b1 b1-09
+la réclamation	reclamación<br><small>/ʁe.kla.ma.sjɔ̃/</small><br><br>Je voudrais faire une réclamation au sujet de ma chambre.<br><small>Quisiera hacer una reclamación sobre mi habitación.</small>	wordfront fr b1 b1-11
+le défaut	defecto<br><small>/de.fo/</small><br><br>Cette veste a un défaut près du bouton.<br><small>Esta chaqueta tiene un defecto cerca del botón.</small>	wordfront fr b1 b1-11
+fonctionner	funcionar<br><small>/fɔ̃k.sjɔ.ne/</small><br><br>Depuis ce matin, mon téléphone ne fonctionne plus.<br><small>Desde esta mañana, mi teléfono ya no funciona.</small>	wordfront fr b1 b1-11
+le vendeur	vendedor<br><small>/vɑ̃.dœʁ/</small><br><br>J’ai montré le défaut au vendeur.<br><small>Le enseñé el defecto al vendedor.</small>	wordfront fr b1 b1-11
+remplacer	sustituir; cambiar<br><small>/ʁɑ̃.pla.se/</small><br><br>Pourriez-vous remplacer ce téléphone par un autre ?<br><small>¿Podría cambiar este teléfono por otro?</small>	wordfront fr b1 b1-11
+réparer	reparar<br><small>/ʁe.pa.ʁe/</small><br><br>Est-ce que vous pouvez réparer mon vélo aujourd’hui ?<br><small>¿Puede reparar mi bicicleta hoy?</small>	wordfront fr b1 b1-11
+le remboursement	reembolso<br><small>/ʁɑ̃.buʁ.sə.mɑ̃/</small><br><br>Je préfère un remboursement à un autre téléphone.<br><small>Prefiero un reembolso a otro teléfono.</small>	wordfront fr b1 b1-11
+annuler	cancelar algo previsto<br><small>/a.ny.le/</small><br><br>On a annulé mon train à cause de la neige.<br><small>Han cancelado mi tren por la nieve.</small>	wordfront fr b1 b1-12
+le vol	vuelo<br><small>/vɔl/</small><br><br>Mon vol pour Lyon a deux heures de retard.<br><small>Mi vuelo a Lyon lleva dos horas de retraso.</small>	wordfront fr b1 b1-12
+échanger	cambiar una cosa por otra<br><small>/e.ʃɑ̃.ʒe/</small><br><br>Est-ce que je peux échanger mon billet contre un billet pour demain ?<br><small>¿Puedo cambiar mi billete por uno para mañana?</small>	wordfront fr b1 b1-12
+le bagage	pieza de equipaje<br><small>/ba.ɡaʒ/</small><br><br>Où est le bureau des bagages perdus, s’il vous plaît ?<br><small>¿Dónde está la oficina de equipajes perdidos, por favor?</small>	wordfront fr b1 b1-12
+la valise	maleta<br><small>/va.liz/</small><br><br>Ma valise est grande et bleue, avec une petite étiquette noire.<br><small>Mi maleta es grande y azul, con una pequeña etiqueta negra.</small>	wordfront fr b1 b1-12
+signaler	comunicar un problema<br><small>/si.ɲa.le/</small><br><br>Je voudrais signaler la perte de ma valise.<br><small>Quisiera comunicar la pérdida de mi maleta.</small>	wordfront fr b1 b1-12
+l’étiquette	etiqueta<br><small>/e.ti.kɛt/</small><br><br>J’ai noté mon numéro de téléphone sur l’étiquette de ma valise.<br><small>He apuntado mi número de teléfono en la etiqueta de mi maleta.</small>	wordfront fr b1 b1-12
+l’entretien d’embauche	entrevista de trabajo<br><small>/ɑ̃.tʁə.tjɛ̃ dɑ̃.boʃ/</small><br><br>J’ai un entretien d’embauche lundi matin dans un hôtel.<br><small>Tengo una entrevista de trabajo en un hotel el lunes por la mañana.</small>	wordfront fr b1 b1-13
+le poste	puesto de trabajo<br><small>/pɔst/</small><br><br>Ce poste m’intéresse parce que j’aime parler avec les clients.<br><small>Me interesa este puesto porque me gusta hablar con los clientes.</small>	wordfront fr b1 b1-13
+l’expérience	experiencia laboral<br><small>/ɛk.spe.ʁjɑ̃s/</small><br><br>J’ai trois ans d’expérience dans la vente.<br><small>Tengo tres años de experiencia en ventas.</small>	wordfront fr b1 b1-13
+la compétence	competencia; habilidad<br><small>/kɔ̃.pe.tɑ̃s/</small><br><br>Quelles compétences avez-vous pour ce poste ?<br><small>¿Qué habilidades tiene para este puesto?</small>	wordfront fr b1 b1-13
+savoir	saber hacer algo<br><small>/sa.vwaʁ/</small><br><br>Je sais écrire des e-mails en français et en anglais.<br><small>Sé escribir correos electrónicos en francés y en inglés.</small>	wordfront fr b1 b1-13
+capable	capaz<br><small>/ka.pabl/</small><br><br>Je suis capable de travailler seul ou avec d’autres personnes.<br><small>Soy capaz de trabajar solo o con otras personas.</small>	wordfront fr b1 b1-13
+gérer	gestionar; encargarse de<br><small>/ʒe.ʁe/</small><br><br>Dans mon ancien poste, je gérais les réclamations des clients.<br><small>En mi puesto anterior, gestionaba las reclamaciones de los clientes.</small>	wordfront fr b1 b1-13
+le client	cliente<br><small>/kli.jɑ̃/</small><br><br>J’ai l’habitude de répondre aux clients par téléphone.<br><small>Estoy acostumbrado a responder a los clientes por teléfono.</small>	wordfront fr b1 b1-13
+tousser	toser<br><small>/tu.se/</small><br><br>Je tousse depuis trois jours, surtout la nuit.<br><small>Llevo tres días tosiendo, sobre todo por la noche.</small>	wordfront fr b1 b1-14
+la douleur	dolor<br><small>/du.lœʁ/</small><br><br>La douleur dans le dos est plus forte quand je marche.<br><small>El dolor de espalda es más fuerte cuando camino.</small>	wordfront fr b1 b1-14
+la température	temperatura, especialmente la del cuerpo<br><small>/tɑ̃.pe.ʁa.tyʁ/</small><br><br>J’ai pris ma température ce matin : j’avais de la fièvre.<br><small>Me tomé la temperatura esta mañana y tenía fiebre.</small>	wordfront fr b1 b1-14
+le médicament	medicamento<br><small>/me.di.ka.mɑ̃/</small><br><br>Est-ce que je dois prendre ce médicament avant le petit-déjeuner ?<br><small>¿Tengo que tomar este medicamento antes de desayunar?</small>	wordfront fr b1 b1-14
+le comprimé	comprimido; pastilla<br><small>/kɔ̃.pʁi.me/</small><br><br>Le médecin m’a dit de prendre un comprimé le soir.<br><small>El médico me dijo que tomara un comprimido por la noche.</small>	wordfront fr b1 b1-14
+l’ordonnance	receta médica<br><small>/ɔʁ.dɔ.nɑ̃s/</small><br><br>J’ai oublié mon ordonnance à la maison.<br><small>Me he dejado la receta en casa.</small>	wordfront fr b1 b1-14
+éviter	evitar<br><small>/e.vi.te/</small><br><br>Pour reposer ma voix, j’évite de parler au téléphone.<br><small>Para descansar la voz, evito hablar por teléfono.</small>	wordfront fr b1 b1-14
+le chauffage	calefacción<br><small>/ʃo.faʒ/</small><br><br>Le chauffage ne fonctionne plus depuis hier soir.<br><small>La calefacción no funciona desde ayer por la noche.</small>	wordfront fr b1 b1-16
+en panne	averiado<br><small>/ɑ̃.pan/</small><br><br>Notre chauffage est en panne et il fait froid dans l’appartement.<br><small>Nuestra calefacción está averiada y hace frío en el piso.</small>	wordfront fr b1 b1-16
+le radiateur	radiador<br><small>/ʁa.dja.tœʁ/</small><br><br>Le radiateur de ma chambre reste froid.<br><small>El radiador de mi habitación sigue frío.</small>	wordfront fr b1 b1-16
+le robinet	grifo<br><small>/ʁɔ.bi.nɛ/</small><br><br>Quand j’ouvre le robinet, il n’y a pas d’eau chaude.<br><small>Cuando abro el grifo, no sale agua caliente.</small>	wordfront fr b1 b1-16
+fuir	tener una fuga; gotear<br><small>/fɥiʁ/</small><br><br>Le robinet de la douche fuit depuis deux jours.<br><small>El grifo de la ducha lleva dos días goteando.</small>	wordfront fr b1 b1-16
+le plombier	fontanero<br><small>/plɔ̃.bje/</small><br><br>Le plombier peut passer demain matin pour réparer le robinet.<br><small>El fontanero puede venir mañana por la mañana a reparar el grifo.</small>	wordfront fr b1 b1-16
+le devis	presupuesto<br><small>/də.vi/</small><br><br>Pourriez-vous m’envoyer un devis par e-mail ?<br><small>¿Podría enviarme un presupuesto por correo electrónico?</small>	wordfront fr b1 b1-16
+la solution	solución<br><small>/sɔ.ly.sjɔ̃/</small><br><br>On pourrait prendre le train : c’est la solution la moins chère.<br><small>Podríamos ir en tren: es la solución más barata.</small>	wordfront fr b1 b1-17
+l’idée	idea<br><small>/i.de/</small><br><br>Bonne idée ! Je vais demander à Léa si elle est disponible.<br><small>¡Buena idea! Voy a preguntarle a Léa si está disponible.</small>	wordfront fr b1 b1-17
+la date	fecha<br><small>/dat/</small><br><br>Et si on changeait la date de la fête ?<br><small>¿Y si cambiamos la fecha de la fiesta?</small>	wordfront fr b1 b1-17
+reporter	aplazar; posponer<br><small>/ʁə.pɔʁ.te/</small><br><br>On pourrait reporter la réunion à la semaine prochaine.<br><small>Podríamos aplazar la reunión hasta la semana que viene.</small>	wordfront fr b1 b1-17
+avancer	adelantar<br><small>/a.vɑ̃.se/</small><br><br>Et si on avançait le dîner de vingt heures à dix-neuf heures ?<br><small>¿Y si adelantamos la cena de las ocho a las siete de la tarde?</small>	wordfront fr b1 b1-17
+convenir	venir bien; convenir<br><small>/kɔ̃.və.niʁ/</small><br><br>Vendredi matin, ça me convient très bien.<br><small>El viernes por la mañana me viene muy bien.</small>	wordfront fr b1 b1-17
+plutôt	mejor; en vez de eso<br><small>/ply.to/</small><br><br>Lundi, je travaille. On pourrait plutôt se retrouver mardi.<br><small>El lunes trabajo. Podríamos quedar mejor el martes.</small>	wordfront fr b1 b1-17
+le renseignement	dato; información<br><small>/ʁɑ̃.sɛɲ.mɑ̃/</small><br><br>J’aimerais avoir quelques renseignements sur vos cours de français.<br><small>Me gustaría obtener información sobre sus cursos de francés.</small>	wordfront fr b1 b1-18
+l’inscription	inscripción<br><small>/ɛ̃.skʁip.sjɔ̃/</small><br><br>J’aimerais savoir si les inscriptions sont encore ouvertes.<br><small>Me gustaría saber si todavía está abierto el plazo de inscripción.</small>	wordfront fr b1 b1-18
+le formulaire	formulario<br><small>/fɔʁ.my.lɛʁ/</small><br><br>Pourriez-vous me donner un formulaire d’inscription ?<br><small>¿Podría darme un formulario de inscripción?</small>	wordfront fr b1 b1-18
+remplir	rellenar; completar<br><small>/ʁɑ̃.pliʁ/</small><br><br>Est-ce que je peux remplir ce formulaire chez moi ?<br><small>¿Puedo rellenar este formulario en casa?</small>	wordfront fr b1 b1-18
+le dossier	expediente; conjunto de documentos<br><small>/do.sje/</small><br><br>J’ai envoyé mon dossier d’inscription hier matin.<br><small>Envié mi documentación de inscripción ayer por la mañana.</small>	wordfront fr b1 b1-18
+vérifier	comprobar; verificar<br><small>/ve.ʁi.fje/</small><br><br>Pourriez-vous vérifier la date de mon rendez-vous ?<br><small>¿Podría comprobar la fecha de mi cita?</small>	wordfront fr b1 b1-18
+complet	completo<br><small>/kɔ̃.plɛ/</small><br><br>J’aimerais savoir si mon dossier est complet.<br><small>Me gustaría saber si mi expediente está completo.</small>	wordfront fr b1 b1-18
+l’étape	paso de un proceso<br><small>/e.tap/</small><br><br>La première étape, c’est de préparer la pâte.<br><small>El primer paso es preparar la masa.</small>	wordfront fr b1 b1-19
+fabriquer	fabricar; elaborar<br><small>/fa.bʁi.ke/</small><br><br>Dans cette boulangerie, le pain est fabriqué sur place.<br><small>En esta panadería, el pan se elabora allí mismo.</small>	wordfront fr b1 b1-19
+la farine	harina<br><small>/fa.ʁin/</small><br><br>Pour faire ce pain, il faut cinq cents grammes de farine.<br><small>Para hacer este pan se necesitan quinientos gramos de harina.</small>	wordfront fr b1 b1-19
+mélanger	mezclar<br><small>/me.lɑ̃.ʒe/</small><br><br>On mélange la farine avec un peu d’eau.<br><small>Se mezcla la harina con un poco de agua.</small>	wordfront fr b1 b1-19
+la pâte	masa<br><small>/pɑt/</small><br><br>On laisse reposer la pâte pendant une heure.<br><small>Se deja reposar la masa durante una hora.</small>	wordfront fr b1 b1-19
+pétrir	amasar<br><small>/pe.tʁiʁ/</small><br><br>Le boulanger pétrit la pâte à la main pendant dix minutes.<br><small>El panadero amasa la masa a mano durante diez minutos.</small>	wordfront fr b1 b1-19
+le four	horno<br><small>/fuʁ/</small><br><br>Enfin, on met le pain au four.<br><small>Por último, se mete el pan en el horno.</small>	wordfront fr b1 b1-19
+à mon avis	en mi opinión<br><small>/a.mɔ̃.na.vi/</small><br><br>À mon avis, le vélo est plus pratique que la voiture en ville.<br><small>En mi opinión, la bicicleta es más práctica que el coche en la ciudad.</small>	wordfront fr b1 b1-21
+l’avantage	ventaja<br><small>/a.vɑ̃.taʒ/</small><br><br>Le train a un avantage : on peut lire pendant le trajet.<br><small>El tren tiene una ventaja: se puede leer durante el trayecto.</small>	wordfront fr b1 b1-21
+l’inconvénient	inconveniente<br><small>/ɛ̃.kɔ̃.ve.njɑ̃/</small><br><br>Cet appartement a un inconvénient : la rue est très bruyante.<br><small>Este piso tiene un inconveniente: la calle es muy ruidosa.</small>	wordfront fr b1 b1-21
+rapide	rápido<br><small>/ʁa.pid/</small><br><br>Le matin, le métro est plus rapide que le bus.<br><small>Por la mañana, el metro es más rápido que el autobús.</small>	wordfront fr b1 b1-21
+utile	útil<br><small>/y.til/</small><br><br>Je pense que ce cours est utile pour préparer l’examen.<br><small>Creo que este curso es útil para preparar el examen.</small>	wordfront fr b1 b1-21
+gratuit	gratuito<br><small>/ɡʁa.tɥi/</small><br><br>Dans notre ville, le bus est gratuit le samedi.<br><small>En nuestra ciudad, el autobús es gratuito los sábados.</small>	wordfront fr b1 b1-21
+le loyer	alquiler<br><small>/lwa.je/</small><br><br>Le loyer de cet appartement est de huit cents euros par mois.<br><small>El alquiler de este piso es de ochocientos euros al mes.</small>	wordfront fr b1 b1-22
+lumineux	luminoso<br><small>/ly.mi.nø/</small><br><br>La chambre est petite, mais elle est très lumineuse.<br><small>El dormitorio es pequeño, pero es muy luminoso.</small>	wordfront fr b1 b1-22
+spacieux	espacioso<br><small>/spa.sjø/</small><br><br>Cet appartement est plus spacieux que le nôtre.<br><small>Este piso es más espacioso que el nuestro.</small>	wordfront fr b1 b1-22
+élevé	elevado; alto<br><small>/el.ve/</small><br><br>Les loyers sont élevés dans ce quartier.<br><small>Los alquileres son elevados en este barrio.</small>	wordfront fr b1 b1-22
+hésiter	dudar; estar indeciso<br><small>/e.zi.te/</small><br><br>J’hésite entre un appartement en ville et une maison au village.<br><small>Dudo entre un piso en la ciudad y una casa en el pueblo.</small>	wordfront fr b1 b1-22
+économiser	ahorrar<br><small>/e.kɔ.nɔ.mi.ze/</small><br><br>Avec cet appartement, on peut économiser cent euros par mois.<br><small>Con este piso podemos ahorrar cien euros al mes.</small>	wordfront fr b1 b1-22
+pourtant	sin embargo; aun así<br><small>/puʁ.tɑ̃/</small><br><br>La maison est près de la gare ; pourtant, on n’entend pas les trains.<br><small>La casa está cerca de la estación; sin embargo, no se oyen los trenes.</small>	wordfront fr b1 b1-22
+cependant	sin embargo; no obstante<br><small>/sə.pɑ̃.dɑ̃/</small><br><br>Le quartier est agréable. Cependant, il y a peu de magasins.<br><small>El barrio es agradable. Sin embargo, hay pocas tiendas.</small>	wordfront fr b1 b1-22
+imaginer	imaginar<br><small>/i.ma.ʒi.ne/</small><br><br>J’aime imaginer ma vie dans un autre pays.<br><small>Me gusta imaginar mi vida en otro país.</small>	wordfront fr b1 b1-23
+le choix	posibilidad de elegir<br><small>/ʃwa/</small><br><br>Si tu avais le choix, où aimerais-tu habiter ?<br><small>Si pudieras elegir, ¿dónde te gustaría vivir?</small>	wordfront fr b1 b1-23
+à mi-temps	a media jornada<br><small>/a mi.tɑ̃/</small><br><br>Ma sœur travaille à mi-temps depuis deux ans.<br><small>Mi hermana trabaja a media jornada desde hace dos años.</small>	wordfront fr b1 b1-23
+consacrer	dedicar tiempo a alguien o a algo<br><small>/kɔ̃.sa.kʁe/</small><br><br>Je voudrais consacrer plus de temps à ma famille.<br><small>Me gustaría dedicar más tiempo a mi familia.</small>	wordfront fr b1 b1-23
+la peinture	pintura como actividad artística<br><small>/pɛ̃.tyʁ/</small><br><br>J’ai commencé à faire de la peinture l’année dernière.<br><small>Empecé a pintar el año pasado.</small>	wordfront fr b1 b1-23
+l’atelier	taller de un artista<br><small>/a.tə.lje/</small><br><br>Si j’avais un atelier, je ferais de la peinture tous les jours.<br><small>Si tuviera un taller, pintaría todos los días.</small>	wordfront fr b1 b1-23
+le conseil	consejo<br><small>/kɔ̃.sɛj/</small><br><br>Merci pour ton conseil, je vais appeler ma sœur ce soir.<br><small>Gracias por tu consejo, voy a llamar a mi hermana esta noche.</small>	wordfront fr b1 b1-24
+la dispute	discusión; pelea<br><small>/dis.pyt/</small><br><br>Depuis notre dispute, mon frère ne me parle plus.<br><small>Desde nuestra discusión, mi hermano ya no me habla.</small>	wordfront fr b1 b1-24
+s’excuser	disculparse<br><small>/sɛks.ky.ze/</small><br><br>Après notre dispute, mon frère m’a appelé pour s’excuser.<br><small>Después de nuestra discusión, mi hermano me llamó para disculparse.</small>	wordfront fr b1 b1-24
+réfléchir	reflexionar; pensar detenidamente<br><small>/ʁe.fle.ʃiʁ/</small><br><br>Je préfère réfléchir un peu avant de répondre.<br><small>Prefiero pensarlo un poco antes de responder.</small>	wordfront fr b1 b1-24
+avoir raison	tener razón<br><small>/a.vwaʁ ʁɛ.zɔ̃/</small><br><br>Tu as raison, je devrais lui parler calmement.<br><small>Tienes razón, debería hablar con él con calma.</small>	wordfront fr b1 b1-24
+à ta place	en tu lugar; si yo fuera tú<br><small>/a ta plas/</small><br><br>À ta place, je lui laisserais un message.<br><small>En tu lugar, le dejaría un mensaje.</small>	wordfront fr b1 b1-24
+l’environnement	medio ambiente<br><small>/ɑ̃.vi.ʁɔn.mɑ̃/</small><br><br>À la réunion, on a parlé de l’environnement et des transports.<br><small>En la reunión hablamos del medio ambiente y del transporte.</small>	wordfront fr b1 b1-26
+protéger	proteger<br><small>/pʁɔ.te.ʒe/</small><br><br>Que peut-on faire pour protéger notre lac ?<br><small>¿Qué podemos hacer para proteger nuestro lago?</small>	wordfront fr b1 b1-26
+la pollution	contaminación<br><small>/pɔ.ly.sjɔ̃/</small><br><br>La pollution de l’air inquiète les parents des élèves.<br><small>La contaminación del aire preocupa a los padres de los alumnos.</small>	wordfront fr b1 b1-26
+réduire	reducir<br><small>/ʁe.dɥiʁ/</small><br><br>La ville veut réduire la circulation près des écoles.<br><small>El ayuntamiento quiere reducir el tráfico cerca de las escuelas.</small>	wordfront fr b1 b1-26
+le déchet	residuo; desecho<br><small>/de.ʃɛ/</small><br><br>Après le marché, il reste beaucoup de déchets dans la rue.<br><small>Después del mercado, quedan muchos residuos en la calle.</small>	wordfront fr b1 b1-26
+trier	clasificar; separar<br><small>/tʁi.je/</small><br><br>Au bureau, on trie les déchets depuis le mois dernier.<br><small>En la oficina separamos los residuos desde el mes pasado.</small>	wordfront fr b1 b1-26
+recycler	reciclar<br><small>/ʁə.si.kle/</small><br><br>Cette usine recycle le papier pour fabriquer des sacs.<br><small>Esta fábrica recicla papel para fabricar bolsas.</small>	wordfront fr b1 b1-26
+le journal	periódico<br><small>/ʒuʁ.nal/</small><br><br>J’ai lu dans le journal que la ville va ouvrir une nouvelle bibliothèque.<br><small>He leído en el periódico que la ciudad va a abrir una nueva biblioteca.</small>	wordfront fr b1 b1-27
+l’article	artículo de prensa<br><small>/aʁ.tikl/</small><br><br>Cet article explique pourquoi le prix des billets de train va changer.<br><small>Este artículo explica por qué va a cambiar el precio de los billetes de tren.</small>	wordfront fr b1 b1-27
+la radio	radio<br><small>/ʁa.djo/</small><br><br>Ce matin, j’ai entendu à la radio que le marché change de place.<br><small>Esta mañana he oído en la radio que el mercado cambia de lugar.</small>	wordfront fr b1 b1-27
+la source	fuente de información<br><small>/suʁs/</small><br><br>Avant de transmettre une nouvelle, je vérifie la source.<br><small>Antes de transmitir una noticia, compruebo la fuente.</small>	wordfront fr b1 b1-27
+l’information	información; noticia<br><small>/ɛ̃.fɔʁ.ma.sjɔ̃/</small><br><br>On dit que le musée va fermer, mais je n’ai pas vérifié cette information.<br><small>Dicen que el museo va a cerrar, pero no he comprobado esa información.</small>	wordfront fr b1 b1-27
+annoncer	anunciar<br><small>/a.nɔ̃.se/</small><br><br>La ville a annoncé la fermeture du pont lundi prochain.<br><small>El ayuntamiento ha anunciado que el puente cerrará el próximo lunes.</small>	wordfront fr b1 b1-27
+selon	según<br><small>/sə.lɔ̃/</small><br><br>Le bus sera gratuit dimanche, selon le journal.<br><small>El autobús será gratuito el domingo, según el periódico.</small>	wordfront fr b1 b1-27
+l’argument	argumento; razón para defender una opinión<br><small>/aʁ.ɡy.mɑ̃/</small><br><br>Le prix est un bon argument pour prendre le bus plutôt que le train.<br><small>El precio es un buen argumento para tomar el autobús en lugar del tren.</small>	wordfront fr b1 b1-28
+l’exemple	ejemplo; caso concreto que ayuda a explicar una idea<br><small>/ɛɡ.zɑ̃pl/</small><br><br>Pour expliquer mon idée, je vais donner un exemple.<br><small>Para explicar mi idea, voy a dar un ejemplo.</small>	wordfront fr b1 b1-28
+la conclusion	conclusión; idea o decisión a la que se llega tras reflexionar<br><small>/kɔ̃.kly.zjɔ̃/</small><br><br>Ma conclusion est simple : il faut changer les horaires de la bibliothèque.<br><small>Mi conclusión es sencilla: hay que cambiar el horario de la biblioteca.</small>	wordfront fr b1 b1-28
+de plus	además<br><small>/də plys/</small><br><br>Le bus est rapide. De plus, il est gratuit le dimanche.<br><small>El autobús es rápido. Además, es gratuito los domingos.</small>	wordfront fr b1 b1-28
+donc	por lo tanto; así que<br><small>/dɔ̃k/</small><br><br>Le trajet est court, donc on peut y aller à pied.<br><small>El trayecto es corto, así que podemos ir a pie.</small>	wordfront fr b1 b1-28
+c’est pourquoi	por eso; por esa razón<br><small>/sɛ puʁ.kwa/</small><br><br>Le quartier est trop bruyant. C’est pourquoi je voudrais déménager.<br><small>El barrio es demasiado ruidoso. Por eso me gustaría mudarme.</small>	wordfront fr b1 b1-28
+la lettre	carta<br><small>/lɛtʁ/</small><br><br>J’ai envoyé une lettre à l’université pour demander des renseignements.<br><small>Envié una carta a la universidad para pedir información.</small>	wordfront fr b1 b1-29
+l’objet	asunto de una carta o un correo electrónico<br><small>/ɔb.ʒɛ/</small><br><br>L’objet de mon e-mail est « Demande de renseignements ».<br><small>El asunto de mi correo electrónico es «Solicitud de información».</small>	wordfront fr b1 b1-29
+la demande	solicitud<br><small>/də.mɑ̃d/</small><br><br>Je vous écris pour confirmer ma demande d’inscription.<br><small>Les escribo para confirmar mi solicitud de inscripción.</small>	wordfront fr b1 b1-29
+l’absence	ausencia<br><small>/ap.sɑ̃s/</small><br><br>Je vous écris pour expliquer mon absence au cours de lundi.<br><small>Le escribo para explicar mi ausencia en la clase del lunes.</small>	wordfront fr b1 b1-29
+la signature	firma<br><small>/si.ɲa.tyʁ/</small><br><br>Il manque votre signature à la fin de la lettre.<br><small>Falta su firma al final de la carta.</small>	wordfront fr b1 b1-29
+salutations distinguées	saludos cordiales al final de una carta formal<br><small>/sa.ly.ta.sjɔ̃ dis.tɛ̃.ɡe/</small><br><br>Je vous prie d’agréer, Madame, Monsieur, mes salutations distinguées.<br><small>Reciban un cordial saludo.</small>	wordfront fr b1 b1-29

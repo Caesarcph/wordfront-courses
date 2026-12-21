@@ -1,0 +1,511 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#deck:Wordfront Spanish
+#tags column:3
+hola	hello<br><small>/ˈola/</small><br><br>¡Hola, Ana!<br><small>Hello, Ana!</small>	wordfront es a1 a1-01
+buenos días	good morning<br><small>/ˈbwenos ˈdi.as/</small><br><br>Buenos días, Luis.<br><small>Good morning, Luis.</small>	wordfront es a1 a1-01
+buenas tardes	good afternoon<br><small>/ˈbwenas ˈtaɾdes/</small><br><br>Buenas tardes, Eva.<br><small>Good afternoon, Eva.</small>	wordfront es a1 a1-01
+buenas noches	good evening; good night<br><small>/ˈbwenas ˈnotʃes/</small><br><br>Buenas noches, Omar.<br><small>Good night, Omar.</small>	wordfront es a1 a1-01
+adiós	goodbye<br><small>/aˈdjos/</small><br><br>¡Adiós, Rita!<br><small>Goodbye, Rita!</small>	wordfront es a1 a1-01
+hasta luego	see you later<br><small>/ˈasta ˈlweɡo/</small><br><br>Hasta luego, Leo.<br><small>See you later, Leo.</small>	wordfront es a1 a1-01
+el nombre	given name<br><small>/ˈnombɾe/</small><br><br>Mi nombre es Rosa.<br><small>My given name is Rosa.</small>	wordfront es a1 a1-02
+el apellido	surname<br><small>/apeˈʝido/</small><br><br>Mi apellido es Lago.<br><small>My surname is Lago.</small>	wordfront es a1 a1-02
+llamarse	to be called<br><small>/ʝaˈmaɾse/</small><br><br>Me llamo Sol.<br><small>My name is Sol.</small>	wordfront es a1 a1-02
+mi	my (before a singular noun)<br><small>/mi/</small><br><br>¿Mi apellido? Ríos.<br><small>My surname? Ríos.</small>	wordfront es a1 a1-02
+yo	I<br><small>/ʝo/</small><br><br>Yo me llamo Luz.<br><small>My name is Luz.</small>	wordfront es a1 a1-02
+ser	to be (identity)<br><small>/seɾ/</small><br><br>Soy Nico.<br><small>I am Nico.</small>	wordfront es a1 a1-02
+de	from<br><small>/de/</small><br><br>Soy de Lima.<br><small>I am from Lima.</small>	wordfront es a1 a1-03
+la ciudad	city<br><small>/sjuˈdad/</small><br><br>Mi ciudad es Quito.<br><small>My city is Quito.</small>	wordfront es a1 a1-03
+el país	country<br><small>/paˈis/</small><br><br>Mi país es Perú.<br><small>My country is Peru.</small>	wordfront es a1 a1-03
+aquí	here<br><small>/aˈki/</small><br><br>Soy de aquí.<br><small>I am from here.</small>	wordfront es a1 a1-03
+México	Mexico<br><small>/ˈmexiko/</small><br><br>Mar es de México.<br><small>Mar is from Mexico.</small>	wordfront es a1 a1-03
+Chile	Chile<br><small>/ˈtʃile/</small><br><br>Leo es de Chile.<br><small>Leo is from Chile.</small>	wordfront es a1 a1-03
+hablar	to speak<br><small>/aˈblaɾ/</small><br><br>Hablo español.<br><small>I speak Spanish.</small>	wordfront es a1 a1-04
+el español	Spanish (language)<br><small>/espaˈɲol/</small><br><br>Luz habla español.<br><small>Luz speaks Spanish.</small>	wordfront es a1 a1-04
+el inglés	English (language)<br><small>/inˈɡles/</small><br><br>Hablo un poco de inglés.<br><small>I speak a little English.</small>	wordfront es a1 a1-04
+el francés	French (language)<br><small>/fɾanˈses/</small><br><br>Nora habla francés.<br><small>Nora speaks French.</small>	wordfront es a1 a1-04
+un poco de	a little (of)<br><small>/un ˈpoko de/</small><br><br>Hablo un poco de francés.<br><small>I speak a little French.</small>	wordfront es a1 a1-04
+y	and<br><small>/i/</small><br><br>Hablo inglés y francés.<br><small>I speak English and French.</small>	wordfront es a1 a1-04
+cómo	how<br><small>/ˈkomo/</small><br><br>¿Cómo estás, Luz?<br><small>How are you, Luz?</small>	wordfront es a1 a1-06
+estar	to be (state)<br><small>/esˈtaɾ/</small><br><br>Estoy bien.<br><small>I am well.</small>	wordfront es a1 a1-06
+bien	well<br><small>/bjen/</small><br><br>Estoy bien, gracias.<br><small>I am well, thanks.</small>	wordfront es a1 a1-06
+mal	badly; unwell<br><small>/mal/</small><br><br>Hoy estoy mal.<br><small>I feel unwell today.</small>	wordfront es a1 a1-06
+gracias	thank you<br><small>/ˈɡɾasjas/</small><br><br>¡Gracias, Inés!<br><small>Thank you, Inés!</small>	wordfront es a1 a1-06
+hoy	today<br><small>/oi/</small><br><br>Hoy estoy bien.<br><small>Today I feel well.</small>	wordfront es a1 a1-06
+tener	to have<br><small>/teˈneɾ/</small><br><br>Tengo veinte años.<br><small>I am twenty years old.</small>	wordfront es a1 a1-07
+el año	year<br><small>/ˈaɲo/</small><br><br>Tiene treinta años.<br><small>They are thirty years old.</small>	wordfront es a1 a1-07
+el número	number<br><small>/ˈnumeɾo/</small><br><br>Mi número termina en cero.<br><small>My number ends in zero.</small>	wordfront es a1 a1-07
+el teléfono	telephone<br><small>/teˈlefono/</small><br><br>Mi número de teléfono termina en dos.<br><small>My phone number ends in two.</small>	wordfront es a1 a1-07
+veinte	twenty<br><small>/ˈbeinte/</small><br><br>Paz tiene veinte años.<br><small>Paz is twenty years old.</small>	wordfront es a1 a1-07
+treinta	thirty<br><small>/ˈtɾeinta/</small><br><br>Tengo treinta años.<br><small>I am thirty years old.</small>	wordfront es a1 a1-07
+cero	zero<br><small>/ˈseɾo/</small><br><br>Cero, dos, cero.<br><small>Zero, two, zero.</small>	wordfront es a1 a1-07
+dos	two<br><small>/dos/</small><br><br>Dos, cero, dos.<br><small>Two, zero, two.</small>	wordfront es a1 a1-07
+la familia	family<br><small>/faˈmilja/</small><br><br>Esta es mi familia.<br><small>This is my family.</small>	wordfront es a1 a1-08
+la hermana	sister<br><small>/eɾˈmana/</small><br><br>Mi hermana se llama Noa.<br><small>My sister is called Noa.</small>	wordfront es a1 a1-08
+el hermano	brother<br><small>/eɾˈmano/</small><br><br>Mi hermano es Leo.<br><small>My brother is Leo.</small>	wordfront es a1 a1-08
+la madre	mother<br><small>/ˈmadɾe/</small><br><br>Mi madre se llama Vera.<br><small>My mother is called Vera.</small>	wordfront es a1 a1-08
+el padre	father<br><small>/ˈpadɾe/</small><br><br>Mi padre se llama Tomás.<br><small>My father is called Tomás.</small>	wordfront es a1 a1-08
+este	this one (masculine); feminine esta<br><small>/ˈeste/</small><br><br>Este es mi hermano.<br><small>This is my brother.</small>	wordfront es a1 a1-08
+la médica	doctor (woman)<br><small>/ˈmedika/</small><br><br>Rosa es médica.<br><small>Rosa is a doctor.</small>	wordfront es a1 a1-09
+el médico	doctor (man)<br><small>/ˈmediko/</small><br><br>Pablo es médico.<br><small>Pablo is a doctor.</small>	wordfront es a1 a1-09
+la profesora	teacher (woman)<br><small>/pɾofeˈsoɾa/</small><br><br>Mi madre es profesora.<br><small>My mother is a teacher.</small>	wordfront es a1 a1-09
+el profesor	teacher (man)<br><small>/pɾofeˈsoɾ/</small><br><br>Mi padre es profesor.<br><small>My father is a teacher.</small>	wordfront es a1 a1-09
+el estudiante	student (el or la estudiante)<br><small>/estuˈdjante/</small><br><br>Inés es estudiante.<br><small>Inés is a student.</small>	wordfront es a1 a1-09
+el trabajo	job, work<br><small>/tɾaˈbaxo/</small><br><br>Mi trabajo es enseñar.<br><small>My job is teaching.</small>	wordfront es a1 a1-09
+el café	coffee<br><small>/kaˈfe/</small><br><br>Un café, por favor.<br><small>A coffee, please.</small>	wordfront es a1 a1-11
+el té	tea<br><small>/te/</small><br><br>Un té para mí.<br><small>A tea for me.</small>	wordfront es a1 a1-11
+la leche	milk<br><small>/ˈletʃe/</small><br><br>Quisiera café con leche.<br><small>I would like coffee with milk.</small>	wordfront es a1 a1-11
+con	with<br><small>/kon/</small><br><br>Un té con leche.<br><small>A tea with milk.</small>	wordfront es a1 a1-11
+por favor	please<br><small>/poɾ faˈboɾ/</small><br><br>Un café con leche, por favor.<br><small>A coffee with milk, please.</small>	wordfront es a1 a1-11
+quisiera	I would like (polite request)<br><small>/kiˈsjeɾa/</small><br><br>Quisiera un té.<br><small>I would like a tea.</small>	wordfront es a1 a1-11
+gustar	to be pleasing; to like<br><small>/ɡusˈtaɾ/</small><br><br>Me gusta leer.<br><small>I like reading.</small>	wordfront es a1 a1-12
+leer	to read<br><small>/leˈeɾ/</small><br><br>Me gusta leer por la tarde.<br><small>I like reading in the afternoon.</small>	wordfront es a1 a1-12
+bailar	to dance<br><small>/baiˈlaɾ/</small><br><br>Me gusta bailar.<br><small>I like dancing.</small>	wordfront es a1 a1-12
+no	not<br><small>/no/</small><br><br>No me gusta el té.<br><small>I do not like tea.</small>	wordfront es a1 a1-12
+el libro	book<br><small>/ˈlibɾo/</small><br><br>Me gustan los libros.<br><small>I like books.</small>	wordfront es a1 a1-12
+la manzana	apple<br><small>/manˈsana/</small><br><br>Me gustan las manzanas.<br><small>I like apples.</small>	wordfront es a1 a1-12
+la sopa	soup<br><small>/ˈsopa/</small><br><br>Quisiera una sopa, por favor.<br><small>I would like a soup, please.</small>	wordfront es a1 a1-13
+la ensalada	salad<br><small>/ensaˈlada/</small><br><br>Me gusta la ensalada.<br><small>I like salad.</small>	wordfront es a1 a1-13
+el pan	bread<br><small>/pan/</small><br><br>Un poco de pan, por favor.<br><small>A little bread, please.</small>	wordfront es a1 a1-13
+el queso	cheese<br><small>/ˈkeso/</small><br><br>Me gusta el pan con queso.<br><small>I like bread with cheese.</small>	wordfront es a1 a1-13
+el pollo	chicken<br><small>/ˈpoʝo/</small><br><br>Me gusta la sopa de pollo.<br><small>I like chicken soup.</small>	wordfront es a1 a1-13
+el arroz	rice<br><small>/aˈros/</small><br><br>Quisiera pollo con arroz.<br><small>I would like chicken with rice.</small>	wordfront es a1 a1-13
+sin	without<br><small>/sin/</small><br><br>Un café sin leche, por favor.<br><small>A coffee without milk, please.</small>	wordfront es a1 a1-13
+cuánto	how much<br><small>/ˈkwanto/</small><br><br>¿Cuánto es, por favor?<br><small>How much is it, please?</small>	wordfront es a1 a1-14
+costar	to cost<br><small>/kosˈtaɾ/</small><br><br>El té cuesta diez pesos.<br><small>The tea costs ten pesos.</small>	wordfront es a1 a1-14
+el precio	price<br><small>/ˈpɾesjo/</small><br><br>¿Cuál es el precio del pan?<br><small>What is the price of the bread?</small>	wordfront es a1 a1-14
+el peso	peso (currency)<br><small>/ˈpeso/</small><br><br>Son veinte pesos.<br><small>That is twenty pesos.</small>	wordfront es a1 a1-14
+la cuenta	bill<br><small>/ˈkwenta/</small><br><br>La cuenta, por favor.<br><small>The bill, please.</small>	wordfront es a1 a1-14
+pagar	to pay<br><small>/paˈɡaɾ/</small><br><br>Quisiera pagar, por favor.<br><small>I would like to pay, please.</small>	wordfront es a1 a1-14
+en efectivo	in cash<br><small>/en efekˈtibo/</small><br><br>Hoy pago en efectivo.<br><small>Today I am paying in cash.</small>	wordfront es a1 a1-14
+diez	ten<br><small>/djes/</small><br><br>Tengo diez pesos.<br><small>I have ten pesos.</small>	wordfront es a1 a1-14
+vivir	to live<br><small>/biˈbiɾ/</small><br><br>Vivo en Chile.<br><small>I live in Chile.</small>	wordfront es a1 a1-16
+la casa	house; home<br><small>/ˈkasa/</small><br><br>Mi casa está aquí.<br><small>My house is here.</small>	wordfront es a1 a1-16
+el apartamento	apartment<br><small>/apaɾtaˈmento/</small><br><br>Tengo un apartamento en la ciudad.<br><small>I have an apartment in the city.</small>	wordfront es a1 a1-16
+la calle	street<br><small>/ˈkaʝe/</small><br><br>Vivo en la calle Luna.<br><small>I live on Luna Street.</small>	wordfront es a1 a1-16
+en	in; at<br><small>/en/</small><br><br>Mi familia está en México.<br><small>My family is in Mexico.</small>	wordfront es a1 a1-16
+cerca de	near<br><small>/ˈseɾka de/</small><br><br>El café está cerca de mi casa.<br><small>The café is near my house.</small>	wordfront es a1 a1-16
+la estación	station<br><small>/estaˈsjon/</small><br><br>La estación está aquí.<br><small>The station is here.</small>	wordfront es a1 a1-16
+dónde	where<br><small>/ˈdonde/</small><br><br>¿Dónde está el café?<br><small>Where is the café?</small>	wordfront es a1 a1-17
+girar	to turn<br><small>/xiˈɾaɾ/</small><br><br>Gire aquí, por favor.<br><small>Turn here, please.</small>	wordfront es a1 a1-17
+seguir	to continue; to keep going<br><small>/seˈɡiɾ/</small><br><br>Siga hasta la estación.<br><small>Continue as far as the station.</small>	wordfront es a1 a1-17
+a la izquierda	to the left; on the left<br><small>/a la isˈkjeɾda/</small><br><br>La estación está a la izquierda.<br><small>The station is on the left.</small>	wordfront es a1 a1-17
+a la derecha	to the right; on the right<br><small>/a la deˈɾetʃa/</small><br><br>Mi casa está a la derecha.<br><small>My house is on the right.</small>	wordfront es a1 a1-17
+todo recto	straight ahead<br><small>/ˈtodo ˈrekto/</small><br><br>El café está todo recto.<br><small>The café is straight ahead.</small>	wordfront es a1 a1-17
+el puente	bridge<br><small>/ˈpwente/</small><br><br>El puente está cerca de la estación.<br><small>The bridge is near the station.</small>	wordfront es a1 a1-17
+la esquina	street corner<br><small>/esˈkina/</small><br><br>El café está en la esquina.<br><small>The café is on the corner.</small>	wordfront es a1 a1-17
+la hora	hour; time<br><small>/ˈoɾa/</small><br><br>¿Qué hora es, por favor?<br><small>What time is it, please?</small>	wordfront es a1 a1-18
+el minuto	minute<br><small>/miˈnuto/</small><br><br>Tengo diez minutos.<br><small>I have ten minutes.</small>	wordfront es a1 a1-18
+y cuarto	quarter past<br><small>/i ˈkwaɾto/</small><br><br>Son las dos y cuarto.<br><small>It is quarter past two.</small>	wordfront es a1 a1-18
+y media	half past<br><small>/i ˈmedja/</small><br><br>Son las tres y media.<br><small>It is half past three.</small>	wordfront es a1 a1-18
+el mediodía	noon<br><small>/medjoˈdi.a/</small><br><br>Es mediodía.<br><small>It is noon.</small>	wordfront es a1 a1-18
+la medianoche	midnight<br><small>/medjaˈnotʃe/</small><br><br>Es medianoche.<br><small>It is midnight.</small>	wordfront es a1 a1-18
+tres	three<br><small>/tɾes/</small><br><br>Tengo tres hermanos.<br><small>I have three brothers.</small>	wordfront es a1 a1-18
+ocho	eight<br><small>/ˈotʃo/</small><br><br>Son las ocho.<br><small>It is eight o’clock.</small>	wordfront es a1 a1-18
+abrir	to open<br><small>/aˈbɾiɾ/</small><br><br>El café abre hoy.<br><small>The café opens today.</small>	wordfront es a1 a1-19
+cerrar	to close<br><small>/seˈraɾ/</small><br><br>La estación cierra a medianoche.<br><small>The station closes at midnight.</small>	wordfront es a1 a1-19
+el horario	opening hours; timetable<br><small>/oˈɾaɾjo/</small><br><br>¿Cuál es el horario del café?<br><small>What are the café’s opening hours?</small>	wordfront es a1 a1-19
+el lunes	Monday<br><small>/ˈlunes/</small><br><br>El lunes tengo trabajo.<br><small>I have work on Monday.</small>	wordfront es a1 a1-19
+el sábado	Saturday<br><small>/ˈsabado/</small><br><br>El sábado no tengo trabajo.<br><small>I have no work on Saturday.</small>	wordfront es a1 a1-19
+la tarde	afternoon<br><small>/ˈtaɾde/</small><br><br>El café cierra por la tarde.<br><small>The café closes in the afternoon.</small>	wordfront es a1 a1-19
+la noche	night; evening<br><small>/ˈnotʃe/</small><br><br>Son las diez de la noche.<br><small>It is ten at night.</small>	wordfront es a1 a1-19
+despertarse	to wake up<br><small>/despeɾˈtaɾse/</small><br><br>Me despierto a las ocho.<br><small>I wake up at eight.</small>	wordfront es a1 a1-21
+levantarse	to get up<br><small>/lebanˈtaɾse/</small><br><br>Me levanto a las ocho y media.<br><small>I get up at half past eight.</small>	wordfront es a1 a1-21
+ducharse	to take a shower<br><small>/duˈtʃaɾse/</small><br><br>Me ducho por la noche.<br><small>I shower at night.</small>	wordfront es a1 a1-21
+vestirse	to get dressed<br><small>/besˈtiɾse/</small><br><br>Me visto en diez minutos.<br><small>I get dressed in ten minutes.</small>	wordfront es a1 a1-21
+desayunar	to have breakfast<br><small>/desaʝuˈnaɾ/</small><br><br>Desayuno pan con queso.<br><small>I have bread with cheese for breakfast.</small>	wordfront es a1 a1-21
+temprano	early<br><small>/temˈpɾano/</small><br><br>Hoy desayuno temprano.<br><small>Today I am having breakfast early.</small>	wordfront es a1 a1-21
+después	then; afterwards<br><small>/desˈpwes/</small><br><br>Después leo un libro.<br><small>Then I read a book.</small>	wordfront es a1 a1-21
+por la mañana	in the morning<br><small>/poɾ la maˈɲana/</small><br><br>Por la mañana estoy en casa.<br><small>In the morning I am at home.</small>	wordfront es a1 a1-21
+la semana	week<br><small>/seˈmana/</small><br><br>Esta semana estoy en México.<br><small>This week I am in Mexico.</small>	wordfront es a1 a1-22
+el día	day<br><small>/ˈdi.a/</small><br><br>¿Qué día es hoy?<br><small>What day is it today?</small>	wordfront es a1 a1-22
+la clase	class; lesson<br><small>/ˈklase/</small><br><br>Hoy tengo clase de español.<br><small>Today I have Spanish class.</small>	wordfront es a1 a1-22
+el martes	Tuesday<br><small>/ˈmaɾtes/</small><br><br>Hoy es martes.<br><small>Today is Tuesday.</small>	wordfront es a1 a1-22
+el miércoles	Wednesday<br><small>/ˈmjeɾkoles/</small><br><br>El miércoles estoy en casa.<br><small>On Wednesday I am at home.</small>	wordfront es a1 a1-22
+el jueves	Thursday<br><small>/ˈxwebes/</small><br><br>Mi clase es el jueves.<br><small>My class is on Thursday.</small>	wordfront es a1 a1-22
+el viernes	Friday<br><small>/ˈbjeɾnes/</small><br><br>Me gustan los viernes.<br><small>I like Fridays.</small>	wordfront es a1 a1-22
+el domingo	Sunday<br><small>/doˈminɡo/</small><br><br>Los domingos estoy con mi familia.<br><small>On Sundays I am with my family.</small>	wordfront es a1 a1-22
+quedar	to arrange to meet<br><small>/keˈdaɾ/</small><br><br>¿Quedamos el sábado?<br><small>Shall we meet on Saturday?</small>	wordfront es a1 a1-23
+cuándo	when<br><small>/ˈkwando/</small><br><br>¿Cuándo tienes clase?<br><small>When do you have class?</small>	wordfront es a1 a1-23
+mañana	tomorrow<br><small>/maˈɲana/</small><br><br>Mañana tengo clase de inglés.<br><small>Tomorrow I have English class.</small>	wordfront es a1 a1-23
+poder	can; to be able to<br><small>/poˈdeɾ/</small><br><br>¿Puedes el lunes?<br><small>Can you make Monday?</small>	wordfront es a1 a1-23
+libre	free<br><small>/ˈlibɾe/</small><br><br>El domingo estoy libre.<br><small>I am free on Sunday.</small>	wordfront es a1 a1-23
+la cita	appointment<br><small>/ˈsita/</small><br><br>Tengo una cita a las diez.<br><small>I have an appointment at ten.</small>	wordfront es a1 a1-23
+de acuerdo	all right; agreed<br><small>/de aˈkweɾdo/</small><br><br>De acuerdo, hasta mañana.<br><small>All right, see you tomorrow.</small>	wordfront es a1 a1-23
+el mensaje	message<br><small>/menˈsaxe/</small><br><br>Tengo un mensaje de Ana.<br><small>I have a message from Ana.</small>	wordfront es a1 a1-24
+dejar	to leave (something)<br><small>/deˈxaɾ/</small><br><br>¿Puedo dejar un mensaje?<br><small>Can I leave a message?</small>	wordfront es a1 a1-24
+llamar	to call<br><small>/ʝaˈmaɾ/</small><br><br>Mañana llamo a mi madre.<br><small>Tomorrow I will call my mother.</small>	wordfront es a1 a1-24
+llegar	to arrive<br><small>/ʝeˈɡaɾ/</small><br><br>Llego a casa a las ocho.<br><small>I get home at eight.</small>	wordfront es a1 a1-24
+más tarde	later<br><small>/mas ˈtaɾde/</small><br><br>Desayuno más tarde.<br><small>I will have breakfast later.</small>	wordfront es a1 a1-24
+para	for<br><small>/ˈpaɾa/</small><br><br>Este libro es para Ana.<br><small>This book is for Ana.</small>	wordfront es a1 a1-24
+ahora	now<br><small>/aˈoɾa/</small><br><br>Ahora estoy en clase.<br><small>I am in class now.</small>	wordfront es a1 a1-24
+ayer	yesterday<br><small>/aˈʝeɾ/</small><br><br>Ayer llamé a mi padre.<br><small>Yesterday I called my father.</small>	wordfront es a1 a1-26
+anoche	last night<br><small>/aˈnotʃe/</small><br><br>Anoche hablé con mi hermana.<br><small>Last night I talked with my sister.</small>	wordfront es a1 a1-26
+trabajar	to work<br><small>/tɾabaˈxaɾ/</small><br><br>Ayer trabajé en casa.<br><small>Yesterday I worked at home.</small>	wordfront es a1 a1-26
+comer	to eat<br><small>/koˈmeɾ/</small><br><br>Ayer comí arroz.<br><small>Yesterday I ate rice.</small>	wordfront es a1 a1-26
+comprar	to buy<br><small>/komˈpɾaɾ/</small><br><br>Ayer compré un libro.<br><small>Yesterday I bought a book.</small>	wordfront es a1 a1-26
+ir	to go<br><small>/iɾ/</small><br><br>Anoche fui a casa de Ana.<br><small>Last night I went to Ana’s house.</small>	wordfront es a1 a1-26
+el mercado	market<br><small>/meɾˈkado/</small><br><br>El mercado abre a las ocho.<br><small>The market opens at eight.</small>	wordfront es a1 a1-26
+el fin de semana	weekend<br><small>/fin de seˈmana/</small><br><br>El fin de semana no tengo clase.<br><small>I have no class at the weekend.</small>	wordfront es a1 a1-27
+el plan	plan<br><small>/plan/</small><br><br>Tengo un plan para el sábado.<br><small>I have a plan for Saturday.</small>	wordfront es a1 a1-27
+visitar	to visit<br><small>/bisiˈtaɾ/</small><br><br>Mañana visito a mi madre.<br><small>Tomorrow I am visiting my mother.</small>	wordfront es a1 a1-27
+descansar	to rest<br><small>/deskanˈsaɾ/</small><br><br>Los domingos descanso en casa.<br><small>On Sundays I rest at home.</small>	wordfront es a1 a1-27
+el amigo	friend (male); feminine amiga<br><small>/aˈmiɡo/</small><br><br>Leo es mi amigo.<br><small>Leo is my friend.</small>	wordfront es a1 a1-27
+el parque	park<br><small>/ˈpaɾke/</small><br><br>Me gusta leer en el parque.<br><small>I like reading in the park.</small>	wordfront es a1 a1-27
+la playa	beach<br><small>/ˈplaʝa/</small><br><br>Me gusta la playa.<br><small>I like the beach.</small>	wordfront es a1 a1-27
+creer	to think; to believe<br><small>/kɾeˈeɾ/</small><br><br>Creo que hoy es martes.<br><small>I think today is Tuesday.</small>	wordfront es a1 a1-28
+la película	film; movie<br><small>/peˈlikula/</small><br><br>Esta película es de México.<br><small>This film is from Mexico.</small>	wordfront es a1 a1-28
+interesante	interesting<br><small>/inteɾeˈsante/</small><br><br>Mi trabajo es interesante.<br><small>My job is interesting.</small>	wordfront es a1 a1-28
+aburrido	boring<br><small>/abuˈrido/</small><br><br>El domingo es un día aburrido.<br><small>Sunday is a boring day.</small>	wordfront es a1 a1-28
+bonito	pretty; lovely<br><small>/boˈnito/</small><br><br>El parque es bonito.<br><small>The park is pretty.</small>	wordfront es a1 a1-28
+fácil	easy<br><small>/ˈfasil/</small><br><br>El inglés es fácil.<br><small>English is easy.</small>	wordfront es a1 a1-28
+difícil	difficult<br><small>/diˈfisil/</small><br><br>El francés es difícil.<br><small>French is difficult.</small>	wordfront es a1 a1-28
+muy	very<br><small>/mui/</small><br><br>Estoy muy bien, gracias.<br><small>I am very well, thank you.</small>	wordfront es a1 a1-28
+querido	dear (opening a letter); feminine querida<br><small>/keˈɾido/</small><br><br>Querida Eva: Estoy en México.<br><small>Dear Eva, I am in Mexico.</small>	wordfront es a1 a1-29
+la postal	postcard<br><small>/posˈtal/</small><br><br>Tengo una postal de Chile.<br><small>I have a postcard from Chile.</small>	wordfront es a1 a1-29
+el viaje	trip; journey<br><small>/ˈbjaxe/</small><br><br>El viaje a México es muy bonito.<br><small>The trip to Mexico is very nice.</small>	wordfront es a1 a1-29
+el hotel	hotel<br><small>/oˈtel/</small><br><br>El hotel está cerca de la playa.<br><small>The hotel is near the beach.</small>	wordfront es a1 a1-29
+el sol	sun<br><small>/sol/</small><br><br>Me gusta el sol.<br><small>I like the sun.</small>	wordfront es a1 a1-29
+el calor	heat<br><small>/kaˈloɾ/</small><br><br>No me gusta el calor.<br><small>I do not like the heat.</small>	wordfront es a1 a1-29
+el abrazo	hug (also closes a letter)<br><small>/aˈbɾaso/</small><br><br>Un abrazo para mi hermano.<br><small>A hug for my brother.</small>	wordfront es a1 a1-29
+alto	tall<br><small>/ˈalto/</small><br><br>Mi hermana es muy alta.<br><small>My sister is very tall.</small>	wordfront es a2 a2-01
+simpático	friendly; likeable<br><small>/simˈpatiko/</small><br><br>Mi profesor de español es muy simpático.<br><small>My Spanish teacher is very friendly.</small>	wordfront es a2 a2-01
+tranquilo	calm; quiet<br><small>/tɾanˈkilo/</small><br><br>Mi padre es tranquilo y simpático.<br><small>My father is calm and friendly.</small>	wordfront es a2 a2-01
+el pelo	hair<br><small>/ˈpelo/</small><br><br>Mi madre tiene el pelo oscuro.<br><small>My mother has dark hair.</small>	wordfront es a2 a2-01
+el ojo	eye<br><small>/ˈoxo/</small><br><br>Mi hermano tiene los ojos oscuros.<br><small>My brother has dark eyes.</small>	wordfront es a2 a2-01
+corto	short in length<br><small>/ˈkoɾto/</small><br><br>Tengo el pelo corto.<br><small>I have short hair.</small>	wordfront es a2 a2-01
+oscuro	dark in color<br><small>/osˈkuɾo/</small><br><br>Ana tiene el pelo corto y oscuro.<br><small>Ana has short, dark hair.</small>	wordfront es a2 a2-01
+el barrio	neighborhood<br><small>/ˈbarjo/</small><br><br>Mi barrio es muy tranquilo.<br><small>My neighborhood is very quiet.</small>	wordfront es a2 a2-02
+el centro	town center<br><small>/ˈsentɾo/</small><br><br>El hotel está en el centro de la ciudad.<br><small>The hotel is in the city center.</small>	wordfront es a2 a2-02
+la plaza	square<br><small>/ˈplasa/</small><br><br>Hay una plaza muy bonita cerca de mi casa.<br><small>There is a very pretty square near my house.</small>	wordfront es a2 a2-02
+la tienda	shop; store<br><small>/ˈtjenda/</small><br><br>Las tiendas de mi calle abren a las diez.<br><small>The shops on my street open at ten.</small>	wordfront es a2 a2-02
+el museo	museum<br><small>/muˈseo/</small><br><br>En mi ciudad hay dos museos muy interesantes.<br><small>There are two very interesting museums in my city.</small>	wordfront es a2 a2-02
+el tráfico	traffic<br><small>/ˈtɾafiko/</small><br><br>Por la mañana hay mucho tráfico en el centro.<br><small>There is a lot of traffic in the town center in the morning.</small>	wordfront es a2 a2-02
+la gente	people<br><small>/ˈxente/</small><br><br>Hoy hay mucha gente en el mercado.<br><small>There are a lot of people at the market today.</small>	wordfront es a2 a2-02
+mucho	much; many; a lot of<br><small>/ˈmutʃo/</small><br><br>Hay muchos parques en mi ciudad.<br><small>There are many parks in my city.</small>	wordfront es a2 a2-02
+soler	to usually do something<br><small>/soˈleɾ/</small><br><br>Suelo desayunar a las ocho.<br><small>I usually have breakfast at eight.</small>	wordfront es a2 a2-03
+a menudo	often<br><small>/a meˈnudo/</small><br><br>Voy al mercado a menudo.<br><small>I often go to the market.</small>	wordfront es a2 a2-03
+a veces	sometimes<br><small>/a ˈbeses/</small><br><br>A veces trabajo en casa.<br><small>I sometimes work at home.</small>	wordfront es a2 a2-03
+nunca	never<br><small>/ˈnunka/</small><br><br>Nunca trabajo los domingos.<br><small>I never work on Sundays.</small>	wordfront es a2 a2-03
+siempre	always<br><small>/ˈsjempɾe/</small><br><br>Siempre me levanto temprano.<br><small>I always get up early.</small>	wordfront es a2 a2-03
+caminar	to walk<br><small>/kamiˈnaɾ/</small><br><br>Camino por el parque con mi hermana.<br><small>I walk in the park with my sister.</small>	wordfront es a2 a2-03
+cenar	to have dinner<br><small>/seˈnaɾ/</small><br><br>Cenamos a las ocho y media.<br><small>We have dinner at half past eight.</small>	wordfront es a2 a2-03
+estudiar	to study<br><small>/estuˈdjaɾ/</small><br><br>Estudio inglés por la mañana.<br><small>I study English in the morning.</small>	wordfront es a2 a2-04
+la universidad	university<br><small>/unibeɾsiˈdad/</small><br><br>Mi hermano estudia en la universidad.<br><small>My brother studies at university.</small>	wordfront es a2 a2-04
+la medicina	medicine<br><small>/mediˈsina/</small><br><br>Estudio medicina en Chile.<br><small>I study medicine in Chile.</small>	wordfront es a2 a2-04
+la empresa	company<br><small>/emˈpɾesa/</small><br><br>Trabajo en una empresa del centro.<br><small>I work for a company in the city center.</small>	wordfront es a2 a2-04
+la oficina	office<br><small>/ofiˈsina/</small><br><br>Mi oficina está cerca de la estación.<br><small>My office is near the station.</small>	wordfront es a2 a2-04
+el mes	month<br><small>/mes/</small><br><br>Trabajo aquí desde hace tres meses.<br><small>I’ve been working here for three months.</small>	wordfront es a2 a2-04
+desde hace	for (a period of time up to now)<br><small>/ˈdesde ˈase/</small><br><br>Soy profesora desde hace ocho años.<br><small>I’ve been a teacher for eight years.</small>	wordfront es a2 a2-04
+más	more<br><small>/mas/</small><br><br>Mi hermano es más alto que yo.<br><small>My brother is taller than me.</small>	wordfront es a2 a2-06
+menos	less; fewer<br><small>/ˈmenos/</small><br><br>Esta película es menos interesante que el libro.<br><small>This film is less interesting than the book.</small>	wordfront es a2 a2-06
+tan	as (in comparisons)<br><small>/tan/</small><br><br>Mi barrio es tan tranquilo como el tuyo.<br><small>My neighborhood is as quiet as yours.</small>	wordfront es a2 a2-06
+mejor	better<br><small>/meˈxoɾ/</small><br><br>Este café es mejor que el del hotel.<br><small>This coffee is better than the coffee at the hotel.</small>	wordfront es a2 a2-06
+barato	cheap; inexpensive<br><small>/baˈɾato/</small><br><br>El café del mercado es muy barato.<br><small>The coffee at the market is very cheap.</small>	wordfront es a2 a2-06
+caro	expensive<br><small>/ˈkaɾo/</small><br><br>Las casas del centro son muy caras.<br><small>The houses in the city center are very expensive.</small>	wordfront es a2 a2-06
+cómodo	comfortable<br><small>/ˈkomodo/</small><br><br>Este apartamento es muy cómodo.<br><small>This apartment is very comfortable.</small>	wordfront es a2 a2-06
+la camisa	shirt<br><small>/kaˈmisa/</small><br><br>Quisiera una camisa para el trabajo.<br><small>I'd like a shirt for work.</small>	wordfront es a2 a2-07
+el vestido	dress<br><small>/besˈtido/</small><br><br>¿Cuánto cuesta este vestido?<br><small>How much is this dress?</small>	wordfront es a2 a2-07
+el zapato	shoe<br><small>/saˈpato/</small><br><br>Estos zapatos son muy cómodos.<br><small>These shoes are very comfortable.</small>	wordfront es a2 a2-07
+la talla	size<br><small>/ˈtaʝa/</small><br><br>¿Tiene este vestido en la talla M?<br><small>Do you have this dress in size M?</small>	wordfront es a2 a2-07
+el color	colour<br><small>/koˈloɾ/</small><br><br>¿En qué colores tiene esta camisa?<br><small>What colours do you have this shirt in?</small>	wordfront es a2 a2-07
+blanco	white<br><small>/ˈblanko/</small><br><br>Para el trabajo, suelo comprar camisas blancas.<br><small>I usually buy white shirts for work.</small>	wordfront es a2 a2-07
+negro	black<br><small>/ˈneɡɾo/</small><br><br>Quisiera estos zapatos negros, por favor.<br><small>I'd like these black shoes, please.</small>	wordfront es a2 a2-07
+rojo	red<br><small>/ˈroxo/</small><br><br>Me gusta mucho este vestido rojo.<br><small>I really like this red dress.</small>	wordfront es a2 a2-07
+el tiempo	weather<br><small>/ˈtjempo/</small><br><br>¿Qué tiempo hace hoy?<br><small>What's the weather like today?</small>	wordfront es a2 a2-08
+el frío	cold<br><small>/ˈfɾi.o/</small><br><br>Por la mañana hace mucho frío.<br><small>It's very cold in the morning.</small>	wordfront es a2 a2-08
+llover	to rain<br><small>/ʝoˈbeɾ/</small><br><br>Aquí llueve a menudo.<br><small>It often rains here.</small>	wordfront es a2 a2-08
+nevar	to snow<br><small>/neˈbaɾ/</small><br><br>En mi ciudad nunca nieva.<br><small>It never snows in my city.</small>	wordfront es a2 a2-08
+la primavera	spring<br><small>/pɾimaˈbeɾa/</small><br><br>En primavera suelo caminar por el parque.<br><small>In spring I usually go for walks in the park.</small>	wordfront es a2 a2-08
+el verano	summer<br><small>/beˈɾano/</small><br><br>En verano hace mucho calor aquí.<br><small>It's very hot here in summer.</small>	wordfront es a2 a2-08
+el otoño	autumn; fall<br><small>/oˈtoɲo/</small><br><br>En otoño llueve mucho en mi ciudad.<br><small>It rains a lot in my city in autumn.</small>	wordfront es a2 a2-08
+el invierno	winter<br><small>/inˈbjeɾno/</small><br><br>En invierno a veces nieva aquí.<br><small>It sometimes snows here in winter.</small>	wordfront es a2 a2-08
+doler	to hurt; to ache<br><small>/doˈleɾ/</small><br><br>Me duele la cabeza desde esta mañana.<br><small>My head has been hurting since this morning.</small>	wordfront es a2 a2-09
+la cabeza	head<br><small>/kaˈbesa/</small><br><br>Hoy me duele mucho la cabeza.<br><small>My head hurts a lot today.</small>	wordfront es a2 a2-09
+la garganta	throat<br><small>/ɡaɾˈɡanta/</small><br><br>Me duele la garganta y no puedo hablar bien.<br><small>My throat hurts and I can’t speak well.</small>	wordfront es a2 a2-09
+la espalda	back<br><small>/esˈpalda/</small><br><br>A veces me duele la espalda después del trabajo.<br><small>Sometimes my back hurts after work.</small>	wordfront es a2 a2-09
+la pierna	leg<br><small>/ˈpjeɾna/</small><br><br>Me duelen las piernas después de caminar mucho.<br><small>My legs hurt after walking a lot.</small>	wordfront es a2 a2-09
+el pie	foot<br><small>/pje/</small><br><br>Con estos zapatos me duelen los pies.<br><small>My feet hurt in these shoes.</small>	wordfront es a2 a2-09
+la fiebre	fever<br><small>/ˈfjebɾe/</small><br><br>Tengo fiebre desde anoche.<br><small>I’ve had a fever since last night.</small>	wordfront es a2 a2-09
+deber	should; ought to<br><small>/deˈbeɾ/</small><br><br>Debe descansar en casa dos días.<br><small>You should rest at home for two days.</small>	wordfront es a2 a2-09
+el tren	train<br><small>/tɾen/</small><br><br>El tren llega a las ocho y media.<br><small>The train arrives at half past eight.</small>	wordfront es a2 a2-11
+el billete	ticket<br><small>/biˈʝete/</small><br><br>¿Cuánto cuesta un billete de tren a Madrid?<br><small>How much is a train ticket to Madrid?</small>	wordfront es a2 a2-11
+salir	to leave; to depart<br><small>/saˈliɾ/</small><br><br>El tren sale a las tres y cuarto.<br><small>The train leaves at a quarter past three.</small>	wordfront es a2 a2-11
+de ida	one-way<br><small>/de ˈida/</small><br><br>Quisiera un billete de ida a Toledo.<br><small>I’d like a one-way ticket to Toledo.</small>	wordfront es a2 a2-11
+de ida y vuelta	round-trip<br><small>/de ˈida i ˈbwelta/</small><br><br>Quería dos billetes de ida y vuelta, por favor.<br><small>I’d like two round-trip tickets, please.</small>	wordfront es a2 a2-11
+la taquilla	ticket office<br><small>/taˈkiʝa/</small><br><br>¿A qué hora abre la taquilla de la estación?<br><small>What time does the station ticket office open?</small>	wordfront es a2 a2-11
+el andén	platform<br><small>/anˈden/</small><br><br>El tren a Sevilla sale del andén dos.<br><small>The train to Seville leaves from platform two.</small>	wordfront es a2 a2-11
+tomar	to take (transport)<br><small>/toˈmaɾ/</small><br><br>Tomo el tren para ir al trabajo.<br><small>I take the train to work.</small>	wordfront es a2 a2-12
+el autobús	bus<br><small>/awtoˈbus/</small><br><br>Voy a la universidad en autobús.<br><small>I go to university by bus.</small>	wordfront es a2 a2-12
+el metro	subway; metro<br><small>/ˈmetɾo/</small><br><br>¿Dónde puedo tomar el metro?<br><small>Where can I take the subway?</small>	wordfront es a2 a2-12
+la línea	line; route<br><small>/ˈlinea/</small><br><br>¿Qué línea tomo para ir al centro?<br><small>Which line do I take to get to the city center?</small>	wordfront es a2 a2-12
+la parada	stop; bus stop<br><small>/paˈɾada/</small><br><br>La parada de autobús está cerca del hotel.<br><small>The bus stop is near the hotel.</small>	wordfront es a2 a2-12
+cambiar	to change; to transfer<br><small>/kamˈbjaɾ/</small><br><br>¿Dónde tengo que cambiar de línea?<br><small>Where do I have to change lines?</small>	wordfront es a2 a2-12
+bajar	to get off<br><small>/baˈxaɾ/</small><br><br>Bajo en la parada del museo.<br><small>I get off at the museum stop.</small>	wordfront es a2 a2-12
+a pie	on foot<br><small>/a ˈpje/</small><br><br>Voy a pie de la estación al hotel.<br><small>I walk from the station to the hotel.</small>	wordfront es a2 a2-12
+reservar	to book; to reserve<br><small>/reseɾˈbaɾ/</small><br><br>Quisiera reservar una habitación para el sábado.<br><small>I'd like to book a room for Saturday.</small>	wordfront es a2 a2-13
+la habitación	room<br><small>/abitaˈsjon/</small><br><br>¿Tiene una habitación libre para esta noche?<br><small>Do you have a room available for tonight?</small>	wordfront es a2 a2-13
+individual	single; for one person<br><small>/indibiˈdwal/</small><br><br>Querría una habitación individual para dos noches.<br><small>I'd like a single room for two nights.</small>	wordfront es a2 a2-13
+doble	double; for two people<br><small>/ˈdoble/</small><br><br>¿Cuánto cuesta una habitación doble?<br><small>How much does a double room cost?</small>	wordfront es a2 a2-13
+la cama	bed<br><small>/ˈkama/</small><br><br>La habitación tiene dos camas individuales.<br><small>The room has two single beds.</small>	wordfront es a2 a2-13
+el desayuno	breakfast<br><small>/desaˈʝuno/</small><br><br>Quisiera una habitación con desayuno.<br><small>I'd like a room with breakfast.</small>	wordfront es a2 a2-13
+la reserva	booking; reservation<br><small>/reˈseɾba/</small><br><br>Tengo una reserva para tres noches.<br><small>I have a reservation for three nights.</small>	wordfront es a2 a2-13
+confirmar	to confirm<br><small>/konfiɾˈmaɾ/</small><br><br>¿Podría confirmar mi reserva, por favor?<br><small>Could you confirm my booking, please?</small>	wordfront es a2 a2-13
+la invitación	invitation<br><small>/inbitaˈsjon/</small><br><br>Gracias por la invitación.<br><small>Thank you for the invitation.</small>	wordfront es a2 a2-14
+la fiesta	party<br><small>/ˈfjesta/</small><br><br>La fiesta es el sábado en mi casa.<br><small>The party is at my house on Saturday.</small>	wordfront es a2 a2-14
+venir	to come<br><small>/beˈniɾ/</small><br><br>¿Puedes venir a mi casa mañana?<br><small>Can you come to my house tomorrow?</small>	wordfront es a2 a2-14
+conmigo	with me<br><small>/konˈmiɡo/</small><br><br>¿Quieres cenar conmigo el viernes?<br><small>Do you want to have dinner with me on Friday?</small>	wordfront es a2 a2-14
+claro	of course; sure<br><small>/ˈklaɾo/</small><br><br>¡Claro! Me gusta bailar.<br><small>Of course! I like dancing.</small>	wordfront es a2 a2-14
+lo siento	I'm sorry<br><small>/lo ˈsjento/</small><br><br>Lo siento, hoy no puedo salir.<br><small>I'm sorry, I can't go out today.</small>	wordfront es a2 a2-14
+porque	because<br><small>/ˈpoɾke/</small><br><br>No puedo ir porque tengo clase.<br><small>I can't go because I have class.</small>	wordfront es a2 a2-14
+otro día	another day<br><small>/ˈotɾo ˈdi.a/</small><br><br>¿Podemos quedar otro día?<br><small>Can we meet another day?</small>	wordfront es a2 a2-14
+¿De parte de quién?	Who’s calling?<br><small>/de ˈpaɾte de ˈkjen/</small><br><br>Buenos días. ¿De parte de quién?<br><small>Good morning. Who’s calling?</small>	wordfront es a2 a2-16
+ocupado	busy<br><small>/okuˈpado/</small><br><br>El médico está ocupado ahora.<br><small>The doctor is busy right now.</small>	wordfront es a2 a2-16
+la reunión	meeting<br><small>/rewˈnjon/</small><br><br>Ana está en una reunión.<br><small>Ana is in a meeting.</small>	wordfront es a2 a2-16
+anotar	to write down<br><small>/anoˈtaɾ/</small><br><br>¿Anoto su número de teléfono?<br><small>Shall I write down your phone number?</small>	wordfront es a2 a2-16
+la llamada	phone call<br><small>/ʝaˈmada/</small><br><br>Tengo una llamada de mi hermana.<br><small>I have a call from my sister.</small>	wordfront es a2 a2-16
+devolver	to return; to call back<br><small>/debolˈbeɾ/</small><br><br>¿Puede devolver la llamada esta tarde?<br><small>Can you return the call this afternoon?</small>	wordfront es a2 a2-16
+luego	later<br><small>/ˈlweɡo/</small><br><br>Lo llamo luego.<br><small>I’ll call him later.</small>	wordfront es a2 a2-16
+perder	to lose<br><small>/peɾˈdeɾ/</small><br><br>Ayer perdí mi teléfono en el metro.<br><small>Yesterday I lost my phone on the subway.</small>	wordfront es a2 a2-17
+olvidar	to forget; to leave behind<br><small>/olbiˈdaɾ/</small><br><br>Olvidé mi libro en casa.<br><small>I left my book at home by mistake.</small>	wordfront es a2 a2-17
+la mochila	backpack<br><small>/moˈtʃila/</small><br><br>Mi mochila es negra y roja.<br><small>My backpack is black and red.</small>	wordfront es a2 a2-17
+la cartera	wallet<br><small>/kaɾˈteɾa/</small><br><br>Dejé mi cartera en el hotel.<br><small>I left my wallet at the hotel.</small>	wordfront es a2 a2-17
+la llave	key<br><small>/ˈʝabe/</small><br><br>Perdí la llave de mi habitación.<br><small>I lost my room key.</small>	wordfront es a2 a2-17
+el pasaporte	passport<br><small>/pasaˈpoɾte/</small><br><br>¿Tienes tu pasaporte en la mochila?<br><small>Do you have your passport in your backpack?</small>	wordfront es a2 a2-17
+encontrar	to find<br><small>/enkonˈtɾaɾ/</small><br><br>No encuentro mi cartera.<br><small>I can’t find my wallet.</small>	wordfront es a2 a2-17
+primero	first<br><small>/pɾiˈmeɾo/</small><br><br>Primero corta el pan.<br><small>First, cut the bread.</small>	wordfront es a2 a2-18
+cortar	to cut<br><small>/koɾˈtaɾ/</small><br><br>Corta la manzana en dos.<br><small>Cut the apple in half.</small>	wordfront es a2 a2-18
+poner	to put<br><small>/poˈneɾ/</small><br><br>Pon el queso en el pan.<br><small>Put the cheese on the bread.</small>	wordfront es a2 a2-18
+añadir	to add<br><small>/aɲaˈdiɾ/</small><br><br>Añade un poco de leche al café.<br><small>Add a little milk to the coffee.</small>	wordfront es a2 a2-18
+al final	finally; at the end<br><small>/al fiˈnal/</small><br><br>Al final añade el queso.<br><small>Finally, add the cheese.</small>	wordfront es a2 a2-18
+la taza	cup<br><small>/ˈtasa/</small><br><br>Pon la taza aquí, por favor.<br><small>Put the cup here, please.</small>	wordfront es a2 a2-18
+el botón	button<br><small>/boˈton/</small><br><br>El botón rojo está a la derecha.<br><small>The red button is on the right.</small>	wordfront es a2 a2-18
+pulsar	to press<br><small>/pulˈsaɾ/</small><br><br>Pulsa el botón negro.<br><small>Press the black button.</small>	wordfront es a2 a2-18
+el aviso	notice<br><small>/aˈbiso/</small><br><br>Hay un aviso en la puerta del museo.<br><small>There is a notice on the museum door.</small>	wordfront es a2 a2-19
+la entrada	entrance<br><small>/enˈtɾada/</small><br><br>La entrada del museo está a la derecha.<br><small>The museum entrance is on the right.</small>	wordfront es a2 a2-19
+la salida	exit<br><small>/saˈlida/</small><br><br>La salida está cerca de la taquilla.<br><small>The exit is near the ticket office.</small>	wordfront es a2 a2-19
+la puerta	door<br><small>/ˈpweɾta/</small><br><br>Hay que cerrar la puerta al salir.<br><small>You must close the door when you leave.</small>	wordfront es a2 a2-19
+entrar	to enter; to go in<br><small>/enˈtɾaɾ/</small><br><br>No se puede entrar con comida.<br><small>You cannot bring food in.</small>	wordfront es a2 a2-19
+fumar	to smoke<br><small>/fuˈmaɾ/</small><br><br>No se puede fumar en el tren.<br><small>Smoking is not allowed on the train.</small>	wordfront es a2 a2-19
+prohibido	forbidden; not allowed<br><small>/pɾoiˈbido/</small><br><br>Prohibido comer en el museo.<br><small>No eating in the museum.</small>	wordfront es a2 a2-19
+hacer	to do; to make<br><small>/aˈseɾ/</small><br><br>Ayer hice una excursión con mi familia.<br><small>Yesterday I went on an outing with my family.</small>	wordfront es a2 a2-21
+ver	to see; to watch<br><small>/beɾ/</small><br><br>Anoche vi una película muy interesante.<br><small>Last night I watched a very interesting film.</small>	wordfront es a2 a2-21
+la excursión	outing; excursion<br><small>/ekskuɾˈsjon/</small><br><br>El sábado hice una excursión al lago.<br><small>On Saturday I went on an outing to the lake.</small>	wordfront es a2 a2-21
+la foto	photo<br><small>/ˈfoto/</small><br><br>Hice una foto del puente.<br><small>I took a photo of the bridge.</small>	wordfront es a2 a2-21
+el lago	lake<br><small>/ˈlaɡo/</small><br><br>El lago está cerca de la ciudad.<br><small>The lake is near the city.</small>	wordfront es a2 a2-21
+el barco	boat; ship<br><small>/ˈbaɾko/</small><br><br>Vi dos barcos en el lago.<br><small>I saw two boats on the lake.</small>	wordfront es a2 a2-21
+el pato	duck<br><small>/ˈpato/</small><br><br>En el parque vi tres patos.<br><small>I saw three ducks in the park.</small>	wordfront es a2 a2-21
+la infancia	childhood<br><small>/inˈfansja/</small><br><br>Mi infancia en Chile fue muy bonita.<br><small>My childhood in Chile was lovely.</small>	wordfront es a2 a2-22
+pequeño	little; young<br><small>/peˈkeɲo/</small><br><br>Cuando era pequeño, vivía cerca de la playa.<br><small>When I was little, I lived near the beach.</small>	wordfront es a2 a2-22
+jugar	to play<br><small>/xuˈɡaɾ/</small><br><br>Los sábados jugaba con mis amigos en el parque.<br><small>On Saturdays I used to play with my friends in the park.</small>	wordfront es a2 a2-22
+la pelota	ball<br><small>/peˈlota/</small><br><br>Mi hermano tenía una pelota roja.<br><small>My brother had a red ball.</small>	wordfront es a2 a2-22
+el patio	courtyard; schoolyard<br><small>/ˈpatjo/</small><br><br>En verano cenábamos en el patio de casa.<br><small>In summer we used to have dinner in our courtyard.</small>	wordfront es a2 a2-22
+la escuela	school<br><small>/esˈkwela/</small><br><br>Mi escuela estaba cerca de la plaza.<br><small>My school was near the square.</small>	wordfront es a2 a2-22
+la bicicleta	bicycle<br><small>/bisiˈkleta/</small><br><br>Antes iba a la escuela en bicicleta.<br><small>I used to go to school by bicycle.</small>	wordfront es a2 a2-22
+nacer	to be born<br><small>/naˈseɾ/</small><br><br>Nací en México en 1995.<br><small>I was born in Mexico in 1995.</small>	wordfront es a2 a2-23
+mudarse	to move house<br><small>/muˈdaɾse/</small><br><br>Me mudé a Madrid hace tres años.<br><small>I moved to Madrid three years ago.</small>	wordfront es a2 a2-23
+empezar	to start<br><small>/empeˈsaɾ/</small><br><br>Empecé a estudiar medicina en 2018.<br><small>I started studying medicine in 2018.</small>	wordfront es a2 a2-23
+terminar	to finish<br><small>/teɾmiˈnaɾ/</small><br><br>Terminé mis estudios en 2020.<br><small>I finished my studies in 2020.</small>	wordfront es a2 a2-23
+el estudio	study; studies (usually plural for a course of education)<br><small>/esˈtudjo/</small><br><br>Empecé mis estudios de medicina en Chile.<br><small>I started my medical studies in Chile.</small>	wordfront es a2 a2-23
+graduarse	to graduate<br><small>/ɡɾaˈdwaɾse/</small><br><br>Me gradué de la universidad en 2021.<br><small>I graduated from university in 2021.</small>	wordfront es a2 a2-23
+el empleo	job; position<br><small>/emˈpleo/</small><br><br>Encontré un empleo en una empresa de Madrid.<br><small>I found a job at a company in Madrid.</small>	wordfront es a2 a2-23
+alguna vez	ever; at some point<br><small>/alˈɡuna ˈbes/</small><br><br>¿Has visitado alguna vez México?<br><small>Have you ever visited Mexico?</small>	wordfront es a2 a2-24
+viajar	to travel<br><small>/bjaˈxaɾ/</small><br><br>He viajado a Chile con mi familia.<br><small>I’ve traveled to Chile with my family.</small>	wordfront es a2 a2-24
+el avión	airplane<br><small>/aˈbjon/</small><br><br>Mi hermano nunca ha viajado en avión.<br><small>My brother has never traveled by plane.</small>	wordfront es a2 a2-24
+nadar	to swim<br><small>/naˈdaɾ/</small><br><br>¿Has nadado alguna vez en un lago?<br><small>Have you ever swum in a lake?</small>	wordfront es a2 a2-24
+el mar	sea<br><small>/maɾ/</small><br><br>Me gusta nadar en el mar.<br><small>I like swimming in the sea.</small>	wordfront es a2 a2-24
+probar	to try; to taste<br><small>/pɾoˈbaɾ/</small><br><br>Nunca he probado este queso.<br><small>I’ve never tried this cheese.</small>	wordfront es a2 a2-24
+la paella	paella; a Spanish rice dish<br><small>/paˈeʝa/</small><br><br>He comido paella en Madrid.<br><small>I’ve eaten paella in Madrid.</small>	wordfront es a2 a2-24
+dentro de	in (a period of time)<br><small>/ˈdentɾo de/</small><br><br>Voy a empezar las clases dentro de dos semanas.<br><small>I'm going to start classes in two weeks.</small>	wordfront es a2 a2-26
+el año que viene	next year<br><small>/el ˈaɲo ke ˈbjene/</small><br><br>Estudiaré medicina el año que viene.<br><small>I'll study medicine next year.</small>	wordfront es a2 a2-26
+pronto	soon<br><small>/ˈpɾonto/</small><br><br>Mi hermana va a terminar sus estudios pronto.<br><small>My sister is going to finish her studies soon.</small>	wordfront es a2 a2-26
+casarse	to get married<br><small>/kaˈsaɾse/</small><br><br>Ana y Luis van a casarse en verano.<br><small>Ana and Luis are going to get married in the summer.</small>	wordfront es a2 a2-26
+la boda	wedding<br><small>/ˈboda/</small><br><br>La boda será en la playa.<br><small>The wedding will be on the beach.</small>	wordfront es a2 a2-26
+organizar	to organize<br><small>/oɾɡaniˈsaɾ/</small><br><br>Vamos a organizar una fiesta para toda la familia.<br><small>We're going to organize a party for the whole family.</small>	wordfront es a2 a2-26
+ahorrar	to save money<br><small>/aoˈraɾ/</small><br><br>Voy a ahorrar para un viaje a México.<br><small>I'm going to save up for a trip to Mexico.</small>	wordfront es a2 a2-26
+parecer	to seem<br><small>/paɾeˈseɾ/</small><br><br>Me parece que este hotel es muy caro.<br><small>I think this hotel is very expensive.</small>	wordfront es a2 a2-27
+la opinión	opinion<br><small>/opiˈnjon/</small><br><br>En mi opinión, el tren es más cómodo.<br><small>In my opinion, the train is more comfortable.</small>	wordfront es a2 a2-27
+el ruido	noise<br><small>/ˈrwido/</small><br><br>No me gusta el ruido del tráfico.<br><small>I don't like the noise of the traffic.</small>	wordfront es a2 a2-27
+ruidoso	noisy<br><small>/rwiˈdoso/</small><br><br>Esta calle es muy ruidosa por la noche.<br><small>This street is very noisy at night.</small>	wordfront es a2 a2-27
+demasiado	too; too much<br><small>/demaˈsjado/</small><br><br>Estos zapatos son demasiado caros.<br><small>These shoes are too expensive.</small>	wordfront es a2 a2-27
+agradable	pleasant<br><small>/aɡɾaˈdable/</small><br><br>Me gusta caminar aquí porque es un lugar agradable.<br><small>I like walking here because it's a pleasant place.</small>	wordfront es a2 a2-27
+la ayuda	help<br><small>/aˈʝuda/</small><br><br>Muchas gracias por tu ayuda.<br><small>Thank you very much for your help.</small>	wordfront es a2 a2-28
+esperar	to wait<br><small>/espeˈɾaɾ/</small><br><br>Gracias por esperar aquí conmigo.<br><small>Thanks for waiting here with me.</small>	wordfront es a2 a2-28
+perdonar	to forgive; to excuse<br><small>/peɾdoˈnaɾ/</small><br><br>Perdona por llamar tan temprano.<br><small>Sorry for calling so early.</small>	wordfront es a2 a2-28
+el retraso	delay; lateness<br><small>/reˈtɾaso/</small><br><br>Perdona por el retraso de esta mañana.<br><small>Sorry for being late this morning.</small>	wordfront es a2 a2-28
+la paciencia	patience<br><small>/paˈsjensja/</small><br><br>Gracias por tu paciencia, Ana.<br><small>Thank you for your patience, Ana.</small>	wordfront es a2 a2-28
+de nada	you’re welcome<br><small>/de ˈnada/</small><br><br>—Gracias por el café. —De nada.<br><small>“Thanks for the coffee.” “You’re welcome.”</small>	wordfront es a2 a2-28
+no pasa nada	it’s okay; no problem<br><small>/no ˈpasa ˈnada/</small><br><br>—Perdona por el ruido. —No pasa nada.<br><small>“Sorry about the noise.” “It’s okay.”</small>	wordfront es a2 a2-28
+el correo electrónico	email<br><small>/koˈreo elekˈtɾoniko/</small><br><br>Hoy tengo dos correos electrónicos de mi hermana.<br><small>I have two emails from my sister today.</small>	wordfront es a2 a2-29
+escribir	to write<br><small>/eskɾiˈbiɾ/</small><br><br>Te escribo desde México.<br><small>I'm writing to you from Mexico.</small>	wordfront es a2 a2-29
+contar	to tell<br><small>/konˈtaɾ/</small><br><br>Quiero contarte algo interesante.<br><small>I want to tell you something interesting.</small>	wordfront es a2 a2-29
+la noticia	piece of news<br><small>/noˈtisja/</small><br><br>¡Tengo una buena noticia!<br><small>I have some good news!</small>	wordfront es a2 a2-29
+enviar	to send<br><small>/enˈbjaɾ/</small><br><br>Te envío una foto de mi nueva casa.<br><small>I'm sending you a photo of my new home.</small>	wordfront es a2 a2-29
+responder	to reply; to answer<br><small>/responˈdeɾ/</small><br><br>¿Puedes responder a mi correo esta semana?<br><small>Can you reply to my email this week?</small>	wordfront es a2 a2-29
+la respuesta	reply; answer<br><small>/resˈpwesta/</small><br><br>Espero tu respuesta.<br><small>I look forward to your reply.</small>	wordfront es a2 a2-29
+de repente	suddenly<br><small>/de reˈpente/</small><br><br>De repente, empezó a llover.<br><small>Suddenly, it started to rain.</small>	wordfront es b1 b1-01
+oír	to hear<br><small>/oˈiɾ/</small><br><br>Anoche oí un ruido en la calle.<br><small>Last night I heard a noise in the street.</small>	wordfront es b1 b1-01
+el grito	shout; scream<br><small>/ˈɡɾito/</small><br><br>Oí un grito cerca de la estación.<br><small>I heard a shout near the station.</small>	wordfront es b1 b1-01
+aparecer	to appear; to show up<br><small>/apaɾeˈseɾ/</small><br><br>De repente, apareció mi hermano en la puerta.<br><small>Suddenly, my brother appeared in the doorway.</small>	wordfront es b1 b1-01
+el perro	dog<br><small>/ˈpero/</small><br><br>Un perro pequeño jugaba con una pelota en el parque.<br><small>A little dog was playing with a ball in the park.</small>	wordfront es b1 b1-01
+correr	to run<br><small>/koˈrer/</small><br><br>Corrí hasta la parada, pero perdí el autobús.<br><small>I ran to the bus stop, but I missed the bus.</small>	wordfront es b1 b1-01
+el susto	fright; scare<br><small>/ˈsusto/</small><br><br>¡Qué susto! No te vi entrar.<br><small>What a fright! I didn’t see you come in.</small>	wordfront es b1 b1-01
+contento	happy; pleased<br><small>/konˈtento/</small><br><br>Estoy muy contenta porque mi hermana viene mañana.<br><small>I’m very happy because my sister is coming tomorrow.</small>	wordfront es b1 b1-02
+sorprendido	surprised<br><small>/soɾpɾenˈdido/</small><br><br>Estamos sorprendidos por la noticia de tu boda.<br><small>We’re surprised by the news of your wedding.</small>	wordfront es b1 b1-02
+preocupado	worried; concerned<br><small>/pɾeokuˈpado/</small><br><br>Estoy preocupada porque mi hijo tiene fiebre.<br><small>I’m worried because my son has a fever.</small>	wordfront es b1 b1-02
+enojado	angry; annoyed<br><small>/enoˈxado/</small><br><br>Mi hermano está enojado conmigo porque perdí sus llaves.<br><small>My brother is angry with me because I lost his keys.</small>	wordfront es b1 b1-02
+nervioso	nervous; anxious<br><small>/neɾˈbjoso/</small><br><br>Hablar por teléfono en inglés me pone nervioso.<br><small>Speaking English on the phone makes me nervous.</small>	wordfront es b1 b1-02
+triste	sad<br><small>/ˈtɾiste/</small><br><br>Ver las fotos de mi perro me pone triste.<br><small>Seeing the photos of my dog makes me sad.</small>	wordfront es b1 b1-02
+alegrar	to make happy; to bring joy to<br><small>/aleˈɡɾaɾ/</small><br><br>Me alegra poder pasar el fin de semana contigo.<br><small>I’m glad I can spend the weekend with you.</small>	wordfront es b1 b1-02
+ya	already<br><small>/ˈʝa/</small><br><br>Cuando llamaste, ya habíamos salido de casa.<br><small>When you called, we had already left home.</small>	wordfront es b1 b1-03
+antes	before; earlier<br><small>/ˈantes/</small><br><br>El tren había salido diez minutos antes.<br><small>The train had left ten minutes earlier.</small>	wordfront es b1 b1-03
+la maleta	suitcase<br><small>/maˈleta/</small><br><br>Dejamos las maletas en el hotel y fuimos a la playa.<br><small>We left our suitcases at the hotel and went to the beach.</small>	wordfront es b1 b1-03
+el destino	destination<br><small>/desˈtino/</small><br><br>Al final, llegamos a nuestro destino a medianoche.<br><small>In the end, we reached our destination at midnight.</small>	wordfront es b1 b1-03
+el trayecto	journey from one place to another<br><small>/tɾaˈʝekto/</small><br><br>Durante el trayecto en tren, vimos el mar.<br><small>We saw the sea during the train journey.</small>	wordfront es b1 b1-03
+el pasajero	passenger<br><small>/pasaˈxeɾo/</small><br><br>Los pasajeros esperaban en el andén.<br><small>The passengers were waiting on the platform.</small>	wordfront es b1 b1-03
+subir	to get on; to board<br><small>/suˈbiɾ/</small><br><br>Subimos al autobús con las maletas.<br><small>We got on the bus with our suitcases.</small>	wordfront es b1 b1-03
+la historia	story<br><small>/isˈtoɾja/</small><br><br>El libro cuenta la historia de dos hermanas.<br><small>The book tells the story of two sisters.</small>	wordfront es b1 b1-04
+el protagonista	main character<br><small>/pɾotaɡoˈnista/</small><br><br>La protagonista es una profesora que vive cerca del mar.<br><small>The main character is a teacher who lives near the sea.</small>	wordfront es b1 b1-04
+el secreto	secret<br><small>/seˈkɾeto/</small><br><br>Su hermano tiene un secreto que nunca cuenta.<br><small>Her brother has a secret he never tells anyone.</small>	wordfront es b1 b1-04
+descubrir	to discover; to find out<br><small>/deskuˈbɾiɾ/</small><br><br>Al final, Ana descubre quién es su padre.<br><small>In the end, Ana finds out who her father is.</small>	wordfront es b1 b1-04
+la carta	letter<br><small>/ˈkaɾta/</small><br><br>En una maleta encuentra una carta de su madre.<br><small>She finds a letter from her mother in a suitcase.</small>	wordfront es b1 b1-04
+la escena	scene<br><small>/eˈsena/</small><br><br>Me gustó mucho la escena del tren.<br><small>I really liked the scene on the train.</small>	wordfront es b1 b1-04
+emocionar	to move; to touch emotionally<br><small>/emosjoˈnaɾ/</small><br><br>Me emocionó la escena en la que las hermanas se abrazan.<br><small>The scene in which the sisters hug moved me.</small>	wordfront es b1 b1-04
+el sueño	dream; aspiration<br><small>/ˈsweɲo/</small><br><br>Mi sueño es vivir cerca del mar.<br><small>My dream is to live near the sea.</small>	wordfront es b1 b1-06
+la meta	goal; aim<br><small>/ˈmeta/</small><br><br>Mi meta para este año es hablar mejor español.<br><small>My goal for this year is to speak Spanish better.</small>	wordfront es b1 b1-06
+cumplir	to fulfil; to realize a dream<br><small>/kumˈpliɾ/</small><br><br>Espero cumplir mi sueño de viajar a Chile.<br><small>I hope to fulfil my dream of travelling to Chile.</small>	wordfront es b1 b1-06
+alcanzar	to reach; to achieve<br><small>/alkanˈsaɾ/</small><br><br>Para alcanzar mi meta, estudio inglés todos los días.<br><small>To reach my goal, I study English every day.</small>	wordfront es b1 b1-06
+aprender	to learn<br><small>/apɾenˈdeɾ/</small><br><br>Me gustaría aprender a nadar para disfrutar más del mar.<br><small>I’d like to learn to swim so I can enjoy the sea more.</small>	wordfront es b1 b1-06
+enseñar	to teach<br><small>/enseˈɲaɾ/</small><br><br>Querría enseñar español en una escuela de mi barrio.<br><small>I’d like to teach Spanish at a school in my neighbourhood.</small>	wordfront es b1 b1-06
+el cambio	change<br><small>/ˈkambjo/</small><br><br>Este año ha habido muchos cambios en mi vida.<br><small>There have been many changes in my life this year.</small>	wordfront es b1 b1-07
+la rutina	routine<br><small>/ruˈtina/</small><br><br>Mi rutina ha cambiado desde que trabajo en casa.<br><small>My routine has changed since I started working from home.</small>	wordfront es b1 b1-07
+el hábito	habit<br><small>/ˈabito/</small><br><br>Ahora tengo el hábito de caminar después de cenar.<br><small>I now have the habit of going for a walk after dinner.</small>	wordfront es b1 b1-07
+lejos de	far from<br><small>/ˈlexos de/</small><br><br>Antes vivíamos lejos de la estación.<br><small>We used to live far from the station.</small>	wordfront es b1 b1-07
+tardar	to take time<br><small>/taɾˈdaɾ/</small><br><br>Antes tardaba una hora en llegar al trabajo.<br><small>It used to take me an hour to get to work.</small>	wordfront es b1 b1-07
+necesitar	to need<br><small>/nesesiˈtaɾ/</small><br><br>Ahora trabajo en casa y ya no necesito el autobús.<br><small>Now I work from home and no longer need the bus.</small>	wordfront es b1 b1-07
+ya no	no longer; not any more<br><small>/ʝa ˈno/</small><br><br>Mi hermana ya no vive en esta ciudad.<br><small>My sister no longer lives in this city.</small>	wordfront es b1 b1-07
+decir	to say; to tell<br><small>/deˈsiɾ/</small><br><br>Luis dice que llega a las ocho.<br><small>Luis says he’ll arrive at eight.</small>	wordfront es b1 b1-08
+preguntar	to ask<br><small>/pɾeɡunˈtaɾ/</small><br><br>Mi hermana preguntó si tenías tiempo.<br><small>My sister asked if you had time.</small>	wordfront es b1 b1-08
+si	if; whether<br><small>/si/</small><br><br>Pedro pregunta si la tienda está abierta.<br><small>Pedro asks if the shop is open.</small>	wordfront es b1 b1-08
+el recado	message to pass on<br><small>/reˈkado/</small><br><br>Tu madre llamó y dejó un recado para ti.<br><small>Your mother called and left a message for you.</small>	wordfront es b1 b1-08
+el compañero	male colleague; male classmate<br><small>/kompaˈɲeɾo/</small><br><br>Un compañero de trabajo dejó un mensaje para ti.<br><small>A colleague left a message for you.</small>	wordfront es b1 b1-08
+urgente	urgent<br><small>/uɾˈxente/</small><br><br>La médica dijo que la llamada era urgente.<br><small>The doctor said the call was urgent.</small>	wordfront es b1 b1-08
+repetir	to repeat<br><small>/repeˈtiɾ/</small><br><br>¿Puedes repetir el número de teléfono, por favor?<br><small>Can you repeat the phone number, please?</small>	wordfront es b1 b1-08
+la sorpresa	surprise<br><small>/soɾˈpɾesa/</small><br><br>¡Qué sorpresa! Creía que estabas en México.<br><small>What a surprise! I thought you were in Mexico.</small>	wordfront es b1 b1-09
+la pena	pity; sadness<br><small>/ˈpena/</small><br><br>¡Qué pena! ¿Ya no puedes venir a la boda?<br><small>What a pity! Can’t you come to the wedding any more?</small>	wordfront es b1 b1-09
+la alegría	joy; happiness<br><small>/aleˈɡɾia/</small><br><br>¡Qué alegría! ¡Vamos a trabajar en la misma oficina!<br><small>What a joy! We’re going to work in the same office!</small>	wordfront es b1 b1-09
+el alivio	relief<br><small>/aˈlibjo/</small><br><br>¡Qué alivio! ¡Ya encontraron a mi perro!<br><small>What a relief! They’ve found my dog!</small>	wordfront es b1 b1-09
+la suerte	luck; good fortune<br><small>/ˈsweɾte/</small><br><br>¡Qué suerte! Encontraste un apartamento cerca del trabajo.<br><small>How lucky! You found a flat near work.</small>	wordfront es b1 b1-09
+increíble	incredible; unbelievable<br><small>/inkɾeˈible/</small><br><br>¡Qué increíble! ¿Aprendiste español en seis meses?<br><small>That’s incredible! Did you learn Spanish in six months?</small>	wordfront es b1 b1-09
+la reclamación	complaint<br><small>/reklamaˈsjon/</small><br><br>Quisiera hacer una reclamación sobre mi reserva.<br><small>I’d like to make a complaint about my booking.</small>	wordfront es b1 b1-11
+el defecto	defect; flaw<br><small>/deˈfekto/</small><br><br>Esta camisa tiene un defecto en la espalda.<br><small>This shirt has a flaw on the back.</small>	wordfront es b1 b1-11
+funcionar	to work; to function<br><small>/funsjoˈnaɾ/</small><br><br>El botón del teléfono ya no funciona.<br><small>The button on the phone no longer works.</small>	wordfront es b1 b1-11
+reparar	to repair; to fix<br><small>/repaˈɾaɾ/</small><br><br>¿Cuánto tardan en reparar una bicicleta?<br><small>How long does it take you to repair a bicycle?</small>	wordfront es b1 b1-11
+el reembolso	refund<br><small>/reemˈbolso/</small><br><br>Prefiero un reembolso porque ya no necesito el teléfono.<br><small>I’d prefer a refund because I no longer need the phone.</small>	wordfront es b1 b1-11
+el recibo	receipt<br><small>/reˈsibo/</small><br><br>Aquí tiene el recibo de la compra.<br><small>Here’s the receipt for the purchase.</small>	wordfront es b1 b1-11
+cobrar	to charge<br><small>/koˈbɾaɾ/</small><br><br>Me cobraron dos veces el desayuno.<br><small>They charged me twice for breakfast.</small>	wordfront es b1 b1-11
+cancelar	to cancel<br><small>/kanseˈlaɾ/</small><br><br>Han cancelado el tren de las diez.<br><small>They’ve cancelled the ten o’clock train.</small>	wordfront es b1 b1-12
+el vuelo	flight<br><small>/ˈbwelo/</small><br><br>¿A qué hora sale el próximo vuelo a México?<br><small>What time does the next flight to Mexico leave?</small>	wordfront es b1 b1-12
+el equipaje	luggage; baggage<br><small>/ekiˈpaxe/</small><br><br>Mi equipaje no ha llegado en este vuelo.<br><small>My luggage didn’t arrive on this flight.</small>	wordfront es b1 b1-12
+el mostrador	counter; service desk<br><small>/mostɾaˈdoɾ/</small><br><br>¿Dónde está el mostrador de la aerolínea?<br><small>Where is the airline counter?</small>	wordfront es b1 b1-12
+la aerolínea	airline<br><small>/aeɾoˈlinea/</small><br><br>La aerolínea me ha ofrecido otro vuelo para mañana.<br><small>The airline has offered me another flight for tomorrow.</small>	wordfront es b1 b1-12
+la conexión	connection; connecting service<br><small>/konekˈsjon/</small><br><br>Perdí la conexión porque el avión llegó con retraso.<br><small>I missed my connection because the plane arrived late.</small>	wordfront es b1 b1-12
+avisar	to notify; to let someone know<br><small>/abiˈsaɾ/</small><br><br>¿Me pueden avisar por teléfono si encuentran mi maleta?<br><small>Can you let me know by phone if you find my suitcase?</small>	wordfront es b1 b1-12
+la entrevista	interview<br><small>/entɾeˈbista/</small><br><br>Mañana tengo una entrevista de trabajo en un hotel.<br><small>Tomorrow I have a job interview at a hotel.</small>	wordfront es b1 b1-13
+el puesto	position; job<br><small>/ˈpwesto/</small><br><br>¿Por qué quiere este puesto?<br><small>Why do you want this position?</small>	wordfront es b1 b1-13
+la experiencia	experience; work experience<br><small>/ekspeˈɾjensja/</small><br><br>Tengo tres años de experiencia en hoteles.<br><small>I have three years of experience working in hotels.</small>	wordfront es b1 b1-13
+llevar	to have been doing something for a period of time<br><small>/ʝeˈbaɾ/</small><br><br>Llevo dos años trabajando en esta empresa.<br><small>I’ve been working at this company for two years.</small>	wordfront es b1 b1-13
+saber	to know how to do something<br><small>/saˈbeɾ/</small><br><br>Sé organizar reuniones y escribir correos electrónicos en inglés.<br><small>I know how to organize meetings and write emails in English.</small>	wordfront es b1 b1-13
+atender	to serve; to assist<br><small>/atenˈdeɾ/</small><br><br>Me gusta atender a los clientes por teléfono.<br><small>I like assisting customers over the phone.</small>	wordfront es b1 b1-13
+el cliente	customer; client<br><small>/ˈkljente/</small><br><br>Los clientes del hotel a menudo preguntan por el desayuno.<br><small>Hotel guests often ask about breakfast.</small>	wordfront es b1 b1-13
+interesar	to interest<br><small>/inteɾeˈsaɾ/</small><br><br>Me interesa este puesto porque me gusta trabajar con gente.<br><small>I’m interested in this position because I like working with people.</small>	wordfront es b1 b1-13
+la tos	cough<br><small>/tos/</small><br><br>Tengo mucha tos por la noche desde hace tres días.<br><small>I’ve had a bad cough at night for three days.</small>	wordfront es b1 b1-14
+el dolor	pain; ache<br><small>/doˈloɾ/</small><br><br>El dolor de espalda empezó ayer por la tarde.<br><small>The back pain started yesterday afternoon.</small>	wordfront es b1 b1-14
+mareado	dizzy<br><small>/maɾeˈado/</small><br><br>Esta mañana me levanté y estaba un poco mareada.<br><small>I got up this morning and felt a little dizzy.</small>	wordfront es b1 b1-14
+la pastilla	pill; tablet<br><small>/pasˈtiʝa/</small><br><br>¿Tengo que tomar la pastilla antes o después de desayunar?<br><small>Do I have to take the pill before or after breakfast?</small>	wordfront es b1 b1-14
+beber	to drink<br><small>/beˈbeɾ/</small><br><br>Me duele la garganta cuando bebo algo frío.<br><small>My throat hurts when I drink something cold.</small>	wordfront es b1 b1-14
+el agua	water<br><small>/ˈaɡwa/</small><br><br>La médica me dijo que debía beber más agua.<br><small>The doctor told me I should drink more water.</small>	wordfront es b1 b1-14
+volver	to come back; to go back<br><small>/bolˈbeɾ/</small><br><br>¿Cuándo tengo que volver a ver al médico?<br><small>When do I have to go back to see the doctor?</small>	wordfront es b1 b1-14
+la lavadora	washing machine<br><small>/labaˈdoɾa/</small><br><br>La lavadora hace mucho ruido y pierde agua.<br><small>The washing machine makes a lot of noise and leaks water.</small>	wordfront es b1 b1-16
+el técnico	technician<br><small>/ˈtekniko/</small><br><br>El técnico puede venir mañana a las diez.<br><small>The technician can come tomorrow at ten.</small>	wordfront es b1 b1-16
+la fuga	leak<br><small>/ˈfuɡa/</small><br><br>Hay una fuga de agua cerca de la lavadora.<br><small>There’s a water leak near the washing machine.</small>	wordfront es b1 b1-16
+el grifo	tap<br><small>/ˈɡɾifo/</small><br><br>Cerré el grifo, pero todavía sale agua.<br><small>I turned off the tap, but water is still coming out.</small>	wordfront es b1 b1-16
+gotear	to drip<br><small>/ɡoteˈaɾ/</small><br><br>El grifo lleva dos días goteando.<br><small>The tap has been dripping for two days.</small>	wordfront es b1 b1-16
+revisar	to check; to inspect<br><small>/rebiˈsaɾ/</small><br><br>¿Podría revisar la lavadora esta tarde?<br><small>Could you check the washing machine this afternoon?</small>	wordfront es b1 b1-16
+el presupuesto	cost estimate; quote<br><small>/pɾesuˈpwesto/</small><br><br>¿Me puede enviar el presupuesto por correo electrónico?<br><small>Can you send me the estimate by email?</small>	wordfront es b1 b1-16
+la solución	solution<br><small>/soluˈsjon/</small><br><br>Creo que hay una solución más fácil.<br><small>I think there’s an easier solution.</small>	wordfront es b1 b1-17
+la propuesta	proposal; suggestion<br><small>/pɾoˈpwesta/</small><br><br>Me gusta tu propuesta, pero necesito más tiempo.<br><small>I like your proposal, but I need more time.</small>	wordfront es b1 b1-17
+repartir	share out; divide up<br><small>/repaɾˈtiɾ/</small><br><br>Podríamos repartir el trabajo entre los dos.<br><small>We could split the work between the two of us.</small>	wordfront es b1 b1-17
+la tarea	task<br><small>/taˈɾea/</small><br><br>¿Qué tareas tenemos que terminar hoy?<br><small>Which tasks do we have to finish today?</small>	wordfront es b1 b1-17
+aplazar	postpone<br><small>/aplaˈsaɾ/</small><br><br>¿Por qué no aplazamos la reunión hasta el jueves?<br><small>Why don’t we postpone the meeting until Thursday?</small>	wordfront es b1 b1-17
+la idea	idea<br><small>/iˈdea/</small><br><br>Me parece una buena idea.<br><small>That sounds like a good idea to me.</small>	wordfront es b1 b1-17
+aceptar	accept<br><small>/asepˈtaɾ/</small><br><br>Mis compañeros aceptaron la propuesta de Ana.<br><small>My colleagues accepted Ana’s proposal.</small>	wordfront es b1 b1-17
+importar	to mind; to care about<br><small>/impoɾˈtaɾ/</small><br><br>¿Le importaría esperar unos minutos?<br><small>Would you mind waiting a few minutes?</small>	wordfront es b1 b1-18
+indicar	to tell; to indicate<br><small>/indiˈkaɾ/</small><br><br>¿Me podría indicar dónde está la oficina?<br><small>Could you tell me where the office is?</small>	wordfront es b1 b1-18
+el formulario	form<br><small>/foɾmuˈlaɾjo/</small><br><br>En este formulario hay que escribir el nombre y el apellido.<br><small>You have to write your first and last names on this form.</small>	wordfront es b1 b1-18
+firmar	to sign<br><small>/fiɾˈmaɾ/</small><br><br>Tiene que firmar al final del formulario.<br><small>You need to sign at the end of the form.</small>	wordfront es b1 b1-18
+la copia	copy<br><small>/ˈkopja/</small><br><br>¿Podría enviarme una copia del recibo por correo electrónico?<br><small>Could you email me a copy of the receipt?</small>	wordfront es b1 b1-18
+el documento	document<br><small>/dokuˈmento/</small><br><br>¿Qué documentos necesito para la entrevista?<br><small>What documents do I need for the interview?</small>	wordfront es b1 b1-18
+fabricar	to manufacture; to make<br><small>/fabɾiˈkaɾ/</small><br><br>En esta empresa se fabrican cuadernos.<br><small>Notebooks are made at this company.</small>	wordfront es b1 b1-19
+el papel	paper<br><small>/paˈpel/</small><br><br>Para hacer estas postales se necesita papel blanco.<br><small>White paper is needed to make these postcards.</small>	wordfront es b1 b1-19
+la hoja	sheet of paper<br><small>/ˈoxa/</small><br><br>Primero se cortan las hojas de papel.<br><small>First, the sheets of paper are cut.</small>	wordfront es b1 b1-19
+el cuaderno	notebook<br><small>/kwaˈdeɾno/</small><br><br>En este cuaderno anoto las palabras nuevas.<br><small>I write down new words in this notebook.</small>	wordfront es b1 b1-19
+la tapa	cover of a book or notebook<br><small>/ˈtapa/</small><br><br>Mi cuaderno tiene una foto del mar en la tapa.<br><small>My notebook has a photo of the sea on the cover.</small>	wordfront es b1 b1-19
+juntar	to put together; to gather<br><small>/xunˈtaɾ/</small><br><br>Después se juntan las hojas de cada cuaderno.<br><small>Then the sheets for each notebook are gathered together.</small>	wordfront es b1 b1-19
+pegar	to glue; to stick<br><small>/peˈɡaɾ/</small><br><br>Al final se pega una foto en la tapa.<br><small>Finally, a photo is glued onto the cover.</small>	wordfront es b1 b1-19
+vender	to sell<br><small>/benˈdeɾ/</small><br><br>Estos cuadernos se venden en la tienda del museo.<br><small>These notebooks are sold in the museum shop.</small>	wordfront es b1 b1-19
+la ventaja	advantage<br><small>/benˈtaxa/</small><br><br>Una ventaja de trabajar en casa es que ahorras tiempo.<br><small>One advantage of working from home is that you save time.</small>	wordfront es b1 b1-21
+la desventaja	disadvantage<br><small>/desbenˈtaxa/</small><br><br>Una desventaja de vivir en el centro es el ruido.<br><small>One disadvantage of living in the city centre is the noise.</small>	wordfront es b1 b1-21
+la opción	option; choice<br><small>/opˈsjon/</small><br><br>Creo que el tren es la mejor opción para este viaje.<br><small>I think the train is the best option for this trip.</small>	wordfront es b1 b1-21
+práctico	practical; convenient<br><small>/ˈpɾaktiko/</small><br><br>Es muy práctico vivir cerca de la estación.<br><small>It’s very convenient to live near the station.</small>	wordfront es b1 b1-21
+útil	useful; helpful<br><small>/ˈutil/</small><br><br>Creo que este libro es útil para aprender español.<br><small>I think this book is useful for learning Spanish.</small>	wordfront es b1 b1-21
+seguro	safe<br><small>/seˈɡuɾo/</small><br><br>No creo que sea seguro caminar por aquí de noche.<br><small>I don’t think it’s safe to walk around here at night.</small>	wordfront es b1 b1-21
+por un lado	on the one hand<br><small>/poɾ un ˈlado/</small><br><br>Por un lado, vivir en el centro es muy práctico.<br><small>On the one hand, living in the city centre is very convenient.</small>	wordfront es b1 b1-22
+por otro	on the other hand<br><small>/poɾ ˈotɾo/</small><br><br>Por otro, hay mucho ruido por la noche.<br><small>On the other hand, there is a lot of noise at night.</small>	wordfront es b1 b1-22
+sin embargo	however; nevertheless<br><small>/sin emˈbaɾɡo/</small><br><br>La casa es bonita. Sin embargo, está lejos del trabajo.<br><small>The house is beautiful. However, it is far from work.</small>	wordfront es b1 b1-22
+aunque	although; even though<br><small>/ˈaunke/</small><br><br>Aunque el apartamento es pequeño, tiene mucha luz.<br><small>Although the flat is small, it gets a lot of light.</small>	wordfront es b1 b1-22
+el alquiler	rent<br><small>/alkiˈleɾ/</small><br><br>El alquiler de este apartamento es demasiado caro.<br><small>The rent for this flat is too high.</small>	wordfront es b1 b1-22
+el espacio	space; room<br><small>/esˈpasjo/</small><br><br>En esta habitación hay espacio para dos camas.<br><small>There is room for two beds in this room.</small>	wordfront es b1 b1-22
+compartir	to share<br><small>/kompaɾˈtiɾ/</small><br><br>Compartir un apartamento con una amiga me ayuda a ahorrar.<br><small>Sharing a flat with a friend helps me save money.</small>	wordfront es b1 b1-22
+imaginar	to imagine<br><small>/imaxiˈnaɾ/</small><br><br>A veces imagino que vivo cerca del mar.<br><small>Sometimes I imagine living near the sea.</small>	wordfront es b1 b1-23
+la situación	situation<br><small>/sitwaˈsjon/</small><br><br>¿Qué harías tú en mi situación?<br><small>What would you do in my situation?</small>	wordfront es b1 b1-23
+el dinero	money<br><small>/diˈneɾo/</small><br><br>Necesito ahorrar más dinero para el viaje.<br><small>I need to save more money for the trip.</small>	wordfront es b1 b1-23
+ganar	to win<br><small>/ɡaˈnaɾ/</small><br><br>¿Qué harías si ganaras un viaje a México?<br><small>What would you do if you won a trip to Mexico?</small>	wordfront es b1 b1-23
+el premio	prize; award<br><small>/ˈpɾemjo/</small><br><br>El primer premio es una semana en la playa.<br><small>First prize is a week at the beach.</small>	wordfront es b1 b1-23
+elegir	to choose<br><small>/eleˈxiɾ/</small><br><br>Si pudiera elegir, trabajaría por la mañana.<br><small>If I could choose, I would work in the morning.</small>	wordfront es b1 b1-23
+el consejo	advice; piece of advice<br><small>/konˈsexo/</small><br><br>Gracias por el consejo. Voy a hablar con Ana.<br><small>Thanks for the advice. I’m going to talk to Ana.</small>	wordfront es b1 b1-24
+en tu lugar	in your place; if I were you<br><small>/en tu luˈɡaɾ/</small><br><br>Yo, en tu lugar, esperaría hasta mañana.<br><small>If I were you, I’d wait until tomorrow.</small>	wordfront es b1 b1-24
+tener razón	to be right<br><small>/teˈneɾ raˈson/</small><br><br>Tienes razón. Necesito descansar un poco.<br><small>You’re right. I need to rest a little.</small>	wordfront es b1 b1-24
+con calma	calmly; without rushing<br><small>/kon ˈkalma/</small><br><br>Deberías hablar con él con calma.<br><small>You should talk to him calmly.</small>	wordfront es b1 b1-24
+discutir	to argue<br><small>/diskuˈtiɾ/</small><br><br>Ayer discutí con mi hermana por el dinero.<br><small>Yesterday I argued with my sister about money.</small>	wordfront es b1 b1-24
+escuchar	to listen to<br><small>/eskuˈtʃaɾ/</small><br><br>Primero deberías escuchar a tu amigo.<br><small>You should listen to your friend first.</small>	wordfront es b1 b1-24
+pedir disculpas	to apologize<br><small>/peˈdiɾ disˈkulpas/</small><br><br>Quiero pedir disculpas por lo que dije ayer.<br><small>I want to apologize for what I said yesterday.</small>	wordfront es b1 b1-24
+el medio ambiente	environment<br><small>/ˈmedjo amˈbjente/</small><br><br>¿Qué podemos hacer en casa para proteger el medio ambiente?<br><small>What can we do at home to protect the environment?</small>	wordfront es b1 b1-26
+proteger	to protect<br><small>/pɾoteˈxeɾ/</small><br><br>Es importante proteger los lagos de nuestro país.<br><small>It is important to protect our country’s lakes.</small>	wordfront es b1 b1-26
+la contaminación	pollution<br><small>/kontaminaˈsjon/</small><br><br>Me preocupa la contaminación del aire en nuestra ciudad.<br><small>I’m worried about air pollution in our city.</small>	wordfront es b1 b1-26
+reducir	to reduce<br><small>/reduˈsiɾ/</small><br><br>Hay que reducir el tráfico en el centro.<br><small>We need to reduce traffic in the city centre.</small>	wordfront es b1 b1-26
+reciclar	to recycle<br><small>/resiˈklaɾ/</small><br><br>En nuestra oficina reciclamos todo el papel.<br><small>We recycle all the paper in our office.</small>	wordfront es b1 b1-26
+el plástico	plastic<br><small>/ˈplastiko/</small><br><br>Hay demasiado plástico en el mar.<br><small>There is too much plastic in the sea.</small>	wordfront es b1 b1-26
+la basura	rubbish<br><small>/baˈsuɾa/</small><br><br>Después del fin de semana hay mucha basura en la playa.<br><small>There is a lot of rubbish on the beach after the weekend.</small>	wordfront es b1 b1-26
+separar	to separate; to sort<br><small>/sepaˈɾaɾ/</small><br><br>En casa separamos el papel del plástico.<br><small>At home, we separate paper from plastic.</small>	wordfront es b1 b1-26
+según	according to<br><small>/seˈɡun/</small><br><br>Según el periódico, mañana cambia el horario del metro.<br><small>According to the newspaper, the metro timetable changes tomorrow.</small>	wordfront es b1 b1-27
+la radio	radio<br><small>/ˈradjo/</small><br><br>Esta mañana escuché las noticias en la radio.<br><small>I listened to the news on the radio this morning.</small>	wordfront es b1 b1-27
+el periódico	newspaper<br><small>/peˈɾjodiko/</small><br><br>Leí la noticia en el periódico de hoy.<br><small>I read the news item in today’s newspaper.</small>	wordfront es b1 b1-27
+la fuente	source of information<br><small>/ˈfwente/</small><br><br>¿Cuál es la fuente de esta noticia?<br><small>What is the source of this news item?</small>	wordfront es b1 b1-27
+el titular	headline<br><small>/tituˈlaɾ/</small><br><br>Solo leí el titular, no la noticia completa.<br><small>I only read the headline, not the whole news story.</small>	wordfront es b1 b1-27
+la huelga	strike<br><small>/ˈwelɡa/</small><br><br>Hoy no hay autobuses porque hay una huelga.<br><small>There are no buses today because of a strike.</small>	wordfront es b1 b1-27
+durar	to last<br><small>/duˈɾaɾ/</small><br><br>La huelga del año pasado duró una semana.<br><small>Last year’s strike lasted a week.</small>	wordfront es b1 b1-27
+en primer lugar	first of all; firstly<br><small>/en pɾiˈmeɾ luˈɡaɾ/</small><br><br>En primer lugar, necesitamos más espacio para trabajar.<br><small>First of all, we need more space to work.</small>	wordfront es b1 b1-28
+además	in addition; also<br><small>/adeˈmas/</small><br><br>El hotel es barato y, además, está cerca de la playa.<br><small>The hotel is inexpensive and also close to the beach.</small>	wordfront es b1 b1-28
+por eso	that’s why; for that reason<br><small>/poɾ ˈeso/</small><br><br>Hay mucho tráfico. Por eso voy al trabajo en metro.<br><small>There’s a lot of traffic. That’s why I take the metro to work.</small>	wordfront es b1 b1-28
+por lo tanto	therefore; consequently<br><small>/poɾ lo ˈtanto/</small><br><br>El tren no sale hoy. Por lo tanto, debemos cambiar el plan.<br><small>The train isn’t running today. Therefore, we need to change the plan.</small>	wordfront es b1 b1-28
+el argumento	argument; supporting reason<br><small>/aɾɡuˈmento/</small><br><br>El precio es un buen argumento para elegir este hotel.<br><small>The price is a good argument for choosing this hotel.</small>	wordfront es b1 b1-28
+la conclusión	conclusion<br><small>/konkluˈsjon/</small><br><br>Después de escuchar los argumentos, llegamos a la misma conclusión.<br><small>After listening to the arguments, we reached the same conclusion.</small>	wordfront es b1 b1-28
+estimado	dear (formal greeting)<br><small>/estiˈmado/</small><br><br>Estimada señora López: Le escribo para confirmar mi cita.<br><small>Dear Ms López, I am writing to confirm my appointment.</small>	wordfront es b1 b1-29
+el señor	Mr; gentleman<br><small>/seˈɲoɾ/</small><br><br>El señor García me envió el formulario.<br><small>Mr García sent me the form.</small>	wordfront es b1 b1-29
+la señora	Ms; madam<br><small>/seˈɲoɾa/</small><br><br>La señora Torres respondió a mi correo electrónico.<br><small>Ms Torres replied to my email.</small>	wordfront es b1 b1-29
+solicitar	to request; to apply for<br><small>/solisiˈtaɾ/</small><br><br>Quisiera solicitar una copia del documento.<br><small>I would like to request a copy of the document.</small>	wordfront es b1 b1-29
+la información	information<br><small>/infoɾmaˈsjon/</small><br><br>¿Podría enviarme más información sobre los horarios?<br><small>Could you send me more information about the timetables?</small>	wordfront es b1 b1-29
+el curso	course<br><small>/ˈkuɾso/</small><br><br>El curso de español empieza el lunes.<br><small>The Spanish course starts on Monday.</small>	wordfront es b1 b1-29
+atentamente	sincerely; yours sincerely<br><small>/atentaˈmente/</small><br><br>Gracias por su ayuda. Atentamente, Ana Ruiz<br><small>Thank you for your help. Yours sincerely, Ana Ruiz</small>	wordfront es b1 b1-29

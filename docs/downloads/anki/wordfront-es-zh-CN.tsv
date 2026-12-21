@@ -1,0 +1,511 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#deck:Wordfront Spanish
+#tags column:3
+hola	你好<br><small>/ˈola/</small><br><br>¡Hola, Ana!<br><small>你好，安娜！</small>	wordfront es a1 a1-01
+buenos días	早上好<br><small>/ˈbwenos ˈdi.as/</small><br><br>Buenos días, Luis.<br><small>早上好，路易斯。</small>	wordfront es a1 a1-01
+buenas tardes	下午好<br><small>/ˈbwenas ˈtaɾdes/</small><br><br>Buenas tardes, Eva.<br><small>下午好，埃娃。</small>	wordfront es a1 a1-01
+buenas noches	晚上好；晚安<br><small>/ˈbwenas ˈnotʃes/</small><br><br>Buenas noches, Omar.<br><small>晚安，奥马尔。</small>	wordfront es a1 a1-01
+adiós	再见<br><small>/aˈdjos/</small><br><br>¡Adiós, Rita!<br><small>再见，丽塔！</small>	wordfront es a1 a1-01
+hasta luego	回头见<br><small>/ˈasta ˈlweɡo/</small><br><br>Hasta luego, Leo.<br><small>回头见，莱奥。</small>	wordfront es a1 a1-01
+el nombre	名字<br><small>/ˈnombɾe/</small><br><br>Mi nombre es Rosa.<br><small>我的名字是罗莎。</small>	wordfront es a1 a1-02
+el apellido	姓氏<br><small>/apeˈʝido/</small><br><br>Mi apellido es Lago.<br><small>我姓拉戈。</small>	wordfront es a1 a1-02
+llamarse	名叫<br><small>/ʝaˈmaɾse/</small><br><br>Me llamo Sol.<br><small>我叫索尔。</small>	wordfront es a1 a1-02
+mi	我的（修饰单数名词）<br><small>/mi/</small><br><br>¿Mi apellido? Ríos.<br><small>我的姓？里奥斯。</small>	wordfront es a1 a1-02
+yo	我<br><small>/ʝo/</small><br><br>Yo me llamo Luz.<br><small>我叫卢斯。</small>	wordfront es a1 a1-02
+ser	是（表身份）<br><small>/seɾ/</small><br><br>Soy Nico.<br><small>我是尼科。</small>	wordfront es a1 a1-02
+de	从；来自<br><small>/de/</small><br><br>Soy de Lima.<br><small>我来自利马。</small>	wordfront es a1 a1-03
+la ciudad	城市<br><small>/sjuˈdad/</small><br><br>Mi ciudad es Quito.<br><small>我的城市是基多。</small>	wordfront es a1 a1-03
+el país	国家<br><small>/paˈis/</small><br><br>Mi país es Perú.<br><small>我的国家是秘鲁。</small>	wordfront es a1 a1-03
+aquí	这里<br><small>/aˈki/</small><br><br>Soy de aquí.<br><small>我是本地人。</small>	wordfront es a1 a1-03
+México	墨西哥<br><small>/ˈmexiko/</small><br><br>Mar es de México.<br><small>玛尔来自墨西哥。</small>	wordfront es a1 a1-03
+Chile	智利<br><small>/ˈtʃile/</small><br><br>Leo es de Chile.<br><small>莱奥来自智利。</small>	wordfront es a1 a1-03
+hablar	说；讲<br><small>/aˈblaɾ/</small><br><br>Hablo español.<br><small>我说西班牙语。</small>	wordfront es a1 a1-04
+el español	西班牙语<br><small>/espaˈɲol/</small><br><br>Luz habla español.<br><small>卢斯会说西班牙语。</small>	wordfront es a1 a1-04
+el inglés	英语<br><small>/inˈɡles/</small><br><br>Hablo un poco de inglés.<br><small>我会说一点英语。</small>	wordfront es a1 a1-04
+el francés	法语<br><small>/fɾanˈses/</small><br><br>Nora habla francés.<br><small>诺拉会说法语。</small>	wordfront es a1 a1-04
+un poco de	一点（数量）<br><small>/un ˈpoko de/</small><br><br>Hablo un poco de francés.<br><small>我会说一点法语。</small>	wordfront es a1 a1-04
+y	和<br><small>/i/</small><br><br>Hablo inglés y francés.<br><small>我会说英语和法语。</small>	wordfront es a1 a1-04
+cómo	怎样；怎么<br><small>/ˈkomo/</small><br><br>¿Cómo estás, Luz?<br><small>卢斯，你好吗？</small>	wordfront es a1 a1-06
+estar	处于某种状态<br><small>/esˈtaɾ/</small><br><br>Estoy bien.<br><small>我很好。</small>	wordfront es a1 a1-06
+bien	好；不错<br><small>/bjen/</small><br><br>Estoy bien, gracias.<br><small>我很好，谢谢。</small>	wordfront es a1 a1-06
+mal	不好<br><small>/mal/</small><br><br>Hoy estoy mal.<br><small>我今天不太好。</small>	wordfront es a1 a1-06
+gracias	谢谢<br><small>/ˈɡɾasjas/</small><br><br>¡Gracias, Inés!<br><small>谢谢你，伊内斯！</small>	wordfront es a1 a1-06
+hoy	今天<br><small>/oi/</small><br><br>Hoy estoy bien.<br><small>我今天感觉不错。</small>	wordfront es a1 a1-06
+tener	有<br><small>/teˈneɾ/</small><br><br>Tengo veinte años.<br><small>我二十岁。</small>	wordfront es a1 a1-07
+el año	年<br><small>/ˈaɲo/</small><br><br>Tiene treinta años.<br><small>这个人三十岁。</small>	wordfront es a1 a1-07
+el número	号码；数字<br><small>/ˈnumeɾo/</small><br><br>Mi número termina en cero.<br><small>我的号码以零结尾。</small>	wordfront es a1 a1-07
+el teléfono	电话<br><small>/teˈlefono/</small><br><br>Mi número de teléfono termina en dos.<br><small>我的电话号码末位是二。</small>	wordfront es a1 a1-07
+veinte	二十<br><small>/ˈbeinte/</small><br><br>Paz tiene veinte años.<br><small>帕斯二十岁。</small>	wordfront es a1 a1-07
+treinta	三十<br><small>/ˈtɾeinta/</small><br><br>Tengo treinta años.<br><small>我三十岁。</small>	wordfront es a1 a1-07
+cero	零<br><small>/ˈseɾo/</small><br><br>Cero, dos, cero.<br><small>零，二，零。</small>	wordfront es a1 a1-07
+dos	二<br><small>/dos/</small><br><br>Dos, cero, dos.<br><small>二，零，二。</small>	wordfront es a1 a1-07
+la familia	家庭<br><small>/faˈmilja/</small><br><br>Esta es mi familia.<br><small>这是我的家人。</small>	wordfront es a1 a1-08
+la hermana	姐妹<br><small>/eɾˈmana/</small><br><br>Mi hermana se llama Noa.<br><small>我姐妹的名字是诺亚。</small>	wordfront es a1 a1-08
+el hermano	兄弟<br><small>/eɾˈmano/</small><br><br>Mi hermano es Leo.<br><small>莱奥是我的兄弟。</small>	wordfront es a1 a1-08
+la madre	母亲<br><small>/ˈmadɾe/</small><br><br>Mi madre se llama Vera.<br><small>我的母亲名叫韦拉。</small>	wordfront es a1 a1-08
+el padre	父亲<br><small>/ˈpadɾe/</small><br><br>Mi padre se llama Tomás.<br><small>我的父亲叫托马斯。</small>	wordfront es a1 a1-08
+este	这位（阳性）；阴性 esta<br><small>/ˈeste/</small><br><br>Este es mi hermano.<br><small>这位是我的兄弟。</small>	wordfront es a1 a1-08
+la médica	女医生<br><small>/ˈmedika/</small><br><br>Rosa es médica.<br><small>罗莎是医生。</small>	wordfront es a1 a1-09
+el médico	男医生<br><small>/ˈmediko/</small><br><br>Pablo es médico.<br><small>巴勃罗是医生。</small>	wordfront es a1 a1-09
+la profesora	女教师<br><small>/pɾofeˈsoɾa/</small><br><br>Mi madre es profesora.<br><small>我的母亲是教师。</small>	wordfront es a1 a1-09
+el profesor	男教师<br><small>/pɾofeˈsoɾ/</small><br><br>Mi padre es profesor.<br><small>我的父亲是教师。</small>	wordfront es a1 a1-09
+el estudiante	学生（el 或 la estudiante）<br><small>/estuˈdjante/</small><br><br>Inés es estudiante.<br><small>伊内斯是学生。</small>	wordfront es a1 a1-09
+el trabajo	工作<br><small>/tɾaˈbaxo/</small><br><br>Mi trabajo es enseñar.<br><small>我的工作是教学。</small>	wordfront es a1 a1-09
+el café	咖啡<br><small>/kaˈfe/</small><br><br>Un café, por favor.<br><small>请给我一杯咖啡。</small>	wordfront es a1 a1-11
+el té	茶<br><small>/te/</small><br><br>Un té para mí.<br><small>我要一杯茶。</small>	wordfront es a1 a1-11
+la leche	牛奶<br><small>/ˈletʃe/</small><br><br>Quisiera café con leche.<br><small>我想要牛奶咖啡。</small>	wordfront es a1 a1-11
+con	加；和……一起<br><small>/kon/</small><br><br>Un té con leche.<br><small>一杯加奶的茶。</small>	wordfront es a1 a1-11
+por favor	请<br><small>/poɾ faˈboɾ/</small><br><br>Un café con leche, por favor.<br><small>请给我一杯牛奶咖啡。</small>	wordfront es a1 a1-11
+quisiera	我想要（礼貌点单）<br><small>/kiˈsjeɾa/</small><br><br>Quisiera un té.<br><small>我想要一杯茶。</small>	wordfront es a1 a1-11
+gustar	令人喜欢<br><small>/ɡusˈtaɾ/</small><br><br>Me gusta leer.<br><small>我喜欢阅读。</small>	wordfront es a1 a1-12
+leer	阅读<br><small>/leˈeɾ/</small><br><br>Me gusta leer por la tarde.<br><small>我喜欢下午阅读。</small>	wordfront es a1 a1-12
+bailar	跳舞<br><small>/baiˈlaɾ/</small><br><br>Me gusta bailar.<br><small>我喜欢跳舞。</small>	wordfront es a1 a1-12
+no	不<br><small>/no/</small><br><br>No me gusta el té.<br><small>我不喜欢茶。</small>	wordfront es a1 a1-12
+el libro	书<br><small>/ˈlibɾo/</small><br><br>Me gustan los libros.<br><small>我喜欢书。</small>	wordfront es a1 a1-12
+la manzana	苹果<br><small>/manˈsana/</small><br><br>Me gustan las manzanas.<br><small>我喜欢苹果。</small>	wordfront es a1 a1-12
+la sopa	汤<br><small>/ˈsopa/</small><br><br>Quisiera una sopa, por favor.<br><small>请给我一份汤。</small>	wordfront es a1 a1-13
+la ensalada	沙拉<br><small>/ensaˈlada/</small><br><br>Me gusta la ensalada.<br><small>我喜欢沙拉。</small>	wordfront es a1 a1-13
+el pan	面包<br><small>/pan/</small><br><br>Un poco de pan, por favor.<br><small>请给我一点面包。</small>	wordfront es a1 a1-13
+el queso	奶酪<br><small>/ˈkeso/</small><br><br>Me gusta el pan con queso.<br><small>我喜欢面包配奶酪。</small>	wordfront es a1 a1-13
+el pollo	鸡肉<br><small>/ˈpoʝo/</small><br><br>Me gusta la sopa de pollo.<br><small>我喜欢鸡汤。</small>	wordfront es a1 a1-13
+el arroz	米饭<br><small>/aˈros/</small><br><br>Quisiera pollo con arroz.<br><small>我想要鸡肉配米饭。</small>	wordfront es a1 a1-13
+sin	不加；没有<br><small>/sin/</small><br><br>Un café sin leche, por favor.<br><small>请给我一杯不加奶的咖啡。</small>	wordfront es a1 a1-13
+cuánto	多少<br><small>/ˈkwanto/</small><br><br>¿Cuánto es, por favor?<br><small>请问多少钱？</small>	wordfront es a1 a1-14
+costar	价格为；花费<br><small>/kosˈtaɾ/</small><br><br>El té cuesta diez pesos.<br><small>茶十比索。</small>	wordfront es a1 a1-14
+el precio	价格<br><small>/ˈpɾesjo/</small><br><br>¿Cuál es el precio del pan?<br><small>面包的价格是多少？</small>	wordfront es a1 a1-14
+el peso	比索（货币）<br><small>/ˈpeso/</small><br><br>Son veinte pesos.<br><small>一共二十比索。</small>	wordfront es a1 a1-14
+la cuenta	账单<br><small>/ˈkwenta/</small><br><br>La cuenta, por favor.<br><small>请结账。</small>	wordfront es a1 a1-14
+pagar	付款<br><small>/paˈɡaɾ/</small><br><br>Quisiera pagar, por favor.<br><small>我想付款。</small>	wordfront es a1 a1-14
+en efectivo	用现金<br><small>/en efekˈtibo/</small><br><br>Hoy pago en efectivo.<br><small>今天我付现金。</small>	wordfront es a1 a1-14
+diez	十<br><small>/djes/</small><br><br>Tengo diez pesos.<br><small>我有十比索。</small>	wordfront es a1 a1-14
+vivir	居住<br><small>/biˈbiɾ/</small><br><br>Vivo en Chile.<br><small>我住在智利。</small>	wordfront es a1 a1-16
+la casa	房子；家<br><small>/ˈkasa/</small><br><br>Mi casa está aquí.<br><small>我的家在这里。</small>	wordfront es a1 a1-16
+el apartamento	公寓<br><small>/apaɾtaˈmento/</small><br><br>Tengo un apartamento en la ciudad.<br><small>我在城里有一套公寓。</small>	wordfront es a1 a1-16
+la calle	街道<br><small>/ˈkaʝe/</small><br><br>Vivo en la calle Luna.<br><small>我住在卢纳街。</small>	wordfront es a1 a1-16
+en	在……里；在<br><small>/en/</small><br><br>Mi familia está en México.<br><small>我的家人在墨西哥。</small>	wordfront es a1 a1-16
+cerca de	在……附近<br><small>/ˈseɾka de/</small><br><br>El café está cerca de mi casa.<br><small>咖啡馆在我家附近。</small>	wordfront es a1 a1-16
+la estación	车站<br><small>/estaˈsjon/</small><br><br>La estación está aquí.<br><small>车站在这里。</small>	wordfront es a1 a1-16
+dónde	哪里<br><small>/ˈdonde/</small><br><br>¿Dónde está el café?<br><small>咖啡馆在哪里？</small>	wordfront es a1 a1-17
+girar	转弯<br><small>/xiˈɾaɾ/</small><br><br>Gire aquí, por favor.<br><small>请在这里转弯。</small>	wordfront es a1 a1-17
+seguir	继续走<br><small>/seˈɡiɾ/</small><br><br>Siga hasta la estación.<br><small>请一直走到车站。</small>	wordfront es a1 a1-17
+a la izquierda	向左；在左边<br><small>/a la isˈkjeɾda/</small><br><br>La estación está a la izquierda.<br><small>车站在左边。</small>	wordfront es a1 a1-17
+a la derecha	向右；在右边<br><small>/a la deˈɾetʃa/</small><br><br>Mi casa está a la derecha.<br><small>我家在右边。</small>	wordfront es a1 a1-17
+todo recto	一直往前<br><small>/ˈtodo ˈrekto/</small><br><br>El café está todo recto.<br><small>咖啡馆就在正前方。</small>	wordfront es a1 a1-17
+el puente	桥<br><small>/ˈpwente/</small><br><br>El puente está cerca de la estación.<br><small>桥在车站附近。</small>	wordfront es a1 a1-17
+la esquina	街角<br><small>/esˈkina/</small><br><br>El café está en la esquina.<br><small>咖啡馆在街角。</small>	wordfront es a1 a1-17
+la hora	小时；钟点<br><small>/ˈoɾa/</small><br><br>¿Qué hora es, por favor?<br><small>请问现在几点？</small>	wordfront es a1 a1-18
+el minuto	分钟<br><small>/miˈnuto/</small><br><br>Tengo diez minutos.<br><small>我有十分钟。</small>	wordfront es a1 a1-18
+y cuarto	……点一刻<br><small>/i ˈkwaɾto/</small><br><br>Son las dos y cuarto.<br><small>现在两点一刻。</small>	wordfront es a1 a1-18
+y media	……点半<br><small>/i ˈmedja/</small><br><br>Son las tres y media.<br><small>现在三点半。</small>	wordfront es a1 a1-18
+el mediodía	中午<br><small>/medjoˈdi.a/</small><br><br>Es mediodía.<br><small>现在是中午。</small>	wordfront es a1 a1-18
+la medianoche	午夜<br><small>/medjaˈnotʃe/</small><br><br>Es medianoche.<br><small>现在是午夜。</small>	wordfront es a1 a1-18
+tres	三<br><small>/tɾes/</small><br><br>Tengo tres hermanos.<br><small>我有三个兄弟。</small>	wordfront es a1 a1-18
+ocho	八<br><small>/ˈotʃo/</small><br><br>Son las ocho.<br><small>现在八点。</small>	wordfront es a1 a1-18
+abrir	开门；打开<br><small>/aˈbɾiɾ/</small><br><br>El café abre hoy.<br><small>咖啡馆今天开门。</small>	wordfront es a1 a1-19
+cerrar	关门；关闭<br><small>/seˈraɾ/</small><br><br>La estación cierra a medianoche.<br><small>车站午夜关门。</small>	wordfront es a1 a1-19
+el horario	营业时间；时间表<br><small>/oˈɾaɾjo/</small><br><br>¿Cuál es el horario del café?<br><small>咖啡馆的营业时间是什么？</small>	wordfront es a1 a1-19
+el lunes	星期一<br><small>/ˈlunes/</small><br><br>El lunes tengo trabajo.<br><small>星期一我有工作。</small>	wordfront es a1 a1-19
+el sábado	星期六<br><small>/ˈsabado/</small><br><br>El sábado no tengo trabajo.<br><small>星期六我没有工作。</small>	wordfront es a1 a1-19
+la tarde	下午<br><small>/ˈtaɾde/</small><br><br>El café cierra por la tarde.<br><small>咖啡馆下午关门。</small>	wordfront es a1 a1-19
+la noche	夜晚；晚上<br><small>/ˈnotʃe/</small><br><br>Son las diez de la noche.<br><small>现在是晚上十点。</small>	wordfront es a1 a1-19
+despertarse	醒来<br><small>/despeɾˈtaɾse/</small><br><br>Me despierto a las ocho.<br><small>我八点醒来。</small>	wordfront es a1 a1-21
+levantarse	起床<br><small>/lebanˈtaɾse/</small><br><br>Me levanto a las ocho y media.<br><small>我八点半起床。</small>	wordfront es a1 a1-21
+ducharse	淋浴<br><small>/duˈtʃaɾse/</small><br><br>Me ducho por la noche.<br><small>我晚上洗澡。</small>	wordfront es a1 a1-21
+vestirse	穿衣服<br><small>/besˈtiɾse/</small><br><br>Me visto en diez minutos.<br><small>我十分钟穿好衣服。</small>	wordfront es a1 a1-21
+desayunar	吃早餐<br><small>/desaʝuˈnaɾ/</small><br><br>Desayuno pan con queso.<br><small>我早餐吃面包配奶酪。</small>	wordfront es a1 a1-21
+temprano	早<br><small>/temˈpɾano/</small><br><br>Hoy desayuno temprano.<br><small>今天我早餐吃得早。</small>	wordfront es a1 a1-21
+después	然后；之后<br><small>/desˈpwes/</small><br><br>Después leo un libro.<br><small>然后我读一本书。</small>	wordfront es a1 a1-21
+por la mañana	在早上；在上午<br><small>/poɾ la maˈɲana/</small><br><br>Por la mañana estoy en casa.<br><small>早上我在家。</small>	wordfront es a1 a1-21
+la semana	星期；周<br><small>/seˈmana/</small><br><br>Esta semana estoy en México.<br><small>这个星期我在墨西哥。</small>	wordfront es a1 a1-22
+el día	天；日子<br><small>/ˈdi.a/</small><br><br>¿Qué día es hoy?<br><small>今天星期几？</small>	wordfront es a1 a1-22
+la clase	课<br><small>/ˈklase/</small><br><br>Hoy tengo clase de español.<br><small>今天我有西班牙语课。</small>	wordfront es a1 a1-22
+el martes	星期二<br><small>/ˈmaɾtes/</small><br><br>Hoy es martes.<br><small>今天是星期二。</small>	wordfront es a1 a1-22
+el miércoles	星期三<br><small>/ˈmjeɾkoles/</small><br><br>El miércoles estoy en casa.<br><small>星期三我在家。</small>	wordfront es a1 a1-22
+el jueves	星期四<br><small>/ˈxwebes/</small><br><br>Mi clase es el jueves.<br><small>我的课在星期四。</small>	wordfront es a1 a1-22
+el viernes	星期五<br><small>/ˈbjeɾnes/</small><br><br>Me gustan los viernes.<br><small>我喜欢星期五。</small>	wordfront es a1 a1-22
+el domingo	星期日<br><small>/doˈminɡo/</small><br><br>Los domingos estoy con mi familia.<br><small>每个星期日我都和家人在一起。</small>	wordfront es a1 a1-22
+quedar	约好见面<br><small>/keˈdaɾ/</small><br><br>¿Quedamos el sábado?<br><small>我们星期六见面好吗？</small>	wordfront es a1 a1-23
+cuándo	什么时候<br><small>/ˈkwando/</small><br><br>¿Cuándo tienes clase?<br><small>你什么时候有课？</small>	wordfront es a1 a1-23
+mañana	明天<br><small>/maˈɲana/</small><br><br>Mañana tengo clase de inglés.<br><small>明天我有英语课。</small>	wordfront es a1 a1-23
+poder	能；可以<br><small>/poˈdeɾ/</small><br><br>¿Puedes el lunes?<br><small>你星期一可以吗？</small>	wordfront es a1 a1-23
+libre	有空的<br><small>/ˈlibɾe/</small><br><br>El domingo estoy libre.<br><small>星期日我有空。</small>	wordfront es a1 a1-23
+la cita	预约；约会<br><small>/ˈsita/</small><br><br>Tengo una cita a las diez.<br><small>我十点有个预约。</small>	wordfront es a1 a1-23
+de acuerdo	好的；同意<br><small>/de aˈkweɾdo/</small><br><br>De acuerdo, hasta mañana.<br><small>好的，明天见。</small>	wordfront es a1 a1-23
+el mensaje	留言；消息<br><small>/menˈsaxe/</small><br><br>Tengo un mensaje de Ana.<br><small>我收到安娜的一条消息。</small>	wordfront es a1 a1-24
+dejar	留下<br><small>/deˈxaɾ/</small><br><br>¿Puedo dejar un mensaje?<br><small>我可以留言吗？</small>	wordfront es a1 a1-24
+llamar	打电话<br><small>/ʝaˈmaɾ/</small><br><br>Mañana llamo a mi madre.<br><small>明天我给母亲打电话。</small>	wordfront es a1 a1-24
+llegar	到达<br><small>/ʝeˈɡaɾ/</small><br><br>Llego a casa a las ocho.<br><small>我八点到家。</small>	wordfront es a1 a1-24
+más tarde	晚些时候<br><small>/mas ˈtaɾde/</small><br><br>Desayuno más tarde.<br><small>我晚点再吃早餐。</small>	wordfront es a1 a1-24
+para	给；为了<br><small>/ˈpaɾa/</small><br><br>Este libro es para Ana.<br><small>这本书是给安娜的。</small>	wordfront es a1 a1-24
+ahora	现在<br><small>/aˈoɾa/</small><br><br>Ahora estoy en clase.<br><small>我现在在上课。</small>	wordfront es a1 a1-24
+ayer	昨天<br><small>/aˈʝeɾ/</small><br><br>Ayer llamé a mi padre.<br><small>昨天我给父亲打了电话。</small>	wordfront es a1 a1-26
+anoche	昨晚<br><small>/aˈnotʃe/</small><br><br>Anoche hablé con mi hermana.<br><small>昨晚我和姐妹聊了天。</small>	wordfront es a1 a1-26
+trabajar	工作<br><small>/tɾabaˈxaɾ/</small><br><br>Ayer trabajé en casa.<br><small>昨天我在家工作。</small>	wordfront es a1 a1-26
+comer	吃；吃饭<br><small>/koˈmeɾ/</small><br><br>Ayer comí arroz.<br><small>昨天我吃了米饭。</small>	wordfront es a1 a1-26
+comprar	买<br><small>/komˈpɾaɾ/</small><br><br>Ayer compré un libro.<br><small>昨天我买了一本书。</small>	wordfront es a1 a1-26
+ir	去<br><small>/iɾ/</small><br><br>Anoche fui a casa de Ana.<br><small>昨晚我去了安娜家。</small>	wordfront es a1 a1-26
+el mercado	市场<br><small>/meɾˈkado/</small><br><br>El mercado abre a las ocho.<br><small>市场八点开门。</small>	wordfront es a1 a1-26
+el fin de semana	周末<br><small>/fin de seˈmana/</small><br><br>El fin de semana no tengo clase.<br><small>周末我没有课。</small>	wordfront es a1 a1-27
+el plan	计划<br><small>/plan/</small><br><br>Tengo un plan para el sábado.<br><small>我星期六有个计划。</small>	wordfront es a1 a1-27
+visitar	看望；参观<br><small>/bisiˈtaɾ/</small><br><br>Mañana visito a mi madre.<br><small>明天我去看望母亲。</small>	wordfront es a1 a1-27
+descansar	休息<br><small>/deskanˈsaɾ/</small><br><br>Los domingos descanso en casa.<br><small>星期日我在家休息。</small>	wordfront es a1 a1-27
+el amigo	朋友（男性）；女性为 amiga<br><small>/aˈmiɡo/</small><br><br>Leo es mi amigo.<br><small>莱奥是我的朋友。</small>	wordfront es a1 a1-27
+el parque	公园<br><small>/ˈpaɾke/</small><br><br>Me gusta leer en el parque.<br><small>我喜欢在公园看书。</small>	wordfront es a1 a1-27
+la playa	海滩<br><small>/ˈplaʝa/</small><br><br>Me gusta la playa.<br><small>我喜欢海滩。</small>	wordfront es a1 a1-27
+creer	认为；相信<br><small>/kɾeˈeɾ/</small><br><br>Creo que hoy es martes.<br><small>我想今天是星期二。</small>	wordfront es a1 a1-28
+la película	电影<br><small>/peˈlikula/</small><br><br>Esta película es de México.<br><small>这部电影是墨西哥的。</small>	wordfront es a1 a1-28
+interesante	有趣的；有意思的<br><small>/inteɾeˈsante/</small><br><br>Mi trabajo es interesante.<br><small>我的工作很有意思。</small>	wordfront es a1 a1-28
+aburrido	无聊的<br><small>/abuˈrido/</small><br><br>El domingo es un día aburrido.<br><small>星期日是无聊的一天。</small>	wordfront es a1 a1-28
+bonito	漂亮的；美丽的<br><small>/boˈnito/</small><br><br>El parque es bonito.<br><small>公园很漂亮。</small>	wordfront es a1 a1-28
+fácil	容易的<br><small>/ˈfasil/</small><br><br>El inglés es fácil.<br><small>英语很容易。</small>	wordfront es a1 a1-28
+difícil	难的<br><small>/diˈfisil/</small><br><br>El francés es difícil.<br><small>法语很难。</small>	wordfront es a1 a1-28
+muy	很；非常<br><small>/mui/</small><br><br>Estoy muy bien, gracias.<br><small>我很好，谢谢。</small>	wordfront es a1 a1-28
+querido	亲爱的（用于信的开头）；阴性 querida<br><small>/keˈɾido/</small><br><br>Querida Eva: Estoy en México.<br><small>亲爱的埃娃：我在墨西哥。</small>	wordfront es a1 a1-29
+la postal	明信片<br><small>/posˈtal/</small><br><br>Tengo una postal de Chile.<br><small>我有一张智利的明信片。</small>	wordfront es a1 a1-29
+el viaje	旅行<br><small>/ˈbjaxe/</small><br><br>El viaje a México es muy bonito.<br><small>去墨西哥的旅行很美。</small>	wordfront es a1 a1-29
+el hotel	旅馆；酒店<br><small>/oˈtel/</small><br><br>El hotel está cerca de la playa.<br><small>旅馆在海滩附近。</small>	wordfront es a1 a1-29
+el sol	太阳；阳光<br><small>/sol/</small><br><br>Me gusta el sol.<br><small>我喜欢阳光。</small>	wordfront es a1 a1-29
+el calor	热；炎热<br><small>/kaˈloɾ/</small><br><br>No me gusta el calor.<br><small>我不喜欢炎热。</small>	wordfront es a1 a1-29
+el abrazo	拥抱（也用于信末问候）<br><small>/aˈbɾaso/</small><br><br>Un abrazo para mi hermano.<br><small>给我的兄弟一个拥抱。</small>	wordfront es a1 a1-29
+alto	个子高的<br><small>/ˈalto/</small><br><br>Mi hermana es muy alta.<br><small>我姐姐个子很高。</small>	wordfront es a2 a2-01
+simpático	友好的；讨人喜欢的<br><small>/simˈpatiko/</small><br><br>Mi profesor de español es muy simpático.<br><small>我的西班牙语老师很友好。</small>	wordfront es a2 a2-01
+tranquilo	性格沉稳的；安静的<br><small>/tɾanˈkilo/</small><br><br>Mi padre es tranquilo y simpático.<br><small>我爸爸性格沉稳，待人友好。</small>	wordfront es a2 a2-01
+el pelo	头发<br><small>/ˈpelo/</small><br><br>Mi madre tiene el pelo oscuro.<br><small>我妈妈的头发颜色很深。</small>	wordfront es a2 a2-01
+el ojo	眼睛<br><small>/ˈoxo/</small><br><br>Mi hermano tiene los ojos oscuros.<br><small>我哥哥的眼睛是深色的。</small>	wordfront es a2 a2-01
+corto	短的<br><small>/ˈkoɾto/</small><br><br>Tengo el pelo corto.<br><small>我留着短发。</small>	wordfront es a2 a2-01
+oscuro	深色的<br><small>/osˈkuɾo/</small><br><br>Ana tiene el pelo corto y oscuro.<br><small>安娜留着深色短发。</small>	wordfront es a2 a2-01
+el barrio	街区；社区<br><small>/ˈbarjo/</small><br><br>Mi barrio es muy tranquilo.<br><small>我住的街区很安静。</small>	wordfront es a2 a2-02
+el centro	市中心<br><small>/ˈsentɾo/</small><br><br>El hotel está en el centro de la ciudad.<br><small>酒店在市中心。</small>	wordfront es a2 a2-02
+la plaza	广场<br><small>/ˈplasa/</small><br><br>Hay una plaza muy bonita cerca de mi casa.<br><small>我家附近有一个很漂亮的广场。</small>	wordfront es a2 a2-02
+la tienda	商店<br><small>/ˈtjenda/</small><br><br>Las tiendas de mi calle abren a las diez.<br><small>我住的这条街上的商店十点开门。</small>	wordfront es a2 a2-02
+el museo	博物馆<br><small>/muˈseo/</small><br><br>En mi ciudad hay dos museos muy interesantes.<br><small>我所在的城市有两座很有意思的博物馆。</small>	wordfront es a2 a2-02
+el tráfico	交通；车流<br><small>/ˈtɾafiko/</small><br><br>Por la mañana hay mucho tráfico en el centro.<br><small>早上市中心的车流量很大。</small>	wordfront es a2 a2-02
+la gente	人们；人群<br><small>/ˈxente/</small><br><br>Hoy hay mucha gente en el mercado.<br><small>今天市场里有很多人。</small>	wordfront es a2 a2-02
+mucho	很多的；大量的<br><small>/ˈmutʃo/</small><br><br>Hay muchos parques en mi ciudad.<br><small>我所在的城市有很多公园。</small>	wordfront es a2 a2-02
+soler	通常做；习惯做<br><small>/soˈleɾ/</small><br><br>Suelo desayunar a las ocho.<br><small>我通常八点吃早饭。</small>	wordfront es a2 a2-03
+a menudo	经常<br><small>/a meˈnudo/</small><br><br>Voy al mercado a menudo.<br><small>我经常去市场。</small>	wordfront es a2 a2-03
+a veces	有时<br><small>/a ˈbeses/</small><br><br>A veces trabajo en casa.<br><small>我有时在家工作。</small>	wordfront es a2 a2-03
+nunca	从不<br><small>/ˈnunka/</small><br><br>Nunca trabajo los domingos.<br><small>我星期天从不工作。</small>	wordfront es a2 a2-03
+siempre	总是<br><small>/ˈsjempɾe/</small><br><br>Siempre me levanto temprano.<br><small>我总是早起。</small>	wordfront es a2 a2-03
+caminar	走路；步行<br><small>/kamiˈnaɾ/</small><br><br>Camino por el parque con mi hermana.<br><small>我和姐姐一起在公园里散步。</small>	wordfront es a2 a2-03
+cenar	吃晚饭<br><small>/seˈnaɾ/</small><br><br>Cenamos a las ocho y media.<br><small>我们八点半吃晚饭。</small>	wordfront es a2 a2-03
+estudiar	学习；攻读<br><small>/estuˈdjaɾ/</small><br><br>Estudio inglés por la mañana.<br><small>我上午学英语。</small>	wordfront es a2 a2-04
+la universidad	大学<br><small>/unibeɾsiˈdad/</small><br><br>Mi hermano estudia en la universidad.<br><small>我哥哥在上大学。</small>	wordfront es a2 a2-04
+la medicina	医学<br><small>/mediˈsina/</small><br><br>Estudio medicina en Chile.<br><small>我在智利学医。</small>	wordfront es a2 a2-04
+la empresa	公司；企业<br><small>/emˈpɾesa/</small><br><br>Trabajo en una empresa del centro.<br><small>我在市中心的一家公司工作。</small>	wordfront es a2 a2-04
+la oficina	办公室<br><small>/ofiˈsina/</small><br><br>Mi oficina está cerca de la estación.<br><small>我的办公室在车站附近。</small>	wordfront es a2 a2-04
+el mes	月；月份<br><small>/mes/</small><br><br>Trabajo aquí desde hace tres meses.<br><small>我在这里工作三个月了。</small>	wordfront es a2 a2-04
+desde hace	从……前至今；已有……时间<br><small>/ˈdesde ˈase/</small><br><br>Soy profesora desde hace ocho años.<br><small>我当老师已经八年了。</small>	wordfront es a2 a2-04
+más	更；更多<br><small>/mas/</small><br><br>Mi hermano es más alto que yo.<br><small>我哥哥比我高。</small>	wordfront es a2 a2-06
+menos	较少；不那么<br><small>/ˈmenos/</small><br><br>Esta película es menos interesante que el libro.<br><small>这部电影不如那本书有趣。</small>	wordfront es a2 a2-06
+tan	同样地；一样<br><small>/tan/</small><br><br>Mi barrio es tan tranquilo como el tuyo.<br><small>我住的街区和你住的街区一样安静。</small>	wordfront es a2 a2-06
+mejor	更好的<br><small>/meˈxoɾ/</small><br><br>Este café es mejor que el del hotel.<br><small>这杯咖啡比酒店的咖啡好喝。</small>	wordfront es a2 a2-06
+barato	便宜的<br><small>/baˈɾato/</small><br><br>El café del mercado es muy barato.<br><small>市场里的咖啡很便宜。</small>	wordfront es a2 a2-06
+caro	贵的；昂贵的<br><small>/ˈkaɾo/</small><br><br>Las casas del centro son muy caras.<br><small>市中心的房子很贵。</small>	wordfront es a2 a2-06
+cómodo	舒适的<br><small>/ˈkomodo/</small><br><br>Este apartamento es muy cómodo.<br><small>这套公寓很舒适。</small>	wordfront es a2 a2-06
+la camisa	衬衫<br><small>/kaˈmisa/</small><br><br>Quisiera una camisa para el trabajo.<br><small>我想买一件上班穿的衬衫。</small>	wordfront es a2 a2-07
+el vestido	连衣裙<br><small>/besˈtido/</small><br><br>¿Cuánto cuesta este vestido?<br><small>这条连衣裙多少钱？</small>	wordfront es a2 a2-07
+el zapato	鞋<br><small>/saˈpato/</small><br><br>Estos zapatos son muy cómodos.<br><small>这双鞋穿起来很舒服。</small>	wordfront es a2 a2-07
+la talla	尺码<br><small>/ˈtaʝa/</small><br><br>¿Tiene este vestido en la talla M?<br><small>这条连衣裙有M码的吗？</small>	wordfront es a2 a2-07
+el color	颜色<br><small>/koˈloɾ/</small><br><br>¿En qué colores tiene esta camisa?<br><small>这款衬衫有哪些颜色？</small>	wordfront es a2 a2-07
+blanco	白色的<br><small>/ˈblanko/</small><br><br>Para el trabajo, suelo comprar camisas blancas.<br><small>我通常买白衬衫上班穿。</small>	wordfront es a2 a2-07
+negro	黑色的<br><small>/ˈneɡɾo/</small><br><br>Quisiera estos zapatos negros, por favor.<br><small>我想要这双黑鞋，谢谢。</small>	wordfront es a2 a2-07
+rojo	红色的<br><small>/ˈroxo/</small><br><br>Me gusta mucho este vestido rojo.<br><small>我很喜欢这条红色连衣裙。</small>	wordfront es a2 a2-07
+el tiempo	天气<br><small>/ˈtjempo/</small><br><br>¿Qué tiempo hace hoy?<br><small>今天天气怎么样？</small>	wordfront es a2 a2-08
+el frío	寒冷<br><small>/ˈfɾi.o/</small><br><br>Por la mañana hace mucho frío.<br><small>早上很冷。</small>	wordfront es a2 a2-08
+llover	下雨<br><small>/ʝoˈbeɾ/</small><br><br>Aquí llueve a menudo.<br><small>这里经常下雨。</small>	wordfront es a2 a2-08
+nevar	下雪<br><small>/neˈbaɾ/</small><br><br>En mi ciudad nunca nieva.<br><small>我住的城市从不下雪。</small>	wordfront es a2 a2-08
+la primavera	春天<br><small>/pɾimaˈbeɾa/</small><br><br>En primavera suelo caminar por el parque.<br><small>春天我常在公园里散步。</small>	wordfront es a2 a2-08
+el verano	夏天<br><small>/beˈɾano/</small><br><br>En verano hace mucho calor aquí.<br><small>这里夏天很热。</small>	wordfront es a2 a2-08
+el otoño	秋天<br><small>/oˈtoɲo/</small><br><br>En otoño llueve mucho en mi ciudad.<br><small>我住的城市秋天雨水很多。</small>	wordfront es a2 a2-08
+el invierno	冬天<br><small>/inˈbjeɾno/</small><br><br>En invierno a veces nieva aquí.<br><small>这里冬天有时会下雪。</small>	wordfront es a2 a2-08
+doler	疼；痛<br><small>/doˈleɾ/</small><br><br>Me duele la cabeza desde esta mañana.<br><small>我从今天早上开始就头疼。</small>	wordfront es a2 a2-09
+la cabeza	头<br><small>/kaˈbesa/</small><br><br>Hoy me duele mucho la cabeza.<br><small>今天我头很疼。</small>	wordfront es a2 a2-09
+la garganta	喉咙<br><small>/ɡaɾˈɡanta/</small><br><br>Me duele la garganta y no puedo hablar bien.<br><small>我喉咙疼，说话都不太方便。</small>	wordfront es a2 a2-09
+la espalda	背部<br><small>/esˈpalda/</small><br><br>A veces me duele la espalda después del trabajo.<br><small>有时我下班后背疼。</small>	wordfront es a2 a2-09
+la pierna	腿<br><small>/ˈpjeɾna/</small><br><br>Me duelen las piernas después de caminar mucho.<br><small>走了很多路之后，我的腿疼。</small>	wordfront es a2 a2-09
+el pie	脚<br><small>/pje/</small><br><br>Con estos zapatos me duelen los pies.<br><small>穿这双鞋我脚疼。</small>	wordfront es a2 a2-09
+la fiebre	发烧；发热<br><small>/ˈfjebɾe/</small><br><br>Tengo fiebre desde anoche.<br><small>我从昨晚开始就发烧了。</small>	wordfront es a2 a2-09
+deber	应该；应当<br><small>/deˈbeɾ/</small><br><br>Debe descansar en casa dos días.<br><small>您应该在家休息两天。</small>	wordfront es a2 a2-09
+el tren	火车<br><small>/tɾen/</small><br><br>El tren llega a las ocho y media.<br><small>火车八点半到。</small>	wordfront es a2 a2-11
+el billete	车票<br><small>/biˈʝete/</small><br><br>¿Cuánto cuesta un billete de tren a Madrid?<br><small>一张去马德里的火车票多少钱？</small>	wordfront es a2 a2-11
+salir	出发；发车<br><small>/saˈliɾ/</small><br><br>El tren sale a las tres y cuarto.<br><small>火车三点一刻发车。</small>	wordfront es a2 a2-11
+de ida	单程的<br><small>/de ˈida/</small><br><br>Quisiera un billete de ida a Toledo.<br><small>我想买一张去托莱多的单程票。</small>	wordfront es a2 a2-11
+de ida y vuelta	往返的<br><small>/de ˈida i ˈbwelta/</small><br><br>Quería dos billetes de ida y vuelta, por favor.<br><small>麻烦给我两张往返票。</small>	wordfront es a2 a2-11
+la taquilla	售票窗口<br><small>/taˈkiʝa/</small><br><br>¿A qué hora abre la taquilla de la estación?<br><small>车站的售票窗口几点开始营业？</small>	wordfront es a2 a2-11
+el andén	站台<br><small>/anˈden/</small><br><br>El tren a Sevilla sale del andén dos.<br><small>去塞维利亚的火车从二号站台发车。</small>	wordfront es a2 a2-11
+tomar	乘坐<br><small>/toˈmaɾ/</small><br><br>Tomo el tren para ir al trabajo.<br><small>我坐火车去上班。</small>	wordfront es a2 a2-12
+el autobús	公共汽车<br><small>/awtoˈbus/</small><br><br>Voy a la universidad en autobús.<br><small>我坐公共汽车去大学。</small>	wordfront es a2 a2-12
+el metro	地铁<br><small>/ˈmetɾo/</small><br><br>¿Dónde puedo tomar el metro?<br><small>我在哪里可以坐地铁？</small>	wordfront es a2 a2-12
+la línea	线路<br><small>/ˈlinea/</small><br><br>¿Qué línea tomo para ir al centro?<br><small>去市中心我该坐哪条线？</small>	wordfront es a2 a2-12
+la parada	停靠站；公交车站<br><small>/paˈɾada/</small><br><br>La parada de autobús está cerca del hotel.<br><small>公交车站在酒店附近。</small>	wordfront es a2 a2-12
+cambiar	换乘<br><small>/kamˈbjaɾ/</small><br><br>¿Dónde tengo que cambiar de línea?<br><small>我得在哪里换乘？</small>	wordfront es a2 a2-12
+bajar	下车<br><small>/baˈxaɾ/</small><br><br>Bajo en la parada del museo.<br><small>我在博物馆站下车。</small>	wordfront es a2 a2-12
+a pie	步行<br><small>/a ˈpje/</small><br><br>Voy a pie de la estación al hotel.<br><small>我从车站步行去酒店。</small>	wordfront es a2 a2-12
+reservar	预订<br><small>/reseɾˈbaɾ/</small><br><br>Quisiera reservar una habitación para el sábado.<br><small>我想预订一间星期六入住的房间。</small>	wordfront es a2 a2-13
+la habitación	房间；客房<br><small>/abitaˈsjon/</small><br><br>¿Tiene una habitación libre para esta noche?<br><small>今晚有空房吗？</small>	wordfront es a2 a2-13
+individual	单人的<br><small>/indibiˈdwal/</small><br><br>Querría una habitación individual para dos noches.<br><small>我想订一间单人房，住两晚。</small>	wordfront es a2 a2-13
+doble	双人的<br><small>/ˈdoble/</small><br><br>¿Cuánto cuesta una habitación doble?<br><small>一间双人房多少钱？</small>	wordfront es a2 a2-13
+la cama	床<br><small>/ˈkama/</small><br><br>La habitación tiene dos camas individuales.<br><small>房间里有两张单人床。</small>	wordfront es a2 a2-13
+el desayuno	早餐<br><small>/desaˈʝuno/</small><br><br>Quisiera una habitación con desayuno.<br><small>我想订一间含早餐的客房。</small>	wordfront es a2 a2-13
+la reserva	预订；预订记录<br><small>/reˈseɾba/</small><br><br>Tengo una reserva para tres noches.<br><small>我预订了三晚的住宿。</small>	wordfront es a2 a2-13
+confirmar	确认<br><small>/konfiɾˈmaɾ/</small><br><br>¿Podría confirmar mi reserva, por favor?<br><small>请您确认一下我的预订，好吗？</small>	wordfront es a2 a2-13
+la invitación	邀请<br><small>/inbitaˈsjon/</small><br><br>Gracias por la invitación.<br><small>谢谢你的邀请。</small>	wordfront es a2 a2-14
+la fiesta	聚会；派对<br><small>/ˈfjesta/</small><br><br>La fiesta es el sábado en mi casa.<br><small>聚会星期六在我家举行。</small>	wordfront es a2 a2-14
+venir	来<br><small>/beˈniɾ/</small><br><br>¿Puedes venir a mi casa mañana?<br><small>你明天能来我家吗？</small>	wordfront es a2 a2-14
+conmigo	和我一起<br><small>/konˈmiɡo/</small><br><br>¿Quieres cenar conmigo el viernes?<br><small>你星期五想和我一起吃晚饭吗？</small>	wordfront es a2 a2-14
+claro	当然；好啊<br><small>/ˈklaɾo/</small><br><br>¡Claro! Me gusta bailar.<br><small>好啊！我喜欢跳舞。</small>	wordfront es a2 a2-14
+lo siento	对不起；很抱歉<br><small>/lo ˈsjento/</small><br><br>Lo siento, hoy no puedo salir.<br><small>很抱歉，我今天不能出门。</small>	wordfront es a2 a2-14
+porque	因为<br><small>/ˈpoɾke/</small><br><br>No puedo ir porque tengo clase.<br><small>我去不了，因为我有课。</small>	wordfront es a2 a2-14
+otro día	改天；另一天<br><small>/ˈotɾo ˈdi.a/</small><br><br>¿Podemos quedar otro día?<br><small>我们可以改天见面吗？</small>	wordfront es a2 a2-14
+¿De parte de quién?	请问您是哪位？<br><small>/de ˈpaɾte de ˈkjen/</small><br><br>Buenos días. ¿De parte de quién?<br><small>早上好。请问您是哪位？</small>	wordfront es a2 a2-16
+ocupado	忙的<br><small>/okuˈpado/</small><br><br>El médico está ocupado ahora.<br><small>医生现在很忙。</small>	wordfront es a2 a2-16
+la reunión	会议<br><small>/rewˈnjon/</small><br><br>Ana está en una reunión.<br><small>安娜正在开会。</small>	wordfront es a2 a2-16
+anotar	记下<br><small>/anoˈtaɾ/</small><br><br>¿Anoto su número de teléfono?<br><small>我把您的电话号码记下来好吗？</small>	wordfront es a2 a2-16
+la llamada	电话；来电<br><small>/ʝaˈmada/</small><br><br>Tengo una llamada de mi hermana.<br><small>我姐姐打电话来了。</small>	wordfront es a2 a2-16
+devolver	归还；回（电话）<br><small>/debolˈbeɾ/</small><br><br>¿Puede devolver la llamada esta tarde?<br><small>您今天下午能回个电话吗？</small>	wordfront es a2 a2-16
+luego	稍后；回头<br><small>/ˈlweɡo/</small><br><br>Lo llamo luego.<br><small>我稍后给他打电话。</small>	wordfront es a2 a2-16
+perder	丢失<br><small>/peɾˈdeɾ/</small><br><br>Ayer perdí mi teléfono en el metro.<br><small>昨天我在地铁上丢了手机。</small>	wordfront es a2 a2-17
+olvidar	忘记；忘带<br><small>/olbiˈdaɾ/</small><br><br>Olvidé mi libro en casa.<br><small>我把书忘在家里了。</small>	wordfront es a2 a2-17
+la mochila	双肩包<br><small>/moˈtʃila/</small><br><br>Mi mochila es negra y roja.<br><small>我的双肩包是黑红相间的。</small>	wordfront es a2 a2-17
+la cartera	钱包<br><small>/kaɾˈteɾa/</small><br><br>Dejé mi cartera en el hotel.<br><small>我把钱包留在酒店了。</small>	wordfront es a2 a2-17
+la llave	钥匙<br><small>/ˈʝabe/</small><br><br>Perdí la llave de mi habitación.<br><small>我把房间钥匙弄丢了。</small>	wordfront es a2 a2-17
+el pasaporte	护照<br><small>/pasaˈpoɾte/</small><br><br>¿Tienes tu pasaporte en la mochila?<br><small>你的护照在双肩包里吗？</small>	wordfront es a2 a2-17
+encontrar	找到<br><small>/enkonˈtɾaɾ/</small><br><br>No encuentro mi cartera.<br><small>我找不到钱包了。</small>	wordfront es a2 a2-17
+primero	首先；先<br><small>/pɾiˈmeɾo/</small><br><br>Primero corta el pan.<br><small>先切面包。</small>	wordfront es a2 a2-18
+cortar	切；切开<br><small>/koɾˈtaɾ/</small><br><br>Corta la manzana en dos.<br><small>把苹果切成两半。</small>	wordfront es a2 a2-18
+poner	放；放置<br><small>/poˈneɾ/</small><br><br>Pon el queso en el pan.<br><small>把奶酪放在面包上。</small>	wordfront es a2 a2-18
+añadir	添加；加入<br><small>/aɲaˈdiɾ/</small><br><br>Añade un poco de leche al café.<br><small>往咖啡里加一点牛奶。</small>	wordfront es a2 a2-18
+al final	最后<br><small>/al fiˈnal/</small><br><br>Al final añade el queso.<br><small>最后加入奶酪。</small>	wordfront es a2 a2-18
+la taza	杯子（通常有把手）<br><small>/ˈtasa/</small><br><br>Pon la taza aquí, por favor.<br><small>请把杯子放在这里。</small>	wordfront es a2 a2-18
+el botón	按钮<br><small>/boˈton/</small><br><br>El botón rojo está a la derecha.<br><small>红色按钮在右边。</small>	wordfront es a2 a2-18
+pulsar	按；按下<br><small>/pulˈsaɾ/</small><br><br>Pulsa el botón negro.<br><small>按下黑色按钮。</small>	wordfront es a2 a2-18
+el aviso	告示；通知<br><small>/aˈbiso/</small><br><br>Hay un aviso en la puerta del museo.<br><small>博物馆门上有一张告示。</small>	wordfront es a2 a2-19
+la entrada	入口<br><small>/enˈtɾada/</small><br><br>La entrada del museo está a la derecha.<br><small>博物馆的入口在右边。</small>	wordfront es a2 a2-19
+la salida	出口<br><small>/saˈlida/</small><br><br>La salida está cerca de la taquilla.<br><small>出口在售票处附近。</small>	wordfront es a2 a2-19
+la puerta	门<br><small>/ˈpweɾta/</small><br><br>Hay que cerrar la puerta al salir.<br><small>出去时要关门。</small>	wordfront es a2 a2-19
+entrar	进入<br><small>/enˈtɾaɾ/</small><br><br>No se puede entrar con comida.<br><small>禁止携带食物入内。</small>	wordfront es a2 a2-19
+fumar	吸烟<br><small>/fuˈmaɾ/</small><br><br>No se puede fumar en el tren.<br><small>火车上禁止吸烟。</small>	wordfront es a2 a2-19
+prohibido	禁止的；不允许的<br><small>/pɾoiˈbido/</small><br><br>Prohibido comer en el museo.<br><small>博物馆内禁止进食。</small>	wordfront es a2 a2-19
+hacer	做；进行<br><small>/aˈseɾ/</small><br><br>Ayer hice una excursión con mi familia.<br><small>昨天我和家人一起去郊游了。</small>	wordfront es a2 a2-21
+ver	看见；观看<br><small>/beɾ/</small><br><br>Anoche vi una película muy interesante.<br><small>昨晚我看了一部很有意思的电影。</small>	wordfront es a2 a2-21
+la excursión	短途旅行；郊游<br><small>/ekskuɾˈsjon/</small><br><br>El sábado hice una excursión al lago.<br><small>星期六我去湖边郊游了。</small>	wordfront es a2 a2-21
+la foto	照片<br><small>/ˈfoto/</small><br><br>Hice una foto del puente.<br><small>我拍了一张桥的照片。</small>	wordfront es a2 a2-21
+el lago	湖；湖泊<br><small>/ˈlaɡo/</small><br><br>El lago está cerca de la ciudad.<br><small>湖就在城市附近。</small>	wordfront es a2 a2-21
+el barco	船<br><small>/ˈbaɾko/</small><br><br>Vi dos barcos en el lago.<br><small>我看见湖上有两条船。</small>	wordfront es a2 a2-21
+el pato	鸭子<br><small>/ˈpato/</small><br><br>En el parque vi tres patos.<br><small>我在公园里看见了三只鸭子。</small>	wordfront es a2 a2-21
+la infancia	童年<br><small>/inˈfansja/</small><br><br>Mi infancia en Chile fue muy bonita.<br><small>我在智利的童年很美好。</small>	wordfront es a2 a2-22
+pequeño	年幼的；小的<br><small>/peˈkeɲo/</small><br><br>Cuando era pequeño, vivía cerca de la playa.<br><small>我小时候住在海滩附近。</small>	wordfront es a2 a2-22
+jugar	玩；玩耍<br><small>/xuˈɡaɾ/</small><br><br>Los sábados jugaba con mis amigos en el parque.<br><small>以前每个星期六我都和朋友们在公园里玩。</small>	wordfront es a2 a2-22
+la pelota	球<br><small>/peˈlota/</small><br><br>Mi hermano tenía una pelota roja.<br><small>我哥哥以前有一个红色的球。</small>	wordfront es a2 a2-22
+el patio	院子；学校的操场<br><small>/ˈpatjo/</small><br><br>En verano cenábamos en el patio de casa.<br><small>以前夏天我们常在家里的院子里吃晚饭。</small>	wordfront es a2 a2-22
+la escuela	学校<br><small>/esˈkwela/</small><br><br>Mi escuela estaba cerca de la plaza.<br><small>我以前的学校在广场附近。</small>	wordfront es a2 a2-22
+la bicicleta	自行车<br><small>/bisiˈkleta/</small><br><br>Antes iba a la escuela en bicicleta.<br><small>我以前骑自行车上学。</small>	wordfront es a2 a2-22
+nacer	出生<br><small>/naˈseɾ/</small><br><br>Nací en México en 1995.<br><small>我于1995年在墨西哥出生。</small>	wordfront es a2 a2-23
+mudarse	搬家；迁居<br><small>/muˈdaɾse/</small><br><br>Me mudé a Madrid hace tres años.<br><small>三年前我搬到了马德里。</small>	wordfront es a2 a2-23
+empezar	开始<br><small>/empeˈsaɾ/</small><br><br>Empecé a estudiar medicina en 2018.<br><small>我在2018年开始学医。</small>	wordfront es a2 a2-23
+terminar	结束；完成<br><small>/teɾmiˈnaɾ/</small><br><br>Terminé mis estudios en 2020.<br><small>我在2020年完成了学业。</small>	wordfront es a2 a2-23
+el estudio	学习；学业（常用复数）<br><small>/esˈtudjo/</small><br><br>Empecé mis estudios de medicina en Chile.<br><small>我是在智利开始学医的。</small>	wordfront es a2 a2-23
+graduarse	毕业<br><small>/ɡɾaˈdwaɾse/</small><br><br>Me gradué de la universidad en 2021.<br><small>我在2021年大学毕业。</small>	wordfront es a2 a2-23
+el empleo	工作；职位<br><small>/emˈpleo/</small><br><br>Encontré un empleo en una empresa de Madrid.<br><small>我在马德里的一家公司找到了一份工作。</small>	wordfront es a2 a2-23
+alguna vez	曾经；有过……吗<br><small>/alˈɡuna ˈbes/</small><br><br>¿Has visitado alguna vez México?<br><small>你去过墨西哥吗？</small>	wordfront es a2 a2-24
+viajar	旅行<br><small>/bjaˈxaɾ/</small><br><br>He viajado a Chile con mi familia.<br><small>我和家人一起去智利旅行过。</small>	wordfront es a2 a2-24
+el avión	飞机<br><small>/aˈbjon/</small><br><br>Mi hermano nunca ha viajado en avión.<br><small>我哥哥从来没坐过飞机。</small>	wordfront es a2 a2-24
+nadar	游泳<br><small>/naˈdaɾ/</small><br><br>¿Has nadado alguna vez en un lago?<br><small>你在湖里游过泳吗？</small>	wordfront es a2 a2-24
+el mar	海；大海<br><small>/maɾ/</small><br><br>Me gusta nadar en el mar.<br><small>我喜欢在海里游泳。</small>	wordfront es a2 a2-24
+probar	品尝；尝一尝<br><small>/pɾoˈbaɾ/</small><br><br>Nunca he probado este queso.<br><small>我从来没尝过这种奶酪。</small>	wordfront es a2 a2-24
+la paella	西班牙烩饭<br><small>/paˈeʝa/</small><br><br>He comido paella en Madrid.<br><small>我在马德里吃过西班牙烩饭。</small>	wordfront es a2 a2-24
+dentro de	在……之后<br><small>/ˈdentɾo de/</small><br><br>Voy a empezar las clases dentro de dos semanas.<br><small>两周后我要开始上课。</small>	wordfront es a2 a2-26
+el año que viene	明年<br><small>/el ˈaɲo ke ˈbjene/</small><br><br>Estudiaré medicina el año que viene.<br><small>我明年将学习医学。</small>	wordfront es a2 a2-26
+pronto	很快；不久<br><small>/ˈpɾonto/</small><br><br>Mi hermana va a terminar sus estudios pronto.<br><small>我的姐妹很快就要完成学业了。</small>	wordfront es a2 a2-26
+casarse	结婚<br><small>/kaˈsaɾse/</small><br><br>Ana y Luis van a casarse en verano.<br><small>安娜和路易斯打算夏天结婚。</small>	wordfront es a2 a2-26
+la boda	婚礼<br><small>/ˈboda/</small><br><br>La boda será en la playa.<br><small>婚礼将在海滩上举行。</small>	wordfront es a2 a2-26
+organizar	组织；筹备<br><small>/oɾɡaniˈsaɾ/</small><br><br>Vamos a organizar una fiesta para toda la familia.<br><small>我们打算为全家人举办一场聚会。</small>	wordfront es a2 a2-26
+ahorrar	存钱；攒钱<br><small>/aoˈraɾ/</small><br><br>Voy a ahorrar para un viaje a México.<br><small>我打算攒钱去墨西哥旅行。</small>	wordfront es a2 a2-26
+parecer	显得；在某人看来<br><small>/paɾeˈseɾ/</small><br><br>Me parece que este hotel es muy caro.<br><small>我觉得这家酒店很贵。</small>	wordfront es a2 a2-27
+la opinión	看法；意见<br><small>/opiˈnjon/</small><br><br>En mi opinión, el tren es más cómodo.<br><small>在我看来，坐火车更舒服。</small>	wordfront es a2 a2-27
+el ruido	噪声；响声<br><small>/ˈrwido/</small><br><br>No me gusta el ruido del tráfico.<br><small>我不喜欢车辆来往的噪声。</small>	wordfront es a2 a2-27
+ruidoso	吵闹的；嘈杂的<br><small>/rwiˈdoso/</small><br><br>Esta calle es muy ruidosa por la noche.<br><small>这条街晚上很吵。</small>	wordfront es a2 a2-27
+demasiado	太；过于<br><small>/demaˈsjado/</small><br><br>Estos zapatos son demasiado caros.<br><small>这双鞋太贵了。</small>	wordfront es a2 a2-27
+agradable	令人愉快的；舒适的<br><small>/aɡɾaˈdable/</small><br><br>Me gusta caminar aquí porque es un lugar agradable.<br><small>我喜欢在这里散步，因为这里环境宜人。</small>	wordfront es a2 a2-27
+la ayuda	帮助<br><small>/aˈʝuda/</small><br><br>Muchas gracias por tu ayuda.<br><small>非常感谢你的帮助。</small>	wordfront es a2 a2-28
+esperar	等待<br><small>/espeˈɾaɾ/</small><br><br>Gracias por esperar aquí conmigo.<br><small>谢谢你陪我在这里等。</small>	wordfront es a2 a2-28
+perdonar	原谅<br><small>/peɾdoˈnaɾ/</small><br><br>Perdona por llamar tan temprano.<br><small>抱歉这么早给你打电话。</small>	wordfront es a2 a2-28
+el retraso	迟到；延误<br><small>/reˈtɾaso/</small><br><br>Perdona por el retraso de esta mañana.<br><small>抱歉今天早上迟到了。</small>	wordfront es a2 a2-28
+la paciencia	耐心<br><small>/paˈsjensja/</small><br><br>Gracias por tu paciencia, Ana.<br><small>安娜，谢谢你的耐心。</small>	wordfront es a2 a2-28
+de nada	不客气<br><small>/de ˈnada/</small><br><br>—Gracias por el café. —De nada.<br><small>—谢谢你的咖啡。—不客气。</small>	wordfront es a2 a2-28
+no pasa nada	没关系；没事<br><small>/no ˈpasa ˈnada/</small><br><br>—Perdona por el ruido. —No pasa nada.<br><small>—抱歉，吵到你了。—没关系。</small>	wordfront es a2 a2-28
+el correo electrónico	电子邮件<br><small>/koˈreo elekˈtɾoniko/</small><br><br>Hoy tengo dos correos electrónicos de mi hermana.<br><small>今天我收到了姐姐的两封电子邮件。</small>	wordfront es a2 a2-29
+escribir	写；写信<br><small>/eskɾiˈbiɾ/</small><br><br>Te escribo desde México.<br><small>我在墨西哥给你写信。</small>	wordfront es a2 a2-29
+contar	告诉；讲述<br><small>/konˈtaɾ/</small><br><br>Quiero contarte algo interesante.<br><small>我想告诉你一件有趣的事。</small>	wordfront es a2 a2-29
+la noticia	消息；新闻<br><small>/noˈtisja/</small><br><br>¡Tengo una buena noticia!<br><small>我有个好消息！</small>	wordfront es a2 a2-29
+enviar	发送；寄送<br><small>/enˈbjaɾ/</small><br><br>Te envío una foto de mi nueva casa.<br><small>我给你发一张我新家的照片。</small>	wordfront es a2 a2-29
+responder	回复；回答<br><small>/responˈdeɾ/</small><br><br>¿Puedes responder a mi correo esta semana?<br><small>你能在这周回复我的邮件吗？</small>	wordfront es a2 a2-29
+la respuesta	回复；答复<br><small>/resˈpwesta/</small><br><br>Espero tu respuesta.<br><small>期待你的回复。</small>	wordfront es a2 a2-29
+de repente	突然；忽然<br><small>/de reˈpente/</small><br><br>De repente, empezó a llover.<br><small>突然下起雨来了。</small>	wordfront es b1 b1-01
+oír	听见<br><small>/oˈiɾ/</small><br><br>Anoche oí un ruido en la calle.<br><small>昨晚我听见街上有响声。</small>	wordfront es b1 b1-01
+el grito	喊叫声；尖叫声<br><small>/ˈɡɾito/</small><br><br>Oí un grito cerca de la estación.<br><small>我在车站附近听见了一声喊叫。</small>	wordfront es b1 b1-01
+aparecer	出现；露面<br><small>/apaɾeˈseɾ/</small><br><br>De repente, apareció mi hermano en la puerta.<br><small>我哥哥突然出现在门口。</small>	wordfront es b1 b1-01
+el perro	狗<br><small>/ˈpero/</small><br><br>Un perro pequeño jugaba con una pelota en el parque.<br><small>一只小狗正在公园里玩球。</small>	wordfront es b1 b1-01
+correr	跑；奔跑<br><small>/koˈrer/</small><br><br>Corrí hasta la parada, pero perdí el autobús.<br><small>我跑到公交车站，但还是没赶上车。</small>	wordfront es b1 b1-01
+el susto	惊吓<br><small>/ˈsusto/</small><br><br>¡Qué susto! No te vi entrar.<br><small>吓我一跳！我没看见你进来。</small>	wordfront es b1 b1-01
+contento	高兴的；开心的<br><small>/konˈtento/</small><br><br>Estoy muy contenta porque mi hermana viene mañana.<br><small>我很开心，因为我姐姐明天要来。</small>	wordfront es b1 b1-02
+sorprendido	惊讶的；意外的<br><small>/soɾpɾenˈdido/</small><br><br>Estamos sorprendidos por la noticia de tu boda.<br><small>听到你要结婚的消息，我们很惊讶。</small>	wordfront es b1 b1-02
+preocupado	担心的；忧虑的<br><small>/pɾeokuˈpado/</small><br><br>Estoy preocupada porque mi hijo tiene fiebre.<br><small>我很担心，因为我儿子发烧了。</small>	wordfront es b1 b1-02
+enojado	生气的；恼火的<br><small>/enoˈxado/</small><br><br>Mi hermano está enojado conmigo porque perdí sus llaves.<br><small>我哥哥在生我的气，因为我弄丢了他的钥匙。</small>	wordfront es b1 b1-02
+nervioso	紧张的；不安的<br><small>/neɾˈbjoso/</small><br><br>Hablar por teléfono en inglés me pone nervioso.<br><small>用英语打电话让我紧张。</small>	wordfront es b1 b1-02
+triste	难过的；伤心的<br><small>/ˈtɾiste/</small><br><br>Ver las fotos de mi perro me pone triste.<br><small>看到我家狗狗的照片让我难过。</small>	wordfront es b1 b1-02
+alegrar	使高兴；使开心<br><small>/aleˈɡɾaɾ/</small><br><br>Me alegra poder pasar el fin de semana contigo.<br><small>能和你一起过周末，我很开心。</small>	wordfront es b1 b1-02
+ya	已经<br><small>/ˈʝa/</small><br><br>Cuando llamaste, ya habíamos salido de casa.<br><small>你打电话来的时候，我们已经出门了。</small>	wordfront es b1 b1-03
+antes	之前；以前<br><small>/ˈantes/</small><br><br>El tren había salido diez minutos antes.<br><small>火车十分钟前就已经开走了。</small>	wordfront es b1 b1-03
+la maleta	行李箱<br><small>/maˈleta/</small><br><br>Dejamos las maletas en el hotel y fuimos a la playa.<br><small>我们把行李箱放在酒店，然后去了海滩。</small>	wordfront es b1 b1-03
+el destino	目的地<br><small>/desˈtino/</small><br><br>Al final, llegamos a nuestro destino a medianoche.<br><small>最后，我们在午夜到达了目的地。</small>	wordfront es b1 b1-03
+el trayecto	路程；行程<br><small>/tɾaˈʝekto/</small><br><br>Durante el trayecto en tren, vimos el mar.<br><small>坐火车的途中，我们看到了大海。</small>	wordfront es b1 b1-03
+el pasajero	乘客；旅客<br><small>/pasaˈxeɾo/</small><br><br>Los pasajeros esperaban en el andén.<br><small>乘客们正在站台上等候。</small>	wordfront es b1 b1-03
+subir	上车；登上交通工具<br><small>/suˈbiɾ/</small><br><br>Subimos al autobús con las maletas.<br><small>我们带着行李箱上了公共汽车。</small>	wordfront es b1 b1-03
+la historia	故事<br><small>/isˈtoɾja/</small><br><br>El libro cuenta la historia de dos hermanas.<br><small>这本书讲述了两姐妹的故事。</small>	wordfront es b1 b1-04
+el protagonista	主角<br><small>/pɾotaɡoˈnista/</small><br><br>La protagonista es una profesora que vive cerca del mar.<br><small>女主角是一位住在海边的老师。</small>	wordfront es b1 b1-04
+el secreto	秘密<br><small>/seˈkɾeto/</small><br><br>Su hermano tiene un secreto que nunca cuenta.<br><small>她哥哥有一个从不说出口的秘密。</small>	wordfront es b1 b1-04
+descubrir	发现；得知<br><small>/deskuˈbɾiɾ/</small><br><br>Al final, Ana descubre quién es su padre.<br><small>最后，安娜发现了自己的父亲是谁。</small>	wordfront es b1 b1-04
+la carta	信；信件<br><small>/ˈkaɾta/</small><br><br>En una maleta encuentra una carta de su madre.<br><small>她在一个行李箱里发现了母亲写的一封信。</small>	wordfront es b1 b1-04
+la escena	场景；片段<br><small>/eˈsena/</small><br><br>Me gustó mucho la escena del tren.<br><small>我很喜欢火车上的那场戏。</small>	wordfront es b1 b1-04
+emocionar	使感动；打动<br><small>/emosjoˈnaɾ/</small><br><br>Me emocionó la escena en la que las hermanas se abrazan.<br><small>姐妹俩拥抱的那一幕让我很感动。</small>	wordfront es b1 b1-04
+el sueño	梦想<br><small>/ˈsweɲo/</small><br><br>Mi sueño es vivir cerca del mar.<br><small>我的梦想是住在海边。</small>	wordfront es b1 b1-06
+la meta	目标<br><small>/ˈmeta/</small><br><br>Mi meta para este año es hablar mejor español.<br><small>我今年的目标是把西班牙语说得更好。</small>	wordfront es b1 b1-06
+cumplir	实现（梦想或愿望）<br><small>/kumˈpliɾ/</small><br><br>Espero cumplir mi sueño de viajar a Chile.<br><small>我希望实现去智利旅行的梦想。</small>	wordfront es b1 b1-06
+alcanzar	达到；实现（目标）<br><small>/alkanˈsaɾ/</small><br><br>Para alcanzar mi meta, estudio inglés todos los días.<br><small>为了实现目标，我每天都学英语。</small>	wordfront es b1 b1-06
+aprender	学习；学会<br><small>/apɾenˈdeɾ/</small><br><br>Me gustaría aprender a nadar para disfrutar más del mar.<br><small>我想学会游泳，这样就能更好地享受大海的乐趣。</small>	wordfront es b1 b1-06
+enseñar	教；教授<br><small>/enseˈɲaɾ/</small><br><br>Querría enseñar español en una escuela de mi barrio.<br><small>我想在我住的街区的一所学校教西班牙语。</small>	wordfront es b1 b1-06
+el cambio	变化；改变<br><small>/ˈkambjo/</small><br><br>Este año ha habido muchos cambios en mi vida.<br><small>今年我的生活发生了很多变化。</small>	wordfront es b1 b1-07
+la rutina	日常生活；固定的作息<br><small>/ruˈtina/</small><br><br>Mi rutina ha cambiado desde que trabajo en casa.<br><small>自从在家工作以来，我的日常作息就变了。</small>	wordfront es b1 b1-07
+el hábito	习惯<br><small>/ˈabito/</small><br><br>Ahora tengo el hábito de caminar después de cenar.<br><small>现在我有晚饭后散步的习惯。</small>	wordfront es b1 b1-07
+lejos de	离……远<br><small>/ˈlexos de/</small><br><br>Antes vivíamos lejos de la estación.<br><small>以前我们住得离车站很远。</small>	wordfront es b1 b1-07
+tardar	花费（时间）<br><small>/taɾˈdaɾ/</small><br><br>Antes tardaba una hora en llegar al trabajo.<br><small>以前我上班路上要花一个小时。</small>	wordfront es b1 b1-07
+necesitar	需要<br><small>/nesesiˈtaɾ/</small><br><br>Ahora trabajo en casa y ya no necesito el autobús.<br><small>现在我在家工作，不再需要坐公交车了。</small>	wordfront es b1 b1-07
+ya no	不再<br><small>/ʝa ˈno/</small><br><br>Mi hermana ya no vive en esta ciudad.<br><small>我姐姐已经不住在这座城市了。</small>	wordfront es b1 b1-07
+decir	说；告诉<br><small>/deˈsiɾ/</small><br><br>Luis dice que llega a las ocho.<br><small>路易斯说他八点到。</small>	wordfront es b1 b1-08
+preguntar	问；询问<br><small>/pɾeɡunˈtaɾ/</small><br><br>Mi hermana preguntó si tenías tiempo.<br><small>我姐姐问你当时有没有时间。</small>	wordfront es b1 b1-08
+si	是否<br><small>/si/</small><br><br>Pedro pregunta si la tienda está abierta.<br><small>佩德罗问商店是否开着。</small>	wordfront es b1 b1-08
+el recado	托人转告的话；口信<br><small>/reˈkado/</small><br><br>Tu madre llamó y dejó un recado para ti.<br><small>你妈妈打来电话，给你留了个口信。</small>	wordfront es b1 b1-08
+el compañero	男同事；男同学<br><small>/kompaˈɲeɾo/</small><br><br>Un compañero de trabajo dejó un mensaje para ti.<br><small>一位男同事给你留了言。</small>	wordfront es b1 b1-08
+urgente	紧急的；急迫的<br><small>/uɾˈxente/</small><br><br>La médica dijo que la llamada era urgente.<br><small>女医生说那通电话很紧急。</small>	wordfront es b1 b1-08
+repetir	重复；再说一遍<br><small>/repeˈtiɾ/</small><br><br>¿Puedes repetir el número de teléfono, por favor?<br><small>请你再说一遍电话号码好吗？</small>	wordfront es b1 b1-08
+la sorpresa	惊讶；意想不到的事<br><small>/soɾˈpɾesa/</small><br><br>¡Qué sorpresa! Creía que estabas en México.<br><small>真没想到！我以为你在墨西哥。</small>	wordfront es b1 b1-09
+la pena	遗憾；难过<br><small>/ˈpena/</small><br><br>¡Qué pena! ¿Ya no puedes venir a la boda?<br><small>真遗憾！你不能来参加婚礼了吗？</small>	wordfront es b1 b1-09
+la alegría	喜悦；高兴<br><small>/aleˈɡɾia/</small><br><br>¡Qué alegría! ¡Vamos a trabajar en la misma oficina!<br><small>太高兴了！我们要在同一间办公室工作了！</small>	wordfront es b1 b1-09
+el alivio	宽心；如释重负<br><small>/aˈlibjo/</small><br><br>¡Qué alivio! ¡Ya encontraron a mi perro!<br><small>总算松了口气！他们找到我的狗了！</small>	wordfront es b1 b1-09
+la suerte	运气；好运<br><small>/ˈsweɾte/</small><br><br>¡Qué suerte! Encontraste un apartamento cerca del trabajo.<br><small>真幸运！你在上班的地方附近找到了一套公寓。</small>	wordfront es b1 b1-09
+increíble	难以置信的；不可思议的<br><small>/inkɾeˈible/</small><br><br>¡Qué increíble! ¿Aprendiste español en seis meses?<br><small>太不可思议了！你六个月就学会了西班牙语？</small>	wordfront es b1 b1-09
+la reclamación	投诉；申诉<br><small>/reklamaˈsjon/</small><br><br>Quisiera hacer una reclamación sobre mi reserva.<br><small>我想就我的预订提出投诉。</small>	wordfront es b1 b1-11
+el defecto	缺陷；瑕疵<br><small>/deˈfekto/</small><br><br>Esta camisa tiene un defecto en la espalda.<br><small>这件衬衫的背面有一处瑕疵。</small>	wordfront es b1 b1-11
+funcionar	运转；正常工作<br><small>/funsjoˈnaɾ/</small><br><br>El botón del teléfono ya no funciona.<br><small>手机上的按钮已经不能用了。</small>	wordfront es b1 b1-11
+reparar	修理；维修<br><small>/repaˈɾaɾ/</small><br><br>¿Cuánto tardan en reparar una bicicleta?<br><small>你们修一辆自行车需要多长时间？</small>	wordfront es b1 b1-11
+el reembolso	退款<br><small>/reemˈbolso/</small><br><br>Prefiero un reembolso porque ya no necesito el teléfono.<br><small>我更想要退款，因为我已经不需要这部手机了。</small>	wordfront es b1 b1-11
+el recibo	收据；购物小票<br><small>/reˈsibo/</small><br><br>Aquí tiene el recibo de la compra.<br><small>这是购物小票，请您过目。</small>	wordfront es b1 b1-11
+cobrar	收取费用<br><small>/koˈbɾaɾ/</small><br><br>Me cobraron dos veces el desayuno.<br><small>他们收了我两次早餐费。</small>	wordfront es b1 b1-11
+cancelar	取消<br><small>/kanseˈlaɾ/</small><br><br>Han cancelado el tren de las diez.<br><small>十点的火车被取消了。</small>	wordfront es b1 b1-12
+el vuelo	航班；飞行<br><small>/ˈbwelo/</small><br><br>¿A qué hora sale el próximo vuelo a México?<br><small>下一班飞往墨西哥的航班几点起飞？</small>	wordfront es b1 b1-12
+el equipaje	行李<br><small>/ekiˈpaxe/</small><br><br>Mi equipaje no ha llegado en este vuelo.<br><small>我的行李没有随这趟航班到达。</small>	wordfront es b1 b1-12
+el mostrador	服务柜台<br><small>/mostɾaˈdoɾ/</small><br><br>¿Dónde está el mostrador de la aerolínea?<br><small>航空公司的柜台在哪里？</small>	wordfront es b1 b1-12
+la aerolínea	航空公司<br><small>/aeɾoˈlinea/</small><br><br>La aerolínea me ha ofrecido otro vuelo para mañana.<br><small>航空公司给我提供了明天的另一趟航班。</small>	wordfront es b1 b1-12
+la conexión	中转；接续的航班或车次<br><small>/konekˈsjon/</small><br><br>Perdí la conexión porque el avión llegó con retraso.<br><small>因为飞机晚点，我错过了转机航班。</small>	wordfront es b1 b1-12
+avisar	通知；告知<br><small>/abiˈsaɾ/</small><br><br>¿Me pueden avisar por teléfono si encuentran mi maleta?<br><small>如果找到我的行李箱，能打电话通知我吗？</small>	wordfront es b1 b1-12
+la entrevista	面试；访谈<br><small>/entɾeˈbista/</small><br><br>Mañana tengo una entrevista de trabajo en un hotel.<br><small>明天我要去一家酒店参加求职面试。</small>	wordfront es b1 b1-13
+el puesto	职位；岗位<br><small>/ˈpwesto/</small><br><br>¿Por qué quiere este puesto?<br><small>您为什么想要这个职位？</small>	wordfront es b1 b1-13
+la experiencia	经验；工作经验<br><small>/ekspeˈɾjensja/</small><br><br>Tengo tres años de experiencia en hoteles.<br><small>我有三年酒店工作经验。</small>	wordfront es b1 b1-13
+llevar	持续做某事已有（一段时间）<br><small>/ʝeˈbaɾ/</small><br><br>Llevo dos años trabajando en esta empresa.<br><small>我在这家公司工作已经两年了。</small>	wordfront es b1 b1-13
+saber	会；懂得如何做<br><small>/saˈbeɾ/</small><br><br>Sé organizar reuniones y escribir correos electrónicos en inglés.<br><small>我会组织会议，也会用英语写电子邮件。</small>	wordfront es b1 b1-13
+atender	接待；为……服务<br><small>/atenˈdeɾ/</small><br><br>Me gusta atender a los clientes por teléfono.<br><small>我喜欢通过电话为客户提供服务。</small>	wordfront es b1 b1-13
+el cliente	顾客；客户<br><small>/ˈkljente/</small><br><br>Los clientes del hotel a menudo preguntan por el desayuno.<br><small>酒店的客人经常询问早餐的事。</small>	wordfront es b1 b1-13
+interesar	使感兴趣<br><small>/inteɾeˈsaɾ/</small><br><br>Me interesa este puesto porque me gusta trabajar con gente.<br><small>我对这个职位感兴趣，因为我喜欢和人打交道。</small>	wordfront es b1 b1-13
+la tos	咳嗽<br><small>/tos/</small><br><br>Tengo mucha tos por la noche desde hace tres días.<br><small>这三天来，我晚上咳嗽得很厉害。</small>	wordfront es b1 b1-14
+el dolor	疼痛<br><small>/doˈloɾ/</small><br><br>El dolor de espalda empezó ayer por la tarde.<br><small>我昨天下午开始背疼。</small>	wordfront es b1 b1-14
+mareado	头晕的<br><small>/maɾeˈado/</small><br><br>Esta mañana me levanté y estaba un poco mareada.<br><small>今天早上我起床时有点头晕。</small>	wordfront es b1 b1-14
+la pastilla	药片<br><small>/pasˈtiʝa/</small><br><br>¿Tengo que tomar la pastilla antes o después de desayunar?<br><small>我得在早饭前还是早饭后吃这片药？</small>	wordfront es b1 b1-14
+beber	喝<br><small>/beˈbeɾ/</small><br><br>Me duele la garganta cuando bebo algo frío.<br><small>我喝凉的东西时嗓子疼。</small>	wordfront es b1 b1-14
+el agua	水<br><small>/ˈaɡwa/</small><br><br>La médica me dijo que debía beber más agua.<br><small>医生告诉我应该多喝水。</small>	wordfront es b1 b1-14
+volver	回来；回去<br><small>/bolˈbeɾ/</small><br><br>¿Cuándo tengo que volver a ver al médico?<br><small>我什么时候得再去看医生？</small>	wordfront es b1 b1-14
+la lavadora	洗衣机<br><small>/labaˈdoɾa/</small><br><br>La lavadora hace mucho ruido y pierde agua.<br><small>洗衣机噪声很大，还漏水。</small>	wordfront es b1 b1-16
+el técnico	维修技师；技术人员<br><small>/ˈtekniko/</small><br><br>El técnico puede venir mañana a las diez.<br><small>维修技师明天十点可以来。</small>	wordfront es b1 b1-16
+la fuga	泄漏；漏水<br><small>/ˈfuɡa/</small><br><br>Hay una fuga de agua cerca de la lavadora.<br><small>洗衣机附近有一处漏水。</small>	wordfront es b1 b1-16
+el grifo	水龙头<br><small>/ˈɡɾifo/</small><br><br>Cerré el grifo, pero todavía sale agua.<br><small>我关了水龙头，但还是有水流出来。</small>	wordfront es b1 b1-16
+gotear	滴水；滴漏<br><small>/ɡoteˈaɾ/</small><br><br>El grifo lleva dos días goteando.<br><small>水龙头已经滴了两天水了。</small>	wordfront es b1 b1-16
+revisar	检查；检修<br><small>/rebiˈsaɾ/</small><br><br>¿Podría revisar la lavadora esta tarde?<br><small>您今天下午能检查一下洗衣机吗？</small>	wordfront es b1 b1-16
+el presupuesto	费用估算；报价单<br><small>/pɾesuˈpwesto/</small><br><br>¿Me puede enviar el presupuesto por correo electrónico?<br><small>您能通过电子邮件把报价单发给我吗？</small>	wordfront es b1 b1-16
+la solución	解决办法<br><small>/soluˈsjon/</small><br><br>Creo que hay una solución más fácil.<br><small>我觉得有个更简单的解决办法。</small>	wordfront es b1 b1-17
+la propuesta	提议；建议<br><small>/pɾoˈpwesta/</small><br><br>Me gusta tu propuesta, pero necesito más tiempo.<br><small>我喜欢你的提议，但我需要更多时间。</small>	wordfront es b1 b1-17
+repartir	分配；分摊<br><small>/repaɾˈtiɾ/</small><br><br>Podríamos repartir el trabajo entre los dos.<br><small>我们可以两个人分担这份工作。</small>	wordfront es b1 b1-17
+la tarea	任务；工作<br><small>/taˈɾea/</small><br><br>¿Qué tareas tenemos que terminar hoy?<br><small>我们今天必须完成哪些任务？</small>	wordfront es b1 b1-17
+aplazar	推迟；延期<br><small>/aplaˈsaɾ/</small><br><br>¿Por qué no aplazamos la reunión hasta el jueves?<br><small>我们为什么不把会议推迟到星期四呢？</small>	wordfront es b1 b1-17
+la idea	想法；主意<br><small>/iˈdea/</small><br><br>Me parece una buena idea.<br><small>我觉得这是个好主意。</small>	wordfront es b1 b1-17
+aceptar	接受；同意<br><small>/asepˈtaɾ/</small><br><br>Mis compañeros aceptaron la propuesta de Ana.<br><small>我的同事们接受了安娜的提议。</small>	wordfront es b1 b1-17
+importar	介意；在意<br><small>/impoɾˈtaɾ/</small><br><br>¿Le importaría esperar unos minutos?<br><small>您介意等几分钟吗？</small>	wordfront es b1 b1-18
+indicar	告知；指明<br><small>/indiˈkaɾ/</small><br><br>¿Me podría indicar dónde está la oficina?<br><small>您能告诉我办公室在哪里吗？</small>	wordfront es b1 b1-18
+el formulario	表格<br><small>/foɾmuˈlaɾjo/</small><br><br>En este formulario hay que escribir el nombre y el apellido.<br><small>这张表格上要填写名字和姓氏。</small>	wordfront es b1 b1-18
+firmar	签名；签署<br><small>/fiɾˈmaɾ/</small><br><br>Tiene que firmar al final del formulario.<br><small>您需要在表格末尾签名。</small>	wordfront es b1 b1-18
+la copia	副本；复印件<br><small>/ˈkopja/</small><br><br>¿Podría enviarme una copia del recibo por correo electrónico?<br><small>您能用电子邮件给我发一份收据副本吗？</small>	wordfront es b1 b1-18
+el documento	文件；证件<br><small>/dokuˈmento/</small><br><br>¿Qué documentos necesito para la entrevista?<br><small>面试需要哪些文件？</small>	wordfront es b1 b1-18
+fabricar	制造；生产<br><small>/fabɾiˈkaɾ/</small><br><br>En esta empresa se fabrican cuadernos.<br><small>这家公司生产笔记本。</small>	wordfront es b1 b1-19
+el papel	纸；纸张<br><small>/paˈpel/</small><br><br>Para hacer estas postales se necesita papel blanco.<br><small>制作这些明信片需要白纸。</small>	wordfront es b1 b1-19
+la hoja	一张纸<br><small>/ˈoxa/</small><br><br>Primero se cortan las hojas de papel.<br><small>先裁剪纸张。</small>	wordfront es b1 b1-19
+el cuaderno	笔记本；练习本<br><small>/kwaˈdeɾno/</small><br><br>En este cuaderno anoto las palabras nuevas.<br><small>我把生词记在这个笔记本上。</small>	wordfront es b1 b1-19
+la tapa	（书或笔记本的）封面；封底<br><small>/ˈtapa/</small><br><br>Mi cuaderno tiene una foto del mar en la tapa.<br><small>我的笔记本封面上有一张大海的照片。</small>	wordfront es b1 b1-19
+juntar	把……放在一起；集合<br><small>/xunˈtaɾ/</small><br><br>Después se juntan las hojas de cada cuaderno.<br><small>然后把每个笔记本的纸张放在一起。</small>	wordfront es b1 b1-19
+pegar	粘贴；粘上<br><small>/peˈɡaɾ/</small><br><br>Al final se pega una foto en la tapa.<br><small>最后在封面上贴一张照片。</small>	wordfront es b1 b1-19
+vender	卖；出售<br><small>/benˈdeɾ/</small><br><br>Estos cuadernos se venden en la tienda del museo.<br><small>这些笔记本在博物馆的商店里出售。</small>	wordfront es b1 b1-19
+la ventaja	优点；好处<br><small>/benˈtaxa/</small><br><br>Una ventaja de trabajar en casa es que ahorras tiempo.<br><small>在家工作的一个好处是可以节省时间。</small>	wordfront es b1 b1-21
+la desventaja	缺点；不利之处<br><small>/desbenˈtaxa/</small><br><br>Una desventaja de vivir en el centro es el ruido.<br><small>住在市中心的一个缺点是噪声大。</small>	wordfront es b1 b1-21
+la opción	选择；可选方案<br><small>/opˈsjon/</small><br><br>Creo que el tren es la mejor opción para este viaje.<br><small>我认为这次旅行坐火车是最好的选择。</small>	wordfront es b1 b1-21
+práctico	实用的；方便的<br><small>/ˈpɾaktiko/</small><br><br>Es muy práctico vivir cerca de la estación.<br><small>住在车站附近很方便。</small>	wordfront es b1 b1-21
+útil	有用的；有帮助的<br><small>/ˈutil/</small><br><br>Creo que este libro es útil para aprender español.<br><small>我认为这本书对学西班牙语有帮助。</small>	wordfront es b1 b1-21
+seguro	安全的<br><small>/seˈɡuɾo/</small><br><br>No creo que sea seguro caminar por aquí de noche.<br><small>我觉得晚上在这附近走路不太安全。</small>	wordfront es b1 b1-21
+por un lado	一方面<br><small>/poɾ un ˈlado/</small><br><br>Por un lado, vivir en el centro es muy práctico.<br><small>一方面，住在市中心很方便。</small>	wordfront es b1 b1-22
+por otro	另一方面<br><small>/poɾ ˈotɾo/</small><br><br>Por otro, hay mucho ruido por la noche.<br><small>另一方面，晚上很吵。</small>	wordfront es b1 b1-22
+sin embargo	然而；不过<br><small>/sin emˈbaɾɡo/</small><br><br>La casa es bonita. Sin embargo, está lejos del trabajo.<br><small>这栋房子很漂亮。不过，它离上班的地方很远。</small>	wordfront es b1 b1-22
+aunque	虽然；尽管<br><small>/ˈaunke/</small><br><br>Aunque el apartamento es pequeño, tiene mucha luz.<br><small>虽然这套公寓很小，但采光很好。</small>	wordfront es b1 b1-22
+el alquiler	租金；房租<br><small>/alkiˈleɾ/</small><br><br>El alquiler de este apartamento es demasiado caro.<br><small>这套公寓的租金太高了。</small>	wordfront es b1 b1-22
+el espacio	空间；地方<br><small>/esˈpasjo/</small><br><br>En esta habitación hay espacio para dos camas.<br><small>这个房间有地方放两张床。</small>	wordfront es b1 b1-22
+compartir	共用；合用<br><small>/kompaɾˈtiɾ/</small><br><br>Compartir un apartamento con una amiga me ayuda a ahorrar.<br><small>和一位女性朋友合租公寓能帮我省钱。</small>	wordfront es b1 b1-22
+imaginar	想象；设想<br><small>/imaxiˈnaɾ/</small><br><br>A veces imagino que vivo cerca del mar.<br><small>有时候我会想象自己住在海边。</small>	wordfront es b1 b1-23
+la situación	情况；处境<br><small>/sitwaˈsjon/</small><br><br>¿Qué harías tú en mi situación?<br><small>如果你处在我的位置，你会怎么做？</small>	wordfront es b1 b1-23
+el dinero	钱；金钱<br><small>/diˈneɾo/</small><br><br>Necesito ahorrar más dinero para el viaje.<br><small>我需要为这次旅行多存些钱。</small>	wordfront es b1 b1-23
+ganar	赢得；获得<br><small>/ɡaˈnaɾ/</small><br><br>¿Qué harías si ganaras un viaje a México?<br><small>如果你赢得一次去墨西哥旅行的机会，你会怎么做？</small>	wordfront es b1 b1-23
+el premio	奖；奖品<br><small>/ˈpɾemjo/</small><br><br>El primer premio es una semana en la playa.<br><small>一等奖是在海边度假一周。</small>	wordfront es b1 b1-23
+elegir	选择；挑选<br><small>/eleˈxiɾ/</small><br><br>Si pudiera elegir, trabajaría por la mañana.<br><small>如果可以选择，我会在上午工作。</small>	wordfront es b1 b1-23
+el consejo	建议；忠告<br><small>/konˈsexo/</small><br><br>Gracias por el consejo. Voy a hablar con Ana.<br><small>谢谢你的建议。我打算和安娜谈谈。</small>	wordfront es b1 b1-24
+en tu lugar	如果我是你；换作是我<br><small>/en tu luˈɡaɾ/</small><br><br>Yo, en tu lugar, esperaría hasta mañana.<br><small>换作是我，我会等到明天。</small>	wordfront es b1 b1-24
+tener razón	说得对；有道理<br><small>/teˈneɾ raˈson/</small><br><br>Tienes razón. Necesito descansar un poco.<br><small>你说得对。我需要休息一下。</small>	wordfront es b1 b1-24
+con calma	冷静地；不慌不忙地<br><small>/kon ˈkalma/</small><br><br>Deberías hablar con él con calma.<br><small>你应该冷静地和他谈谈。</small>	wordfront es b1 b1-24
+discutir	争吵；争执<br><small>/diskuˈtiɾ/</small><br><br>Ayer discutí con mi hermana por el dinero.<br><small>昨天我因为钱的事和姐姐吵了一架。</small>	wordfront es b1 b1-24
+escuchar	听；倾听<br><small>/eskuˈtʃaɾ/</small><br><br>Primero deberías escuchar a tu amigo.<br><small>你应该先听听你朋友怎么说。</small>	wordfront es b1 b1-24
+pedir disculpas	道歉<br><small>/peˈdiɾ disˈkulpas/</small><br><br>Quiero pedir disculpas por lo que dije ayer.<br><small>我想为昨天说的话道歉。</small>	wordfront es b1 b1-24
+el medio ambiente	自然环境<br><small>/ˈmedjo amˈbjente/</small><br><br>¿Qué podemos hacer en casa para proteger el medio ambiente?<br><small>我们在家里能做些什么来保护环境？</small>	wordfront es b1 b1-26
+proteger	保护<br><small>/pɾoteˈxeɾ/</small><br><br>Es importante proteger los lagos de nuestro país.<br><small>保护我国的湖泊很重要。</small>	wordfront es b1 b1-26
+la contaminación	污染<br><small>/kontaminaˈsjon/</small><br><br>Me preocupa la contaminación del aire en nuestra ciudad.<br><small>我很担心我们城市的空气污染。</small>	wordfront es b1 b1-26
+reducir	减少；降低<br><small>/reduˈsiɾ/</small><br><br>Hay que reducir el tráfico en el centro.<br><small>必须减少市中心的车流量。</small>	wordfront es b1 b1-26
+reciclar	回收利用<br><small>/resiˈklaɾ/</small><br><br>En nuestra oficina reciclamos todo el papel.<br><small>我们办公室的纸张都会回收利用。</small>	wordfront es b1 b1-26
+el plástico	塑料<br><small>/ˈplastiko/</small><br><br>Hay demasiado plástico en el mar.<br><small>海里的塑料太多了。</small>	wordfront es b1 b1-26
+la basura	垃圾<br><small>/baˈsuɾa/</small><br><br>Después del fin de semana hay mucha basura en la playa.<br><small>周末过后，海滩上有很多垃圾。</small>	wordfront es b1 b1-26
+separar	分开；分类<br><small>/sepaˈɾaɾ/</small><br><br>En casa separamos el papel del plástico.<br><small>在家里，我们把纸和塑料分开。</small>	wordfront es b1 b1-26
+según	据；根据<br><small>/seˈɡun/</small><br><br>Según el periódico, mañana cambia el horario del metro.<br><small>据报纸报道，明天地铁的运营时间将有调整。</small>	wordfront es b1 b1-27
+la radio	广播；电台<br><small>/ˈradjo/</small><br><br>Esta mañana escuché las noticias en la radio.<br><small>今天早上我听了广播新闻。</small>	wordfront es b1 b1-27
+el periódico	报纸<br><small>/peˈɾjodiko/</small><br><br>Leí la noticia en el periódico de hoy.<br><small>我在今天的报纸上读到了这条新闻。</small>	wordfront es b1 b1-27
+la fuente	消息来源；信息来源<br><small>/ˈfwente/</small><br><br>¿Cuál es la fuente de esta noticia?<br><small>这条新闻的消息来源是什么？</small>	wordfront es b1 b1-27
+el titular	新闻标题<br><small>/tituˈlaɾ/</small><br><br>Solo leí el titular, no la noticia completa.<br><small>我只读了标题，没读完整条新闻。</small>	wordfront es b1 b1-27
+la huelga	罢工<br><small>/ˈwelɡa/</small><br><br>Hoy no hay autobuses porque hay una huelga.<br><small>今天因为罢工，公交车停运了。</small>	wordfront es b1 b1-27
+durar	持续<br><small>/duˈɾaɾ/</small><br><br>La huelga del año pasado duró una semana.<br><small>去年的罢工持续了一周。</small>	wordfront es b1 b1-27
+en primer lugar	首先；第一<br><small>/en pɾiˈmeɾ luˈɡaɾ/</small><br><br>En primer lugar, necesitamos más espacio para trabajar.<br><small>首先，我们需要更大的工作空间。</small>	wordfront es b1 b1-28
+además	此外；而且<br><small>/adeˈmas/</small><br><br>El hotel es barato y, además, está cerca de la playa.<br><small>这家酒店价格便宜，而且离海滩很近。</small>	wordfront es b1 b1-28
+por eso	所以；因此<br><small>/poɾ ˈeso/</small><br><br>Hay mucho tráfico. Por eso voy al trabajo en metro.<br><small>路上车很多，所以我坐地铁去上班。</small>	wordfront es b1 b1-28
+por lo tanto	因此；由此可见<br><small>/poɾ lo ˈtanto/</small><br><br>El tren no sale hoy. Por lo tanto, debemos cambiar el plan.<br><small>今天火车不开。因此，我们得改变计划。</small>	wordfront es b1 b1-28
+el argumento	论据；理由<br><small>/aɾɡuˈmento/</small><br><br>El precio es un buen argumento para elegir este hotel.<br><small>价格是选择这家酒店的一个充分理由。</small>	wordfront es b1 b1-28
+la conclusión	结论<br><small>/konkluˈsjon/</small><br><br>Después de escuchar los argumentos, llegamos a la misma conclusión.<br><small>听完这些论据后，我们得出了相同的结论。</small>	wordfront es b1 b1-28
+estimado	尊敬的（正式信件称呼用语）<br><small>/estiˈmado/</small><br><br>Estimada señora López: Le escribo para confirmar mi cita.<br><small>尊敬的洛佩斯女士： 我写信是想确认我的预约。</small>	wordfront es b1 b1-29
+el señor	先生<br><small>/seˈɲoɾ/</small><br><br>El señor García me envió el formulario.<br><small>加西亚先生给我发来了表格。</small>	wordfront es b1 b1-29
+la señora	女士<br><small>/seˈɲoɾa/</small><br><br>La señora Torres respondió a mi correo electrónico.<br><small>托雷斯女士回复了我的电子邮件。</small>	wordfront es b1 b1-29
+solicitar	申请；正式请求<br><small>/solisiˈtaɾ/</small><br><br>Quisiera solicitar una copia del documento.<br><small>我想申请一份该文件的副本。</small>	wordfront es b1 b1-29
+la información	信息；资料<br><small>/infoɾmaˈsjon/</small><br><br>¿Podría enviarme más información sobre los horarios?<br><small>您能给我发一些关于时间安排的详细信息吗？</small>	wordfront es b1 b1-29
+el curso	课程<br><small>/ˈkuɾso/</small><br><br>El curso de español empieza el lunes.<br><small>西班牙语课程周一开始。</small>	wordfront es b1 b1-29
+atentamente	此致敬礼（正式信件结束语）<br><small>/atentaˈmente/</small><br><br>Gracias por su ayuda. Atentamente, Ana Ruiz<br><small>感谢您的帮助。 此致敬礼！ 安娜·鲁伊斯</small>	wordfront es b1 b1-29
