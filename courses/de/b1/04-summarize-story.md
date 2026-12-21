@@ -2,7 +2,7 @@
 
 German B1, lesson 4 of 30. Unit: Experiences and feelings / 经历与感受.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/b1/04-summarize-story.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/b1/04-summarize-story.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/b1/04-summarize-story.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/b1/04-summarize-story.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/b1/04-summarize-story.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/b1/04-summarize-story.html).
 
 ## Key sentence / 关键句
 
@@ -60,7 +60,7 @@ A relative clause gives more information about a noun and starts after a comma. 
 > Der Film handelt von einer Köchin, die ihren Bruder sucht. Zuerst fährt sie nach Hamburg. Dort findet sie nur seinen Rucksack. Am Ende trifft sie ihren Bruder in einem Café in Berlin. Ich war sehr erleichtert.
 
 - What was the only thing the cook found in Hamburg? / 女厨师在汉堡只找到了什么？
-  <details><summary>Answer / 答案</summary>seinen Rucksack / nur seinen Rucksack / den Rucksack / Rucksack</details>
+  <details><summary>Answer / 答案</summary>seinen Rucksack / nur seinen Rucksack / den Rucksack</details>
 - Fill the gap / 填空: Der Film handelt von einer Köchin, ___ ihren Bruder sucht. (der, die oder das)
   <details><summary>Answer / 答案</summary>die</details>
 - Find the missing word / 补上缺的词: Die ___ im Film ist eine Köchin. (Hauptfi…)
@@ -73,7 +73,7 @@ A relative clause gives more information about a noun and starts after a comma. 
 > Ich habe ein Buch über ein Kind gelesen, das bei seiner Oma am Meer wohnt. Die beiden fahren jeden Sonntag mit dem Boot zu einer Insel. Dann muss das Kind zurück in die Stadt. Das Ende fand ich traurig.
 
 - Where do the child and the grandmother go every Sunday? / 孩子和奶奶或外婆每个星期天都去哪里？
-  <details><summary>Answer / 答案</summary>zu einer Insel / einer Insel / Insel / zu einer Insel mit dem Boot / mit dem Boot zu einer Insel</details>
+  <details><summary>Answer / 答案</summary>zu einer Insel / einer Insel / Insel</details>
 - Fill the gap / 填空: Ich lese ein Buch über ein Kind, ___ bei seiner Oma wohnt. (der, die oder das)
   <details><summary>Answer / 答案</summary>das</details>
 - Find the missing word / 补上缺的词: Ich wollte immer wissen, was dann passiert. Das Buch war sehr ___. (span…)

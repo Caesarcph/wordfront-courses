@@ -2,7 +2,7 @@
 
 German A1, lesson 28 of 30. Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a1/28-simple-opinion.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a1/28-simple-opinion.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a1/28-simple-opinion.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a1/28-simple-opinion.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a1/28-simple-opinion.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a1/28-simple-opinion.html).
 
 ## Key sentence / 关键句
 
@@ -61,13 +61,13 @@ finden 的词干以 d 结尾，du 和 er/sie 的形式要多加一个 e：du fin
 > Wie findest du den Film? — Ich finde den Film sehr interessant, aber das Kino ist teuer.
 
 - What does the speaker think of the film? / 说话的人觉得这部电影怎么样？
-  <details><summary>Answer / 答案</summary>interessant / sehr interessant / Sie findet den Film sehr interessant / Sie findet den Film interessant / Er findet den Film sehr interessant / Er findet den Film interessant</details>
+  <details><summary>Answer / 答案</summary>interessant / sehr interessant / Sie findet den Film sehr interessant</details>
 - Fill the gap / 填空: Wie ___ du das Buch? (finden)
   <details><summary>Answer / 答案</summary>findest</details>
 - Find the missing word / 补上缺的词: Der Film ist nicht interessant. Er ist ___. (lang…)
   <details><summary>Answer / 答案</summary>langweilig</details>
 - Say it, then write it / 先说再写: Say that you find the book interesting. / 说你觉得这本书很有意思。
-  <details><summary>Answer / 答案</summary>Ich finde das Buch interessant. / Ich finde das Buch sehr interessant. / Das Buch finde ich interessant. / Das Buch ist interessant.</details>
+  <details><summary>Answer / 答案</summary>Ich finde das Buch interessant. / Ich finde das Buch sehr interessant. / Das Buch finde ich interessant.</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
 

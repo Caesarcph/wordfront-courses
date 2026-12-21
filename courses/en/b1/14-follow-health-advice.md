@@ -2,7 +2,7 @@
 
 English B1, lesson 14 of 30. Unit: Sorting things out / 解决问题.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/b1/14-follow-health-advice.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/b1/14-follow-health-advice.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/b1/14-follow-health-advice.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/b1/14-follow-health-advice.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/b1/14-follow-health-advice.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/b1/14-follow-health-advice.html).
 
 ## Key sentence / 关键句
 
@@ -73,7 +73,7 @@ Doctor: You should take it after dinner. You ought to call me if you get a fever
 > I hurt my ankle on a long walk yesterday. It’s swollen today. The nurse said I should rest it. I usually walk to work, but she said, “You’d better take the bus tomorrow.”
 
 - How does the nurse suggest getting to work tomorrow? / 护士建议明天怎么去上班？
-  <details><summary>Answer / 答案</summary>take the bus / the bus / bus / by bus</details>
+  <details><summary>Answer / 答案</summary>take the bus / the bus / bus</details>
 - Fill the gap / 填空: You’d better ___ the bus tomorrow. (take / to take / taking)
   <details><summary>Answer / 答案</summary>take</details>
 - Find the missing word / 补上缺的词: My ankle is more ___ today than it was yesterday. (l, w, n, s, e, l, o)

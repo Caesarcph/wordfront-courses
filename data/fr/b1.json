@@ -776,7 +776,7 @@
      "text": "Ma sœur devait rentrer à huit heures. À dix heures, je me sentais inquiète. Enfin, le téléphone a sonné. J’étais soulagée d’entendre sa voix.",
      "audio": "audio/fr/b1.fr.describe_feelings.check.primary.mp3",
      "question": {
-      "zh-CN": "晚上十点时，说话的人感觉怎么样？",
+      "zh-CN": "十点时，讲述者感觉怎么样？",
       "en": "How did the speaker feel at ten o’clock?",
       "fr": "À dix heures, comment se sentait la personne qui raconte ?",
       "es": "¿Cómo se sentía la persona que cuenta la historia a las diez?",
@@ -1697,7 +1697,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "À la ___ du film, les deux frères rentrent chez eux. (f…)",
+      "stem": "À la ___ du film, la femme et son frère rentrent chez eux. (f…)",
       "answers": [
        "fin"
       ]
@@ -4637,11 +4637,11 @@
      ]
     },
     "caution": {
-     "zh-CN": "注意动词后是否需要 à：说 je le rappelle（我给他回电话），但说 je lui parle（我和他说话）。在元音或哑音 h 前，le 和 la 变成 l’，但 lui 不变：je l’ai acheté，je lui ai dit。",
-     "en": "Check whether the verb takes à: say je le rappelle (I call him back), but je lui parle (I speak to him). Before a vowel or silent h, le and la become l’, but lui stays the same: je l’ai acheté, je lui ai dit.",
-     "fr": "Vérifiez si le verbe se construit avec à : on dit je le rappelle, mais je lui parle. Devant une voyelle ou un h muet, le et la deviennent l’, mais lui ne change pas : je l’ai acheté, je lui ai dit.",
-     "es": "Fíjate en si el verbo se construye con à: se dice je le rappelle (le devuelvo la llamada), pero je lui parle (hablo con él). Delante de una vocal o una h muda, le y la se convierten en l’, pero lui no cambia: je l’ai acheté, je lui ai dit.",
-     "de": "Achte darauf, ob das Verb mit à steht: Es heißt je le rappelle (ich rufe ihn zurück), aber je lui parle (ich spreche mit ihm). Vor einem Vokal oder einem stummen h werden le und la zu l’, doch lui bleibt unverändert: je l’ai acheté, je lui ai dit."
+     "zh-CN": "先看动词如何搭配。常说 je le rappelle 和 je lui parle，但 penser à + 人要说 je pense à lui。元音或哑音 h 前，le 和 la 缩成 l’，如 je l’ai acheté。",
+     "en": "Check the verb. Say je le rappelle and je lui parle, but je pense à lui with penser à. Le and la become l’ before a vowel or silent h, as in je l’ai acheté.",
+     "fr": "Vérifiez la construction du verbe. On dit je le rappelle et je lui parle, mais je pense à lui avec penser à. Le et la deviennent l’ devant une voyelle ou un h muet, comme dans je l’ai acheté.",
+     "es": "Fíjate en el verbo. Se dice je le rappelle y je lui parle, pero je pense à lui con penser à. Le y la pasan a l’ ante vocal o h muda, como en je l’ai acheté.",
+     "de": "Achte auf das Verb. Man sagt je le rappelle und je lui parle, bei penser à aber je pense à lui. Vor Vokal oder stummem h werden le und la zu l’, wie in je l’ai acheté."
     },
     "examples": [
      {
@@ -5585,7 +5585,17 @@
       "à six heures",
       "six heures",
       "à 6 heures",
-      "6 heures"
+      "6 heures",
+      "6 h",
+      "6h",
+      "6:00",
+      "06:00",
+      "à 6 h",
+      "à 6h",
+      "à 6:00",
+      "à 06:00",
+      "6 heures du matin",
+      "à 6 heures du matin"
      ],
      "grammar": {
       "stem": "J’ai l’habitude ___ me lever tôt pour aller travailler.",
@@ -9072,7 +9082,25 @@
      "answers": [
       "elle ferme à cinq heures",
       "la bibliothèque ferme à cinq heures",
-      "ferme à cinq heures"
+      "ferme à cinq heures",
+      "elle ferme à 5 heures",
+      "elle ferme à 5 h",
+      "elle ferme à 17 heures",
+      "elle ferme à 17 h",
+      "elle ferme à 17h",
+      "elle ferme à 17:00",
+      "la bibliothèque ferme à 5 heures",
+      "la bibliothèque ferme à 5 h",
+      "la bibliothèque ferme à 17 heures",
+      "la bibliothèque ferme à 17 h",
+      "la bibliothèque ferme à 17h",
+      "la bibliothèque ferme à 17:00",
+      "ferme à 5 heures",
+      "ferme à 5 h",
+      "ferme à 17 heures",
+      "ferme à 17 h",
+      "ferme à 17h",
+      "ferme à 17:00"
      ],
      "grammar": {
       "stem": "Je pense que la bibliothèque ___ plus calme que le café. (être au présent de l’indicatif)",
@@ -9472,7 +9500,10 @@
       "huit cent cinquante euros par mois",
       "850 euros",
       "850 euros par mois",
-      "850 €"
+      "850 €",
+      "850€",
+      "850 € par mois",
+      "850€ par mois"
      ],
      "grammar": {
       "stem": "D’un côté, la maison est grande ; de l’___, elle est loin de la gare.",
@@ -9515,7 +9546,10 @@
       "trente euros par semaine",
       "30 euros",
       "30 euros par semaine",
-      "30 €"
+      "30 €",
+      "30€",
+      "30 € par semaine",
+      "30€ par semaine"
      ],
      "grammar": {
       "stem": "Même ___ le train est plus rapide, je préfère le bus. (s…)",
@@ -10775,8 +10809,10 @@
      "answers": [
       "le loyer est élevé",
       "le loyer élevé",
-      "le loyer",
-      "un loyer élevé"
+      "un loyer élevé",
+      "le loyer est trop élevé",
+      "le loyer est cher",
+      "loyer élevé"
      ],
      "grammar": {
       "stem": "Si le loyer était moins élevé, je ___ cet appartement. (prendre)",

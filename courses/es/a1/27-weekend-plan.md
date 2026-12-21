@@ -2,7 +2,7 @@
 
 Spanish A1, lesson 27 of 30. Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a1/27-weekend-plan.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a1/27-weekend-plan.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a1/27-weekend-plan.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a1/27-weekend-plan.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a1/27-weekend-plan.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a1/27-weekend-plan.html).
 
 ## Key sentence / 关键句
 

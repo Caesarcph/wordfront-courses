@@ -2,7 +2,7 @@
 
 English B1, lesson 25 of 30 (review / 复习课). Unit: Opinions and arguments / 观点与论证.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/b1/25-review-opinions.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/b1/25-review-opinions.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/b1/25-review-opinions.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/b1/25-review-opinions.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/b1/25-review-opinions.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/b1/25-review-opinions.html).
 
 ## Key sentence / 关键句
 
@@ -76,7 +76,7 @@ Anna: In my opinion, the traffic is awful downtown. You should ride through the 
 Leo: That makes sense.
 
 - How much money would Leo save each week if he rode his bike to work? Answer in English. / 如果利奥骑自行车上班，他每周能省多少钱？请用英语回答。
-  <details><summary>Answer / 答案</summary>twenty euros / twenty euros a week / 20 euros / 20 euros a week</details>
+  <details><summary>Answer / 答案</summary>twenty euros / twenty euros a week / 20 euros</details>
 - Fill the gap / 填空: If I ___ my bike to work, I’d save twenty euros a week. (rode / ride)
   <details><summary>Answer / 答案</summary>rode</details>
 - Find the missing word / 补上缺的词: Anna: You should ride through the park instead. Leo: That makes ___. (sense / advice)

@@ -2,7 +2,7 @@
 
 Spanish A2, lesson 17 of 30. Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a2/17-lost-item.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a2/17-lost-item.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a2/17-lost-item.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a2/17-lost-item.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a2/17-lost-item.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a2/17-lost-item.html).
 
 ## Key sentence / 关键句
 
@@ -60,7 +60,7 @@ mi、tu、su 前不加冠词：说 mi mochila，不说 la mi mochila。注意过
 > Buenos días. Ayer por la mañana perdí mi cartera en el metro. Es negra y tiene una llave dentro.
 
 - What did the speaker lose? Answer in Spanish. / 说话的人丢了什么？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>cartera / mi cartera / la cartera / su cartera / una cartera</details>
+  <details><summary>Answer / 答案</summary>cartera / mi cartera / la cartera</details>
 - Fill the gap / 填空: Ayer yo ___ mi mochila en el tren. (perdí o perder)
   <details><summary>Answer / 答案</summary>perdí</details>
 - Find the missing word / 补上缺的词: Para abrir la habitación necesito la ___. (llave o cartera)
@@ -73,7 +73,7 @@ mi、tu、su 前不加冠词：说 mi mochila，不说 la mi mochila。注意过
 > —¿Dónde está mi pasaporte? —Lo siento, Ana. Ayer dejé tu pasaporte en la habitación del hotel. Tu mochila está aquí.
 
 - Where was Ana’s passport left? Answer in Spanish. / 安娜的护照被留在了哪里？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>en la habitación del hotel / la habitación del hotel / habitación del hotel / en la habitación / la habitación / en el hotel / el hotel</details>
+  <details><summary>Answer / 答案</summary>en la habitación del hotel / la habitación del hotel / habitación del hotel</details>
 - Fill the gap / 填空: Ana, el libro es de tu hermano. Ayer dejé ___ libro en casa. (su o mi)
   <details><summary>Answer / 答案</summary>su</details>
 - Find the missing word / 补上缺的词: No sé dónde está mi pasaporte. No lo puedo ___. (encontrar o perder)

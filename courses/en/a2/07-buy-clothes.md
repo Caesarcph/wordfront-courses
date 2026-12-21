@@ -2,7 +2,7 @@
 
 English A2, lesson 7 of 30. Unit: People and places / 人与地方.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a2/07-buy-clothes.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a2/07-buy-clothes.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a2/07-buy-clothes.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a2/07-buy-clothes.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a2/07-buy-clothes.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a2/07-buy-clothes.html).
 
 ## Key sentence / 关键句
 
@@ -62,11 +62,11 @@ Customer: I like the blue shirt. Can I pay in cash?
 Clerk: Yes, of course.
 
 - How much is the blue shirt? / 蓝色衬衫多少钱？
-  <details><summary>Answer / 答案</summary>twenty euros / 20 euros / €20 / twenty / 20</details>
+  <details><summary>Answer / 答案</summary>twenty euros / 20 euros / €20</details>
 - Fill the gap / 填空: ___ shirts are too small for me. (This / These)
   <details><summary>Answer / 答案</summary>These</details>
 - Find the missing word / 补上缺的词: What ___ is this jacket: brown or blue?
-  <details><summary>Answer / 答案</summary>color</details>
+  <details><summary>Answer / 答案</summary>color / colour</details>
 - Say it, then write it / 先说再写: Ask the price of this blue shirt. / 问问这件蓝色衬衫多少钱。
   <details><summary>Answer / 答案</summary>How much is this blue shirt? / How much does this blue shirt cost?</details>
 

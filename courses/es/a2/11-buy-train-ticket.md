@@ -2,7 +2,7 @@
 
 Spanish A2, lesson 11 of 30. Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a2/11-buy-train-ticket.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a2/11-buy-train-ticket.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a2/11-buy-train-ticket.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a2/11-buy-train-ticket.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a2/11-buy-train-ticket.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a2/11-buy-train-ticket.html).
 
 ## Key sentence / 关键句
 
@@ -60,7 +60,7 @@ At the ticket office, use quería or quisiera followed by a noun to make a polit
 > —Buenos días. Quería un billete a Toledo, por favor. —¿De ida o de ida y vuelta? —De ida y vuelta. ¿Cuánto cuesta? —Veinte euros.
 
 - Which ticket does the passenger choose in the end: one-way or round-trip? Answer in Spanish. / 乘客最后选了单程票还是往返票？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>de ida y vuelta / ida y vuelta / un billete de ida y vuelta / billete de ida y vuelta</details>
+  <details><summary>Answer / 答案</summary>de ida y vuelta / ida y vuelta / un billete de ida y vuelta</details>
 - Fill the gap / 填空: Quisiera un billete de ida ___ vuelta, por favor. (y o a)
   <details><summary>Answer / 答案</summary>y</details>
 - Find the missing word / 补上缺的词: Quería un ___ de tren a Madrid. (billete o andén)
@@ -73,7 +73,7 @@ At the ticket office, use quería or quisiera followed by a noun to make a polit
 > —¿A qué hora sale el tren a Madrid? —A las ocho y cuarto, del andén tres. —¿Y a qué hora llega a Madrid? —A las diez.
 
 - What time does the train to Madrid leave? Answer in Spanish. / 去马德里的火车几点发车？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>a las ocho y cuarto / las ocho y cuarto / ocho y cuarto / sale a las ocho y cuarto</details>
+  <details><summary>Answer / 答案</summary>a las ocho y cuarto / las ocho y cuarto / ocho y cuarto</details>
 - Fill the gap / 填空: ¿___ qué hora sale el tren a Toledo? (A o En)
   <details><summary>Answer / 答案</summary>A</details>
 - Find the missing word / 补上缺的词: El tren a Madrid sale del ___ tres. (andén o billete)

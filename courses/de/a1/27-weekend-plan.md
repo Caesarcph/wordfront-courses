@@ -2,7 +2,7 @@
 
 German A1, lesson 27 of 30. Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a1/27-weekend-plan.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a1/27-weekend-plan.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a1/27-weekend-plan.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a1/27-weekend-plan.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a1/27-weekend-plan.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a1/27-weekend-plan.html).
 
 ## Key sentence / 关键句
 
@@ -67,14 +67,14 @@ ich will 的意思是“我想要”，不是英语 I will 那样的将来时。
 - Find the missing word / 补上缺的词: Samstag und Sonntag sind das ___. (Wochen…)
   <details><summary>Answer / 答案</summary>Wochenende</details>
 - Say it, then write it / 先说再写: Say that you want to stay at home at the weekend. / 说你周末想待在家里。
-  <details><summary>Answer / 答案</summary>Am Wochenende will ich zu Hause bleiben. / Ich will am Wochenende zu Hause bleiben. / Am Wochenende möchte ich zu Hause bleiben. / Ich möchte am Wochenende zu Hause bleiben.</details>
+  <details><summary>Answer / 答案</summary>Am Wochenende will ich zu Hause bleiben. / Ich will am Wochenende zu Hause bleiben. / Am Wochenende möchte ich zu Hause bleiben.</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
 
 > Was machst du am Wochenende? — Am Samstag will ich lesen. Am Sonntag wollen wir zusammen schwimmen.
 
 - What do they want to do together on Sunday? / 他们星期日想一起做什么？
-  <details><summary>Answer / 答案</summary>schwimmen / zusammen schwimmen / Sie wollen schwimmen / Sie wollen zusammen schwimmen</details>
+  <details><summary>Answer / 答案</summary>schwimmen / zusammen schwimmen / Sie wollen schwimmen</details>
 - Fill the gap / 填空: ___ du am Sonntag ins Kino gehen? (wollen)
   <details><summary>Answer / 答案</summary>Willst</details>
 - Find the missing word / 补上缺的词: Ich fahre nicht nach Wien. Ich ___ zu Hause. (blei…)

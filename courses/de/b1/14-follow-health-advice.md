@@ -2,7 +2,7 @@
 
 German B1, lesson 14 of 30. Unit: Sorting things out / 解决问题.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/b1/14-follow-health-advice.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/b1/14-follow-health-advice.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/b1/14-follow-health-advice.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/b1/14-follow-health-advice.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/b1/14-follow-health-advice.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/b1/14-follow-health-advice.html).
 
 ## Key sentence / 关键句
 

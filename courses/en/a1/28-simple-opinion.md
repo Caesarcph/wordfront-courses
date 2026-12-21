@@ -2,7 +2,7 @@
 
 English A1, lesson 28 of 30. Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a1/28-simple-opinion.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/28-simple-opinion.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/28-simple-opinion.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/28-simple-opinion.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/28-simple-opinion.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/28-simple-opinion.html).
 
 ## Key sentence / 关键句
 
@@ -54,7 +54,7 @@ I think 后面的句子要有动词：说 I think the book is good，不说 I th
 > I think the movie is boring, but my friend thinks it is very good.
 
 - What does the friend think of the movie? Answer in English. / 朋友觉得这部电影怎么样？请用英语回答。
-  <details><summary>Answer / 答案</summary>very good / good / it is very good / it is good</details>
+  <details><summary>Answer / 答案</summary>very good / good / it is very good</details>
 - Fill the gap / 填空: I ___ the park is beautiful. (think / thinks)
   <details><summary>Answer / 答案</summary>think</details>
 - Find the missing word / 补上缺的词: I love this book. It is very ___. (interesting / boring)
@@ -70,7 +70,7 @@ I think 后面的句子要有动词：说 I think the book is good，不说 I th
   <details><summary>Answer / 答案</summary>tea / the tea</details>
 - Fill the gap / 填空: I like the park ___ it is beautiful. (because / but)
   <details><summary>Answer / 答案</summary>because</details>
-- Find the missing word / 补上缺的词: You think the movie is good, and I think it is good. I a___ with you.
+- Find the missing word / 补上缺的词: You think the movie is good, and I think it is good. I ___ with you. (ag…)
   <details><summary>Answer / 答案</summary>agree</details>
 - Say it, then write it / 先说再写: Say you don’t think the book is interesting. / 说你觉得这本书没有意思。
-  <details><summary>Answer / 答案</summary>I don’t think the book is interesting. / I do not think the book is interesting. / I think the book is not interesting. / I think the book isn’t interesting. / I don’t think that the book is interesting.</details>
+  <details><summary>Answer / 答案</summary>I don’t think the book is interesting. / I do not think the book is interesting. / I think the book is not interesting.</details>

@@ -2,7 +2,7 @@
 
 German A2, lesson 11 of 30. Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a2/11-buy-train-ticket.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a2/11-buy-train-ticket.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a2/11-buy-train-ticket.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a2/11-buy-train-ticket.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a2/11-buy-train-ticket.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a2/11-buy-train-ticket.html).
 
 ## Key sentence / 关键句
 
@@ -61,7 +61,7 @@ To ask for a ticket politely, use Ich hätte gern or Ich möchte followed by the
 – Um acht Uhr. Die Fahrkarte kostet zwanzig Euro.
 
 - What time does the train to Dresden leave? / 去德累斯顿的火车几点开？
-  <details><summary>Answer / 答案</summary>Um acht Uhr / um acht Uhr / acht Uhr / um 8 Uhr / 8 Uhr</details>
+  <details><summary>Answer / 答案</summary>Um acht Uhr / um acht Uhr / acht Uhr</details>
 - Fill the gap / 填空: Wann ___ der Zug nach Hamburg? (fahren)
   <details><summary>Answer / 答案</summary>fährt</details>
 - Find the missing word / 补上缺的词: Der Zug nach Bonn fährt von ___ zwei. (Gl…)
@@ -74,7 +74,7 @@ To ask for a ticket politely, use Ich hätte gern or Ich möchte followed by the
 > Am Samstag fahren wir nach Bremen. Wir kaufen am Schalter zwei Tickets, hin und zurück. Der Zug fährt um halb neun von Gleis fünf.
 
 - Which track does the train to Bremen leave from? / 去不来梅的火车从几号站台发车？
-  <details><summary>Answer / 答案</summary>Gleis fünf / von Gleis fünf / fünf / Gleis 5 / von Gleis 5 / 5</details>
+  <details><summary>Answer / 答案</summary>Gleis fünf / von Gleis fünf / fünf</details>
 - Fill the gap / 填空: Ich möchte ___ Fahrkarte nach Bremen, hin und zurück. (ein / eine / einen)
   <details><summary>Answer / 答案</summary>eine</details>
 - Find the missing word / 补上缺的词: Wir kaufen die Fahrkarten am ___. (Schal…)

@@ -2,7 +2,7 @@
 
 French A2, lesson 5 of 30 (review / 复习课). Unit: People and places / 人与地方.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a2/05-review-people.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a2/05-review-people.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a2/05-review-people.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a2/05-review-people.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a2/05-review-people.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a2/05-review-people.html).
 
 ## Key sentence / 关键句
 
@@ -54,7 +54,7 @@ Use the present tense with depuis for something that started in the past and is 
 > Mon ami Paul est grand et il a les yeux bleus. Il travaille à la boulangerie du quartier depuis six mois. Il se lève souvent tôt.
 
 - How long has Paul been working at the bakery? / 保罗在面包店工作多久了？
-  <details><summary>Answer / 答案</summary>six mois / depuis six mois / 6 mois / depuis 6 mois</details>
+  <details><summary>Answer / 答案</summary>six mois / depuis six mois / 6 mois</details>
 - Fill the gap / 填空: Ma sœur ___ à la pharmacie depuis trois mois. (travailler)
   <details><summary>Answer / 答案</summary>travaille</details>
 - Find the missing word / 补上缺的词: « Paul a les cheveux bruns et les ___ bleus. » (y…)

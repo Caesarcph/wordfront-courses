@@ -2,7 +2,7 @@
 
 French A1, lesson 26 of 30. Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a1/26-describe-yesterday.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a1/26-describe-yesterday.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a1/26-describe-yesterday.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a1/26-describe-yesterday.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a1/26-describe-yesterday.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a1/26-describe-yesterday.html).
 
 ## Key sentence / 关键句
 
@@ -54,9 +54,9 @@ Use the present of avoir plus the past participle for a completed action. -er ve
 
 - What did the speaker watch yesterday? / 说话者昨天看了什么？
   <details><summary>Answer / 答案</summary>un film / film</details>
-- Fill the gap / 填空: Hier, j’ai ___ un film.
+- Fill the gap / 填空: Hier, j’ai ___ un film. (regarder)
   <details><summary>Answer / 答案</summary>regardé</details>
-- Find the missing word / 补上缺的词: Hier, j’ai regardé un f___.
+- Find the missing word / 补上缺的词: Hier, j’ai regardé un ___. (fi…)
   <details><summary>Answer / 答案</summary>film</details>
 - Say it, then write it / 先说再写: Say you ate a soup yesterday. / 说你昨天吃了一碗汤。
   <details><summary>Answer / 答案</summary>Hier, j’ai mangé une soupe.</details>
@@ -67,9 +67,9 @@ Use the present of avoir plus the past participle for a completed action. -er ve
 
 - What did she buy yesterday? / 她昨天买了什么？
   <details><summary>Answer / 答案</summary>un sandwich / sandwich</details>
-- Fill the gap / 填空: Hier, elle a ___ la gare.
+- Fill the gap / 填空: Hier, elle a ___ la gare. (visiter)
   <details><summary>Answer / 答案</summary>visité</details>
-- Find the missing word / 补上缺的词: Elle a ___ un sandwich hier.
+- Find the missing word / 补上缺的词: Elle a ___ un sandwich hier. (acheter)
   <details><summary>Answer / 答案</summary>acheté</details>
 - Say it, then write it / 先说再写: Say you visited the station yesterday. / 说你昨天参观了车站。
   <details><summary>Answer / 答案</summary>Hier, j’ai visité la gare.</details>

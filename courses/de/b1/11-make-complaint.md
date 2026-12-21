@@ -2,7 +2,7 @@
 
 German B1, lesson 11 of 30. Unit: Sorting things out / 解决问题.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/b1/11-make-complaint.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/b1/11-make-complaint.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/b1/11-make-complaint.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/b1/11-make-complaint.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/b1/11-make-complaint.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/b1/11-make-complaint.html).
 
 ## Key sentence / 关键句
 
@@ -61,7 +61,7 @@ A personal pronoun can replace a noun already mentioned; its form depends on the
 > Guten Tag, ich möchte diesen Rucksack reklamieren. Ich habe ihn vor zwei Wochen gekauft und er ist schon kaputt. Ich möchte ihn nicht umtauschen. Können Sie ihn bitte reparieren?
 
 - How long ago did the customer buy the backpack? / 顾客是多久前买的这个背包？
-  <details><summary>Answer / 答案</summary>vor zwei Wochen / Vor zwei Wochen</details>
+  <details><summary>Answer / 答案</summary>vor zwei Wochen / Vor zwei Wochen / vor 2 Wochen</details>
 - Fill the gap / 填空: Der Rucksack ist kaputt. Ich möchte ___ umtauschen. (der Rucksack → Personalpronomen)
   <details><summary>Answer / 答案</summary>ihn</details>
 - Find the missing word / 补上缺的词: Mein Handy ist kaputt. Können Sie es bitte ___? (repa…)
@@ -74,7 +74,7 @@ A personal pronoun can replace a noun already mentioned; its form depends on the
 > Meine Schwester hat zwei Nächte in Ihrem Hotel verbracht. Auf der Rechnung stehen aber drei Nächte. Sie hat deshalb 80 Euro zu viel bezahlt. Könnten Sie ihr bitte die 80 Euro erstatten?
 
 - How many nights are listed on the bill? / 账单上写的是几晚？
-  <details><summary>Answer / 答案</summary>drei Nächte / drei</details>
+  <details><summary>Answer / 答案</summary>drei Nächte / drei / 3 Nächte</details>
 - Fill the gap / 填空: Meine Schwester hat zu viel bezahlt. Bitte erstatten Sie ___ den Betrag. (meine Schwester → Personalpronomen)
   <details><summary>Answer / 答案</summary>ihr</details>
 - Find the missing word / 补上缺的词: Der Preis für das Zimmer ist falsch. Könnten Sie mir bitte die 20 Euro ___? (erst…)

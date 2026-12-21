@@ -2,7 +2,7 @@
 
 Spanish B1, lesson 4 of 30. Unit: Experiences and feelings / 经历与感受.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/b1/04-summarize-story.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/b1/04-summarize-story.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/b1/04-summarize-story.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/b1/04-summarize-story.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/b1/04-summarize-story.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/b1/04-summarize-story.html).
 
 ## Key sentence / 关键句
 
@@ -77,7 +77,7 @@ Use que to give more information about a person or thing and donde to say where 
 —Sí. El protagonista es un profesor que viaja a Chile. Allí encuentra al amigo con quien estudiaba en la universidad. Me alegró mucho leer esa parte de la historia.
 
 - Who does the main character find in Chile? Answer in Spanish. / 主人公在智利找到了谁？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>al amigo con quien estudiaba en la universidad / el amigo con quien estudiaba en la universidad / al amigo / a su amigo / su amigo</details>
+  <details><summary>Answer / 答案</summary>al amigo con quien estudiaba en la universidad / el amigo con quien estudiaba en la universidad / al amigo</details>
 - Fill the gap / 填空: El profesor encuentra al amigo con ___ estudiaba en la universidad. (quien o donde)
   <details><summary>Answer / 答案</summary>quien</details>
 - Find the missing word / 补上缺的词: El ___ del libro es un profesor que viaja a Chile. (protagonista o secreto)

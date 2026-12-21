@@ -2,7 +2,7 @@
 
 Spanish B1, lesson 23 of 30. Unit: Opinions and arguments / 观点与论证.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/b1/23-imagine-situation.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/b1/23-imagine-situation.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/b1/23-imagine-situation.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/b1/23-imagine-situation.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/b1/23-imagine-situation.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/b1/23-imagine-situation.html).
 
 ## Key sentence / 关键句
 
@@ -62,8 +62,8 @@ To imagine a present or future situation that is different from reality or seems
 
 - What would the speaker buy for their brother? Answer in Spanish. / 说话的人会给弟弟或哥哥买什么？用西班牙语回答。
   <details><summary>Answer / 答案</summary>una bicicleta / bicicleta</details>
-- Fill the gap / 填空: Si yo ___ más dinero, compraría una bicicleta. (tuviera o tendría)
-  <details><summary>Answer / 答案</summary>tuviera</details>
+- Fill the gap / 填空: Si yo ___ más dinero, compraría una bicicleta. (tener, imperfecto de subjuntivo)
+  <details><summary>Answer / 答案</summary>tuviera / tuviese</details>
 - Find the missing word / 补上缺的词: El primer ___ es un viaje a Chile. (premio o dinero)
   <details><summary>Answer / 答案</summary>premio</details>
 - Say it, then write it / 先说再写: Imagine you had more money. Say that you would buy a bicycle. Write one hypothetical sentence in Spanish. / 设想你有更多的钱。说你会买一辆自行车。用西班牙语写一个假设句。

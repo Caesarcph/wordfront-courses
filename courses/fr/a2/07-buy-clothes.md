@@ -2,7 +2,7 @@
 
 French A2, lesson 7 of 30. Unit: People and places / 人与地方.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a2/07-buy-clothes.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a2/07-buy-clothes.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a2/07-buy-clothes.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a2/07-buy-clothes.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a2/07-buy-clothes.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a2/07-buy-clothes.html).
 
 ## Key sentence / 关键句
 
@@ -75,7 +75,7 @@ cet 只用于阳性单数，不能和阴性单数的 cette 混淆：cet ensemble
 > — Combien coûte cet ensemble bleu ? — Soixante euros. — Et ce pantalon noir ? — Vingt euros. — Je prends le pantalon noir, merci.
 
 - How much are the trousers the customer buys? / 顾客买的裤子多少钱？
-  <details><summary>Answer / 答案</summary>Vingt euros / vingt euros / vingt / 20 euros / 20</details>
+  <details><summary>Answer / 答案</summary>Vingt euros / vingt euros / vingt</details>
 - Fill the gap / 填空: Ces vestes ___ sont très confortables. (noir)
   <details><summary>Answer / 答案</summary>noires</details>
 - Find the missing word / 补上缺的词: Vous préférez quelle ___ : le bleu ou le noir ?

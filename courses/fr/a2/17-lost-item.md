@@ -2,7 +2,7 @@
 
 French A2, lesson 17 of 30. Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a2/17-lost-item.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a2/17-lost-item.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a2/17-lost-item.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a2/17-lost-item.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a2/17-lost-item.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a2/17-lost-item.html).
 
 ## Key sentence / 关键句
 
@@ -61,7 +61,7 @@ Form the passé composé of these four verbs with the present tense of avoir and
 > Bonjour, j’ai perdu mon portefeuille hier soir dans le métro. J’ai pris la ligne 1 à vingt heures.
 
 - What did the speaker lose? / 说话者丢了什么？
-  <details><summary>Answer / 答案</summary>portefeuille / mon portefeuille / son portefeuille / un portefeuille</details>
+  <details><summary>Answer / 答案</summary>portefeuille / mon portefeuille / son portefeuille</details>
 - Fill the gap / 填空: J’ai ___ mon sac dans le bus. (perdre)
   <details><summary>Answer / 答案</summary>perdu</details>
 - Find the missing word / 补上缺的词: Il pleut. J’ouvre mon ___. (9 lettres)

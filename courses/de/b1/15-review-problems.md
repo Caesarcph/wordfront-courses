@@ -2,7 +2,7 @@
 
 German B1, lesson 15 of 30 (review / 复习课). Unit: Sorting things out / 解决问题.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/b1/15-review-problems.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/b1/15-review-problems.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/b1/15-review-problems.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/b1/15-review-problems.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/b1/15-review-problems.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/b1/15-review-problems.html).
 
 ## Key sentence / 关键句
 
@@ -62,8 +62,8 @@ Use wenn to introduce a condition. The conjugated verb goes at the end of the we
 – Was sagen Sie einem Gast, wenn sein Zug ausfällt?
 – Ich sage ihm, wann der Ersatzbus abfährt.
 
-- Where did the applicant gain two years of experience? Answer in German. / 应聘者在哪家酒店积累了两年的工作经验？请用德语回答。
-  <details><summary>Answer / 答案</summary>in einem Hotel am Bahnhof / In einem Hotel am Bahnhof / in einem Hotel / In einem Hotel / im Hotel am Bahnhof / Im Hotel am Bahnhof</details>
+- At which hotel did the applicant gain two years of experience? Include the location in German. / 应聘者在哪家酒店积累了两年的经验？请用德语写出酒店位置。
+  <details><summary>Answer / 答案</summary>in einem Hotel am Bahnhof / im Hotel am Bahnhof / Hotel am Bahnhof</details>
 - Fill the gap / 填空: Wenn der Zug ___, können die Gäste den Ersatzbus nehmen. (ausfallen)
   <details><summary>Answer / 答案</summary>ausfällt</details>
 - Find the missing word / 补上缺的词: Es macht mir Spaß, die Gäste bei der Wahl eines Zimmers zu ___. (bera…)
@@ -76,7 +76,7 @@ Use wenn to introduce a condition. The conjugated verb goes at the end of the we
 > Nach dem Flug ist mir schwindlig. Mein Bruder meldet am Schalter, dass mein Koffer fehlt. Ich rufe meinen Arzt an. Er sagt: „Sie sollten sich heute ausruhen. Sie dürfen nicht Auto fahren.“
 
 - Who reports the missing suitcase at the counter? Answer in German. / 谁在服务柜台报告了行李箱不见的事？请用德语回答。
-  <details><summary>Answer / 答案</summary>Mein Bruder / mein Bruder / der Bruder / Der Bruder</details>
+  <details><summary>Answer / 答案</summary>Mein Bruder / mein Bruder / der Bruder</details>
 - Fill the gap / 填空: Wenn Ihr Koffer ___, melden Sie das bitte am Schalter. (fehlen)
   <details><summary>Answer / 答案</summary>fehlt</details>
 - Find the missing word / 补上缺的词: Nach dem Flug ist mir ___. (schwin…)

@@ -2,7 +2,7 @@
 
 Spanish B1, lesson 20 of 30 (review / 复习课). Unit: Sorting things out / 解决问题.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/b1/20-review-workplace.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/b1/20-review-workplace.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/b1/20-review-workplace.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/b1/20-review-workplace.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/b1/20-review-workplace.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/b1/20-review-workplace.html).
 
 ## Key sentence / 关键句
 
@@ -63,7 +63,7 @@ When addressing one person formally, use the conditional ¿Podría + infinitive�
 —De acuerdo. ¿Podría llamar usted? Tengo una reunión con un cliente.
 
 - Which company do they suggest calling? / 他们提议给哪家公司打电话？
-  <details><summary>Answer / 答案</summary>a la empresa que la vendió / la empresa que la vendió / a la empresa que vendió la lavadora / la empresa que vendió la lavadora</details>
+  <details><summary>Answer / 答案</summary>a la empresa que la vendió / la empresa que la vendió / a la empresa que vendió la lavadora</details>
 - Fill the gap / 填空: ¿Le ___ enviarme el presupuesto por correo electrónico? (importar, condicional)
   <details><summary>Answer / 答案</summary>importaría</details>
 - Find the missing word / 补上缺的词: La lavadora pierde agua. Necesitamos un ___ para repararla. (técnico o cliente)

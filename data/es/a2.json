@@ -935,7 +935,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "En esta ___ compro pan y leche. (tienda o plaza)",
+      "stem": "Esta ___ vende pan y leche. (tienda o plaza)",
       "answers": [
        "tienda"
       ]
@@ -1876,7 +1876,9 @@
      },
      "answers": [
       "tres años",
-      "desde hace tres años"
+      "desde hace tres años",
+      "3 años",
+      "desde hace 3 años"
      ],
      "grammar": {
       "stem": "Trabajo aquí desde ___ dos años. (hace o hacen)",
@@ -4316,7 +4318,11 @@
      "answers": [
       "dos días",
       "dos días en casa",
-      "debe descansar en casa dos días"
+      "debe descansar en casa dos días",
+      "2 días",
+      "2 días en casa",
+      "durante dos días",
+      "durante 2 días"
      ],
      "grammar": {
       "stem": "Me ___ la espalda desde ayer. (duele o duelen)",
@@ -5308,7 +5314,13 @@
       "a las ocho y cuarto",
       "las ocho y cuarto",
       "ocho y cuarto",
-      "sale a las ocho y cuarto"
+      "sale a las ocho y cuarto",
+      "8:15",
+      "08:15",
+      "a las 8:15",
+      "a las 08:15",
+      "las 8:15",
+      "a las ocho y quince"
      ],
      "grammar": {
       "stem": "¿___ qué hora sale el tren a Toledo? (A o En)",
@@ -6275,7 +6287,10 @@
      "answers": [
       "dos noches",
       "para dos noches",
-      "dos"
+      "dos",
+      "2",
+      "2 noches",
+      "para 2 noches"
      ],
      "grammar": {
       "stem": "Querría una habitación ___ dos noches. (para o desde)",
@@ -7783,7 +7798,13 @@
      "answers": [
       "a las tres",
       "las tres",
-      "tres"
+      "tres",
+      "3",
+      "a las 3",
+      "las 3",
+      "3:00",
+      "a las 3:00",
+      "las 3:00"
      ],
      "grammar": {
       "stem": "Marta está en una reunión. ___ llamo luego. (Lo o La)",
@@ -7824,7 +7845,10 @@
      "answers": [
       "dos",
       "dos noches",
-      "para dos noches"
+      "para dos noches",
+      "2",
+      "2 noches",
+      "para 2 noches"
      ],
      "grammar": {
       "stem": "Tengo los números de teléfono de los dos hoteles. ___ anoto ahora. (Los o Las)",
@@ -8771,7 +8795,7 @@
       "queso"
      ],
      "grammar": {
-      "stem": "Primero ___ la manzana. (corta o cortas)",
+      "stem": "Primero ___ la manzana. (cortar, imperativo de tú)",
       "answers": [
        "corta"
       ]
@@ -8813,7 +8837,7 @@
       "negro"
      ],
      "grammar": {
-      "stem": "Primero ___ la taza aquí. (pon o pone)",
+      "stem": "Primero ___ la taza aquí. (poner, imperativo de tú)",
       "answers": [
        "pon"
       ]
@@ -10216,7 +10240,9 @@
      "answers": [
       "tres patos",
       "patos",
-      "unos patos"
+      "unos patos",
+      "3 patos",
+      "los patos"
      ],
      "grammar": {
       "stem": "Ayer ___ al lago con mi hermano. (fui o hice)",
@@ -11188,7 +11214,9 @@
      },
      "answers": [
       "2021",
-      "en 2021"
+      "en 2021",
+      "dos mil veintiuno",
+      "en dos mil veintiuno"
      ],
      "grammar": {
       "stem": "Nací ___ 1997. (en o hace)",
@@ -11228,7 +11256,9 @@
      },
      "answers": [
       "hace tres meses",
-      "tres meses"
+      "tres meses",
+      "hace 3 meses",
+      "3 meses"
      ],
      "grammar": {
       "stem": "Empecé a trabajar en esta oficina ___ tres meses. (hace o en)",
@@ -13609,7 +13639,10 @@
      "answers": [
       "diez minutos",
       "en diez minutos",
-      "dentro de diez minutos"
+      "dentro de diez minutos",
+      "10 minutos",
+      "en 10 minutos",
+      "dentro de 10 minutos"
      ],
      "grammar": {
       "stem": "Siento ___ tarde a la reunión. (llegar o por llegar)",

@@ -2,7 +2,7 @@
 
 Spanish A1, lesson 13 of 30. Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a1/13-order-food.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a1/13-order-food.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a1/13-order-food.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a1/13-order-food.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a1/13-order-food.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a1/13-order-food.html).
 
 ## Key sentence / 关键句
 
@@ -54,7 +54,7 @@ When you order one item, use un before a masculine noun and una before a feminin
 > Para Ana, una sopa. Para mí, una ensalada sin queso, por favor.
 
 - What does the speaker order for themselves? Write only the Spanish name of the dish. / 说话的人给自己点了什么？只写菜名的西语词。
-  <details><summary>Answer / 答案</summary>ensalada / una ensalada / la ensalada / una ensalada sin queso / ensalada sin queso</details>
+  <details><summary>Answer / 答案</summary>ensalada / una ensalada / la ensalada</details>
 - Fill the gap / 填空: Quisiera ___ sopa, por favor. (un o una)
   <details><summary>Answer / 答案</summary>una</details>
 - Find the missing word / 补上缺的词: Una ensalada ___ queso, por favor. (sin o hoy)
@@ -67,7 +67,7 @@ When you order one item, use un before a masculine noun and una before a feminin
 > Quisiera pollo con arroz. Para mi hermano, una sopa sin pan.
 
 - What is ordered for the speaker’s brother? Write only the Spanish name of the dish. / 说话人的兄弟点了什么？只写菜名的西语词。
-  <details><summary>Answer / 答案</summary>sopa / una sopa / la sopa / una sopa sin pan / sopa sin pan</details>
+  <details><summary>Answer / 答案</summary>sopa / una sopa / la sopa</details>
 - Fill the gap / 填空: Para mí, ___ pan con queso, por favor. (un o una)
   <details><summary>Answer / 答案</summary>un</details>
 - Find the missing word / 补上缺的词: Quisiera pollo con ___. (arroz o libro)

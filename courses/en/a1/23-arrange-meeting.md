@@ -2,7 +2,7 @@
 
 English A1, lesson 23 of 30. Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a1/23-arrange-meeting.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/23-arrange-meeting.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/23-arrange-meeting.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/23-arrange-meeting.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/23-arrange-meeting.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/23-arrange-meeting.html).
 
 ## Key sentence / 关键句
 
@@ -53,20 +53,20 @@ can 后面不加 to：说 Can we meet?，不说 Can we to meet?
 > Can we meet tomorrow? I am busy in the morning. Let’s meet at the café at two.
 
 - Where will they meet? Answer in English. / 他们要在哪里见面？请用英语回答。
-  <details><summary>Answer / 答案</summary>at the café / the café / café / at the cafe / the cafe / cafe</details>
+  <details><summary>Answer / 答案</summary>at the café / the café / café</details>
 - Fill the gap / 填空: ___ we meet on Saturday? (Can / Am)
   <details><summary>Answer / 答案</summary>Can</details>
-- Find the missing word / 补上缺的词: Today is Monday. T___ is Tuesday.
+- Find the missing word / 补上缺的词: Today is Monday. ___ is Tuesday. (Tom…)
   <details><summary>Answer / 答案</summary>Tomorrow</details>
 - Say it, then write it / 先说再写: Suggest meeting tomorrow at noon. / 提议明天中午见面。
-  <details><summary>Answer / 答案</summary>Can we meet tomorrow at noon? / Let’s meet tomorrow at noon. / Can we meet at noon tomorrow? / Let’s meet at noon tomorrow.</details>
+  <details><summary>Answer / 答案</summary>Can we meet tomorrow at noon? / Let’s meet tomorrow at noon. / Can we meet at noon tomorrow?</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
 
 > When can we meet? I am free on Thursday evening. Let’s meet near the station at seven.
 
 - On which day is the speaker free? Answer in English. / 说话者星期几有空？请用英语回答。
-  <details><summary>Answer / 答案</summary>Thursday / on Thursday / Thursday evening / on Thursday evening</details>
+  <details><summary>Answer / 答案</summary>Thursday / on Thursday / Thursday evening</details>
 - Fill the gap / 填空: Let’s ___ at the bridge. (meet / meets)
   <details><summary>Answer / 答案</summary>meet</details>
 - Find the missing word / 补上缺的词: ___ can we meet? At the café. (Where / When)

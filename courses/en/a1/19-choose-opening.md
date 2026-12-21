@@ -2,7 +2,7 @@
 
 English A1, lesson 19 of 30. Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a1/19-choose-opening.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/19-choose-opening.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/19-choose-opening.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/19-choose-opening.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/19-choose-opening.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/19-choose-opening.html).
 
 ## Key sentence / 关键句
 
@@ -53,10 +53,10 @@ Use at for a time of day and on for a weekday. A plural weekday can show that th
 > On Monday the café opens at eight and closes at half past five.
 
 - At what time does the café close? Digits are fine. / 咖啡馆几点关门？可以用数字。
-  <details><summary>Answer / 答案</summary>5:30 / 17:30 / half past five / five thirty</details>
+  <details><summary>Answer / 答案</summary>5:30 / 17:30 / half past five</details>
 - Fill the gap / 填空: The café closes ___ noon.
   <details><summary>Answer / 答案</summary>at</details>
-- Find the missing word / 补上缺的词: Before noon we call this part of the day the m___.
+- Find the missing word / 补上缺的词: Before noon we call this part of the day the ___. (mo…)
   <details><summary>Answer / 答案</summary>morning</details>
 - Say it, then write it / 先说再写: Say the café opens at eight on Mondays. / 说咖啡馆在星期一八点开门。
   <details><summary>Answer / 答案</summary>The café opens at eight on Mondays. / On Mondays the cafe opens at eight.</details>
@@ -65,11 +65,11 @@ Use at for a time of day and on for a weekday. A plural weekday can show that th
 
 > The station is open every day. At the café, we open at noon on Saturdays.
 
-- Which weekday does the café mention? / 咖啡馆说的是每周哪一天？
+- Which day of the week does the café mention? / 咖啡馆说的是每周哪一天？
   <details><summary>Answer / 答案</summary>Saturday / Saturdays / on Saturdays</details>
 - Fill the gap / 填空: The station opens at six ___ Saturdays.
   <details><summary>Answer / 答案</summary>on</details>
-- Find the missing word / 补上缺的词: The café c___ at night; no one can go in.
+- Find the missing word / 补上缺的词: The café ___ at night; no one can go in. (cl…)
   <details><summary>Answer / 答案</summary>closes</details>
 - Say it, then write it / 先说再写: Say that the station closes at noon. / 说车站在中午十二点关门。
   <details><summary>Answer / 答案</summary>The station closes at noon. / The train station closes at noon.</details>

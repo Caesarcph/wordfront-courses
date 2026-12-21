@@ -2,7 +2,7 @@
 
 German A1, lesson 29 of 30. Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a1/29-send-postcard.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a1/29-send-postcard.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a1/29-send-postcard.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a1/29-send-postcard.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a1/29-send-postcard.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a1/29-send-postcard.html).
 
 ## Key sentence / 关键句
 
@@ -60,23 +60,23 @@ On a card to someone you know well, begin with Liebe plus the name for a woman a
 > Liebe Eva, wir sind am Meer. Das Wetter ist sehr schön und das Wasser ist warm. Liebe Grüße, Jan
 
 - What is the weather like? / 天气怎么样？
-  <details><summary>Answer / 答案</summary>schön / sehr schön / Das Wetter ist sehr schön / Das Wetter ist schön</details>
+  <details><summary>Answer / 答案</summary>schön / sehr schön / Das Wetter ist sehr schön</details>
 - Fill the gap / 填空: ___ Paul, die Reise ist schön. (Anrede für einen Mann)
   <details><summary>Answer / 答案</summary>Lieber</details>
 - Find the missing word / 补上缺的词: Wir schwimmen im ___. Das Wasser ist warm. (Me…)
   <details><summary>Answer / 答案</summary>Meer</details>
 - Say it, then write it / 先说再写: Begin a postcard to Anna and say that the weather is lovely. / 给安娜写明信片的开头，说天气很好。
-  <details><summary>Answer / 答案</summary>Liebe Anna, das Wetter ist schön. / Liebe Anna, das Wetter ist sehr schön. / Liebe Anna, das Wetter ist gut. / Hallo Anna, das Wetter ist schön.</details>
+  <details><summary>Answer / 答案</summary>Liebe Anna, das Wetter ist schön. / Liebe Anna, das Wetter ist sehr schön. / Liebe Anna, das Wetter ist gut.</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
 
 > Lieber Ben, ich schicke dir eine Postkarte vom Strand. Morgen fahren wir nach Kiel. Viele Grüße, Lea
 
 - Where is the postcard from? / 明信片是从哪里寄来的？
-  <details><summary>Answer / 答案</summary>vom Strand / Strand / von dem Strand / der Strand</details>
+  <details><summary>Answer / 答案</summary>vom Strand / Strand / von dem Strand</details>
 - Fill the gap / 填空: ___ Lena, das Meer ist warm. (Anrede für eine Frau)
   <details><summary>Answer / 答案</summary>Liebe</details>
 - Find the missing word / 补上缺的词: Ich schreibe eine ___ und schicke sie nach Wien. (Post…)
   <details><summary>Answer / 答案</summary>Postkarte</details>
 - Say it, then write it / 先说再写: Close a postcard with best wishes from Vienna. / 写明信片的结尾：来自维也纳的问候。
-  <details><summary>Answer / 答案</summary>Liebe Grüße aus Wien! / Viele Grüße aus Wien! / Herzliche Grüße aus Wien! / Schöne Grüße aus Wien!</details>
+  <details><summary>Answer / 答案</summary>Liebe Grüße aus Wien! / Viele Grüße aus Wien! / Herzliche Grüße aus Wien!</details>

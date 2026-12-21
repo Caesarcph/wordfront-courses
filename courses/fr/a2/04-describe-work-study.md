@@ -2,7 +2,7 @@
 
 French A2, lesson 4 of 30. Unit: People and places / 人与地方.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a2/04-describe-work-study.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a2/04-describe-work-study.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a2/04-describe-work-study.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a2/04-describe-work-study.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a2/04-describe-work-study.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a2/04-describe-work-study.html).
 
 ## Key sentence / 关键句
 
@@ -54,7 +54,7 @@ Use the present tense with depuis for something that started in the past and is 
 > Je suis infirmière. Je travaille à Lyon depuis trois ans et dans ce quartier depuis six mois.
 
 - How long has the speaker been working in this neighbourhood? / 说话者在这个街区工作多久了？
-  <details><summary>Answer / 答案</summary>six mois / depuis six mois</details>
+  <details><summary>Answer / 答案</summary>six mois / depuis six mois / 6 mois</details>
 - Fill the gap / 填空: Je travaille ici ___ deux ans et je travaille toujours ici aujourd’hui. (depuis ou pour ?)
   <details><summary>Answer / 答案</summary>depuis</details>
 - Find the missing word / 补上缺的词: Un an, c’est douze ___.

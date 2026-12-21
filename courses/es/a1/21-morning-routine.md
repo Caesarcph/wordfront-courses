@@ -2,7 +2,7 @@
 
 Spanish A1, lesson 21 of 30. Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a1/21-morning-routine.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a1/21-morning-routine.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a1/21-morning-routine.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a1/21-morning-routine.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a1/21-morning-routine.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a1/21-morning-routine.html).
 
 ## Key sentence / 关键句
 
@@ -60,7 +60,7 @@ despertarse 和 vestirse 变位时词干会变化：me despierto、me visto。
 > Por la mañana, me despierto a las ocho y me levanto. Después, desayuno.
 
 - At what time does the speaker wake up? Write the time in Spanish; digits are fine too. / 说话的人几点醒来？用西语写出钟点，也可以写数字。
-  <details><summary>Answer / 答案</summary>a las ocho / las ocho / ocho / 8 / a las 8 / las 8</details>
+  <details><summary>Answer / 答案</summary>a las ocho / las ocho / ocho</details>
 - Fill the gap / 填空: Tú ___ levantas temprano. (me, te o se)
   <details><summary>Answer / 答案</summary>te</details>
 - Find the missing word / 补上缺的词: Me levanto ___ por la mañana. (temprano o puente)

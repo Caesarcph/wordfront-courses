@@ -2,7 +2,7 @@
 
 French A1, lesson 19 of 30. Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a1/19-choose-opening.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a1/19-choose-opening.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a1/19-choose-opening.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a1/19-choose-opening.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a1/19-choose-opening.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a1/19-choose-opening.html).
 
 ## Key sentence / 关键句
 
@@ -53,10 +53,10 @@ Put à before the opening or closing time. Le plus a weekday gives a recurring d
 > Le lundi, le café ouvre à huit heures et ferme à cinq heures et demie du soir.
 
 - At what time does the café close? Digits are fine. / 咖啡馆几点关门？可以用数字。
-  <details><summary>Answer / 答案</summary>5:30 / 17:30 / 17 h 30 / cinq heures et demie / cinq heures et demie du soir</details>
+  <details><summary>Answer / 答案</summary>5:30 / 17:30 / 17 h 30</details>
 - Fill the gap / 填空: La gare ferme ___ midi.
   <details><summary>Answer / 答案</summary>à</details>
-- Find the missing word / 补上缺的词: Avant midi, c’est le m___.
+- Find the missing word / 补上缺的词: Avant midi, c’est le ___. (ma…)
   <details><summary>Answer / 答案</summary>matin</details>
 - Say it, then write it / 先说再写: Say the café opens at eight on Mondays. / 说咖啡馆在星期一八点开门。
   <details><summary>Answer / 答案</summary>Le café ouvre à huit heures le lundi. / Le lundi, le café ouvre à huit heures.</details>
@@ -65,11 +65,11 @@ Put à before the opening or closing time. Le plus a weekday gives a recurring d
 
 > La gare est ouverte tous les jours. Au café, nous ouvrons à midi le samedi.
 
-- Which weekday does the café mention? / 咖啡馆说的是每周哪一天？
+- Which day of the week does the café mention? / 咖啡馆说的是每周哪一天？
   <details><summary>Answer / 答案</summary>samedi / le samedi</details>
 - Fill the gap / 填空: Le café ferme tôt ___ samedi. (chaque semaine)
   <details><summary>Answer / 答案</summary>le</details>
-- Find the missing word / 补上缺的词: Le café f___ le soir ; personne ne peut entrer.
+- Find the missing word / 补上缺的词: Le café ___ le soir ; personne ne peut entrer. (fe…)
   <details><summary>Answer / 答案</summary>ferme</details>
 - Say it, then write it / 先说再写: Say that the station closes at noon. / 说车站在中午十二点关门。
   <details><summary>Answer / 答案</summary>La gare ferme à midi.</details>

@@ -2,7 +2,7 @@
 
 French A2, lesson 27 of 30. Unit: Stories and plans / 经历与打算.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a2/27-explain-reasons.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a2/27-explain-reasons.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a2/27-explain-reasons.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a2/27-explain-reasons.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a2/27-explain-reasons.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a2/27-explain-reasons.html).
 
 ## Key sentence / 关键句
 
@@ -52,7 +52,7 @@ Introduce an opinion with je pense que or je trouve que, followed by a subject a
 > — Pourquoi tu préfères cette bibliothèque ? — Parce qu’elle est calme. Je n’aime pas étudier au café, car il est trop bruyant.
 
 - Why does the speaker prefer this library? / 说话者为什么更喜欢这家图书馆？
-  <details><summary>Answer / 答案</summary>Parce qu’elle est calme / Elle est calme / elle est calme / calme</details>
+  <details><summary>Answer / 答案</summary>Parce qu’elle est calme / Elle est calme / elle est calme</details>
 - Fill the gap / 填空: Je pense ___ cette bibliothèque est plus calme.
   <details><summary>Answer / 答案</summary>que</details>
 - Find the missing word / 补上缺的词: — ___ tu préfères cette bibliothèque ? — Parce qu’elle est calme.

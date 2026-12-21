@@ -2,7 +2,7 @@
 
 English A1, lesson 11 of 30. Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a1/11-order-drink.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/11-order-drink.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/11-order-drink.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/11-order-drink.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/11-order-drink.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/11-order-drink.html).
 
 ## Key sentence / 关键句
 
@@ -51,7 +51,7 @@ a cup 和饮料之间要加 of。I like tea 说的是喜好，I’d like tea 才
 
 > Tea for Jo. I would like water, please.
 
-- Which drink does the speaker order? Give its English name. / 说话者点了哪种饮料？请用英语写。
+- What does the speaker want to drink? Answer in English. / 说话者自己想喝什么？请用英语写。
   <details><summary>Answer / 答案</summary>water / some water</details>
 - Fill the gap / 填空: I would like a cup ___ coffee.
   <details><summary>Answer / 答案</summary>of</details>
@@ -64,7 +64,7 @@ a cup 和饮料之间要加 of。I like tea 说的是喜好，I’d like tea 才
 
 > Coffee for Kim. I’d like tea, please.
 
-- Which drink does the speaker order? Give its English name. / 说话者点了哪种饮料？请用英语写。
+- What does the speaker want to drink? Answer in English. / 说话者自己想喝什么？请用英语写。
   <details><summary>Answer / 答案</summary>tea / some tea</details>
 - Fill the gap / 填空: I would ___ a glass of milk, please.
   <details><summary>Answer / 答案</summary>like</details>

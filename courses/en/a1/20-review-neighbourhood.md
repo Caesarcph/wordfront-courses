@@ -2,7 +2,7 @@
 
 English A1, lesson 20 of 30 (review / 复习课). Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a1/20-review-neighbourhood.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/20-review-neighbourhood.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/20-review-neighbourhood.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/20-review-neighbourhood.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/20-review-neighbourhood.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/20-review-neighbourhood.html).
 
 ## Key sentence / 关键句
 
@@ -56,9 +56,9 @@ Start directions with the base verb. After Turn left or Turn right, at introduce
 
 - Which way should you turn at the station? / 在车站应该往哪边转？
   <details><summary>Answer / 答案</summary>right / to the right</details>
-- Fill the gap / 填空: On this street, ___ right at the house. (turn)
+- Fill the gap / 填空: On this street, ___ right at the house. (turns / turn)
   <details><summary>Answer / 答案</summary>turn</details>
-- Find the missing word / 补上缺的词: I live n___ the station, a minute away.
+- Find the missing word / 补上缺的词: I live ___ the station, a minute away. (ne…)
   <details><summary>Answer / 答案</summary>near</details>
 - Say it, then write it / 先说再写: Say you live in an apartment near the bridge. / 说你住在桥附近的一套公寓里。
   <details><summary>Answer / 答案</summary>I live in an apartment near the bridge.</details>
@@ -68,10 +68,10 @@ Start directions with the base verb. After Turn left or Turn right, at introduce
 > On Saturday the café opens at noon. It closes at a quarter past six.
 
 - At what time does the café close? Digits are fine. / 咖啡馆几点关门？可以用数字。
-  <details><summary>Answer / 答案</summary>6:15 / 18:15 / a quarter past six / six fifteen</details>
+  <details><summary>Answer / 答案</summary>6:15 / 18:15 / a quarter past six</details>
 - Fill the gap / 填空: The café opens ___ eight in the morning.
   <details><summary>Answer / 答案</summary>at</details>
-- Find the missing word / 补上缺的词: At twelve at night it is m___.
+- Find the missing word / 补上缺的词: At twelve at night it is ___. (mi…)
   <details><summary>Answer / 答案</summary>midnight</details>
 - Say it, then write it / 先说再写: Say it is seven thirty. / 说现在是七点半。
   <details><summary>Answer / 答案</summary>It is half past seven. / It’s half past seven. / It is seven thirty.</details>

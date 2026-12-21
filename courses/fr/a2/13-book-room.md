@@ -2,7 +2,7 @@
 
 French A2, lesson 13 of 30. Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a2/13-book-room.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a2/13-book-room.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a2/13-book-room.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a2/13-book-room.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a2/13-book-room.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a2/13-book-room.html).
 
 ## Key sentence / 关键句
 
@@ -52,7 +52,7 @@ Use the conditional je voudrais followed by an infinitive to say politely what y
 > — Bonjour, je voudrais réserver une chambre pour trois nuits. — Pour quand ? — Pour vendredi soir.
 
 - How many nights would the guest like to book? / 客人想预订几晚？
-  <details><summary>Answer / 答案</summary>trois nuits / pour trois nuits / trois / 3 nuits / 3</details>
+  <details><summary>Answer / 答案</summary>trois nuits / pour trois nuits / trois</details>
 - Fill the gap / 填空: Je ___ réserver une chambre pour deux nuits. (vouloir au conditionnel)
   <details><summary>Answer / 答案</summary>voudrais</details>
 - Find the missing word / 补上缺的词: Je voudrais une ___ avec deux lits. (ch…)
@@ -65,7 +65,7 @@ Use the conditional je voudrais followed by an infinitive to say politely what y
 > — Est-ce que je pourrais avoir une chambre avec deux lits pour une nuit ? — Oui, nous avons une chambre disponible avec deux lits.
 
 - How many beds are in the available room? / 空房里有几张床？
-  <details><summary>Answer / 答案</summary>deux lits / deux / 2 lits / 2</details>
+  <details><summary>Answer / 答案</summary>deux lits / deux / 2 lits</details>
 - Fill the gap / 填空: Est-ce que je ___ avoir cette chambre pour une nuit ? (pouvoir au conditionnel)
   <details><summary>Answer / 答案</summary>pourrais</details>
 - Find the missing word / 补上缺的词: Vous avez une chambre ___ pour ce soir ? (d…)

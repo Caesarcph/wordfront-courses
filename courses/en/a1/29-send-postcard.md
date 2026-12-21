@@ -2,7 +2,7 @@
 
 English A1, lesson 29 of 30. Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a1/29-send-postcard.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/29-send-postcard.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/29-send-postcard.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/29-send-postcard.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/29-send-postcard.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/29-send-postcard.html).
 
 ## Key sentence / 关键句
 
@@ -53,13 +53,13 @@ To say what a place has, use There is with one thing and There are with more tha
 > Dear Ben, I am on a trip in Canada. The weather is sunny and there is a beautiful beach near the town. See you soon! Mia
 
 - How is the weather? Answer in English. / 天气怎么样？请用英语回答。
-  <details><summary>Answer / 答案</summary>sunny / it is sunny / it’s sunny / the weather is sunny</details>
+  <details><summary>Answer / 答案</summary>sunny / it is sunny / it’s sunny</details>
 - Fill the gap / 填空: There ___ a park near the beach. (is / are)
   <details><summary>Answer / 答案</summary>is</details>
-- Find the missing word / 补上缺的词: I am on a trip in Japan. I send a p___ to my family.
+- Find the missing word / 补上缺的词: I am on a trip in Japan. I send a ___ to my family. (post…)
   <details><summary>Answer / 答案</summary>postcard</details>
 - Say it, then write it / 先说再写: Write that the weather is sunny. / 写一句话，说天气晴朗。
-  <details><summary>Answer / 答案</summary>The weather is sunny. / It is sunny. / It’s sunny. / The weather is sunny here.</details>
+  <details><summary>Answer / 答案</summary>The weather is sunny. / It is sunny. / It’s sunny.</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
 
@@ -69,7 +69,7 @@ To say what a place has, use There is with one thing and There are with more tha
   <details><summary>Answer / 答案</summary>to the beach / the beach / beach</details>
 - Fill the gap / 填空: There ___ two cafés near the station. (is / are)
   <details><summary>Answer / 答案</summary>are</details>
-- Find the missing word / 补上缺的词: D___ Sam, I am in Canada. See you soon! Kit
+- Find the missing word / 补上缺的词: ___ Sam, I am in Canada. See you soon! Kit (De…)
   <details><summary>Answer / 答案</summary>Dear</details>
 - Say it, then write it / 先说再写: Say you are going to send a postcard. / 说你打算寄一张明信片。
   <details><summary>Answer / 答案</summary>I am going to send a postcard. / I’m going to send a postcard.</details>

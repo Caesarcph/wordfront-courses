@@ -2,7 +2,7 @@
 
 French A1, lesson 14 of 30. Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a1/14-confirm-price.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a1/14-confirm-price.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a1/14-confirm-price.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a1/14-confirm-price.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a1/14-confirm-price.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a1/14-confirm-price.html).
 
 ## Key sentence / 关键句
 
@@ -57,7 +57,7 @@ coûte 与 coûtent 的读音一样，写时要看主语是单数还是复数。
 > La salade, c’est combien ? La soupe coûte trois euros et la salade coûte cinq euros.
 
 - What price is quoted for the food in the question? You can write a number. / 所问食物的价格是多少？可以写数字。
-  <details><summary>Answer / 答案</summary>cinq / 5 / cinq euros / 5 euros</details>
+  <details><summary>Answer / 答案</summary>cinq / 5 / cinq euros</details>
 - Fill the gap / 填空: Le pain ___ deux euros. (coûter)
   <details><summary>Answer / 答案</summary>coûte</details>
 - Find the missing word / 补上缺的词: Je paie en ___, avec des pièces.
@@ -70,10 +70,10 @@ coûte 与 coûtent 的读音一样，写时要看主语是单数还是复数。
 > Quel est le prix du sandwich ? Le sandwich coûte sept euros. La soupe est à quatre euros.
 
 - What price is quoted for the food in the question? You can write a number. / 所问食物的价格是多少？可以写数字。
-  <details><summary>Answer / 答案</summary>sept / 7 / sept euros / 7 euros</details>
+  <details><summary>Answer / 答案</summary>sept / 7 / sept euros</details>
 - Fill the gap / 填空: Deux soupes ___ six euros. (coûter)
   <details><summary>Answer / 答案</summary>coûtent</details>
-- Find the missing word / 补上缺的词: La m___, c’est ce qu’on me rend après le paiement.
+- Find the missing word / 补上缺的词: La ___, c’est ce qu’on me rend après le paiement. (mo…)
   <details><summary>Answer / 答案</summary>monnaie</details>
 - Say it, then write it / 先说再写: Say that two sandwiches cost ten euros. / 说两个三明治要十欧元。
   <details><summary>Answer / 答案</summary>Deux sandwichs coûtent dix euros. / Deux sandwichs sont à dix euros.</details>

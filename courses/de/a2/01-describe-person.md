@@ -2,7 +2,7 @@
 
 German A2, lesson 1 of 30. Unit: People and places / 人与地方.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a2/01-describe-person.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a2/01-describe-person.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a2/01-describe-person.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a2/01-describe-person.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a2/01-describe-person.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a2/01-describe-person.html).
 
 ## Key sentence / 关键句
 
@@ -62,7 +62,7 @@ When you describe someone with sein and an adjective, the adjective has no endin
 > Mein Bruder heißt Paul. Er ist groß und freundlich. Er hat kurze Haare und braune Augen.
 
 - What colour are Paul’s eyes? / 保罗的眼睛是什么颜色的？
-  <details><summary>Answer / 答案</summary>braun / braune Augen / Seine Augen sind braun. / Er hat braune Augen.</details>
+  <details><summary>Answer / 答案</summary>braun / braune Augen / Seine Augen sind braun.</details>
 - Fill the gap / 填空: Meine Schwester hat ___ Haare. (kurz)
   <details><summary>Answer / 答案</summary>kurze</details>
 - Find the missing word / 补上缺的词: Mein Bruder hat blaue ___. (Au…)
@@ -76,7 +76,7 @@ When you describe someone with sein and an adjective, the adjective has no endin
 
 - Which teacher has long hair? / 哪位老师留着长发？
   <details><summary>Answer / 答案</summary>Herr Bauer / Bauer / Herr Bauer hat lange Haare.</details>
-- Fill the gap / 填空: Die Augen von Herrn Klein sind ___. (blau)
+- Fill the gap / 填空: Die Augen von Herrn Klein sind ___. (blaue / blau)
   <details><summary>Answer / 答案</summary>blau</details>
 - Find the missing word / 补上缺的词: Meine Haare sind nicht kurz. Sie sind ___. (la…)
   <details><summary>Answer / 答案</summary>lang</details>

@@ -2,7 +2,7 @@
 
 Spanish A2, lesson 28 of 30. Unit: Stories and plans / 经历与打算.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a2/28-thank-apologize.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a2/28-thank-apologize.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a2/28-thank-apologize.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a2/28-thank-apologize.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a2/28-thank-apologize.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a2/28-thank-apologize.html).
 
 ## Key sentence / 关键句
 
@@ -60,7 +60,7 @@ To say thank you, use gracias por followed by a noun or an infinitive. To apolog
 > —Gracias por encontrar mi mochila, Ana. —De nada, Luis. Estaba en la entrada de la oficina.
 
 - What did Ana find? Answer in Spanish. / 安娜找到了什么？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>mochila / mi mochila / la mochila / una mochila / la mochila de Luis</details>
+  <details><summary>Answer / 答案</summary>mochila / mi mochila / la mochila</details>
 - Fill the gap / 填空: Gracias ___ encontrar mi mochila. (por o para)
   <details><summary>Answer / 答案</summary>por</details>
 - Find the missing word / 补上缺的词: —Muchas gracias por el café. —De ___. (nada o ayuda)
@@ -79,4 +79,4 @@ To say thank you, use gracias por followed by a noun or an infinitive. To apolog
 - Find the missing word / 补上缺的词: —Perdona por el retraso. —No ___ nada. (pasa o cuesta)
   <details><summary>Answer / 答案</summary>pasa</details>
 - Say it, then write it / 先说再写: Write a short dialogue: one person apologises for being late and the other says it’s okay. / 写一段简短的对话：一个人为迟到道歉，另一个人说没关系。
-  <details><summary>Answer / 答案</summary>—Siento llegar tarde. —No pasa nada. / —Perdona por el retraso. —No pasa nada. / —Perdona por llegar tarde. —No pasa nada. / Siento llegar tarde. No pasa nada. / Perdona por el retraso. No pasa nada. / Perdona por llegar tarde. No pasa nada.</details>
+  <details><summary>Answer / 答案</summary>—Siento llegar tarde. —No pasa nada. / —Perdona por el retraso. —No pasa nada. / —Perdona por llegar tarde. —No pasa nada.</details>

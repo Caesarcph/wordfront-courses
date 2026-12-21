@@ -2,7 +2,7 @@
 
 Spanish B1, lesson 28 of 30. Unit: Opinions and arguments / 观点与论证.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/b1/28-build-argument.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/b1/28-build-argument.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/b1/28-build-argument.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/b1/28-build-argument.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/b1/28-build-argument.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/b1/28-build-argument.html).
 
 ## Key sentence / 关键句
 
@@ -76,7 +76,7 @@ Use en primer lugar to introduce your first reason and además to add another on
 —En primer lugar, dos compañeros tienen una cita médica por la mañana. Además, el cliente llega al mediodía. Por lo tanto, es mejor hacer la reunión por la tarde.
 
 - What time of day does the speaker think is better for the meeting? Answer in Spanish. / 说话人认为一天中什么时候开会更好？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>por la tarde / la tarde / Por la tarde / Por la tarde.</details>
+  <details><summary>Answer / 答案</summary>por la tarde / la tarde / Por la tarde</details>
 - Fill the gap / 填空: El cliente llega al mediodía. Por lo ___, es mejor hacer la reunión por la tarde. (tanto o eso)
   <details><summary>Answer / 答案</summary>tanto</details>
 - Find the missing word / 补上缺的词: Después de escuchar todas las razones, llegamos a una ___: es mejor cambiar el horario. (conclusión o argumento)

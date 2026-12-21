@@ -2,7 +2,7 @@
 
 French A2, lesson 29 of 30. Unit: Stories and plans / 经历与打算.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a2/29-write-email.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a2/29-write-email.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a2/29-write-email.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a2/29-write-email.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a2/29-write-email.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a2/29-write-email.html).
 
 ## Key sentence / 关键句
 

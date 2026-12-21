@@ -2,7 +2,7 @@
 
 French A1, lesson 18 of 30. Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a1/18-read-time.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a1/18-read-time.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a1/18-read-time.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a1/18-read-time.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a1/18-read-time.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a1/18-read-time.html).
 
 ## Key sentence / 关键句
 
@@ -51,10 +51,10 @@ il est 与后面钟点的数量无关；报两点也说 il est deux heures。
 > Trois heures ? Non, il est trois heures et quart.
 
 - What is the last time given? Digits are fine. / 最后报出的时间是几点？可以用数字。
-  <details><summary>Answer / 答案</summary>3:15 / 3 h 15 / trois heures et quart / trois heures quinze</details>
+  <details><summary>Answer / 答案</summary>3:15 / 3 h 15 / trois heures et quart</details>
 - Fill the gap / 填空: À une ___ et quart, je suis à la gare.
   <details><summary>Answer / 答案</summary>heure</details>
-- Find the missing word / 补上缺的词: Douze heures en journée, c’est m___.
+- Find the missing word / 补上缺的词: Douze heures en journée, c’est ___. (mi…)
   <details><summary>Answer / 答案</summary>midi</details>
 - Say it, then write it / 先说再写: Say it is eight thirty. / 说现在是八点半。
   <details><summary>Answer / 答案</summary>Il est huit heures et demie. / Il est huit heures trente.</details>
@@ -64,10 +64,10 @@ il est 与后面钟点的数量无关；报两点也说 il est deux heures。
 > Deux heures ? Non, regarde. Il est deux heures et demie.
 
 - What is the last time given? Digits are fine. / 最后报出的时间是几点？可以用数字。
-  <details><summary>Answer / 答案</summary>2:30 / 2 h 30 / deux heures et demie / deux heures trente</details>
+  <details><summary>Answer / 答案</summary>2:30 / 2 h 30 / deux heures et demie</details>
 - Fill the gap / 填空: Il est quatre heures et ___. (4 h 30)
   <details><summary>Answer / 答案</summary>demie</details>
-- Find the missing word / 补上缺的词: Une heure dure soixante m___.
+- Find the missing word / 补上缺的词: Une heure dure soixante ___. (mi…)
   <details><summary>Answer / 答案</summary>minutes</details>
 - Say it, then write it / 先说再写: Say it is four fifteen. / 说现在是四点一刻。
   <details><summary>Answer / 答案</summary>Il est quatre heures et quart. / Il est quatre heures quinze.</details>

@@ -2,7 +2,7 @@
 
 English A2, lesson 5 of 30 (review / 复习课). Unit: People and places / 人与地方.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a2/05-review-people.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a2/05-review-people.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a2/05-review-people.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a2/05-review-people.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a2/05-review-people.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a2/05-review-people.html).
 
 ## Key sentence / 关键句
 
@@ -55,7 +55,7 @@ Use the present perfect for work or study that started in the past and continues
 > My sister Mia is tall and has curly brown hair. She has worked at the hospital for two years. There’s a café near the hospital. We usually meet there after work.
 
 - Where do Mia and the speaker usually meet after work? Answer in English. / 米娅和说话者下班后通常在哪里见面？请用英语回答。
-  <details><summary>Answer / 答案</summary>a café / the café / café / at a café / at the café / a café near the hospital / at the café near the hospital / at a café near the hospital / a cafe / the cafe / cafe / at a cafe / at the cafe / a cafe near the hospital / at the cafe near the hospital / at a cafe near the hospital</details>
+  <details><summary>Answer / 答案</summary>a café / the café / café</details>
 - Fill the gap / 填空: Mia has worked at the hospital ___ two years. (for / since)
   <details><summary>Answer / 答案</summary>for</details>
 - Find the missing word / 补上缺的词: Mia has ___ brown hair. (curly / friendly)
@@ -68,7 +68,7 @@ Use the present perfect for work or study that started in the past and continues
 > My friend Leo is a shy student. He has studied English since 2024. There are two libraries in his town, but he usually studies at a café near the river.
 
 - What year did Leo start studying English? Just write the year. / 利奥从哪一年开始学习英语？写出年份即可。
-  <details><summary>Answer / 答案</summary>2024</details>
+  <details><summary>Answer / 答案</summary>2024 / twenty twenty-four / twenty twenty four</details>
 - Fill the gap / 填空: Leo has studied English ___ 2024. (for / since)
   <details><summary>Answer / 答案</summary>since</details>
 - Find the missing word / 补上缺的词: My sister is a nurse. She works at a ___. (hospital / library)

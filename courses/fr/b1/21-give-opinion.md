@@ -2,7 +2,7 @@
 
 French B1, lesson 21 of 30. Unit: Opinions and arguments / 观点与论证.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/b1/21-give-opinion.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/b1/21-give-opinion.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/b1/21-give-opinion.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/b1/21-give-opinion.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/b1/21-give-opinion.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/b1/21-give-opinion.html).
 
 ## Key sentence / 关键句
 
@@ -59,7 +59,7 @@ Use à mon avis to introduce your opinion and parce que or car to give a brief r
 > À mon avis, le train a un avantage : on peut travailler pendant le trajet. Je ne pense pas que la voiture soit plus rapide car il y a beaucoup de circulation le matin.
 
 - What advantage of travelling by train does the speaker mention? / 说话人认为，坐火车有什么好处？
-  <details><summary>Answer / 答案</summary>on peut travailler pendant le trajet / travailler pendant le trajet / on peut travailler / travailler</details>
+  <details><summary>Answer / 答案</summary>on peut travailler pendant le trajet / travailler pendant le trajet / on peut travailler</details>
 - Fill the gap / 填空: Je ne pense pas que la voiture ___ plus rapide que le train. (être au subjonctif présent)
   <details><summary>Answer / 答案</summary>soit</details>
 - Find the missing word / 补上缺的词: Le train a un ___ : on peut lire pendant le trajet. (a…)

@@ -2,7 +2,7 @@
 
 English A2, lesson 9 of 30. Unit: People and places / 人与地方.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a2/09-see-doctor.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a2/09-see-doctor.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a2/09-see-doctor.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a2/09-see-doctor.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a2/09-see-doctor.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a2/09-see-doctor.html).
 
 ## Key sentence / 关键句
 
@@ -69,7 +69,7 @@ Doctor: No. Stay home, drink water and rest.
 Parent: Her stomach is fine now, but her right ear hurts. She has a headache, too.
 
 - Which ear hurts? / 女儿的哪只耳朵疼？
-  <details><summary>Answer / 答案</summary>right / right ear / her right ear / the right ear</details>
+  <details><summary>Answer / 答案</summary>right / right ear / her right ear</details>
 - Fill the gap / 填空: My stomach ___ after I drink coffee. (hurt)
   <details><summary>Answer / 答案</summary>hurts</details>
 - Find the missing word / 补上缺的词: I hear with my two ___. (e)

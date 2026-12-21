@@ -2,7 +2,7 @@
 
 Spanish A1, lesson 28 of 30. Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a1/28-simple-opinion.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a1/28-simple-opinion.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a1/28-simple-opinion.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a1/28-simple-opinion.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a1/28-simple-opinion.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a1/28-simple-opinion.html).
 
 ## Key sentence / 关键句
 
@@ -61,7 +61,7 @@ Give an opinion with creo que and a sentence. The adjective agrees with the noun
 > Me gusta la película. Creo que es muy bonita y no es difícil.
 
 - Does the speaker find the film pretty or boring? Give the Spanish adjective used. / 说话的人觉得这部电影漂亮还是无聊？写出原文中的西语形容词。
-  <details><summary>Answer / 答案</summary>bonita / muy bonita / es muy bonita / es bonita</details>
+  <details><summary>Answer / 答案</summary>bonita / muy bonita / es muy bonita</details>
 - Fill the gap / 填空: La clase es ___. (aburrido o aburrida)
   <details><summary>Answer / 答案</summary>aburrida</details>
 - Find the missing word / 补上缺的词: El español no es difícil: es ___. (fácil o ayer)

@@ -6,12 +6,16 @@ Four language courses, free to read and hear: **French, English, Spanish and Ger
 
 **[Study on the website](https://caesarcph.github.io/wordfront-courses/)** to hear every line, check your answers and keep a review schedule. Or read the lessons right here on GitHub.
 
+[![The home page: four covers, one per course, each with a first sentence to play](.github/images/home-en.png)](https://caesarcph.github.io/wordfront-courses/)
+
 | Course | Lessons | Read here | Study on the site |
 |---|---|---|---|
 | Français (French) | 90, A1 to B1 | [courses/fr](courses/fr/README.md) | [open](https://caesarcph.github.io/wordfront-courses/fr/) |
 | English | 90, A1 to B1 | [courses/en](courses/en/README.md) | [open](https://caesarcph.github.io/wordfront-courses/en/) |
 | Español (Spanish) | 90, A1 to B1 | [courses/es](courses/es/README.md) | [open](https://caesarcph.github.io/wordfront-courses/es/) |
 | Deutsch (German) | 90, A1 to B1 | [courses/de](courses/de/README.md) | [open](https://caesarcph.github.io/wordfront-courses/de/) |
+
+The site is written in five languages, each at its own address: [English](https://caesarcph.github.io/wordfront-courses/), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/), [Español](https://caesarcph.github.io/wordfront-courses/from-es/), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/).
 
 In total: 360 lessons, about 2,000 words and 3,800 recordings. Every lesson is explained in English, Chinese, French, Spanish and German. The Markdown files here show English and Chinese; the website shows all five.
 
@@ -21,6 +25,8 @@ In total: 360 lessons, about 2,000 words and 3,800 recordings. Every lesson is e
 - **Six to eight words**, each with its pronunciation, its meaning and an example.
 - **One point of grammar**: the rule, the pattern, a table where it helps, and the mistake to avoid.
 - **Two rounds of practice**: listen to a short passage, fill a gap, find a missing word, then say and write a line of your own. The second round moves the same language into a new situation.
+
+[![A lesson page: the key sentence taken apart, then the words](.github/images/lesson-en.png)](https://caesarcph.github.io/wordfront-courses/fr/a1/02-introduce-name.html)
 
 Every fifth lesson is a review. It brings back the words and grammar of the four before it in new sentences.
 
@@ -58,7 +64,7 @@ You need Node 20 or later and nothing else.
 node tools/build.mjs
 ```
 
-This rebuilds `courses/`, the pages in `docs/` and the Anki lists from `data/`. Set the site and repository addresses in `tools/site.config.json`. `tools/export-from-game.mjs` refreshes `data/` and the recordings from the game's source, which is private, so only the maintainers can run it.
+This rebuilds `courses/`, the pages in `docs/` and the Anki lists from `data/`. Set the site and repository addresses in `tools/site.config.json`. The pictures that shared links show are drawn by `tools/share-images.mjs`, which needs Chrome or Edge; run it only when a title or the design changes. `tools/export-from-game.mjs` refreshes `data/` and the recordings from the game's source, which is private, so only the maintainers can run it.
 
 ## Found a mistake?
 
@@ -70,6 +76,7 @@ Known limits:
 - Four French A2 recordings in [lesson 18, the recipe lesson](courses/fr/a2/18-follow-recipe.md), are due to be re-recorded.
 - English spelling is not yet consistent: most lessons use American spelling, a few use British.
 - Nothing here checks your pronunciation or marks free writing.
+- The site stops at B1. In the game the same courses go on to C2.
 
 ## Licence
 

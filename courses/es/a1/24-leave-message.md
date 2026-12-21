@@ -2,7 +2,7 @@
 
 Spanish A1, lesson 24 of 30. Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a1/24-leave-message.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a1/24-leave-message.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a1/24-leave-message.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a1/24-leave-message.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a1/24-leave-message.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a1/24-leave-message.html).
 
 ## Key sentence / 关键句
 
@@ -73,7 +73,7 @@ Regular -ar verbs end in -o for yo, -as for tú and -a for él or ella. The pres
 > Mensaje para Eva: Hugo llega mañana a las ocho de la noche. Te llama después.
 
 - At what time does Hugo arrive tomorrow? Write the time in Spanish; digits are fine too. / 雨果明天几点到？用西语写出钟点，也可以写数字。
-  <details><summary>Answer / 答案</summary>a las ocho / las ocho / ocho / a las ocho de la noche / 8 / a las 8 / las 8</details>
+  <details><summary>Answer / 答案</summary>a las ocho / las ocho / ocho</details>
 - Fill the gap / 填空: Yo ___ un mensaje para Rita. (dejo o deja)
   <details><summary>Answer / 答案</summary>dejo</details>
 - Find the missing word / 补上缺的词: No puedo hablar ___; te llamo después. (ahora o hora)

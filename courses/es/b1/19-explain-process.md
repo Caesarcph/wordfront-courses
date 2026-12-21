@@ -2,7 +2,7 @@
 
 Spanish B1, lesson 19 of 30. Unit: Sorting things out / 解决问题.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/b1/19-explain-process.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/b1/19-explain-process.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/b1/19-explain-process.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/b1/19-explain-process.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/b1/19-explain-process.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/b1/19-explain-process.html).
 
 ## Key sentence / 关键句
 
@@ -76,7 +76,7 @@ se 不变，但动词要变。即使复数名词放在动词后面，也要用�
 > En casa hacemos postales con fotos de nuestros viajes. Primero se cortan las fotos. Luego se pegan en papel blanco. Al final se escribe un mensaje al lado de cada foto.
 
 - What colour paper are the photos glued onto? Answer in Spanish. / 照片贴在什么颜色的纸上？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>blanco / papel blanco / en papel blanco / de color blanco</details>
+  <details><summary>Answer / 答案</summary>blanco / papel blanco / en papel blanco</details>
 - Fill the gap / 填空: Luego se ___ las fotos en papel blanco. (pega o pegan)
   <details><summary>Answer / 答案</summary>pegan</details>
 - Find the missing word / 补上缺的词: Para hacer la postal, hay que ___ la foto en el papel. (pegar o vender)

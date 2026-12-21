@@ -2,7 +2,7 @@
 
 German A2, lesson 21 of 30. Unit: Stories and plans / 经历与打算.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a2/21-narrate-day-out.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a2/21-narrate-day-out.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a2/21-narrate-day-out.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a2/21-narrate-day-out.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a2/21-narrate-day-out.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a2/21-narrate-day-out.html).
 
 ## Key sentence / 关键句
 
@@ -62,7 +62,7 @@ To describe past journeys from one place to another, form the Perfekt of verbs l
 > Am Samstag haben wir einen Ausflug gemacht. Zuerst sind wir zum See gefahren. Dann sind wir durch den Wald gewandert. Danach sind wir ins Café gegangen.
 
 - Where did they go after their hike? / 他们徒步之后去了哪里？
-  <details><summary>Answer / 答案</summary>ins Café / Café / das Café / in das Café</details>
+  <details><summary>Answer / 答案</summary>ins Café / Café / das Café</details>
 - Fill the gap / 填空: Zuerst ___ ich mit dem Bus zum See gefahren. (sein)
   <details><summary>Answer / 答案</summary>bin</details>
 - Find the missing word / 补上缺的词: Am Sonntag haben wir einen ___ zum See gemacht. (Aus…)

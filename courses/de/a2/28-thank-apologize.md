@@ -2,7 +2,7 @@
 
 German A2, lesson 28 of 30. Unit: Stories and plans / 经历与打算.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a2/28-thank-apologize.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a2/28-thank-apologize.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a2/28-thank-apologize.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a2/28-thank-apologize.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a2/28-thank-apologize.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a2/28-thank-apologize.html).
 
 ## Key sentence / 关键句
 
@@ -60,7 +60,7 @@ für 后的阳性单数定冠词要从 der 变成 den。注意 dass 前要加逗
 > Hallo Anna, danke für das Geschenk! Das Buch ist sehr interessant. – Gern geschehen!
 
 - What did Anna give as a gift? / 安娜送了什么礼物？
-  <details><summary>Answer / 答案</summary>das Buch / Das Buch / Buch / ein Buch</details>
+  <details><summary>Answer / 答案</summary>das Buch / Das Buch / Buch</details>
 - Fill the gap / 填空: Danke für ___ Tipp! (der Tipp)
   <details><summary>Answer / 答案</summary>den</details>
 - Find the missing word / 补上缺的词: Danke für das Buch! – Gern ___! (ge…)
@@ -73,7 +73,7 @@ für 后的阳性单数定冠词要从 der 变成 den。注意 dass 前要加逗
 > Es tut mir leid, dass ich zu spät komme. Der Bus kommt erst um halb acht. – Kein Problem! Ich bin noch zu Hause.
 
 - What time does the bus arrive? / 公交车几点到？
-  <details><summary>Answer / 答案</summary>um halb acht / halb acht / erst um halb acht / um halb acht Uhr</details>
+  <details><summary>Answer / 答案</summary>um halb acht / halb acht / erst um halb acht</details>
 - Fill the gap / 填空: Es tut mir leid, dass ich dich so spät ___. (anrufen)
   <details><summary>Answer / 答案</summary>anrufe</details>
 - Find the missing word / 补上缺的词: Es tut mir leid, dass ich zu spät komme. – Kein ___! (Pro…)

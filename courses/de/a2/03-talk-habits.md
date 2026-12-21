@@ -2,7 +2,7 @@
 
 German A2, lesson 3 of 30. Unit: People and places / 人与地方.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a2/03-talk-habits.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a2/03-talk-habits.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a2/03-talk-habits.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a2/03-talk-habits.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a2/03-talk-habits.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a2/03-talk-habits.html).
 
 ## Key sentence / 关键句
 

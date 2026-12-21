@@ -1,11 +1,11 @@
 // Builds everything a reader sees from data/: the website in docs/, the Markdown lessons in courses/
 // and the Anki word lists. Needs Node 20 or later and nothing else.
 //   node tools/build.mjs
-import {mkdir, writeFile, readFile, readdir, rm, copyFile} from 'node:fs/promises';
+import {mkdir, writeFile, readFile, readdir, rm} from 'node:fs/promises';
 import {existsSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {UI, UI_NAMES, COURSES, POS, GENDER, T, METHOD} from './strings.mjs';
+import {UI, UI_NAMES, COURSES, POS, GENDER, T, METHOD, META} from './strings.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const config = JSON.parse(await readFile(path.join(root, 'tools/site.config.json'), 'utf8'));
@@ -23,8 +23,15 @@ for (const c of ORDER) {
 const esc = v => String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const slug = l => String(l.position).padStart(2, '0') + '-' + l.id.replace(/_/g, '-');
 const key = (c, v, l) => `${c}/${v}/${l.id}`;
-// One span per explanation language; the stylesheet shows the reader's choice.
-const ml = (o, fill) => UI.map(u => `<span data-l="${u}" lang="${u}">${esc(fill ? o[u].replace('%n', fill) : o[u])}</span>`).join('');
+// Every page is written once per explanation language, each at its own address, so that a search engine and a
+// shared link see one language. English sits at the root; the others under from-zh/, from-fr/ and so on, because
+// fr/, es/ and de/ are already the courses. `L` is the language being written.
+const DIR = {en: '', 'zh-CN': 'from-zh/', fr: 'from-fr/', es: 'from-es/', de: 'from-de/'};
+let L = 'en';
+const ml = (o, fill) => esc(fill ? o[L].replace('%n', fill) : o[L]);
+// `r` leads to the home page in this language; recordings, styles and downloads are shared, one level above it.
+const shared = r => (DIR[L] ? '../' : '') + r;
+const gameUrl = () => `${config.gameUrl}${{en: '/', 'zh-CN': '/zh'}[L] ?? `/${L}`}?utm_source=courses`;
 // French sets a space before ? ! : ; and inside guillemets. Keep it from breaking across lines.
 const typo = (c, t) => c === 'fr' ? t.replace(/ ([?!:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0') : t;
 const tl = (c, t) => `<span class="tl" lang="${c}">${esc(typo(c, t))}</span>`;
@@ -35,41 +42,61 @@ function marked(c, text, focus) {
   return `<span class="tl" lang="${c}">${esc(typo(c, text.slice(0, i)))}<b>${esc(typo(c, focus))}</b>${esc(typo(c, text.slice(i + focus.length)))}</span>`;
 }
 // Each button is named by the line it plays, so thirty of them on a page can be told apart.
-const play = (r, src, c, text) => src ? `<button class="play" type="button" aria-pressed="false" data-src="${r}${esc(src)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><span class="vh">${ml(T.play)}: <span lang="${c}">${esc(text)}</span></span></button>` : '';
+const play = (r, src, c, text) => src ? `<button class="play" type="button" aria-pressed="false" data-src="${shared(r)}${esc(src)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><span class="vh">${ml(T.play)}: <span lang="${c ?? L}">${esc(text)}</span></span></button>` : '';
+// Checking accepts every listed answer (8 Uhr, 8:00, um 8…); showing three is enough to learn from.
+const shown = answers => answers.slice(0, 3);
 const headword = w => (w.article ? w.article + (/[’']$/.test(w.article) ? '' : ' ') : '') + w.headword;
 
-function shell({title, description, r, course, level, main, page}) {
-  const options = UI.map(u => `<option value="${u}">${UI_NAMES[u]}</option>`).join('');
+function shell({title, description, r, course, level, main, page, at}) {
+  // `at` is the page's address inside a language; the page for a missing address has none.
+  const s = shared(r), here = at ?? '';
+  const languages = UI.map(u => `<a href="${s}${DIR[u]}${here || 'index.html'}" lang="${u}" hreflang="${u}"${u === L ? ' aria-current="true"' : ''}>${UI_NAMES[u]}</a>`).join('');
+  const url = u => `${config.siteUrl}/${DIR[u]}${here.replace(/(^|\/)index\.html$/, '$1')}`;
+  const head = at === undefined ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${url(L)}">
+${UI.map(u => `<link rel="alternate" hreflang="${u}" href="${url(u)}">`).join('\n')}
+<link rel="alternate" hreflang="x-default" href="${url('en')}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="${ml(T.site)}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(description)}">
+<meta property="og:url" content="${url(L)}">
+<meta property="og:image" content="${config.siteUrl}/assets/share/${course ?? 'home'}-${L}.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${esc(title)}">
+<meta name="twitter:card" content="summary_large_image">`;
   return `<!doctype html>
-<html lang="en" data-ui="en">
+<html lang="${L}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
-<link rel="icon" href="${r}assets/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="${r}assets/site.css">
-<script>(function(){var l=null;try{l=localStorage.getItem('wfc.ui')}catch(e){}var a=['en','zh-CN','fr','es','de'];if(a.indexOf(l)<0){var n=(navigator.language||'en').toLowerCase();l=n.indexOf('zh')===0?'zh-CN':a.filter(function(x){return n.indexOf(x)===0})[0]||'en'}document.documentElement.setAttribute('data-ui',l);document.documentElement.className='js'})()</script>
+${head}
+<link rel="icon" href="${s}assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="${s}assets/site.css">
+<script>document.documentElement.className='js'</script>
 </head>
-<body data-page="${page}"${course ? ` data-course="${course}"` : ''}${level ? ` data-level="${level}"` : ''} data-root="${r}">
+<body data-page="${page}"${course ? ` data-course="${course}"` : ''}${level ? ` data-level="${level}"` : ''}>
 <a class="skip" href="#main">${ml(T.skip)}</a>
+<p class="offer" id="offer" hidden>${UI.filter(u => u !== L).map(u => `<a href="${s}${DIR[u]}${here || 'index.html'}" lang="${u}" hreflang="${u}" hidden>${esc(T.offer[u])}</a>`).join('')}</p>
 <header class="top">
   <a class="brand" href="${r}index.html">${ml(T.site)}</a>
-  <nav aria-label="Site">
+  <nav aria-label="${ml(T.siteNav)}">
     <a href="${r}index.html#courses">${ml(T.courses)}</a>
     <a href="${r}method.html">${ml(T.method)}</a>
-    <a href="${esc(config.gameUrl)}">${ml(T.game)}</a>
+    <a href="${esc(gameUrl())}">${ml(T.game)}</a>
   </nav>
-  <label class="ui-pick">${ml(T.explainIn)} <select id="ui">${options}</select></label>
+  <details class="ui-pick"><summary>${ml(T.explainIn)} <b>${UI_NAMES[L]}</b></summary><nav class="langs" aria-label="${ml(T.explainIn)}">${languages}</nav></details>
 </header>
 <main id="main">
 ${main}
 </main>
 <footer class="foot">
   <p>${ml(T.licence)} ${ml(T.voiceNote)}</p>
-  <p><a href="${esc(config.repoUrl)}/issues/new">${ml(T.report)}</a> <a href="${esc(config.repoUrl)}">${ml(T.source)}</a> <a href="${esc(config.gameUrl)}">${ml(T.playGame)}</a></p>
+  <p><a href="${esc(config.repoUrl)}/issues/new">${ml(T.report)}</a> <a href="${esc(config.repoUrl)}">${ml(T.source)}</a> <a href="${esc(gameUrl())}">${ml(T.playGame)}</a></p>
 </footer>
-<script src="${r}assets/site.js" defer></script>
+<script src="${s}assets/site.js" defer></script>
 </body>
 </html>
 `;
@@ -103,14 +130,12 @@ ${covers}
   <p>${ml(T.freeBody)}</p>
   <p><a href="${esc(config.repoUrl)}/issues/new">${ml(T.report)}</a></p>
 </section>`;
-  return shell({title: 'Wordfront Courses: French, English, Spanish and German, A1 to B1', r: '', page: 'home', main,
-    description: 'Free French, English, Spanish and German courses from A1 to B1: 90 lessons each, with a recording for every line and explanations in five languages.'});
+  return shell({...META.home[L], r: '', at: 'index.html', page: 'home', main});
 }
 
 function methodPage() {
   const body = METHOD.map(m => `<h2>${ml(m.h)}</h2>\n${m.p.map(p => `<p>${ml(p)}</p>`).join('\n')}`).join('\n');
-  return shell({title: 'How to study with Wordfront Courses', r: '', page: 'method',
-    description: 'A weekly plan and a review schedule for the Wordfront courses: one group of five lessons a week, and returns after 1, 3, 7, 14 and 30 days.',
+  return shell({...META.method[L], r: '', at: 'method.html', page: 'method',
     main: `<section class="prose method"><h1>${ml(T.method)}</h1>\n${body}\n</section>`});
 }
 
@@ -139,7 +164,7 @@ ${weeks.map(w => `<div class="week"><p class="week-n">${ml(T.week, String(++week
   const main = `<section class="course-cover">
   <h1 lang="${c}">${COURSES[c].endonym}</h1>
   <p class="facts"><span>${ml(COURSES[c].name)}</span><span>${ml(T.lessons90)}</span><span>${ml(COURSES[c].variety)}</span></p>
-  <p class="jump">${LEVELS.map(v => `<a href="#${v}">${v.toUpperCase()}</a>`).join('')}<a href="../downloads/anki/wordfront-${c}-en.tsv" class="anki" data-anki="${c}">${ml(T.anki)}</a></p>
+  <p class="jump">${LEVELS.map(v => `<a href="#${v}">${v.toUpperCase()}</a>`).join('')}<a href="${shared('../')}downloads/anki/wordfront-${c}-${L}.tsv" class="anki">${ml(T.anki)}</a></p>
 </section>
 <section class="today" id="today">
   <h2>${ml(T.today)}</h2>
@@ -150,9 +175,9 @@ ${weeks.map(w => `<div class="week"><p class="week-n">${ml(T.week, String(++week
   </div>
   <p class="hint">${ml(T.todayHint)} <a href="../method.html">${ml(T.method)}</a></p>
 </section>
-${levels}`;
-  return shell({title: `${COURSES[c].name.en} course, A1 to B1: 90 lessons with audio | Wordfront Courses`, r: '../', course: c, page: 'course', main,
-    description: `A free ${COURSES[c].name.en} course from A1 to B1 in 90 lessons, planned over 18 weeks, with recordings and a review schedule.`});
+${levels}
+<section class="onward"><h2>${ml(T.onwardTitle)}</h2><p>${ml(T.onwardBody)}</p><p><a class="primary" href="${esc(gameUrl())}">${ml(T.playGame)}</a></p></section>`;
+  return shell({...META.course(COURSES[c].name)[L], r: '../', at: `${c}/index.html`, course: c, page: 'course', main});
 }
 
 let qn = 0;
@@ -163,7 +188,7 @@ function question(c, label, stemHtml, answers) {
   <p class="stem" id="${id}s">${stemHtml}</p>
   <div class="q-row"><label><span class="vh">${ml(T.yourAnswer)}</span><input name="a" aria-describedby="${id} ${id}s" lang="${c}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></label><button type="submit">${ml(T.check)}</button></div>
   <p class="fb" role="status"><span class="ok">${ml(T.right)}</span><span class="no">${ml(T.wrong)} ${tl(c, answers[0])}</span></p>
-  <details><summary>${ml(T.showAnswer)}</summary><p>${answers.map(a => tl(c, a)).join(' / ')}</p></details>
+  <details><summary>${ml(T.showAnswer)}</summary><p>${shown(answers).map(a => tl(c, a)).join(' / ')}</p></details>
 </form>`;
 }
 
@@ -181,7 +206,7 @@ function lessonPage(c, v, l, all, i) {
   const table = g.table ? `<div class="scroll"><table><thead><tr>${g.table.columns.map(h => `<th scope="col">${either(c, h)}</th>`).join('')}</tr></thead><tbody>${g.table.rows.map(row => `<tr>${row.map(x => `<td>${either(c, x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : '';
   const rounds = l.practice.map((p, n) => `<div class="round">
   <h3>${ml(n ? T.round2 : T.round1)}</h3>
-  <div class="passage">${play(r, p.audio, c, n ? 'Round 2' : 'Round 1')}<p class="q-label">${ml(T.listen)}</p><details><summary>${ml(T.showText)}</summary><p class="passage-text">${tl(c, p.text)}</p></details></div>
+  <div class="passage">${play(r, p.audio, null, (n ? T.round2 : T.round1)[L])}<p class="q-label">${ml(T.listen)}</p><details><summary>${ml(T.showText)}</summary><p class="passage-text">${tl(c, p.text)}</p></details></div>
   ${question(c, p.question, '', p.answers).replace(/ q\d+s"/, '"').replace(/  <p class="stem" id="q\d+s"><\/p>\n/, '')}
   ${question(c, T.gap, tl(c, p.grammar.stem), p.grammar.answers)}
   ${question(c, T.missing, tl(c, p.vocabulary.stem), p.vocabulary.answers)}
@@ -233,16 +258,15 @@ ${rounds}
   <p class="not-saved" id="not-saved" hidden>${ml(T.notSaved)}</p>
   <p><button type="button" id="mark" class="primary"><span data-when="new">${ml(T.markDone)}</span><span data-when="due">${ml(T.markReviewed)}</span></button> <button type="button" id="undo" class="quiet">${ml(T.undo)}</button></p>
 </section>
-<nav class="prevnext" aria-label="Lessons">${link(prev, T.prev, 'prev')}${link(next, T.next, 'next')}</nav>
+<nav class="prevnext" aria-label="${ml(T.lessonsNav)}">${link(prev, T.prev, 'prev')}${link(next, T.next, 'next')}</nav>
 </article>
-<aside class="glance" aria-label="${esc(T.thisLevel.en)}">
+<aside class="glance" aria-label="${ml(T.thisLevel)}">
   <p>${v.toUpperCase()}</p>
   <ol>${glance}</ol>
   <a href="../index.html#${v}">${ml(T.backToCourse)}</a>
 </aside>
 </div>`;
-  return shell({title: `${l.title.en}: ${COURSES[c].name.en} ${v.toUpperCase()}, lesson ${l.position} | Wordfront Courses`, r, course: c, level: v, page: 'lesson', main,
-    description: `${COURSES[c].name.en} ${v.toUpperCase()} lesson ${l.position}: ${l.title.en}. Key sentence “${l.sentence.text}”, ${l.words.length} words, one grammar point and practice, with audio.`});
+  return shell({...META.lesson(COURSES[c].name, v.toUpperCase(), l)[L], r, at: `${c}/${v}/${slug(l)}.html`, course: c, level: v, page: 'lesson', main});
 }
 
 // ---------- Markdown for reading on GitHub ----------
@@ -250,13 +274,13 @@ const cellMd = t => String(t).replace(/\|/g, '\\|').replace(/\n/g, ' ');
 const either2 = x => typeof x === 'string' ? x : `${x.en} / ${x['zh-CN']}`;
 function lessonMd(c, v, l) {
   const g = l.grammar;
-  const site = `${config.siteUrl}/${c}/${v}/${slug(l)}.html`;
-  const q = (stem, answers) => `- ${stem}\n  <details><summary>Answer / 答案</summary>${answers.join(' / ')}</details>`;
+  const site = u => `${config.siteUrl}/${DIR[u]}${c}/${v}/${slug(l)}.html`;
+  const q = (stem, answers) => `- ${stem}\n  <details><summary>Answer / 答案</summary>${shown(answers).join(' / ')}</details>`;
   return `# ${l.title.en} / ${l.title['zh-CN']}
 
 ${COURSES[c].name.en} ${v.toUpperCase()}, lesson ${l.position} of 30${l.isReview ? ' (review / 复习课)' : ''}. Unit: ${l.unit.title.en} / ${l.unit.title['zh-CN']}.
 
-[Open this lesson on the site, with audio and answer checking](${site}). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](${site('en')}), [中文](${site('zh-CN')}), [Français](${site('fr')}), [Español](${site('es')}), [Deutsch](${site('de')}).
 
 ## Key sentence / 关键句
 
@@ -311,7 +335,7 @@ function courseMd(c) {
 
 Ninety lessons over eighteen weeks. Each week is four new lessons and one review lesson. [Study on the site](${config.siteUrl}/${c}/) to hear every line and keep a review schedule, or read the lessons here.
 
-九十课，十八周。每周四节新课加一节复习课。[在网站上学](${config.siteUrl}/${c}/)可以听每句话的录音并安排复习，也可以直接在这里读。
+九十课，十八周。每周四节新课加一节复习课。[在网站上学](${config.siteUrl}/${DIR['zh-CN']}${c}/)可以听每句话的录音并安排复习，也可以直接在这里读。
 
 ${body}
 `;
@@ -332,36 +356,59 @@ function ankiTsv(c, u) {
 }
 
 // ---------- write everything ----------
-async function emit(file, text) {
+// A file is touched only when its text changes, and files no page asks for any more are removed at the end.
+const kept = new Set(), jobs = [];
+async function put(file, text) {
+  kept.add(path.resolve(file));
+  const bytes = Buffer.isBuffer(text) ? text : Buffer.from(text);
+  if (existsSync(file) && (await readFile(file)).equals(bytes)) return;
   await mkdir(path.dirname(file), {recursive: true});
-  await writeFile(file, text);
+  await writeFile(file, bytes);
 }
-if (existsSync(out())) for (const name of await readdir(out())) if (name !== 'audio' && name !== 'CNAME') await rm(out(name), {recursive: true, force: true});
-await rm(path.join(root, 'courses'), {recursive: true, force: true});
+async function emit(file, text) {
+  jobs.push(put(file, text));
+  if (jobs.length >= 64) await Promise.all(jobs.splice(0));
+}
+async function sweep(dir, skip = []) {
+  if (!existsSync(dir)) return;
+  for (const entry of await readdir(dir, {withFileTypes: true})) {
+    const full = path.join(dir, entry.name);
+    if (skip.includes(entry.name)) continue;
+    if (!entry.isDirectory()) { if (!kept.has(path.resolve(full))) await rm(full); continue; }
+    await sweep(full);
+    if (!(await readdir(full)).length) await rm(full, {recursive: true});
+  }
+}
 
-let pages = 0, missing = 0;
-const urls = ['', 'method.html'];
-await emit(out('index.html'), homePage());
-await emit(out('method.html'), methodPage());
+const missing = new Set(), urls = [];
+for (L of UI) {
+  const page = async (at, html) => { urls.push(DIR[L] + at.replace(/(^|\/)index\.html$/, '$1')); await emit(out(DIR[L] + at), html); };
+  await page('index.html', homePage());
+  await page('method.html', methodPage());
+  for (const c of ORDER) {
+    const all = LEVELS.flatMap(v => data[c][v].map(l => ({v, l})));
+    await page(`${c}/index.html`, coursePage(c));
+    for (const [i, {v, l}] of all.entries()) await page(`${c}/${v}/${slug(l)}.html`, lessonPage(c, v, l, all, i));
+    await emit(out('downloads/anki', `wordfront-${c}-${L}.tsv`), ankiTsv(c, L));
+  }
+}
+L = 'en';
 await emit(out('404.html'), shell({title: 'Page not found | Wordfront Courses', description: 'Page not found.', r: config.basePath, page: 'missing',
   main: `<section class="prose"><h1>${ml(T.notFound)}</h1><p><a href="${config.basePath}index.html">${ml(T.courses)}</a></p></section>`}));
 await emit(out('.nojekyll'), '');
-for (const f of ['site.css', 'site.js', 'icon.svg']) { await mkdir(out('assets'), {recursive: true}); await copyFile(path.join(root, 'site', f), out('assets', f)); }
+for (const f of ['site.css', 'site.js', 'icon.svg']) await emit(out('assets', f), await readFile(path.join(root, 'site', f)));
+for (const c of ['home', ...ORDER]) for (const u of UI) await emit(out('assets/share', `${c}-${u}.png`), await readFile(path.join(root, 'site/share', `${c}-${u}.png`)));
 for (const c of ORDER) {
-  const all = LEVELS.flatMap(v => data[c][v].map(l => ({v, l})));
-  await emit(out(c, 'index.html'), coursePage(c));
-  urls.push(`${c}/`);
   await emit(path.join(root, 'courses', c, 'README.md'), courseMd(c));
-  for (const [i, {v, l}] of all.entries()) {
-    await emit(out(c, v, `${slug(l)}.html`), lessonPage(c, v, l, all, i));
+  for (const v of LEVELS) for (const l of data[c][v]) {
     await emit(path.join(root, 'courses', c, v, `${slug(l)}.md`), lessonMd(c, v, l));
-    urls.push(`${c}/${v}/${slug(l)}.html`);
-    pages++;
-    for (const a of [l.sentence.audio, ...l.words.map(w => w.audio), ...l.grammar.examples.map(e => e.audio), ...l.practice.map(p => p.audio)]) if (!a || !existsSync(out(a))) missing++;
+    for (const a of [l.sentence.audio, ...l.words.map(w => w.audio), ...l.grammar.examples.map(e => e.audio), ...l.practice.map(p => p.audio)]) if (!a || !existsSync(out(a))) missing.add(a);
   }
-  for (const u of UI) await emit(out('downloads/anki', `wordfront-${c}-${u}.tsv`), ankiTsv(c, u));
 }
 await emit(out('sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${config.siteUrl}/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 await emit(out('robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${config.siteUrl}/sitemap.xml\n`);
-if (missing) throw new Error(`${missing} recordings are missing from docs/audio`);
-console.log(`${pages} lesson pages, ${urls.length} URLs, every recording present`);
+await Promise.all(jobs);
+if (missing.size) throw new Error(`${missing.size} recordings are missing from docs/audio`);
+await sweep(out(), ['audio', 'CNAME']);
+await sweep(path.join(root, 'courses'));
+console.log(`${urls.length} pages in ${UI.length} languages, every recording present`);

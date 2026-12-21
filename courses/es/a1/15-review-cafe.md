@@ -2,7 +2,7 @@
 
 Spanish A1, lesson 15 of 30 (review / 复习课). Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a1/15-review-cafe.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a1/15-review-cafe.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a1/15-review-cafe.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a1/15-review-cafe.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a1/15-review-cafe.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a1/15-review-cafe.html).
 
 ## Key sentence / 关键句
 
@@ -59,7 +59,7 @@ costar 变位时 o 变成 ue：cuesta、cuestan。疑问词 cuánto 要写重音
 > Me gusta el café. Hoy quisiera un té con leche y una sopa, por favor.
 
 - Which drink does the speaker order today? Write only the drink name in Spanish. / 说话的人今天点了什么饮品？只写饮品的西语名称。
-  <details><summary>Answer / 答案</summary>té / un té / té con leche / un té con leche</details>
+  <details><summary>Answer / 答案</summary>té / un té / té con leche</details>
 - Fill the gap / 填空: Los cafés ___ veinte pesos. (cuesta o cuestan)
   <details><summary>Answer / 答案</summary>cuestan</details>
 - Find the missing word / 补上缺的词: Quisiera una ensalada ___ queso. (sin o año)
@@ -72,7 +72,7 @@ costar 变位时 o 变成 ue：cuesta、cuestan。疑问词 cuánto 要写重音
 > ¿Cuánto cuesta la sopa? La sopa cuesta treinta pesos y el pan cuesta diez pesos.
 
 - How much does the bread cost? Digits are fine. / 面包多少钱？可以写数字。
-  <details><summary>Answer / 答案</summary>diez pesos / diez / 10 / 10 pesos</details>
+  <details><summary>Answer / 答案</summary>diez pesos / diez / 10</details>
 - Fill the gap / 填空: La ensalada ___ veinte pesos. (cuesta o cuestan)
   <details><summary>Answer / 答案</summary>cuesta</details>
 - Find the missing word / 补上缺的词: ¿Cuál es el ___ del té? (precio o padre)

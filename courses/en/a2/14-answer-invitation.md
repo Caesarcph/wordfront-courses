@@ -2,7 +2,7 @@
 
 English A2, lesson 14 of 30. Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a2/14-answer-invitation.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a2/14-answer-invitation.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a2/14-answer-invitation.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a2/14-answer-invitation.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a2/14-answer-invitation.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a2/14-answer-invitation.html).
 
 ## Key sentence / 关键句
 
@@ -54,8 +54,8 @@ can 和 can’t 后直接接动词原形：I can come。would like 和 have 后�
 > Mia: Would you like to come to my party on Saturday?
 Ben: Thanks for the invitation, but I can’t come. I have to work late.
 
-- What does Ben have to do on Saturday? / 本星期六必须做什么？
-  <details><summary>Answer / 答案</summary>work late / work / He has to work late. / He has to work.</details>
+- What does Ben have to do on Saturday? / 星期六，本（Ben）必须做什么？
+  <details><summary>Answer / 答案</summary>work late / work / He has to work late.</details>
 - Fill the gap / 填空: Would you like ___ come to my party?
   <details><summary>Answer / 答案</summary>to</details>
 - Find the missing word / 补上缺的词: Thanks for the ___ to your party. (invite → noun)

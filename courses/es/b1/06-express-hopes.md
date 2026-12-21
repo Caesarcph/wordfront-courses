@@ -2,7 +2,7 @@
 
 Spanish B1, lesson 6 of 30. Unit: Experiences and feelings / 经历与感受.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/b1/06-express-hopes.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/b1/06-express-hopes.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/b1/06-express-hopes.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/b1/06-express-hopes.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/b1/06-express-hopes.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/b1/06-express-hopes.html).
 
 ## Key sentence / 关键句
 
@@ -73,7 +73,7 @@ Use me gustaría or querría followed by an infinitive to say what you’d like 
 —Me gustaría abrir una tienda de libros con mi hermana. Ya tenemos un local cerca de la plaza. Espero abrir la tienda en primavera.
 
 - In which season does the speaker hope to open the shop? Answer in Spanish. / 说话的人希望在哪个季节开店？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>en primavera / primavera / en la primavera / la primavera</details>
+  <details><summary>Answer / 答案</summary>en primavera / primavera / en la primavera</details>
 - Fill the gap / 填空: Espero ___ la tienda en primavera. (abrir o abro)
   <details><summary>Answer / 答案</summary>abrir</details>
 - Find the missing word / 补上缺的词: Quiero ___ mi sueño de abrir una tienda. (cumplir o enseñar)

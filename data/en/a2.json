@@ -2173,7 +2173,13 @@
       "de": "In welchem Jahr hat Leo angefangen, Englisch zu lernen? Schreib nur die Jahreszahl."
      },
      "answers": [
-      "2024"
+      "2024",
+      "twenty twenty-four",
+      "twenty twenty four",
+      "two thousand twenty-four",
+      "two thousand and twenty-four",
+      "two thousand twenty four",
+      "two thousand and twenty four"
      ],
      "grammar": {
       "stem": "Leo has studied English ___ 2024. (for / since)",
@@ -3128,7 +3134,8 @@
      "vocabulary": {
       "stem": "What ___ is this jacket: brown or blue?",
       "answers": [
-       "color"
+       "color",
+       "colour"
       ]
      },
      "writing": {
@@ -4946,7 +4953,7 @@
       "2"
      ],
      "grammar": {
-      "stem": "What time does the train ___? (leave)",
+      "stem": "What time does the train ___? (leaves / leave)",
       "answers": [
        "leave"
       ]
@@ -6237,7 +6244,7 @@
      "text": "Mia: Would you like to come to my party on Saturday?\nBen: Thanks for the invitation, but I can’t come. I have to work late.",
      "audio": "audio/en/a2.en.answer_invitation.check.primary.mp3",
      "question": {
-      "zh-CN": "本星期六必须做什么？",
+      "zh-CN": "星期六，本（Ben）必须做什么？",
       "en": "What does Ben have to do on Saturday?",
       "fr": "Que doit faire Ben samedi ?",
       "es": "¿Qué tiene que hacer Ben el sábado?",
@@ -9427,7 +9434,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "We had a ___ in the park with sandwiches and fruit. (p, i, c, n, i, c)",
+      "stem": "We had a ___ in the park with sandwiches and fruit. (n, c, i, p, c, i)",
       "answers": [
        "picnic"
       ]
@@ -9865,7 +9872,7 @@
       "the speaker’s brother"
      ],
      "grammar": {
-      "stem": "When I was a child, we used to ___ near the beach. (live)",
+      "stem": "When I was a child, we used to ___ near the beach. (live / lived)",
       "answers": [
        "live"
       ]
@@ -10224,7 +10231,13 @@
      },
      "answers": [
       "2005",
-      "in 2005"
+      "in 2005",
+      "two thousand five",
+      "in two thousand five",
+      "two thousand and five",
+      "in two thousand and five",
+      "twenty oh five",
+      "in twenty oh five"
      ],
      "grammar": {
       "stem": "I ___ born in 1997.",

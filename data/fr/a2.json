@@ -1733,7 +1733,9 @@
      },
      "answers": [
       "six mois",
-      "depuis six mois"
+      "depuis six mois",
+      "6 mois",
+      "depuis 6 mois"
      ],
      "grammar": {
       "stem": "Je travaille ici ___ deux ans et je travaille toujours ici aujourd’hui. (depuis ou pour ?)",
@@ -3245,7 +3247,9 @@
       "vingt euros",
       "vingt",
       "20 euros",
-      "20"
+      "20",
+      "20 €",
+      "20€"
      ],
      "grammar": {
       "stem": "Ces vestes ___ sont très confortables. (noir)",
@@ -4112,7 +4116,9 @@
      },
      "answers": [
       "trois jours",
-      "depuis trois jours"
+      "depuis trois jours",
+      "3 jours",
+      "depuis 3 jours"
      ],
      "grammar": {
       "stem": "J’ai mal ___ dos depuis deux jours. (à + le)",
@@ -5020,7 +5026,15 @@
      },
      "answers": [
       "dix heures",
-      "à dix heures"
+      "à dix heures",
+      "10 h",
+      "10h",
+      "10 heures",
+      "10:00",
+      "à 10 h",
+      "à 10h",
+      "à 10 heures",
+      "à 10:00"
      ],
      "grammar": {
       "stem": "À ___ heure part le train pour Paris ?",
@@ -5883,7 +5897,8 @@
       "pour trois nuits",
       "trois",
       "3 nuits",
-      "3"
+      "3",
+      "pour 3 nuits"
      ],
      "grammar": {
       "stem": "Je ___ réserver une chambre pour deux nuits. (vouloir au conditionnel)",
@@ -6921,15 +6936,15 @@
      "text": "— Tu peux venir dîner samedi soir ?\n— Désolée, je dois prendre le train samedi après-midi. Mais je suis disponible vendredi soir.\n— Alors, on dîne vendredi soir !",
      "audio": "audio/fr/a2.fr.review_travel.check.transfer.mp3",
      "question": {
-      "zh-CN": "两个人约好什么时候一起吃晚饭？",
-      "en": "When do the two people agree to have dinner together?",
-      "fr": "Quand les deux personnes vont-elles dîner ensemble ?",
-      "es": "¿Cuándo quedan las dos personas para cenar juntas?",
-      "de": "Für wann verabreden sich die beiden zum Abendessen?"
+      "zh-CN": "两人最后约在星期几的哪个时段吃饭？",
+      "en": "On which day and at what time of day do they agree to eat together?",
+      "fr": "Quel jour et à quel moment de la journée décident-ils de manger ensemble ?",
+      "es": "¿Qué día y en qué momento del día acuerdan comer juntos?",
+      "de": "An welchem Wochentag und zu welcher Tageszeit wollen sie gemeinsam essen?"
      },
      "answers": [
       "vendredi soir",
-      "vendredi"
+      "le vendredi soir"
      ],
      "grammar": {
       "stem": "Nous ___ venir dîner vendredi soir. (pouvoir)",
@@ -7297,7 +7312,12 @@
       "seize heures",
       "à 16 heures",
       "16 heures",
-      "16 h"
+      "16 h",
+      "16h",
+      "16:00",
+      "à 16 h",
+      "à 16h",
+      "à 16:00"
      ],
      "grammar": {
       "stem": "Je rappelle Claire. → Je ___ rappelle.",
@@ -8720,7 +8740,11 @@
       "16 h",
       "à 16 h",
       "16 heures",
-      "à 16 heures"
+      "à 16 heures",
+      "16h",
+      "16:00",
+      "à 16h",
+      "à 16:00"
      ],
      "grammar": {
       "stem": "Interdit ___ fumer dans la bibliothèque.",
@@ -8764,7 +8788,7 @@
       "le lundi"
      ],
      "grammar": {
-      "stem": "Il faut ___ à gauche. (entrer)",
+      "stem": "Il faut ___ à gauche. (entrez / entrer)",
       "answers": [
        "entrer"
       ]
@@ -10609,7 +10633,11 @@
      "answers": [
       "2019",
       "En 2019",
-      "en 2019"
+      "en 2019",
+      "deux mille dix-neuf",
+      "en deux mille dix-neuf",
+      "deux-mille-dix-neuf",
+      "en deux-mille-dix-neuf"
      ],
      "grammar": {
       "stem": "Je suis née ___ 1997 à Lyon.",
@@ -10650,7 +10678,9 @@
      },
      "answers": [
       "quatre ans",
-      "il y a quatre ans"
+      "il y a quatre ans",
+      "4 ans",
+      "il y a 4 ans"
      ],
      "grammar": {
       "stem": "J’ai commencé à travailler dans cet hôtel il y ___ trois ans.",
@@ -11051,7 +11081,7 @@
       "le pain"
      ],
      "grammar": {
-      "stem": "Tu as ___ goûté ce fromage ? (déjà / jamais)",
+      "stem": "Tu as ___ goûté ce fromage ? (au moins une fois avant aujourd’hui, en d…)",
       "answers": [
        "déjà"
       ]
@@ -11482,7 +11512,11 @@
      },
      "answers": [
       "2019",
-      "en 2019"
+      "en 2019",
+      "deux mille dix-neuf",
+      "en deux mille dix-neuf",
+      "deux-mille-dix-neuf",
+      "en deux-mille-dix-neuf"
      ],
      "grammar": {
       "stem": "Quand j’___ petite, je jouais souvent dans le jardin. (être, imparfait)",
@@ -11528,7 +11562,13 @@
       "18 h",
       "à 18 h",
       "18 h 00",
-      "18:00"
+      "18:00",
+      "18h",
+      "18h00",
+      "à 18h",
+      "à 18h00",
+      "à 18 h 00",
+      "à 18:00"
      ],
      "grammar": {
       "stem": "Quand j’étais petit, je ___ souvent dans le lac. (nager, imparfait)",
@@ -12835,7 +12875,11 @@
       "clés",
       "mes clés",
       "ses clés",
-      "les clés"
+      "les clés",
+      "clefs",
+      "mes clefs",
+      "ses clefs",
+      "les clefs"
      ],
      "grammar": {
       "stem": "Je suis désolée ___ vous déranger.",

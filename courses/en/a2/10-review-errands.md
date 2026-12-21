@@ -2,7 +2,7 @@
 
 English A2, lesson 10 of 30 (review / 复习课). Unit: People and places / 人与地方.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a2/10-review-errands.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a2/10-review-errands.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a2/10-review-errands.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a2/10-review-errands.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a2/10-review-errands.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a2/10-review-errands.html).
 
 ## Key sentence / 关键句
 
@@ -76,7 +76,7 @@ To compare two people or things, usually add -er to short adjectives and use tha
 > I have a sore throat, and my ear hurts. I’m going to see the doctor this morning. It’s raining, so I’m going to take the bus. It’s faster than walking.
 
 - The speaker has a sore throat. What else hurts? / 除了喉咙痛，说话者还有哪里疼？请用英语回答。
-  <details><summary>Answer / 答案</summary>ear / my ear / the ear / my ear hurts</details>
+  <details><summary>Answer / 答案</summary>ear / my ear / the ear</details>
 - Fill the gap / 填空: The bus is as fast ___ the train.
   <details><summary>Answer / 答案</summary>as</details>
 - Find the missing word / 补上缺的词: This jacket costs two euros. That’s very ___ for a jacket! (cheap / expensive)

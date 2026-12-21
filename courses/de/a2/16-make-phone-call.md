@@ -2,7 +2,7 @@
 
 German A2, lesson 16 of 30. Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a2/16-make-phone-call.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a2/16-make-phone-call.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a2/16-make-phone-call.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a2/16-make-phone-call.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a2/16-make-phone-call.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a2/16-make-phone-call.html).
 
 ## Key sentence / 关键句
 
@@ -61,7 +61,7 @@ The verb zurückrufen (to call back) takes the accusative: use ihn for a masculi
 > – Guten Tag, kann ich bitte Frau Berger sprechen? – Sie ist leider nicht im Büro. – Dann rufe ich sie um vier Uhr zurück.
 
 - What time will the caller call Ms Berger back? / 来电者几点给贝格尔女士回电话？
-  <details><summary>Answer / 答案</summary>um vier Uhr / vier Uhr / um vier / vier / um 4 Uhr / 4 Uhr</details>
+  <details><summary>Answer / 答案</summary>um vier Uhr / vier Uhr / um vier</details>
 - Fill the gap / 填空: Frau Berger ist nicht da. Ich rufe ___ später zurück. (Frau Berger → Pronomen)
   <details><summary>Answer / 答案</summary>sie</details>
 - Find the missing word / 补上缺的词: Kann ich eine Nachricht für Frau Berger ___? (hinter…)

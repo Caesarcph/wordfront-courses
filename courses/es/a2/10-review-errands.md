@@ -2,7 +2,7 @@
 
 Spanish A2, lesson 10 of 30 (review / 复习课). Unit: People and places / 人与地方.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a2/10-review-errands.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a2/10-review-errands.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a2/10-review-errands.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a2/10-review-errands.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a2/10-review-errands.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a2/10-review-errands.html).
 
 ## Key sentence / 关键句
 
@@ -61,7 +61,7 @@ más 和 menos 与 que 搭配，tan 与 como 搭配。mejor 本身就表示“�
 > —Me duelen los pies. Quisiera unos zapatos cómodos. ¿Cuánto cuestan estos zapatos negros? —Treinta pesos. Los blancos son más baratos: cuestan veinte pesos.
 
 - What colour are the cheaper shoes? / 哪种颜色的鞋更便宜？
-  <details><summary>Answer / 答案</summary>blancos / los blancos / los zapatos blancos / blanco</details>
+  <details><summary>Answer / 答案</summary>blancos / los blancos / los zapatos blancos</details>
 - Fill the gap / 填空: Estos zapatos son más cómodos ___ los negros.
   <details><summary>Answer / 答案</summary>que</details>
 - Find the missing word / 补上缺的词: En invierno nieva y hace mucho ___. (frío o calor)

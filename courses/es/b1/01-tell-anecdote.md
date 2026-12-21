@@ -2,7 +2,7 @@
 
 Spanish B1, lesson 1 of 30. Unit: Experiences and feelings / 经历与感受.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/b1/01-tell-anecdote.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/b1/01-tell-anecdote.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/b1/01-tell-anecdote.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/b1/01-tell-anecdote.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/b1/01-tell-anecdote.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/b1/01-tell-anecdote.html).
 
 ## Key sentence / 关键句
 
@@ -60,7 +60,7 @@ Use the imperfect to describe the background of a story or what was already happ
 > Ayer caminaba por el parque cuando oí un grito. De repente, apareció un perro con mi mochila en la boca. ¡Qué susto! Corrí hasta la entrada del parque y allí encontré mi mochila.
 
 - Where did the storyteller finally find the backpack? Answer in Spanish. / 讲故事的人最后在哪里找到了背包？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>en la entrada del parque / la entrada del parque / en la entrada / la entrada</details>
+  <details><summary>Answer / 答案</summary>en la entrada del parque / la entrada del parque / en la entrada</details>
 - Fill the gap / 填空: Ayer yo ___ por el parque cuando, de repente, oí un grito. (caminar, imperfecto)
   <details><summary>Answer / 答案</summary>caminaba</details>
 - Find the missing word / 补上缺的词: De repente, oí un ___ en la calle. (grito o susto)

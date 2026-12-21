@@ -2,7 +2,7 @@
 
 German B1, lesson 2 of 30. Unit: Experiences and feelings / 经历与感受.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/b1/02-describe-feelings.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/b1/02-describe-feelings.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/b1/02-describe-feelings.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/b1/02-describe-feelings.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/b1/02-describe-feelings.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/b1/02-describe-feelings.html).
 
 ## Key sentence / 关键句
 
@@ -74,7 +74,7 @@ Use sich freuen auf for something you’re looking forward to and sich freuen ü
 > Mein Vater wollte um acht Uhr zu Hause sein. Um zehn war er noch nicht da. Ich habe mir Sorgen um ihn gemacht. Dann hat er angerufen. Sein Zug war zwei Stunden zu spät. Jetzt bin ich erleichtert.
 
 - What time did the speaker expect their father to be home? / 说话的人原本以为父亲几点到家？
-  <details><summary>Answer / 答案</summary>um acht Uhr / acht Uhr / um acht / acht</details>
+  <details><summary>Answer / 答案</summary>um acht Uhr / acht Uhr / um acht</details>
 - Fill the gap / 填空: Mein Vater ist noch nicht zu Hause. Ich mache ___ Sorgen um ihn. (mich / mir)
   <details><summary>Answer / 答案</summary>mir</details>
 - Find the missing word / 补上缺的词: Zum Glück geht es meinem Vater gut. Jetzt bin ich ___. (erleich…)

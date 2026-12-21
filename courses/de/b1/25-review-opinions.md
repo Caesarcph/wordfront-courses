@@ -2,7 +2,7 @@
 
 German B1, lesson 25 of 30 (review / 复习课). Unit: Opinions and arguments / 观点与论证.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/b1/25-review-opinions.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/b1/25-review-opinions.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/b1/25-review-opinions.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/b1/25-review-opinions.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/b1/25-review-opinions.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/b1/25-review-opinions.html).
 
 ## Key sentence / 关键句
 
@@ -62,7 +62,7 @@ an deiner Stelle 放在句首时，后面先接 würde，再接 ich。注意反�
 Ihr Bruder meint: „Meiner Meinung nach ist der kurze Arbeitsweg ein großer Vorteil. An deiner Stelle würde ich die Stelle nehmen.“
 
 - Which day of the weekend does Lena have to work at her new job? Answer in German. / 莱娜在新工作中每周哪一天也得上班？请用德语回答。
-  <details><summary>Answer / 答案</summary>samstags / Samstags / am Samstag / Am Samstag / Samstag</details>
+  <details><summary>Answer / 答案</summary>samstags / Samstags / am Samstag</details>
 - Fill the gap / 填空: An deiner Stelle ___ ich die neue Stelle nehmen. (werden, Konjunktiv II)
   <details><summary>Answer / 答案</summary>würde</details>
 - Find the missing word / 补上缺的词: Einerseits ist der Arbeitsweg kurz, ___ muss ich samstags arbeiten. (anderer…)
@@ -76,7 +76,7 @@ Ihr Bruder meint: „Meiner Meinung nach ist der kurze Arbeitsweg ein großer Vo
 Mia antwortet: „Das wäre schön, aber ein Boot ist teuer. Wir sollten lieber mit dem Bus in die Altstadt fahren.“
 
 - How does Mia suggest they travel to the old town? Answer in German. / 米娅建议他们乘什么交通工具去老城区？请用德语回答。
-  <details><summary>Answer / 答案</summary>mit dem Bus / Mit dem Bus / Bus / dem Bus</details>
+  <details><summary>Answer / 答案</summary>mit dem Bus / Mit dem Bus / Bus</details>
 - Fill the gap / 填空: Wenn wir mehr Geld ___, würde ich ein Boot mieten. (haben, Konjunktiv II)
   <details><summary>Answer / 答案</summary>hätten</details>
 - Find the missing word / 补上缺的词: Tom möchte ein ___ mieten und zu einer Insel segeln. (Boo…)

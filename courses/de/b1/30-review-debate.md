@@ -2,7 +2,7 @@
 
 German B1, lesson 30 of 30 (review / 复习课). Unit: Opinions and arguments / 观点与论证.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/b1/30-review-debate.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/b1/30-review-debate.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/b1/30-review-debate.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/b1/30-review-debate.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/b1/30-review-debate.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/b1/30-review-debate.html).
 
 ## Key sentence / 关键句
 

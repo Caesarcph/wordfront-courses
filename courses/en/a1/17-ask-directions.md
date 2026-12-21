@@ -2,7 +2,7 @@
 
 English A1, lesson 17 of 30. Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a1/17-ask-directions.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/17-ask-directions.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/17-ask-directions.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/17-ask-directions.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/17-ask-directions.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/17-ask-directions.html).
 
 ## Key sentence / 关键句
 
@@ -53,9 +53,9 @@ Start directions with the base verb. After Turn left or Turn right, at introduce
 
 - Which way should you turn at the station? / 在车站应该往哪边转？
   <details><summary>Answer / 答案</summary>right / to the right</details>
-- Fill the gap / 填空: ___ left at the café. (turn)
+- Fill the gap / 填空: ___ left at the café. (Turns / Turn)
   <details><summary>Answer / 答案</summary>Turn</details>
-- Find the missing word / 补上缺的词: We cross the river on a b___.
+- Find the missing word / 补上缺的词: We cross the river on a ___. (br…)
   <details><summary>Answer / 答案</summary>bridge</details>
 - Say it, then write it / 先说再写: Tell someone to turn left at the station. / 请对方在车站左转。
   <details><summary>Answer / 答案</summary>Turn left at the station. / Turn left at the train station.</details>
@@ -66,9 +66,9 @@ Start directions with the base verb. After Turn left or Turn right, at introduce
 
 - Where should you turn? / 应该在哪里转弯？
   <details><summary>Answer / 答案</summary>bridge / at the bridge / the bridge</details>
-- Fill the gap / 填空: ___ straight ahead to the café. (go)
+- Fill the gap / 填空: ___ straight ahead to the café. (Go / Goes)
   <details><summary>Answer / 答案</summary>Go</details>
-- Find the missing word / 补上缺的词: The c___ is where these two streets meet.
+- Find the missing word / 补上缺的词: The ___ is where these two streets meet. (co…)
   <details><summary>Answer / 答案</summary>corner</details>
 - Say it, then write it / 先说再写: Tell someone to turn right at the café. / 请对方在咖啡馆右转。
   <details><summary>Answer / 答案</summary>Turn right at the café. / Turn right at the cafe.</details>

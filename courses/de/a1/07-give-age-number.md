@@ -2,7 +2,7 @@
 
 German A1, lesson 7 of 30. Unit: Getting acquainted / 认识彼此.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a1/07-give-age-number.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a1/07-give-age-number.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a1/07-give-age-number.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a1/07-give-age-number.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a1/07-give-age-number.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a1/07-give-age-number.html).
 
 ## Key sentence / 关键句
 
@@ -58,7 +58,7 @@ Give an age with sein, a number and Jahre alt. Read phone digits one by one, inc
 > Ich heiße Bente. Ich bin acht Jahre alt.
 
 - How old is the speaker? Digits are fine. / 说话的人几岁？可写数字。
-  <details><summary>Answer / 答案</summary>8 / acht / acht Jahre / acht Jahre alt</details>
+  <details><summary>Answer / 答案</summary>8 / acht / acht Jahre</details>
 - Fill the gap / 填空: Du ___ zwanzig Jahre alt. (sein)
   <details><summary>Answer / 答案</summary>bist</details>
 - Find the missing word / 补上缺的词: Ben ist acht ___ alt. (Ja…)

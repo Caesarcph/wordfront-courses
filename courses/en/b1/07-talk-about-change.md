@@ -2,7 +2,7 @@
 
 English B1, lesson 7 of 30. Unit: Experiences and feelings / 经历与感受.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/b1/07-talk-about-change.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/b1/07-talk-about-change.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/b1/07-talk-about-change.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/b1/07-talk-about-change.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/b1/07-talk-about-change.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/b1/07-talk-about-change.html).
 
 ## Key sentence / 关键句
 
@@ -67,14 +67,14 @@ no longer 本身就表示否定，不要再加 don’t 或 doesn’t。要说 Sh
 - Find the missing word / 补上缺的词: Breakfast is part of my morning ___. (t, u, r, e, o, i, n)
   <details><summary>Answer / 答案</summary>routine</details>
 - Say it, then write it / 先说再写: Say that you traveled to work by train in the past but don’t do that now. / 说你以前坐火车上下班，但现在不再坐火车上下班了。
-  <details><summary>Answer / 答案</summary>I used to commute by train, but I don’t anymore. / I used to take the train to work, but I no longer do. / I used to take the train to work, but I don’t take it anymore. / I used to commute by train, but I don’t any more. / I used to take the train to work, but I don’t take it any more.</details>
+  <details><summary>Answer / 答案</summary>I used to commute by train, but I don’t anymore. / I used to take the train to work, but I no longer do. / I used to take the train to work, but I don’t take it anymore.</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
 
 > Our neighborhood used to be quiet. Now there’s a big supermarket on the corner, and there’s a lot of traffic. We don’t play outside on our street anymore. We go to the park instead.
 
 - What’s on the corner now? / 现在街角有什么？
-  <details><summary>Answer / 答案</summary>a big supermarket / big supermarket / a supermarket / supermarket</details>
+  <details><summary>Answer / 答案</summary>a big supermarket / big supermarket / a supermarket</details>
 - Fill the gap / 填空: Our neighborhood is ___ longer quiet. (no / not)
   <details><summary>Answer / 答案</summary>no</details>
 - Find the missing word / 补上缺的词: There’s a lot of ___ on our street now. (f, c, t, a, i, r, f)

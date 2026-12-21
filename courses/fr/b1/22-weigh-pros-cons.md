@@ -2,7 +2,7 @@
 
 French B1, lesson 22 of 30. Unit: Opinions and arguments / 观点与论证.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/b1/22-weigh-pros-cons.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/b1/22-weigh-pros-cons.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/b1/22-weigh-pros-cons.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/b1/22-weigh-pros-cons.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/b1/22-weigh-pros-cons.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/b1/22-weigh-pros-cons.html).
 
 ## Key sentence / 关键句
 
@@ -55,7 +55,7 @@ même si 后面用直陈式，不用虚拟式。要说 même si le loyer est él
 > J’hésite à prendre cet appartement. D’un côté, il est spacieux et lumineux ; de l’autre, le loyer est élevé. Même si le quartier est calme, je trouve que huit cent cinquante euros par mois, c’est trop cher.
 
 - How much is the monthly rent for the flat? / 这套公寓的月租是多少？
-  <details><summary>Answer / 答案</summary>huit cent cinquante euros / huit cent cinquante euros par mois / 850 euros / 850 euros par mois / 850 €</details>
+  <details><summary>Answer / 答案</summary>huit cent cinquante euros / huit cent cinquante euros par mois / 850 euros</details>
 - Fill the gap / 填空: D’un côté, la maison est grande ; de l’___, elle est loin de la gare.
   <details><summary>Answer / 答案</summary>autre</details>
 - Find the missing word / 补上缺的词: Je paie un ___ de sept cents euros par mois pour mon appartement. (loy…)
@@ -68,7 +68,7 @@ même si 后面用直陈式，不用虚拟式。要说 même si le loyer est él
 > Pour aller au bureau, le train est plus rapide que le bus. Cependant, le billet coûte plus cher. Même si le trajet en bus dure vingt minutes de plus, je prends le bus pour économiser trente euros par semaine.
 
 - How much does the speaker save each week by taking the bus? / 说话人坐公交车每周能省多少钱？
-  <details><summary>Answer / 答案</summary>trente euros / trente euros par semaine / 30 euros / 30 euros par semaine / 30 €</details>
+  <details><summary>Answer / 答案</summary>trente euros / trente euros par semaine / 30 euros</details>
 - Fill the gap / 填空: Même ___ le train est plus rapide, je préfère le bus. (s…)
   <details><summary>Answer / 答案</summary>si</details>
 - Find the missing word / 补上缺的词: Je prends le bus pour ___ trente euros par semaine. (écon…)

@@ -2,7 +2,7 @@
 
 English A1, lesson 16 of 30. Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a1/16-say-where-live.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/16-say-where-live.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/16-say-where-live.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/16-say-where-live.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/16-say-where-live.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/16-say-where-live.html).
 
 ## Key sentence / 关键句
 
@@ -55,7 +55,7 @@ near the station 表示“车站附近”，near 后不用 of。
   <details><summary>Answer / 答案</summary>house / a house</details>
 - Fill the gap / 填空: Mila lives ___ an apartment.
   <details><summary>Answer / 答案</summary>in</details>
-- Find the missing word / 补上缺的词: My apartment is on a quiet s___.
+- Find the missing word / 补上缺的词: My apartment is on a quiet ___. (str…)
   <details><summary>Answer / 答案</summary>street</details>
 - Say it, then write it / 先说再写: Say you live in an apartment. / 说你住在一套公寓里。
   <details><summary>Answer / 答案</summary>I live in an apartment.</details>
@@ -68,7 +68,7 @@ near the station 表示“车站附近”，near 后不用 of。
   <details><summary>Answer / 答案</summary>station / the station / train station</details>
 - Fill the gap / 填空: My sister ___ in a house on this street. (live)
   <details><summary>Answer / 答案</summary>lives</details>
-- Find the missing word / 补上缺的词: Trains stop at the s___.
+- Find the missing word / 补上缺的词: Trains stop at the ___. (sta…)
   <details><summary>Answer / 答案</summary>station</details>
 - Say it, then write it / 先说再写: Say your sister lives near the café. / 说你姐姐住在咖啡馆附近。
   <details><summary>Answer / 答案</summary>My sister lives near the café. / My sister lives near the cafe.</details>

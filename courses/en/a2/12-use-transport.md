@@ -2,7 +2,7 @@
 
 English A2, lesson 12 of 30. Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a2/12-use-transport.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a2/12-use-transport.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a2/12-use-transport.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a2/12-use-transport.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a2/12-use-transport.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a2/12-use-transport.html).
 
 ## Key sentence / 关键句
 
@@ -55,7 +55,7 @@ Use take the bus, take the train or take the Blue Line to say what to take. Use 
 > To get to the hospital, take the Blue Line. Change at Central Station and get off at River Street.
 
 - Where do you change on the way to the hospital? / 去医院要在哪一站换乘？
-  <details><summary>Answer / 答案</summary>Central Station / at Central Station / Central / at Central</details>
+  <details><summary>Answer / 答案</summary>Central Station / at Central Station / Central</details>
 - Fill the gap / 填空: I go to work by bus, but I go home ___ foot.
   <details><summary>Answer / 答案</summary>on</details>
 - Find the missing word / 补上缺的词: Which ___ do I take, the Blue Line or the Red Line? (line / bus stop)

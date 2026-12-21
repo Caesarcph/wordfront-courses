@@ -2,7 +2,7 @@
 
 Spanish A2, lesson 16 of 30. Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a2/16-make-phone-call.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a2/16-make-phone-call.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a2/16-make-phone-call.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a2/16-make-phone-call.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a2/16-make-phone-call.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a2/16-make-phone-call.html).
 
 ## Key sentence / 关键句
 

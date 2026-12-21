@@ -2,7 +2,7 @@
 
 Spanish A2, lesson 9 of 30. Unit: People and places / 人与地方.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a2/09-see-doctor.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a2/09-see-doctor.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a2/09-see-doctor.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a2/09-see-doctor.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a2/09-see-doctor.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a2/09-see-doctor.html).
 
 ## Key sentence / 关键句
 
@@ -75,7 +75,7 @@ To say what hurts, use me duele with a singular body part and me duelen with a p
 > Ayer caminé mucho con estos zapatos. Hoy me duelen los pies, pero no me duelen las piernas. Tengo una cita con el médico esta tarde.
 
 - Which part of the speaker’s body hurts today? Answer in Spanish. / 说话的人今天哪里疼？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>los pies / pies / me duelen los pies / le duelen los pies</details>
+  <details><summary>Answer / 答案</summary>los pies / pies / me duelen los pies</details>
 - Fill the gap / 填空: Después de caminar mucho, me ___ las piernas. (duele o duelen)
   <details><summary>Answer / 答案</summary>duelen</details>
 - Find the missing word / 补上缺的词: Estos zapatos no son cómodos y me duelen los ___. (pies u ojos)

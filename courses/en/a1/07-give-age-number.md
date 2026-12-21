@@ -2,7 +2,7 @@
 
 English A1, lesson 7 of 30. Unit: Getting acquainted / 认识彼此.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a1/07-give-age-number.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/07-give-age-number.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/07-give-age-number.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/07-give-age-number.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/07-give-age-number.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/07-give-age-number.html).
 
 ## Key sentence / 关键句
 
@@ -58,7 +58,7 @@ Give your age with I am and a number; years old is optional. Say phone numbers d
 - Find the missing word / 补上缺的词: I am nineteen. My ___ is nineteen. (age / name)
   <details><summary>Answer / 答案</summary>age</details>
 - Say it, then write it / 先说再写: Say that Uma is twenty years old. / 介绍 Uma 已经二十岁了。
-  <details><summary>Answer / 答案</summary>Uma is twenty years old. / Uma is twenty. / Uma is 20 years old. / Uma is 20.</details>
+  <details><summary>Answer / 答案</summary>Uma is twenty years old. / Uma is twenty. / Uma is 20 years old.</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
 
@@ -71,4 +71,4 @@ Give your age with I am and a number; years old is optional. Say phone numbers d
 - Find the missing word / 补上缺的词: My ___ is twenty. My first name is Paz. (name / age)
   <details><summary>Answer / 答案</summary>age</details>
 - Say it, then write it / 先说再写: Give Dex’s age as nineteen. / 介绍 Dex 十九岁。
-  <details><summary>Answer / 答案</summary>Dex is nineteen. / Dex is nineteen years old. / Dex is 19. / Dex is 19 years old.</details>
+  <details><summary>Answer / 答案</summary>Dex is nineteen. / Dex is nineteen years old. / Dex is 19.</details>

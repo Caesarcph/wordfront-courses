@@ -2,7 +2,7 @@
 
 German A1, lesson 22 of 30. Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a1/22-read-schedule.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a1/22-read-schedule.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a1/22-read-schedule.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a1/22-read-schedule.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a1/22-read-schedule.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a1/22-read-schedule.html).
 
 ## Key sentence / 关键句
 
@@ -74,10 +74,10 @@ In a German statement the conjugated verb is always in second position. When the
 > Die Woche von Lena: Am Montag arbeitet sie. Am Freitag hat sie am Nachmittag einen Kurs.
 
 - On which day does Lena have a class? / 莱娜哪天有课？
-  <details><summary>Answer / 答案</summary>Freitag / am Freitag / am Freitagnachmittag / Freitagnachmittag / am Freitag am Nachmittag</details>
-- Fill the gap / 填空: Am Mittwoch ___ wir frei. (haben)
+  <details><summary>Answer / 答案</summary>Freitag / am Freitag / am Freitagnachmittag</details>
+- Fill the gap / 填空: Am Mittwoch ___ wir frei. (habt / haben)
   <details><summary>Answer / 答案</summary>haben</details>
 - Find the missing word / 补上缺的词: Montag ist der erste Tag der ___. (Wo…)
   <details><summary>Answer / 答案</summary>Woche</details>
 - Say it, then write it / 先说再写: Say that you are free on Friday. / 说你星期五休息。
-  <details><summary>Answer / 答案</summary>Am Freitag habe ich frei. / Ich habe am Freitag frei. / Freitag habe ich frei. / Am Freitag bin ich frei.</details>
+  <details><summary>Answer / 答案</summary>Am Freitag habe ich frei. / Ich habe am Freitag frei. / Freitag habe ich frei.</details>

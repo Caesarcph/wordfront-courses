@@ -2,7 +2,7 @@
 
 Spanish A1, lesson 23 of 30. Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a1/23-arrange-meeting.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a1/23-arrange-meeting.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a1/23-arrange-meeting.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a1/23-arrange-meeting.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a1/23-arrange-meeting.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a1/23-arrange-meeting.html).
 
 ## Key sentence / 关键句
 
@@ -73,7 +73,7 @@ poder 变位时 o 变成 ue：puedo、puedes。后面的动词保持原形，不
 > —Tengo una cita con la médica el martes a las diez. ¿Quedamos después en el café? —De acuerdo.
 
 - On which day is the appointment with the doctor? Answer in Spanish. / 和医生的预约在星期几？用西语回答。
-  <details><summary>Answer / 答案</summary>el martes / martes / el martes a las diez / martes a las diez</details>
+  <details><summary>Answer / 答案</summary>el martes / martes / el martes a las diez</details>
 - Fill the gap / 填空: El viernes no ___ quedar, tengo clase. (puedo o poder)
   <details><summary>Answer / 答案</summary>puedo</details>
 - Find the missing word / 补上缺的词: —¿Quedamos a las ocho? —De ___. (acuerdo o apellido)

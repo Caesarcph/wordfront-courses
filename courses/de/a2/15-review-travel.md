@@ -2,7 +2,7 @@
 
 German A2, lesson 15 of 30 (review / 复习课). Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a2/15-review-travel.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a2/15-review-travel.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a2/15-review-travel.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a2/15-review-travel.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a2/15-review-travel.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a2/15-review-travel.html).
 
 ## Key sentence / 关键句
 
@@ -76,8 +76,8 @@ Use können to say whether you can come, wollen to make a suggestion and müssen
 > Wir fahren am Freitag mit dem Zug nach Hamburg. Im Hotel am Park haben wir ein Doppelzimmer für drei Nächte reserviert. Das Zimmer kostet 80 Euro pro Nacht.
 
 - How many nights have they booked the room for? / 他们预订了几晚的房间？
-  <details><summary>Answer / 答案</summary>für drei Nächte / drei Nächte / drei / 3 / 3 Nächte / für 3 Nächte</details>
-- Fill the gap / 填空: Wir ___ am Freitag mit dem Zug nach Hamburg fahren. (wollen)
+  <details><summary>Answer / 答案</summary>für drei Nächte / drei Nächte / drei</details>
+- Fill the gap / 填空: Wir ___ am Freitag mit dem Zug nach Hamburg fahren. (wollt / wollen)
   <details><summary>Answer / 答案</summary>wollen</details>
 - Find the missing word / 补上缺的词: Danke für die ___ zu deiner Party! Ich komme gern. (Einl…)
   <details><summary>Answer / 答案</summary>Einladung</details>

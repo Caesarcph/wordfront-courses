@@ -2,7 +2,7 @@
 
 French A2, lesson 16 of 30. Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a2/16-make-phone-call.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a2/16-make-phone-call.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a2/16-make-phone-call.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a2/16-make-phone-call.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a2/16-make-phone-call.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a2/16-make-phone-call.html).
 
 ## Key sentence / 关键句
 
@@ -57,7 +57,7 @@ Use the direct object pronouns le (masculine singular), la (feminine singular) o
 > — Allô, je voudrais parler à Claire, s’il vous plaît. — Elle est occupée. Vous voulez laisser un message ? — Non, merci. Je la rappelle à seize heures.
 
 - What time will the caller call Claire back? / 来电者几点给克莱尔回电话？
-  <details><summary>Answer / 答案</summary>à seize heures / seize heures / à 16 heures / 16 heures / 16 h</details>
+  <details><summary>Answer / 答案</summary>à seize heures / seize heures / à 16 heures</details>
 - Fill the gap / 填空: Je rappelle Claire. → Je ___ rappelle.
   <details><summary>Answer / 答案</summary>la</details>
 - Find the missing word / 补上缺的词: Je laisse un message sur le ___ de Claire. (r…)

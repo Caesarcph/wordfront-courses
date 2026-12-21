@@ -2,7 +2,7 @@
 
 Spanish A1, lesson 26 of 30. Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a1/26-describe-yesterday.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a1/26-describe-yesterday.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a1/26-describe-yesterday.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a1/26-describe-yesterday.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a1/26-describe-yesterday.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a1/26-describe-yesterday.html).
 
 ## Key sentence / 关键句
 
@@ -61,7 +61,7 @@ For finished past actions, use the preterite. In the yo form, -ar verbs end in -
 > Ayer trabajé por la mañana. Por la tarde fui al mercado y compré queso y pan.
 
 - Where did the speaker go in the afternoon? Answer in Spanish. / 说话的人下午去了哪里？用西语回答。
-  <details><summary>Answer / 答案</summary>al mercado / mercado / el mercado / fue al mercado / fui al mercado</details>
+  <details><summary>Answer / 答案</summary>al mercado / mercado / el mercado</details>
 - Fill the gap / 填空: Ayer ___ arroz con pollo. (comí o comer)
   <details><summary>Answer / 答案</summary>comí</details>
 - Find the missing word / 补上缺的词: ___ fui al mercado; hoy estoy en casa. (Ayer o Mañana)
@@ -74,7 +74,7 @@ For finished past actions, use the preterite. In the yo form, -ar verbs end in -
 > Anoche comí en casa de mi hermano. Después leí un libro.
 
 - Where did the speaker eat last night? Answer in Spanish. / 说话的人昨晚在哪里吃的饭？用西语回答。
-  <details><summary>Answer / 答案</summary>en casa de mi hermano / en casa de su hermano / casa de mi hermano / casa de su hermano / en la casa de su hermano</details>
+  <details><summary>Answer / 答案</summary>en casa de mi hermano / en casa de su hermano / casa de mi hermano</details>
 - Fill the gap / 填空: Ayer ___ al mercado con mi madre. (fui o ir)
   <details><summary>Answer / 答案</summary>fui</details>
 - Find the missing word / 补上缺的词: Compré manzanas en el ___. (mercado o mensaje)

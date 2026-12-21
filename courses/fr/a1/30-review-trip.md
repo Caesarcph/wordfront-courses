@@ -2,7 +2,7 @@
 
 French A1, lesson 30 of 30 (review / 复习课). Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a1/30-review-trip.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a1/30-review-trip.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a1/30-review-trip.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a1/30-review-trip.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a1/30-review-trip.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a1/30-review-trip.html).
 
 ## Key sentence / 关键句
 
@@ -55,7 +55,7 @@ Use the present of avoir plus the past participle for a completed action. -er ve
 
 - Where did the speaker go yesterday? / 说话的人昨天去了哪里？
   <details><summary>Answer / 答案</summary>à la plage / la plage / plage</details>
-- Fill the gap / 填空: Hier, j’ai ___ la plage.
+- Fill the gap / 填空: Hier, j’ai ___ la plage. (visiter)
   <details><summary>Answer / 答案</summary>visité</details>
 - Find the missing word / 补上缺的词: « Je t’___ une carte postale. » (e…)
   <details><summary>Answer / 答案</summary>envoie</details>
@@ -66,9 +66,9 @@ Use the present of avoir plus the past participle for a completed action. -er ve
 
 > Ce week-end, je vais rester au parc. Je trouve le marché intéressant.
 
-- What will the speaker do this weekend? / 说话的人这个周末要做什么？
-  <details><summary>Answer / 答案</summary>rester au parc / rester / au parc</details>
-- Fill the gap / 填空: Ce week-end, je vais ___ au parc.
+- What does the speaker plan to do this weekend? Include the action and the place. / 周末说话人打算做什么？请写出动作和地点。
+  <details><summary>Answer / 答案</summary>rester au parc / elle va rester au parc / je vais rester au parc</details>
+- Fill the gap / 填空: Ce week-end, je vais ___ au parc. (rester / reste)
   <details><summary>Answer / 答案</summary>rester</details>
 - Find the missing word / 补上缺的词: « Hier, j’ai ___ un film. » (r…)
   <details><summary>Answer / 答案</summary>regardé</details>

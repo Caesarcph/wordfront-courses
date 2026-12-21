@@ -2,7 +2,7 @@
 
 Spanish B1, lesson 30 of 30 (review / 复习课). Unit: Opinions and arguments / 观点与论证.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/b1/30-review-debate.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/b1/30-review-debate.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/b1/30-review-debate.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/b1/30-review-debate.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/b1/30-review-debate.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/b1/30-review-debate.html).
 
 ## Key sentence / 关键句
 
@@ -66,7 +66,7 @@ Atentamente,
 Luis Vega
 
 - What does Luis want to know about the course? / 路易斯想了解这门课的哪方面信息？
-  <details><summary>Answer / 答案</summary>el horario del curso / el horario / horario / información sobre el horario del curso / información sobre el horario</details>
+  <details><summary>Answer / 答案</summary>el horario del curso / el horario / horario</details>
 - Fill the gap / 填空: En ___ lugar, hay que separar el papel del plástico. (primer o primero)
   <details><summary>Answer / 答案</summary>primer</details>
 - Find the missing word / 补上缺的词: Le escribo para ___ información sobre el curso. (solicitar o reducir)

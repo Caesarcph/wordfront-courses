@@ -2,7 +2,7 @@
 
 Spanish A2, lesson 15 of 30 (review / 复习课). Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a2/15-review-travel.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a2/15-review-travel.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a2/15-review-travel.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a2/15-review-travel.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a2/15-review-travel.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a2/15-review-travel.html).
 
 ## Key sentence / 关键句
 
@@ -64,7 +64,7 @@ Use querer plus an infinitive to ask if someone wants to do something, and poder
 > Tengo un billete de ida y vuelta a Madrid. El tren sale a las ocho. En Madrid tomo el autobús número veinte para ir al hotel.
 
 - Which bus number does the speaker take to the hotel in Madrid? Digits are fine. / 说话的人在马德里坐几路公交车去酒店？可以用数字回答。
-  <details><summary>Answer / 答案</summary>veinte / 20 / el veinte / el 20 / número veinte / número 20 / el autobús número veinte / el autobús número 20</details>
+  <details><summary>Answer / 答案</summary>veinte / 20 / el veinte</details>
 - Fill the gap / 填空: Lo siento, no puedo ir a Madrid porque tengo ___ trabajar.
   <details><summary>Answer / 答案</summary>que</details>
 - Find the missing word / 补上缺的词: Quisiera un billete de ida y ___ a Madrid.
@@ -77,7 +77,7 @@ Use querer plus an infinitive to ask if someone wants to do something, and poder
 > —¿Quieres venir a mi fiesta el sábado? —¡Claro! Tengo una reserva en un hotel cerca de tu casa para tres noches. Llego el viernes en tren.
 
 - How many nights has the person who accepts the invitation booked at the hotel? Digits are fine. / 接受邀请的人预订了几晚的酒店？可以用数字回答。
-  <details><summary>Answer / 答案</summary>tres / 3 / tres noches / 3 noches / para tres noches / para 3 noches</details>
+  <details><summary>Answer / 答案</summary>tres / 3 / tres noches</details>
 - Fill the gap / 填空: ¿___ venir conmigo a la estación mañana? (poder, tú)
   <details><summary>Answer / 答案</summary>Puedes</details>
 - Find the missing word / 补上缺的词: Tomo la ___ 2 del metro y bajo en Sol.

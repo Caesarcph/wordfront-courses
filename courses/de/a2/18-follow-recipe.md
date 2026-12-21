@@ -2,7 +2,7 @@
 
 German A2, lesson 18 of 30. Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a2/18-follow-recipe.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a2/18-follow-recipe.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a2/18-follow-recipe.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a2/18-follow-recipe.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a2/18-follow-recipe.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a2/18-follow-recipe.html).
 
 ## Key sentence / 关键句
 
@@ -74,7 +74,7 @@ To give instructions using the formal Sie, start with the verb, usually in the s
 > Sie möchten einen Kaffee? Nehmen Sie zuerst eine Tasse. Drücken Sie dann die blaue Taste und zum Schluss die rote Taste.
 
 - Which button do you press last? / 最后要按哪个按钮？
-  <details><summary>Answer / 答案</summary>die rote Taste / rote Taste / die rote / rot</details>
+  <details><summary>Answer / 答案</summary>die rote Taste / rote Taste / die rote</details>
 - Fill the gap / 填空: ___ dann die blaue Taste. (drücken, Imperativ mit Sie)
   <details><summary>Answer / 答案</summary>Drücken Sie</details>
 - Find the missing word / 补上缺的词: Drücken Sie die rote ___. (Ta…)

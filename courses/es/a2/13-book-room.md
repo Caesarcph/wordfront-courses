@@ -2,7 +2,7 @@
 
 Spanish A2, lesson 13 of 30. Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a2/13-book-room.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a2/13-book-room.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a2/13-book-room.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a2/13-book-room.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a2/13-book-room.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a2/13-book-room.html).
 
 ## Key sentence / 关键句
 
@@ -79,7 +79,7 @@ Use querría or quisiera to say politely what you'd like. Use para followed by a
 —Sí, tenemos una habitación libre para el sábado.
 
 - Which day does the guest want to move the booking to? Answer in Spanish. / 客人想把预订改到星期几？请用西班牙语回答。
-  <details><summary>Answer / 答案</summary>sábado / el sábado / al sábado / para el sábado</details>
+  <details><summary>Answer / 答案</summary>sábado / el sábado / al sábado</details>
 - Fill the gap / 填空: ¿Podría ___ mi reserva, por favor? (confirmar o confirmo)
   <details><summary>Answer / 答案</summary>confirmar</details>
 - Find the missing word / 补上缺的词: Tengo una ___ en este hotel para el viernes. (reserva o cama)

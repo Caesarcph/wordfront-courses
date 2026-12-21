@@ -2,7 +2,7 @@
 
 Spanish A2, lesson 2 of 30. Unit: People and places / 人与地方.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a2/02-describe-town.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a2/02-describe-town.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a2/02-describe-town.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a2/02-describe-town.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a2/02-describe-town.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a2/02-describe-town.html).
 
 ## Key sentence / 关键句
 
@@ -65,7 +65,7 @@ Use hay to say what there is in a place; it stays the same for singular and plur
   <details><summary>Answer / 答案</summary>las tiendas / tiendas / muchas tiendas</details>
 - Fill the gap / 填空: En mi barrio ___ muchas tiendas. (hay o están)
   <details><summary>Answer / 答案</summary>hay</details>
-- Find the missing word / 补上缺的词: En esta ___ compro pan y leche. (tienda o plaza)
+- Find the missing word / 补上缺的词: Esta ___ vende pan y leche. (tienda o plaza)
   <details><summary>Answer / 答案</summary>tienda</details>
 - Say it, then write it / 先说再写: Say that there are many parks in your neighborhood and that the market is near the station. / 说你住的街区有很多公园，市场在车站附近。
   <details><summary>Answer / 答案</summary>En mi barrio hay muchos parques y el mercado está cerca de la estación. / Hay muchos parques en mi barrio. El mercado está cerca de la estación.</details>
@@ -75,7 +75,7 @@ Use hay to say what there is in a place; it stays the same for singular and plur
 > —¿Dónde están los museos de la ciudad? —Están en el centro, cerca de la plaza. Hoy hay mucha gente en la plaza.
 
 - In which part of the city are the museums? Answer in Spanish. / 博物馆在城市的哪个区域？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>en el centro / el centro / centro / en el centro de la ciudad</details>
+  <details><summary>Answer / 答案</summary>en el centro / el centro / centro</details>
 - Fill the gap / 填空: Los museos ___ en el centro, cerca de la plaza. (está o están)
   <details><summary>Answer / 答案</summary>están</details>
 - Find the missing word / 补上缺的词: Por la mañana hay mucho ___ en las calles. (tráfico o museo)

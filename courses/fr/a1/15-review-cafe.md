@@ -2,7 +2,7 @@
 
 French A1, lesson 15 of 30 (review / 复习课). Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a1/15-review-cafe.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a1/15-review-cafe.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a1/15-review-cafe.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a1/15-review-cafe.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a1/15-review-cafe.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a1/15-review-cafe.html).
 
 ## Key sentence / 关键句
 
@@ -61,7 +61,7 @@ coûte 与 coûtent 的读音一样，写时要看主语是单数还是复数。
   <details><summary>Answer / 答案</summary>thé / du thé / le thé</details>
 - Fill the gap / 填空: Le sandwich ___ neuf euros. (coûter)
   <details><summary>Answer / 答案</summary>coûte</details>
-- Find the missing word / 补上缺的词: Une salade s___ fromage. Pas de fromage aujourd’hui.
+- Find the missing word / 补上缺的词: Une salade ___ fromage. Pas de fromage aujourd’hui. (sa…)
   <details><summary>Answer / 答案</summary>sans</details>
 - Say it, then write it / 先说再写: Politely ask for tea and bread. / 礼貌地点一杯茶和面包。
   <details><summary>Answer / 答案</summary>Du thé et du pain, s’il vous plaît. / Je voudrais du thé et du pain, s’il vous plaît.</details>
@@ -71,10 +71,10 @@ coûte 与 coûtent 的读音一样，写时要看主语是单数还是复数。
 > La soupe coûte combien ? La soupe coûte deux euros et le sandwich coûte cinq euros.
 
 - What price is quoted for the food in the question? You can write a number. / 所问食物的价格是多少？可以写数字。
-  <details><summary>Answer / 答案</summary>deux / 2 / deux euros / 2 euros</details>
+  <details><summary>Answer / 答案</summary>deux / 2 / deux euros</details>
 - Fill the gap / 填空: Je ___ un café, s’il vous plaît. (vouloir, demande polie)
   <details><summary>Answer / 答案</summary>voudrais</details>
-- Find the missing word / 补上缺的词: Je paie en e___, avec des pièces.
+- Find the missing word / 补上缺的词: Je paie en ___, avec des pièces. (es…)
   <details><summary>Answer / 答案</summary>espèces</details>
 - Say it, then write it / 先说再写: Say you like cheese but don’t like coffee. / 说你喜欢奶酪，但不喜欢咖啡。
   <details><summary>Answer / 答案</summary>J’aime le fromage mais je n’aime pas le café. / J’aime le fromage mais pas le café.</details>

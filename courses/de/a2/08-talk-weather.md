@@ -2,7 +2,7 @@
 
 German A2, lesson 8 of 30. Unit: People and places / 人与地方.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a2/08-talk-weather.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a2/08-talk-weather.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a2/08-talk-weather.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a2/08-talk-weather.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a2/08-talk-weather.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a2/08-talk-weather.html).
 
 ## Key sentence / 关键句
 
@@ -60,7 +60,7 @@ regnen 和 schneien 本身就是动词，不要加 ist。即使季节放在句�
 > Wie ist das Wetter bei euch im Sommer? – Es ist warm und sonnig. Im Herbst regnet es oft.
 
 - In which season does it often rain where the speaker lives? / 说话的人那里哪个季节经常下雨？
-  <details><summary>Answer / 答案</summary>im Herbst / Im Herbst / Herbst / der Herbst</details>
+  <details><summary>Answer / 答案</summary>im Herbst / Im Herbst / Herbst</details>
 - Fill the gap / 填空: Im Sommer ___ es hier oft sonnig. (sein)
   <details><summary>Answer / 答案</summary>ist</details>
 - Find the missing word / 补上缺的词: Nach dem Frühling kommt der ___. (So…)
@@ -73,7 +73,7 @@ regnen 和 schneien 本身就是动词，不要加 ist。即使季节放在句�
 > Wir sind jetzt in Wien. Es ist sehr kalt und es schneit. Wir bleiben heute lieber im Hotel und trinken Tee.
 
 - Where do the speakers prefer to stay today? / 说话的人今天想待在哪里？
-  <details><summary>Answer / 答案</summary>im Hotel / Im Hotel / Hotel / das Hotel</details>
+  <details><summary>Answer / 答案</summary>im Hotel / Im Hotel / Hotel</details>
 - Fill the gap / 填空: Im Winter ___ es hier manchmal. (schneien)
   <details><summary>Answer / 答案</summary>schneit</details>
 - Find the missing word / 补上缺的词: Es ist nicht warm, es ist sehr ___. (ka…)

@@ -2,7 +2,7 @@
 
 English A2, lesson 20 of 30 (review / 复习课). Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a2/20-review-services.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a2/20-review-services.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a2/20-review-services.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a2/20-review-services.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a2/20-review-services.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a2/20-review-services.html).
 
 ## Key sentence / 关键句
 
@@ -61,7 +61,7 @@ Use an object pronoun for a person or thing you already know about. Use him for 
 > I lost my wallet at the station. I called the office. A woman told me to read the notice at the entrance. It said, “First, press the blue button. Then enter the office.”
 
 - Which button does the notice say to press first? Answer in English. / 告示上说要先按哪个按钮？请用英语回答。
-  <details><summary>Answer / 答案</summary>the blue button / blue button / the blue one / blue</details>
+  <details><summary>Answer / 答案</summary>the blue button / blue button / the blue one</details>
 - Fill the gap / 填空: Is Ben available? Could I speak to ___? (he / him)
   <details><summary>Answer / 答案</summary>him</details>
 - Find the missing word / 补上缺的词: First, ___ the blue button. Then enter the office. (press / spell)
@@ -74,7 +74,7 @@ Use an object pronoun for a person or thing you already know about. Use him for 
 > “Hello. Is Anna available? I left my umbrella at her café.” “She’s busy. I’ll tell her. You can come back after noon. There’s a notice on the door: ‘Please do not enter until noon.’”
 
 - What did the caller leave at the café? Answer in English. / 打电话的人把什么东西忘在咖啡馆了？请用英语回答。
-  <details><summary>Answer / 答案</summary>umbrella / an umbrella / my umbrella / their umbrella</details>
+  <details><summary>Answer / 答案</summary>umbrella / an umbrella / my umbrella</details>
 - Fill the gap / 填空: Anna is busy. I’ll call ___ back after noon. (she / her)
   <details><summary>Answer / 答案</summary>her</details>
 - Find the missing word / 补上缺的词: “Is Anna ___?” “Sorry, she’s busy.” (available / lost)

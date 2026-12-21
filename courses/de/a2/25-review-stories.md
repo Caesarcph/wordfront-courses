@@ -2,7 +2,7 @@
 
 German A2, lesson 25 of 30 (review / 复习课). Unit: Stories and plans / 经历与打算.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a2/25-review-stories.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a2/25-review-stories.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a2/25-review-stories.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a2/25-review-stories.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a2/25-review-stories.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a2/25-review-stories.html).
 
 ## Key sentence / 关键句
 

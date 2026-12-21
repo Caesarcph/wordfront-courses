@@ -2,7 +2,7 @@
 
 English A1, lesson 15 of 30 (review / 复习课). Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a1/15-review-cafe.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/15-review-cafe.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/15-review-cafe.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/15-review-cafe.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/15-review-cafe.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/15-review-cafe.html).
 
 ## Key sentence / 关键句
 
@@ -61,7 +61,7 @@ Use costs for one item and cost for a plural subject. Put the price straight aft
   <details><summary>Answer / 答案</summary>tea / some tea</details>
 - Fill the gap / 填空: The sandwich ___ nine euros. (cost)
   <details><summary>Answer / 答案</summary>costs</details>
-- Find the missing word / 补上缺的词: I’d like soup w___ bread. No bread today.
+- Find the missing word / 补上缺的词: I’d like soup ___ bread. No bread today. (wi…)
   <details><summary>Answer / 答案</summary>without</details>
 - Say it, then write it / 先说再写: Politely ask for tea and bread. / 礼貌地点一杯茶和面包。
   <details><summary>Answer / 答案</summary>Tea and bread, please. / I’d like tea and bread, please.</details>
@@ -71,10 +71,10 @@ Use costs for one item and cost for a plural subject. Put the price straight aft
 > How much is the soup? The soup costs two euros and the sandwich costs five.
 
 - What price is quoted for the food in the question? You can write a number. / 所问食物的价格是多少？可以写数字。
-  <details><summary>Answer / 答案</summary>two / 2 / two euros / 2 euros</details>
+  <details><summary>Answer / 答案</summary>two / 2 / two euros</details>
 - Fill the gap / 填空: I would ___ soup, please.
   <details><summary>Answer / 答案</summary>like</details>
-- Find the missing word / 补上缺的词: Here is your tea. You can pay in c___ with coins.
+- Find the missing word / 补上缺的词: Here is your tea. You can pay in ___ with coins. (ca…)
   <details><summary>Answer / 答案</summary>cash</details>
 - Say it, then write it / 先说再写: Say you like cheese but don’t like coffee. / 说你喜欢奶酪，但不喜欢咖啡。
   <details><summary>Answer / 答案</summary>I like cheese but I don’t like coffee. / I like cheese but not coffee.</details>

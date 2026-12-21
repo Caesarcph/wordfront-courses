@@ -2,7 +2,7 @@
 
 German A1, lesson 14 of 30. Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a1/14-confirm-price.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a1/14-confirm-price.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a1/14-confirm-price.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a1/14-confirm-price.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a1/14-confirm-price.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a1/14-confirm-price.html).
 
 ## Key sentence / 关键句
 
@@ -60,7 +60,7 @@ Ask a price with Was kostet …? or Wie viel kostet …? Use kostet with a singu
 > Was kostet der Salat? Die Suppe kostet drei Euro und der Salat kostet fünf Euro.
 
 - What price is given for the item asked about? You can write a number. / 所问的东西多少钱？可以写数字。
-  <details><summary>Answer / 答案</summary>fünf / 5 / fünf Euro / 5 Euro / 5 €</details>
+  <details><summary>Answer / 答案</summary>fünf / 5 / fünf Euro</details>
 - Fill the gap / 填空: Das Brot ___ zwei Euro. (kosten)
   <details><summary>Answer / 答案</summary>kostet</details>
 - Find the missing word / 补上缺的词: Ich zahle ___: Hier sind fünf Euro. (b…)
@@ -73,10 +73,10 @@ Ask a price with Was kostet …? or Wie viel kostet …? Use kostet with a singu
 > Wie viel kostet der Kaffee? Der Kaffee kostet drei Euro. Der Tee kostet zwei Euro.
 
 - What price is given for the item asked about? You can write a number. / 所问的东西多少钱？可以写数字。
-  <details><summary>Answer / 答案</summary>drei / 3 / drei Euro / 3 Euro / 3 €</details>
-- Fill the gap / 填空: Zwei Kaffee ___ fünf Euro. (kosten)
+  <details><summary>Answer / 答案</summary>drei / 3 / drei Euro</details>
+- Fill the gap / 填空: Zwei Kaffee ___ fünf Euro. (kosten / kostet)
   <details><summary>Answer / 答案</summary>kosten</details>
 - Find the missing word / 补上缺的词: Was kostet das? Der ___ ist acht Euro. (Pr…)
   <details><summary>Answer / 答案</summary>Preis</details>
 - Say it, then write it / 先说再写: Ask how much the bread costs. / 问面包多少钱。
-  <details><summary>Answer / 答案</summary>Was kostet das Brot? / Wie viel kostet das Brot? / Was kostet das Brot, bitte? / Wie viel kostet das Brot, bitte?</details>
+  <details><summary>Answer / 答案</summary>Was kostet das Brot? / Wie viel kostet das Brot? / Was kostet das Brot, bitte?</details>

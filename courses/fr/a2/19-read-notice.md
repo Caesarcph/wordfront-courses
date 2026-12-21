@@ -2,7 +2,7 @@
 
 French A2, lesson 19 of 30. Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a2/19-read-notice.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a2/19-read-notice.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a2/19-read-notice.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a2/19-read-notice.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a2/19-read-notice.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a2/19-read-notice.html).
 
 ## Key sentence / 关键句
 
@@ -54,7 +54,7 @@ Il faut 后接动词原形，表示必须做某事。告示上常用 Interdit de
 > Avis : la bibliothèque ferme à seize heures aujourd’hui. Il faut prendre la sortie de gauche. Interdit de manger dans la bibliothèque.
 
 - What time does the library close today? / 今天图书馆几点关门？
-  <details><summary>Answer / 答案</summary>seize heures / à seize heures / 16 h / à 16 h / 16 heures / à 16 heures</details>
+  <details><summary>Answer / 答案</summary>seize heures / à seize heures / 16 h</details>
 - Fill the gap / 填空: Interdit ___ fumer dans la bibliothèque.
   <details><summary>Answer / 答案</summary>de</details>
 - Find the missing word / 补上缺的词: La bibliothèque ferme à seize heures. Heure de ___ : seize heures.
@@ -68,7 +68,7 @@ Il faut 后接动词原形，表示必须做某事。告示上常用 Interdit de
 
 - Which day of the week is the swimming pool closed? / 游泳池每周哪天关闭？
   <details><summary>Answer / 答案</summary>lundi / le lundi</details>
-- Fill the gap / 填空: Il faut ___ à gauche. (entrer)
+- Fill the gap / 填空: Il faut ___ à gauche. (entrez / entrer)
   <details><summary>Answer / 答案</summary>entrer</details>
 - Find the missing word / 补上缺的词: Pour sortir de la piscine, il faut prendre la ___ de droite.
   <details><summary>Answer / 答案</summary>sortie</details>

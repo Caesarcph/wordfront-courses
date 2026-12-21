@@ -2,7 +2,7 @@
 
 English B1, lesson 27 of 30. Unit: Opinions and arguments / 观点与论证.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/b1/27-discuss-news.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/b1/27-discuss-news.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/b1/27-discuss-news.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/b1/27-discuss-news.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/b1/27-discuss-news.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/b1/27-discuss-news.html).
 
 ## Key sentence / 关键句
 
@@ -61,7 +61,7 @@ according to 后面直接接消息来源，不要再加 says。要说 According 
 > According to the local newspaper, the bridge will close on Monday for repairs. Apparently, the work will take two weeks. People say the buses will take a different street.
 
 - What is the source of the news that the bridge will close on Monday? / 哪家媒体报道了这座桥将于周一封闭的消息？
-  <details><summary>Answer / 答案</summary>the local newspaper / local newspaper / the newspaper / newspaper</details>
+  <details><summary>Answer / 答案</summary>the local newspaper / local newspaper / the newspaper</details>
 - Fill the gap / 填空: According ___ the local newspaper, the bridge will close on Monday.
   <details><summary>Answer / 答案</summary>to</details>
 - Find the missing word / 补上缺的词: I read an ___ about the bridge repairs. (t, c, a, l, e, r, i)
@@ -74,7 +74,7 @@ according to 后面直接接消息来源，不要再加 says。要说 According 
 > I read an article about the city museum. According to the article, tickets will be free on Sundays starting next month. People say that the museum will stay open until eight on Saturdays, too.
 
 - According to the article, what day of the week will museum tickets be free? / 根据这篇报道，博物馆每周哪天免票？
-  <details><summary>Answer / 答案</summary>Sundays / on Sundays / Sunday / on Sunday</details>
+  <details><summary>Answer / 答案</summary>Sundays / on Sundays / Sunday</details>
 - Fill the gap / 填空: People ___ that the museum will stay open until eight. (say / says)
   <details><summary>Answer / 答案</summary>say</details>
 - Find the missing word / 补上缺的词: I read the ___ but didn’t have time to read the article. (d, h, e, l, a, n, i, e)

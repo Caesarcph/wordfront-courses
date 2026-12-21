@@ -2,7 +2,7 @@
 
 French A1, lesson 20 of 30 (review / 复习课). Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a1/20-review-neighbourhood.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a1/20-review-neighbourhood.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a1/20-review-neighbourhood.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a1/20-review-neighbourhood.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a1/20-review-neighbourhood.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a1/20-review-neighbourhood.html).
 
 ## Key sentence / 关键句
 
@@ -58,7 +58,7 @@ For polite directions, start with the vous imperative Tournez or Allez. Add à g
   <details><summary>Answer / 答案</summary>droite / à droite</details>
 - Fill the gap / 填空: À la gare, ___ à gauche. (tourner, vous)
   <details><summary>Answer / 答案</summary>tournez</details>
-- Find the missing word / 补上缺的词: J’habite p___ de la gare, à une minute.
+- Find the missing word / 补上缺的词: J’habite ___ de la gare, à une minute. (pr…)
   <details><summary>Answer / 答案</summary>près</details>
 - Say it, then write it / 先说再写: Say you live in an apartment near the bridge. / 说你住在桥附近的一套公寓里。
   <details><summary>Answer / 答案</summary>J’habite dans un appartement près du pont. / Je vis dans un appartement près du pont.</details>
@@ -68,10 +68,10 @@ For polite directions, start with the vous imperative Tournez or Allez. Add à g
 > Le samedi, le café ouvre à midi. Il ferme à six heures et quart du soir.
 
 - At what time does the café close? Digits are fine. / 咖啡馆几点关门？可以用数字。
-  <details><summary>Answer / 答案</summary>6:15 / 18:15 / 18 h 15 / six heures et quart / six heures et quart du soir</details>
+  <details><summary>Answer / 答案</summary>6:15 / 18:15 / 18 h 15</details>
 - Fill the gap / 填空: La gare ouvre ___ sept heures du matin.
   <details><summary>Answer / 答案</summary>à</details>
-- Find the missing word / 补上缺的词: À douze heures de la nuit, il est m___.
+- Find the missing word / 补上缺的词: À douze heures de la nuit, il est ___. (mi…)
   <details><summary>Answer / 答案</summary>minuit</details>
 - Say it, then write it / 先说再写: Say it is seven thirty. / 说现在是七点半。
   <details><summary>Answer / 答案</summary>Il est sept heures et demie. / Il est sept heures trente.</details>

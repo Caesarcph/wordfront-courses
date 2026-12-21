@@ -2,7 +2,7 @@
 
 German A1, lesson 18 of 30. Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a1/18-read-time.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a1/18-read-time.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a1/18-read-time.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a1/18-read-time.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a1/18-read-time.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a1/18-read-time.html).
 
 ## Key sentence / 关键句
 
@@ -61,23 +61,23 @@ halb drei 是两点半，不是三点半：德语说的是“到三点的一半�
 > Wie spät ist es jetzt? — Es ist Viertel nach acht.
 
 - What time is it? You can write it in figures. / 现在几点？可以写数字。
-  <details><summary>Answer / 答案</summary>Viertel nach acht / 8:15 / 8.15 / 8:15 Uhr / 8.15 Uhr / acht Uhr fünfzehn / 20:15 / Es ist Viertel nach acht</details>
+  <details><summary>Answer / 答案</summary>Viertel nach acht / 8:15 / 8.15</details>
 - Fill the gap / 填空: Es ist 2:30 Uhr. Es ist ___ drei.
   <details><summary>Answer / 答案</summary>halb</details>
 - Find the missing word / 补上缺的词: Wie ___ ist es? — Es ist zwei Uhr. (sp…)
   <details><summary>Answer / 答案</summary>spät</details>
 - Say it, then write it / 先说再写: Say that it is three o’clock now. / 说现在三点。
-  <details><summary>Answer / 答案</summary>Es ist jetzt drei Uhr. / Jetzt ist es drei Uhr. / Es ist drei Uhr. / Es ist jetzt 3 Uhr. / Es ist jetzt drei.</details>
+  <details><summary>Answer / 答案</summary>Es ist jetzt drei Uhr. / Jetzt ist es drei Uhr. / Es ist drei Uhr.</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
 
 > Mein Bruder kommt um halb fünf. Jetzt ist es Viertel vor drei.
 
 - At what time is the brother coming? You can write it in figures. / 兄弟几点来？可以写数字。
-  <details><summary>Answer / 答案</summary>halb fünf / um halb fünf / 4:30 / 4.30 / 16:30 / 16.30 / 4:30 Uhr / 16:30 Uhr / um 4:30 Uhr / um 16:30 Uhr</details>
+  <details><summary>Answer / 答案</summary>halb fünf / um halb fünf / 4:30</details>
 - Fill the gap / 填空: Es ist 7:45 Uhr. Es ist Viertel ___ acht.
   <details><summary>Answer / 答案</summary>vor</details>
 - Find the missing word / 补上缺的词: Wir kommen ___ acht Uhr. (u…)
   <details><summary>Answer / 答案</summary>um</details>
 - Say it, then write it / 先说再写: Ask what time it is. / 问现在几点。
-  <details><summary>Answer / 答案</summary>Wie spät ist es? / Wie spät ist es jetzt? / Wie viel Uhr ist es? / Wie spät ist es, bitte?</details>
+  <details><summary>Answer / 答案</summary>Wie spät ist es? / Wie spät ist es jetzt? / Wie viel Uhr ist es?</details>

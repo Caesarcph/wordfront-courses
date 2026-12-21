@@ -32,7 +32,7 @@ export const T = {
   explainIn: s('Explanations in', '讲解语言', 'Explications en', 'Explicaciones en', 'Erklärungen auf'),
   homeTitle: s('Four language courses, free to read and hear', '四门语言课，免费读、免费听', 'Quatre cours de langue gratuits, à lire et à écouter', 'Cuatro cursos de idiomas gratuitos para leer y escuchar', 'Vier kostenlose Sprachkurse zum Lesen und Hören'),
   homeLead: s('These are the lessons from the game Wordfront, laid out as a book you can study without playing. Each course runs from A1 to B1 in ninety lessons. Every line has a recording, and every lesson is explained in five languages.',
-    '这里是游戏 Wordfront 里的全部课程，排成一本不用玩游戏也能学的书。每门课从 A1 到 B1 共九十课，每句话都有录音，每一课都有五种语言的讲解。',
+    '这里是游戏 Wordfront 里 A1 到 B1 的课程，排成一本不用玩游戏也能学的书。每门课从 A1 到 B1 共九十课，每句话都有录音，每一课都有五种语言的讲解。',
     'Voici les leçons du jeu Wordfront, présentées comme un livre que l’on peut étudier sans jouer. Chaque cours va du niveau A1 au niveau B1 en quatre-vingt-dix leçons. Chaque phrase est enregistrée et chaque leçon est expliquée en cinq langues.',
     'Estas son las lecciones del juego Wordfront, presentadas como un libro que puedes estudiar sin jugar. Cada curso va del nivel A1 al B1 en noventa lecciones. Cada frase tiene su grabación y cada lección se explica en cinco idiomas.',
     'Das sind die Lektionen aus dem Spiel Wordfront, aufbereitet als Buch, das du auch ohne Spiel durcharbeiten kannst. Jeder Kurs führt in neunzig Lektionen von A1 bis B1. Jede Zeile ist vertont, und jede Lektion wird in fünf Sprachen erklärt.'),
@@ -97,6 +97,11 @@ export const T = {
   isLearned: s('Done, and reviewed five times. This one has stuck.', '已学完，并复习满五次。', 'Terminée et revue cinq fois. Celle-ci est acquise.', 'Hecha y repasada cinco veces. Esta ya se queda.', 'Erledigt und fünfmal wiederholt. Die sitzt.'),
   plural: s('pl.', '复数', 'pl.', 'pl.', 'Pl.'),
   notSaved: s('This browser is not letting the site save anything, so progress will be lost when you leave the page.', '这个浏览器不允许网站保存数据，离开页面后进度会丢失。', 'Ce navigateur empêche le site d’enregistrer quoi que ce soit : la progression sera perdue en quittant la page.', 'Este navegador no deja que el sitio guarde nada, así que el progreso se perderá al salir de la página.', 'Dieser Browser lässt die Seite nichts speichern, der Fortschritt geht beim Verlassen der Seite verloren.'),
+  siteNav: s('Site', '本站', 'Site', 'Sitio', 'Website'),
+  lessonsNav: s('Previous and next lesson', '上一课和下一课', 'Leçon précédente et suivante', 'Lección anterior y siguiente', 'Vorherige und nächste Lektion'),
+  offer: s('This page is also available in English.', '这一页有中文版。', 'Cette page existe aussi en français.', 'Esta página también está en español.', 'Diese Seite gibt es auch auf Deutsch.'),
+  onwardTitle: s('After B1', 'B1 之后', 'Après le B1', 'Después del B1', 'Nach B1'),
+  onwardBody: s('This site stops at B1. In the game the same course goes on through B2, C1 and C2.', '这个网站到 B1 为止。游戏里同一门课会继续讲 B2、C1 和 C2。', 'Ce site s’arrête au B1. Dans le jeu, le même cours continue avec le B2, le C1 et le C2.', 'Este sitio llega hasta el B1. En el juego, el mismo curso sigue con B2, C1 y C2.', 'Diese Seite endet mit B1. Im Spiel geht derselbe Kurs mit B2, C1 und C2 weiter.'),
   undo: s('Undo', '撤销', 'Annuler', 'Deshacer', 'Rückgängig'),
   prev: s('Previous lesson', '上一课', 'Leçon précédente', 'Lección anterior', 'Vorherige Lektion'),
   next: s('Next lesson', '下一课', 'Leçon suivante', 'Lección siguiente', 'Nächste Lektion'),
@@ -147,3 +152,38 @@ export const METHOD = [
      'Espaciar los repasos y ponerse a prueba en lugar de releer son dos de los hallazgos mejor respaldados en la investigación sobre la memoria. Véase Cepeda y colaboradores, «Distributed practice in verbal recall tasks» (Psychological Bulletin, 2006), y Roediger y Karpicke, «Test-enhanced learning» (Psychological Science, 2006). Los intervalos exactos que se usan aquí son una elección práctica, no una ley.',
      'Wiederholungen zeitlich zu verteilen und sich selbst abzufragen, statt erneut zu lesen, gehören zu den am besten belegten Ergebnissen der Gedächtnisforschung. Siehe Cepeda und Kollegen, „Distributed practice in verbal recall tasks“ (Psychological Bulletin, 2006), sowie Roediger und Karpicke, „Test-enhanced learning“ (Psychological Science, 2006). Die genauen Abstände hier sind eine praktische Wahl, kein Gesetz.')]},
 ];
+
+// Page titles and descriptions: what a search result and a shared link show.
+const TAIL = {en: 'Wordfront Courses', 'zh-CN': 'Wordfront 课程', fr: 'Cours Wordfront', es: 'Cursos Wordfront', de: 'Wordfront-Kurse'};
+const nbsp = (u, t) => u === 'fr' ? t.replace(/ ([?!:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0') : t;
+const meta = pairs => Object.fromEntries(UI.map((u, i) => [u, {title: nbsp(u, `${pairs[i][0]} | ${TAIL[u]}`), description: nbsp(u, pairs[i][1])}]));
+export const META = {
+  home: meta([
+    ['Free French, English, Spanish and German courses with audio, A1 to B1', 'Four free language courses from A1 to B1: 90 lessons each, a recording for every line, exercises, a study plan and Anki word lists.'],
+    ['免费法语、英语、西班牙语、德语课程，A1 到 B1，句句有录音', '四门免费语言课，从 A1 到 B1，每门 90 课。每句话都有录音，配练习、学习安排和 Anki 词表，全程中文讲解。'],
+    ['Cours gratuits de français, d’anglais, d’espagnol et d’allemand, de A1 à B1', 'Quatre cours de langue gratuits, de A1 à B1 : 90 leçons chacun, chaque phrase enregistrée, des exercices, un plan d’étude et des listes de mots Anki.'],
+    ['Cursos gratis de francés, inglés, español y alemán con audio, de A1 a B1', 'Cuatro cursos de idiomas gratuitos, de A1 a B1: 90 lecciones cada uno, grabación de cada frase, ejercicios, plan de estudio y listas de palabras para Anki.'],
+    ['Kostenlose Kurse für Französisch, Englisch, Spanisch und Deutsch, A1 bis B1', 'Vier kostenlose Sprachkurse von A1 bis B1: je 90 Lektionen, jede Zeile vertont, mit Übungen, Lernplan und Wortlisten für Anki.'],
+  ]),
+  method: meta([
+    ['How to study: a weekly plan and a review schedule', 'One group of five lessons a week, and a return to each lesson after 1, 3, 7, 14 and 30 days. Why the plan works, and what it cannot do.'],
+    ['怎么学：每周安排和复习计划', '每周学一组五课，每课在 1、3、7、14、30 天后回来复习。讲清楚为什么这样安排，以及它做不到什么。'],
+    ['Comment étudier : un plan hebdomadaire et un calendrier de révision', 'Un groupe de cinq leçons par semaine, puis un retour sur chaque leçon après 1, 3, 7, 14 et 30 jours. Pourquoi ce plan fonctionne, et ce qu’il ne peut pas faire.'],
+    ['Cómo estudiar: un plan semanal y un calendario de repaso', 'Un grupo de cinco lecciones por semana y un repaso de cada lección a los 1, 3, 7, 14 y 30 días. Por qué funciona el plan y qué no puede hacer.'],
+    ['So lernst du: Wochenplan und Wiederholungsplan', 'Eine Gruppe von fünf Lektionen pro Woche, und jede Lektion kehrt nach 1, 3, 7, 14 und 30 Tagen zurück. Warum der Plan wirkt und was er nicht leisten kann.'],
+  ]),
+  course: n => meta([
+    [`Free ${n.en} course with audio, A1 to B1: 90 lessons`, `Learn ${n.en} from A1 to B1 in 90 free lessons planned over 18 weeks, with a recording for every line, exercises and a review schedule.`],
+    [`免费${n['zh-CN']}课程，A1 到 B1，90 课带录音`, `用中文讲解的免费${n['zh-CN']}课：A1 到 B1 共 90 课，按 18 周安排，每句话都有录音，配练习和复习计划。`],
+    [`Cours gratuit : ${n.fr.toLowerCase()}, de A1 à B1, 90 leçons avec audio`, `${n.fr}, de A1 à B1, en 90 leçons gratuites réparties sur 18 semaines : chaque phrase enregistrée, des exercices et un calendrier de révision.`],
+    [`Curso gratis de ${n.es.toLowerCase()} con audio, de A1 a B1: 90 lecciones`, `Aprende ${n.es.toLowerCase()} de A1 a B1 en 90 lecciones gratuitas repartidas en 18 semanas, con grabación de cada frase, ejercicios y calendario de repaso.`],
+    [`Kostenloser Kurs: ${n.de}, A1 bis B1, 90 Lektionen mit Audio`, `${n.de} von A1 bis B1 in 90 kostenlosen Lektionen über 18 Wochen, jede Zeile vertont, mit Übungen und Wiederholungsplan.`],
+  ]),
+  lesson: (n, level, l) => meta([
+    [`${l.title.en}: ${n.en} ${level}, lesson ${l.position}`, `${n.en} ${level}, lesson ${l.position}. “${l.sentence.text}” ${l.words.length} words, one grammar point and exercises, all with audio.`],
+    [`${l.title['zh-CN']}：${n['zh-CN']} ${level} 第 ${l.position} 课`, `${n['zh-CN']} ${level} 第 ${l.position} 课。“${l.sentence.text}”${l.sentence.meaning['zh-CN']}${l.words.length} 个词、一个语法点和练习，全部带录音。`],
+    [`${l.title.fr} : ${n.fr.toLowerCase()} ${level}, leçon ${l.position}`, `${n.fr} ${level}, leçon ${l.position}. « ${l.sentence.text} » ${l.words.length} mots, un point de grammaire et des exercices, avec audio.`],
+    [`${l.title.es}: ${n.es.toLowerCase()} ${level}, lección ${l.position}`, `${n.es} ${level}, lección ${l.position}. «${l.sentence.text}» ${l.words.length} palabras, un punto de gramática y ejercicios, con audio.`],
+    [`${l.title.de}: ${n.de} ${level}, Lektion ${l.position}`, `${n.de} ${level}, Lektion ${l.position}. „${l.sentence.text}“ ${l.words.length} Wörter, ein Grammatikpunkt und Übungen, alles mit Audio.`],
+  ]),
+};

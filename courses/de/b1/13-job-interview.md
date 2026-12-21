@@ -2,7 +2,7 @@
 
 German B1, lesson 13 of 30. Unit: Sorting things out / 解决问题.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/b1/13-job-interview.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/b1/13-job-interview.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/b1/13-job-interview.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/b1/13-job-interview.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/b1/13-job-interview.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/b1/13-job-interview.html).
 
 ## Key sentence / 关键句
 

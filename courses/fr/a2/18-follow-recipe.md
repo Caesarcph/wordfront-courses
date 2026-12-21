@@ -2,7 +2,7 @@
 
 French A2, lesson 18 of 30. Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a2/18-follow-recipe.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a2/18-follow-recipe.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a2/18-follow-recipe.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a2/18-follow-recipe.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a2/18-follow-recipe.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a2/18-follow-recipe.html).
 
 ## Key sentence / 关键句
 
@@ -75,7 +75,7 @@ Use the imperative to give instructions to several people or to someone you addr
 > Pour un café, mettez d’abord une tasse dans la machine. Puis appuyez sur le bouton noir. Enfin, prenez votre café.
 
 - Which button do you press? / 要按哪个按钮？
-  <details><summary>Answer / 答案</summary>le bouton noir / bouton noir / le noir / noir</details>
+  <details><summary>Answer / 答案</summary>le bouton noir / bouton noir / le noir</details>
 - Fill the gap / 填空: Puis, ___ sur le bouton noir. (appuyer, impératif avec vous)
   <details><summary>Answer / 答案</summary>appuyez</details>
 - Find the missing word / 补上缺的词: Vous appuyez sur le bouton bleu. Pour un thé, vous devez ___ sur ce bouton.

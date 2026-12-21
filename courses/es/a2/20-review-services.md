@@ -2,7 +2,7 @@
 
 Spanish A2, lesson 20 of 30 (review / 复习课). Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a2/20-review-services.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a2/20-review-services.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a2/20-review-services.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a2/20-review-services.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a2/20-review-services.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a2/20-review-services.html).
 
 ## Key sentence / 关键句
 
@@ -76,7 +76,7 @@ poner 的 tú 肯定命令式是不规则的：用 pon，不用 pone。发出指
 > Aviso: Para entrar en el hotel por la noche, hay que pulsar el botón rojo. Luego hay que abrir la puerta de la derecha.
 
 - What colour button do you have to press to enter the hotel at night? / 晚上进入酒店时，要按什么颜色的按钮？
-  <details><summary>Answer / 答案</summary>rojo / el rojo / botón rojo / el botón rojo</details>
+  <details><summary>Answer / 答案</summary>rojo / el rojo / botón rojo</details>
 - Fill the gap / 填空: Primero ___ el botón y luego abre la puerta. (pulsar, tú)
   <details><summary>Answer / 答案</summary>pulsa</details>
 - Find the missing word / 补上缺的词: Para entrar, hay que pulsar el ___ de la puerta. (botón o aviso)

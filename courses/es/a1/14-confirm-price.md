@@ -2,7 +2,7 @@
 
 Spanish A1, lesson 14 of 30. Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a1/14-confirm-price.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a1/14-confirm-price.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a1/14-confirm-price.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a1/14-confirm-price.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a1/14-confirm-price.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a1/14-confirm-price.html).
 
 ## Key sentence / 关键句
 
@@ -60,7 +60,7 @@ costar 变位时 o 变成 ue：cuesta、cuestan。疑问词 cuánto 要写重音
 > ¿Cuánto cuesta el té? El té cuesta diez pesos y el café cuesta veinte pesos.
 
 - How much does the coffee cost? Digits are fine. / 咖啡多少钱？可以写数字。
-  <details><summary>Answer / 答案</summary>veinte pesos / veinte / 20 / 20 pesos</details>
+  <details><summary>Answer / 答案</summary>veinte pesos / veinte / 20</details>
 - Fill the gap / 填空: Dos sopas ___ treinta pesos. (cuesta o cuestan)
   <details><summary>Answer / 答案</summary>cuestan</details>
 - Find the missing word / 补上缺的词: La ___, por favor. Quisiera pagar. (cuenta o ciudad)
@@ -73,7 +73,7 @@ costar 变位时 o 变成 ue：cuesta、cuestan。疑问词 cuánto 要写重音
 > La cuenta, por favor. Son treinta pesos. Quisiera pagar en efectivo.
 
 - How much is the bill? Digits are fine. / 账单一共多少钱？可以写数字。
-  <details><summary>Answer / 答案</summary>treinta pesos / treinta / 30 / 30 pesos</details>
+  <details><summary>Answer / 答案</summary>treinta pesos / treinta / 30</details>
 - Fill the gap / 填空: ¿Cuánto ___ el pan? (cuesta o cuestan)
   <details><summary>Answer / 答案</summary>cuesta</details>
 - Find the missing word / 补上缺的词: Quisiera pagar en ___. (efectivo o apellido)

@@ -2,7 +2,7 @@
 
 English A2, lesson 27 of 30. Unit: Stories and plans / 经历与打算.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a2/27-explain-reasons.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a2/27-explain-reasons.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a2/27-explain-reasons.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a2/27-explain-reasons.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a2/27-explain-reasons.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a2/27-explain-reasons.html).
 
 ## Key sentence / 关键句
 
@@ -53,7 +53,7 @@ agree 是动词。说 I agree，不说 I am agree；否定形式是 I don’t ag
 > Mia: I think this café is great because the coffee is delicious. Ben: I agree about the coffee, but I don’t like the café because it’s too crowded.
 
 - Why doesn’t Ben like the café? / 本为什么不喜欢这家咖啡馆？
-  <details><summary>Answer / 答案</summary>too crowded / crowded / it’s too crowded / because it’s too crowded / it is too crowded / because it is too crowded</details>
+  <details><summary>Answer / 答案</summary>too crowded / crowded / it’s too crowded</details>
 - Fill the gap / 填空: Why do you like this café? ___ the coffee is delicious. (Because / But)
   <details><summary>Answer / 答案</summary>Because</details>
 - Find the missing word / 补上缺的词: There are too many people in this café. It’s too ___. (crowded / delicious)
@@ -66,7 +66,7 @@ agree 是动词。说 I agree，不说 I am agree；否定形式是 I don’t ag
 > Leo: I think the bus is great because it’s cheap. Anna: I don’t agree. I don’t like the bus because it’s too slow. I usually take the train.
 
 - Why doesn’t Anna like the bus? / 安娜为什么不喜欢坐公交车？
-  <details><summary>Answer / 答案</summary>too slow / slow / it’s too slow / because it’s too slow / it is too slow / because it is too slow</details>
+  <details><summary>Answer / 答案</summary>too slow / slow / it’s too slow</details>
 - Fill the gap / 填空: I ___ agree. I think the train is better. (Use the short form of do not.)
   <details><summary>Answer / 答案</summary>don’t</details>
 - Find the missing word / 补上缺的词: The bus takes two hours, but the train takes twenty minutes. The bus is too ___. (slow / soft)

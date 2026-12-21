@@ -2,7 +2,7 @@
 
 German A2, lesson 6 of 30. Unit: People and places / 人与地方.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a2/06-compare-choices.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a2/06-compare-choices.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a2/06-compare-choices.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a2/06-compare-choices.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a2/06-compare-choices.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a2/06-compare-choices.html).
 
 ## Key sentence / 关键句
 
@@ -61,7 +61,7 @@ To express a difference, usually add -er to the adjective and use als before the
 > Das Hotel am Markt ist günstiger als das Hotel am Park. Die Zimmer sind so hell wie im Hotel am Park.
 
 - Which hotel is cheaper? / 哪家酒店更便宜？
-  <details><summary>Answer / 答案</summary>Das Hotel am Markt / das Hotel am Markt / Hotel am Markt / am Markt</details>
+  <details><summary>Answer / 答案</summary>Das Hotel am Markt / das Hotel am Markt / Hotel am Markt</details>
 - Fill the gap / 填空: Das Zimmer am Park ist ___ als das Zimmer am Markt. (ruhig)
   <details><summary>Answer / 答案</summary>ruhiger</details>
 - Find the missing word / 补上缺的词: Das Hotel ist nicht teuer. Es ist ___. (gün…)
@@ -74,7 +74,7 @@ To express a difference, usually add -er to the adjective and use als before the
 > Ich gehe oft mit meinem Bruder und meiner Schwester schwimmen. Mein Bruder schwimmt so schnell wie ich. Meine Schwester schwimmt schneller als wir.
 
 - Who swims faster than the speaker? / 谁游得比说话的人快？
-  <details><summary>Answer / 答案</summary>Meine Schwester / meine Schwester / die Schwester / Schwester</details>
+  <details><summary>Answer / 答案</summary>Meine Schwester / meine Schwester / die Schwester</details>
 - Fill the gap / 填空: Mein Bruder kocht ___ als ich. (gut)
   <details><summary>Answer / 答案</summary>besser</details>
 - Find the missing word / 补上缺的词: Meine Schwester schwimmt so ___ wie ich. (schn…)

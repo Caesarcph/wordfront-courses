@@ -2,7 +2,7 @@
 
 French A2, lesson 3 of 30. Unit: People and places / 人与地方.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a2/03-talk-habits.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a2/03-talk-habits.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a2/03-talk-habits.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a2/03-talk-habits.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a2/03-talk-habits.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a2/03-talk-habits.html).
 
 ## Key sentence / 关键句
 
@@ -54,7 +54,7 @@ Use adverbs of frequency to say how often something happens. When describing hab
 > Le matin, je me lève toujours à sept heures. Je mange souvent du pain au petit-déjeuner, mais je ne mange jamais de fromage.
 
 - What does the speaker never eat for breakfast? / 说话者早餐从不吃什么？
-  <details><summary>Answer / 答案</summary>fromage / de fromage / du fromage / le fromage</details>
+  <details><summary>Answer / 答案</summary>fromage / de fromage / du fromage</details>
 - Fill the gap / 填空: Je ___ travaille jamais le samedi.
   <details><summary>Answer / 答案</summary>ne</details>
 - Find the missing word / 补上缺的词: Je me lève très ___, à cinq heures du matin. (tôt ou tard ?)

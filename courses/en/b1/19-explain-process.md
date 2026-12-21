@@ -2,7 +2,7 @@
 
 English B1, lesson 19 of 30. Unit: Sorting things out / 解决问题.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/b1/19-explain-process.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/b1/19-explain-process.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/b1/19-explain-process.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/b1/19-explain-process.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/b1/19-explain-process.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/b1/19-explain-process.html).
 
 ## Key sentence / 关键句
 
@@ -62,7 +62,7 @@ Use the passive when you want to explain what happens to something rather than w
 > At our bakery, the dough is made early in the morning. First, it is shaped by hand. Then it is baked for twenty minutes. Finally, the bread is packed in paper bags.
 
 - How long is the dough baked for? / 面团要烤多长时间？
-  <details><summary>Answer / 答案</summary>twenty minutes / for twenty minutes / 20 minutes / for 20 minutes</details>
+  <details><summary>Answer / 答案</summary>twenty minutes / for twenty minutes / 20 minutes</details>
 - Fill the gap / 填空: At our bakery, the flour ___ with water every morning. (mix, present passive)
   <details><summary>Answer / 答案</summary>is mixed</details>
 - Find the missing word / 补上缺的词: The bread is baked in a hot ___. (v, n, o, e)

@@ -2,7 +2,7 @@
 
 English A1, lesson 21 of 30. Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a1/21-morning-routine.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/21-morning-routine.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/21-morning-routine.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/21-morning-routine.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/21-morning-routine.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/21-morning-routine.html).
 
 ## Key sentence / 关键句
 
@@ -54,10 +54,10 @@ have 在 he、she 后面变成 has：说 She has breakfast，不说 She haves br
 > I wake up at six. I get up at half past six, then I take a shower.
 
 - At what time does the speaker get up? Digits are fine. / 说话者几点起床？可以用数字。
-  <details><summary>Answer / 答案</summary>6:30 / half past six / six thirty / at half past six</details>
+  <details><summary>Answer / 答案</summary>6:30 / half past six / six thirty</details>
 - Fill the gap / 填空: My brother ___ up at seven. (get)
   <details><summary>Answer / 答案</summary>gets</details>
-- Find the missing word / 补上缺的词: The first meal of the day is b___.
+- Find the missing word / 补上缺的词: The first meal of the day is ___. (br…)
   <details><summary>Answer / 答案</summary>breakfast</details>
 - Say it, then write it / 先说再写: Say you get up early. / 说你起得很早。
   <details><summary>Answer / 答案</summary>I get up early.</details>
@@ -70,7 +70,7 @@ have 在 he、she 后面变成 has：说 She has breakfast，不说 She haves br
   <details><summary>Answer / 答案</summary>she gets dressed / gets dressed / get dressed</details>
 - Fill the gap / 填空: I take a shower, ___ I get dressed. (then / early)
   <details><summary>Answer / 答案</summary>then</details>
-- Find the missing word / 补上缺的词: I w___ up at six, but I get up at seven.
+- Find the missing word / 补上缺的词: I ___ up at six, but I get up at seven. (wa…)
   <details><summary>Answer / 答案</summary>wake</details>
 - Say it, then write it / 先说再写: Say she takes a shower, then gets dressed. / 说她先淋浴，然后穿衣服。
-  <details><summary>Answer / 答案</summary>She takes a shower, then she gets dressed. / She takes a shower, then gets dressed. / She takes a shower and then gets dressed. / She takes a shower and then she gets dressed.</details>
+  <details><summary>Answer / 答案</summary>She takes a shower, then she gets dressed. / She takes a shower, then gets dressed. / She takes a shower and then gets dressed.</details>

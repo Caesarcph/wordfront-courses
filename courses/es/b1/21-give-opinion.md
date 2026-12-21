@@ -2,7 +2,7 @@
 
 Spanish B1, lesson 21 of 30. Unit: Opinions and arguments / 观点与论证.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/b1/21-give-opinion.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/b1/21-give-opinion.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/b1/21-give-opinion.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/b1/21-give-opinion.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/b1/21-give-opinion.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/b1/21-give-opinion.html).
 
 ## Key sentence / 关键句
 
@@ -62,7 +62,7 @@ When giving an opinion, use the indicative after creo que: creo que es útil. Wh
 —Creo que es una buena opción porque es barato. La desventaja es que el autobús tarda una hora en llegar a la oficina.
 
 - What disadvantage does the speaker see in taking the bus to work? Answer in Spanish. / 说话人认为坐公交车上班有什么缺点？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>el autobús tarda una hora en llegar a la oficina / que el autobús tarda una hora en llegar a la oficina / tarda una hora en llegar a la oficina / el autobús tarda una hora / tarda una hora</details>
+  <details><summary>Answer / 答案</summary>el autobús tarda una hora en llegar a la oficina / que el autobús tarda una hora en llegar a la oficina / tarda una hora en llegar a la oficina</details>
 - Fill the gap / 填空: No creo que el autobús ___ la mejor opción. (es o sea)
   <details><summary>Answer / 答案</summary>sea</details>
 - Find the missing word / 补上缺的词: El billete es barato. Eso es una ___ para los pasajeros. (ventaja o desventaja)
@@ -76,7 +76,7 @@ When giving an opinion, use the indicative after creo que: creo que es útil. Wh
 —No creo que sea una buena idea porque hay demasiado ruido. Creo que es mejor estudiar en mi casa. Allí podemos leer tranquilos.
 
 - Why doesn’t the second speaker want to study at the café? Answer in Spanish. / 第二个人为什么不想在咖啡馆学习？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>porque hay demasiado ruido / hay demasiado ruido / demasiado ruido / por el ruido</details>
+  <details><summary>Answer / 答案</summary>porque hay demasiado ruido / hay demasiado ruido / demasiado ruido</details>
 - Fill the gap / 填空: Creo que estudiar en casa ___ mejor. (es o sea)
   <details><summary>Answer / 答案</summary>es</details>
 - Find the missing word / 补上缺的词: Podemos estudiar en mi casa o en tu casa. Tenemos dos ___. (opciones o desventajas)

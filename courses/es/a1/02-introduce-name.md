@@ -2,7 +2,7 @@
 
 Spanish A1, lesson 2 of 30. Unit: Getting acquainted / 认识彼此.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a1/02-introduce-name.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a1/02-introduce-name.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a1/02-introduce-name.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a1/02-introduce-name.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a1/02-introduce-name.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a1/02-introduce-name.html).
 
 ## Key sentence / 关键句
 
@@ -60,7 +60,7 @@ Me llamo 自带“我叫”的意思，后面直接接名字，无需再加 es�
 - Find the missing word / 补上缺的词: Mi ___ es Alba. (nombre de pila)
   <details><summary>Answer / 答案</summary>nombre</details>
 - Say it, then write it / 先说再写: Introduce yourself as Mila. / 介绍自己叫 Mila。
-  <details><summary>Answer / 答案</summary>Me llamo Mila. / Soy Mila. / Mi nombre es Mila. / Yo me llamo Mila.</details>
+  <details><summary>Answer / 答案</summary>Me llamo Mila. / Soy Mila. / Mi nombre es Mila.</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
 

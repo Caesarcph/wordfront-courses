@@ -2,7 +2,7 @@
 
 German A1, lesson 13 of 30. Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a1/13-order-food.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a1/13-order-food.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a1/13-order-food.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a1/13-order-food.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a1/13-order-food.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a1/13-order-food.html).
 
 ## Key sentence / 关键句
 
@@ -67,17 +67,17 @@ Order with Ich nehme plus an accusative object: den for masculine, die for femin
 - Find the missing word / 补上缺的词: Eine Suppe ___ Brot, bitte. Brot möchte ich nicht. (oh…)
   <details><summary>Answer / 答案</summary>ohne</details>
 - Say it, then write it / 先说再写: Politely order the salad. / 礼貌地点这份沙拉。
-  <details><summary>Answer / 答案</summary>Ich nehme den Salat, bitte. / Ich möchte den Salat, bitte. / Den Salat, bitte. / Ich nehme bitte den Salat. / Ich möchte bitte den Salat. / Ich hätte gern den Salat, bitte.</details>
+  <details><summary>Answer / 答案</summary>Ich nehme den Salat, bitte. / Ich möchte den Salat, bitte. / Den Salat, bitte.</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
 
 > Meine Schwester nimmt den Salat ohne Käse. Ich nehme die Suppe mit Brot.
 
 - What does the sister order? / 姐妹点了什么？
-  <details><summary>Answer / 答案</summary>Salat / den Salat / den Salat ohne Käse / einen Salat / Salat ohne Käse / einen Salat ohne Käse</details>
+  <details><summary>Answer / 答案</summary>Salat / den Salat / den Salat ohne Käse</details>
 - Fill the gap / 填空: Ich nehme ___ Salat, bitte. (der)
   <details><summary>Answer / 答案</summary>den</details>
 - Find the missing word / 补上缺的词: Ein Brot ___ Käse, bitte. Käse ist gut! (m…)
   <details><summary>Answer / 答案</summary>mit</details>
 - Say it, then write it / 先说再写: Say that you will have the soup without bread. / 说你要不配面包的汤。
-  <details><summary>Answer / 答案</summary>Ich nehme die Suppe ohne Brot. / Ich nehme die Suppe ohne Brot, bitte. / Ich möchte die Suppe ohne Brot. / Ich möchte die Suppe ohne Brot, bitte.</details>
+  <details><summary>Answer / 答案</summary>Ich nehme die Suppe ohne Brot. / Ich nehme die Suppe ohne Brot, bitte. / Ich möchte die Suppe ohne Brot.</details>

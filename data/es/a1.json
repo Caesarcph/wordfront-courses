@@ -2884,7 +2884,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Mi teléfono termina en ___. (0)",
+      "stem": "Mi teléfono termina en ___. (el número que va justo antes del uno)",
       "answers": [
        "cero",
        "0"
@@ -7979,7 +7979,17 @@
       "a las diez de la noche",
       "10",
       "a las 10",
-      "las 10"
+      "las 10",
+      "las diez de la noche",
+      "diez de la noche",
+      "a las 10 de la noche",
+      "22:00",
+      "a las 22:00",
+      "las 22:00",
+      "22 h",
+      "a las 22",
+      "a las veintidós",
+      "las veintidós"
      ],
      "grammar": {
       "stem": "El café ___ a las ocho y media. (abre o abrir)",
@@ -8025,7 +8035,12 @@
       "al mediodía",
       "a las doce",
       "12",
-      "a las 12"
+      "a las 12",
+      "12:00",
+      "a las 12:00",
+      "las 12:00",
+      "a las doce del día",
+      "las doce del día"
      ],
      "grammar": {
       "stem": "La estación ___ a medianoche. (cierra o cerrar)",
@@ -8468,7 +8483,13 @@
       "ocho y cuarto",
       "8:15",
       "8.15",
-      "a las 8:15"
+      "a las 8:15",
+      "20:15",
+      "a las 20:15",
+      "las 20:15",
+      "las 8:15",
+      "a las ocho y cuarto de la noche",
+      "las ocho y cuarto de la noche"
      ],
      "grammar": {
       "stem": "___ todo recto hasta la esquina. (Siga o Son)",
@@ -8890,7 +8911,13 @@
       "ocho",
       "8",
       "a las 8",
-      "las 8"
+      "las 8",
+      "8:00",
+      "08:00",
+      "a las 8:00",
+      "a las 08:00",
+      "las 8:00",
+      "a las ocho de la mañana"
      ],
      "grammar": {
       "stem": "Tú ___ levantas temprano. (me, te o se)",
@@ -10293,7 +10320,15 @@
       "a las ocho de la noche",
       "8",
       "a las 8",
-      "las 8"
+      "las 8",
+      "las ocho de la noche",
+      "ocho de la noche",
+      "a las 8 de la noche",
+      "20:00",
+      "a las 20:00",
+      "las 20:00",
+      "a las veinte",
+      "las veinte"
      ],
      "grammar": {
       "stem": "Yo ___ un mensaje para Rita. (dejo o deja)",
@@ -10739,7 +10774,10 @@
       "diez",
       "10",
       "a las 10",
-      "las 10"
+      "las 10",
+      "10:00",
+      "a las 10:00",
+      "las 10:00"
      ],
      "grammar": {
       "stem": "Mi hermana ___ levanta temprano. (me, te o se)",

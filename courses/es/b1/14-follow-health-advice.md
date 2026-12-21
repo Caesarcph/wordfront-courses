@@ -2,7 +2,7 @@
 
 Spanish B1, lesson 14 of 30. Unit: Sorting things out / 解决问题.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/b1/14-follow-health-advice.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/b1/14-follow-health-advice.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/b1/14-follow-health-advice.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/b1/14-follow-health-advice.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/b1/14-follow-health-advice.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/b1/14-follow-health-advice.html).
 
 ## Key sentence / 关键句
 
@@ -64,7 +64,7 @@ tener 后面要加 que，deber 后面则直接接动词原形：tiene que descan
 —Tome la pastilla después de cenar y descanse en casa.
 
 - When should the patient take the pill? Answer in Spanish. / 患者应该什么时候服药？请用西班牙语回答。
-  <details><summary>Answer / 答案</summary>después de cenar / Después de cenar</details>
+  <details><summary>Answer / 答案</summary>después de cenar / Después de cenar / después de la cena</details>
 - Fill the gap / 填空: ¿Cuándo tengo ___ tomar la pastilla? (que o de)
   <details><summary>Answer / 答案</summary>que</details>
 - Find the missing word / 补上缺的词: Desde ayer tengo mucha ___ y me duele la garganta. (tos o pastilla)

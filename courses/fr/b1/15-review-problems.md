@@ -2,7 +2,7 @@
 
 French B1, lesson 15 of 30 (review / 复习课). Unit: Sorting things out / 解决问题.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/b1/15-review-problems.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/b1/15-review-problems.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/b1/15-review-problems.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/b1/15-review-problems.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/b1/15-review-problems.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/b1/15-review-problems.html).
 
 ## Key sentence / 关键句
 
@@ -54,7 +54,7 @@ To say what you’ll do if something happens, use si with the present tense for 
 > À son entretien d’embauche, Nadia présente son expérience : « J’ai travaillé deux ans au guichet d’une gare. Je sais gérer les réclamations des clients. Quand un train est annulé, je leur propose un autre train ou le remboursement du billet. »
 
 - How long did Nadia work at a train station ticket counter? / 娜迪娅在火车站售票窗口工作了多久？
-  <details><summary>Answer / 答案</summary>deux ans / 2 ans / pendant deux ans / pendant 2 ans</details>
+  <details><summary>Answer / 答案</summary>deux ans / 2 ans / pendant deux ans</details>
 - Fill the gap / 填空: Si le train est annulé, je ___ aux clients un autre train. (proposer, futur simple)
   <details><summary>Answer / 答案</summary>proposerai</details>
 - Find the missing word / 补上缺的词: Le client ne veut pas échanger son billet. Il veut récupérer son argent et demande un ___. (r…)

@@ -2,7 +2,7 @@
 
 English A2, lesson 21 of 30. Unit: Stories and plans / 经历与打算.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a2/21-narrate-day-out.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a2/21-narrate-day-out.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a2/21-narrate-day-out.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a2/21-narrate-day-out.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a2/21-narrate-day-out.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a2/21-narrate-day-out.html).
 
 ## Key sentence / 关键句
 
@@ -74,10 +74,10 @@ Use the past simple to talk about things that happened. The past forms of go, se
 > On Saturday, I went shopping with my sister. Then we went to the river. We saw a blue boat there. After that, we went to a café near the station.
 
 - Where did the speaker and their sister go after they saw the blue boat? / 说话者和姐姐看到蓝色的小船后去了哪里？
-  <details><summary>Answer / 答案</summary>a café / café / a café near the station / to a café / to a café near the station / a cafe / cafe / a cafe near the station / to a cafe / to a cafe near the station</details>
+  <details><summary>Answer / 答案</summary>a café / café / a café near the station</details>
 - Fill the gap / 填空: We went shopping yesterday. After that, we ___ home by train. (come)
   <details><summary>Answer / 答案</summary>came</details>
-- Find the missing word / 补上缺的词: We had a ___ in the park with sandwiches and fruit. (p, i, c, n, i, c)
+- Find the missing word / 补上缺的词: We had a ___ in the park with sandwiches and fruit. (n, c, i, p, c, i)
   <details><summary>Answer / 答案</summary>picnic</details>
 - Say it, then write it / 先说再写: Say you went shopping first, saw a boat on the river next and came home after that. Use I. / 说你先去购物，然后在河上看到了一艘船，之后就回家了。
   <details><summary>Answer / 答案</summary>First, I went shopping. Then I saw a boat on the river. After that, I came home.</details>

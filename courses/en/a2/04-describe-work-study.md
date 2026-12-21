@@ -2,7 +2,7 @@
 
 English A2, lesson 4 of 30. Unit: People and places / 人与地方.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a2/04-describe-work-study.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a2/04-describe-work-study.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a2/04-describe-work-study.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a2/04-describe-work-study.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a2/04-describe-work-study.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a2/04-describe-work-study.html).
 
 ## Key sentence / 关键句
 
@@ -52,7 +52,7 @@ Use the present perfect for work or study that started in the past and continues
 > I’m a nurse. I have worked at this hospital for two years. My sister works in an office near the hospital.
 
 - How long has the speaker worked at the hospital? / 说话者在这家医院工作多久了？
-  <details><summary>Answer / 答案</summary>two years / for two years / 2 years / for 2 years</details>
+  <details><summary>Answer / 答案</summary>two years / for two years / 2 years</details>
 - Fill the gap / 填空: I have worked at this café ___ two years. (for / since)
   <details><summary>Answer / 答案</summary>for</details>
 - Find the missing word / 补上缺的词: My sister is a nurse at a ___. (hospital / office)

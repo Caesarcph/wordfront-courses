@@ -2,7 +2,7 @@
 
 English B1, lesson 17 of 30. Unit: Sorting things out / 解决问题.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/b1/17-suggest-solution.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/b1/17-suggest-solution.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/b1/17-suggest-solution.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/b1/17-suggest-solution.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/b1/17-suggest-solution.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/b1/17-suggest-solution.html).
 
 ## Key sentence / 关键句
 
@@ -74,7 +74,7 @@ Anna: I’m busy on Sunday. Why don’t we have dinner at my apartment on Saturd
 Leo: Great idea!
 
 - Where does Anna suggest having dinner? / 安娜建议在哪里吃晚饭？
-  <details><summary>Answer / 答案</summary>at my apartment / my apartment / at Anna’s apartment / Anna’s apartment / at her apartment / her apartment</details>
+  <details><summary>Answer / 答案</summary>at my apartment / my apartment / at Anna’s apartment</details>
 - Fill the gap / 填空: How about ___ our friends to dinner? (invite)
   <details><summary>Answer / 答案</summary>inviting</details>
 - Find the missing word / 补上缺的词: If it rains, another ___ is to visit the museum. (p, i, o, n, t, o)

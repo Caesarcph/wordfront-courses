@@ -2,7 +2,7 @@
 
 English A1, lesson 26 of 30. Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a1/26-describe-yesterday.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/26-describe-yesterday.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/26-describe-yesterday.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/26-describe-yesterday.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/26-describe-yesterday.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/26-describe-yesterday.html).
 
 ## Key sentence / 关键句
 
@@ -54,10 +54,10 @@ go 的过去式是 went，不说 goed。过去式在 he、she 后面也不加 -s
 > Yesterday I worked in the morning. In the evening I went to the café with my brother.
 
 - Where did the speaker go in the evening? Answer in English. / 说话者晚上去了哪里？请用英语回答。
-  <details><summary>Answer / 答案</summary>to the café / the café / café / to the cafe / the cafe / cafe</details>
+  <details><summary>Answer / 答案</summary>to the café / the café / café</details>
 - Fill the gap / 填空: Yesterday I ___ a movie. (watch)
   <details><summary>Answer / 答案</summary>watched</details>
-- Find the missing word / 补上缺的词: Today is Tuesday. Y___ was Monday.
+- Find the missing word / 补上缺的词: Today is Tuesday. ___ was Monday. (Ye…)
   <details><summary>Answer / 答案</summary>Yesterday</details>
 - Say it, then write it / 先说再写: Say you watched a movie yesterday. / 说你昨天看了一部电影。
   <details><summary>Answer / 答案</summary>I watched a movie yesterday. / Yesterday I watched a movie.</details>
@@ -70,7 +70,7 @@ go 的过去式是 went，不说 goed。过去式在 he、she 后面也不加 -s
   <details><summary>Answer / 答案</summary>a movie / movie / the movie</details>
 - Fill the gap / 填空: Yesterday we ___ to the station. (go)
   <details><summary>Answer / 答案</summary>went</details>
-- Find the missing word / 补上缺的词: Last week I v___ my sister in Japan.
+- Find the missing word / 补上缺的词: Last week I ___ my sister in Japan. (vi…)
   <details><summary>Answer / 答案</summary>visited</details>
 - Say it, then write it / 先说再写: Say you were at home last night. / 说你昨晚在家。
-  <details><summary>Answer / 答案</summary>I was at home last night. / Last night I was at home. / I was home last night. / Last night I was home.</details>
+  <details><summary>Answer / 答案</summary>I was at home last night. / Last night I was at home. / I was home last night.</details>

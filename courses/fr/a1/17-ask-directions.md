@@ -2,7 +2,7 @@
 
 French A1, lesson 17 of 30. Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a1/17-ask-directions.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a1/17-ask-directions.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a1/17-ask-directions.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a1/17-ask-directions.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a1/17-ask-directions.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a1/17-ask-directions.html).
 
 ## Key sentence / 关键句
 
@@ -55,7 +55,7 @@ For polite directions, start with the vous imperative Tournez or Allez. Add à g
   <details><summary>Answer / 答案</summary>droite / à droite</details>
 - Fill the gap / 填空: ___ à gauche à la gare. (tourner, vous)
   <details><summary>Answer / 答案</summary>Tournez</details>
-- Find the missing word / 补上缺的词: On traverse la rivière sur un p___.
+- Find the missing word / 补上缺的词: On traverse la rivière sur un ___. (po…)
   <details><summary>Answer / 答案</summary>pont</details>
 - Say it, then write it / 先说再写: Tell someone to turn left at the station. / 请对方在车站左转。
   <details><summary>Answer / 答案</summary>Tournez à gauche à la gare. / À la gare, tournez à gauche.</details>
@@ -68,7 +68,7 @@ For polite directions, start with the vous imperative Tournez or Allez. Add à g
   <details><summary>Answer / 答案</summary>pont / au pont / le pont</details>
 - Fill the gap / 填空: ___ tout droit au coin de la rue. (aller, vous)
   <details><summary>Answer / 答案</summary>Allez</details>
-- Find the missing word / 补上缺的词: Le c___ de la rue est tout près.
+- Find the missing word / 补上缺的词: Le ___ de la rue est tout près. (co…)
   <details><summary>Answer / 答案</summary>coin</details>
 - Say it, then write it / 先说再写: Tell someone to turn right at the café. / 请对方在咖啡馆右转。
   <details><summary>Answer / 答案</summary>Tournez à droite au café. / Au café, tournez à droite.</details>

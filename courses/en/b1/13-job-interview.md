@@ -2,7 +2,7 @@
 
 English B1, lesson 13 of 30. Unit: Sorting things out / 解决问题.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/b1/13-job-interview.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/b1/13-job-interview.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/b1/13-job-interview.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/b1/13-job-interview.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/b1/13-job-interview.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/b1/13-job-interview.html).
 
 ## Key sentence / 关键句
 
@@ -77,7 +77,7 @@ I used to work nights 表示“我以前上夜班”，而 I’m used to working
 Ben: I love making bread, and I’d like to join your team. I’m used to getting up early, so I’ll be able to start work at five in the morning.
 
 - What time will Ben be able to start work in the morning? / 本早上几点能开始工作？
-  <details><summary>Answer / 答案</summary>five / at five / five in the morning / at five in the morning</details>
+  <details><summary>Answer / 答案</summary>five / at five / five in the morning</details>
 - Fill the gap / 填空: I’m used to ___ up early. (get)
   <details><summary>Answer / 答案</summary>getting</details>
 - Find the missing word / 补上缺的词: I’d like to join your ___. (m, t, a, e)

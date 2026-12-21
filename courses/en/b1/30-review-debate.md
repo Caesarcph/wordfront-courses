@@ -2,7 +2,7 @@
 
 English B1, lesson 30 of 30 (review / 复习课). Unit: Opinions and arguments / 观点与论证.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/b1/30-review-debate.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/b1/30-review-debate.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/b1/30-review-debate.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/b1/30-review-debate.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/b1/30-review-debate.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/b1/30-review-debate.html).
 
 ## Key sentence / 关键句
 
@@ -91,7 +91,7 @@ Sincerely,
 David Kim
 
 - What does David Kim ask the reader to send him? Answer in English. / 戴维·金想请对方寄给他什么？请用英语回答。
-  <details><summary>Answer / 答案</summary>the new schedule / new schedule / the schedule / schedule / the new bus schedule / new bus schedule / the bus schedule / bus schedule</details>
+  <details><summary>Answer / 答案</summary>the new schedule / new schedule / the schedule</details>
 - Fill the gap / 填空: ___ an article in the local newspaper, the city will add a bus line. (According to / Apparently)
   <details><summary>Answer / 答案</summary>According to</details>
 - Find the missing word / 补上缺的词: More people will take the bus instead of driving, so there will be less air ___. (pollution / information)

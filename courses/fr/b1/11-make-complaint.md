@@ -2,7 +2,7 @@
 
 French B1, lesson 11 of 30. Unit: Sorting things out / 解决问题.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/b1/11-make-complaint.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/b1/11-make-complaint.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/b1/11-make-complaint.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/b1/11-make-complaint.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/b1/11-make-complaint.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/b1/11-make-complaint.html).
 
 ## Key sentence / 关键句
 
@@ -46,9 +46,9 @@ Use le (masculine singular), la (feminine singular) or les (plural) for a direct
 | Je parle au vendeur. | Je lui parle. |
 | Je parle aux vendeurs. | Je leur parle. |
 
-**Watch out / 注意:** Check whether the verb takes à: say je le rappelle (I call him back), but je lui parle (I speak to him). Before a vowel or silent h, le and la become l’, but lui stays the same: je l’ai acheté, je lui ai dit.
+**Watch out / 注意:** Check the verb. Say je le rappelle and je lui parle, but je pense à lui with penser à. Le and la become l’ before a vowel or silent h, as in je l’ai acheté.
 
-注意动词后是否需要 à：说 je le rappelle（我给他回电话），但说 je lui parle（我和他说话）。在元音或哑音 h 前，le 和 la 变成 l’，但 lui 不变：je l’ai acheté，je lui ai dit。
+先看动词如何搭配。常说 je le rappelle 和 je lui parle，但 penser à + 人要说 je pense à lui。元音或哑音 h 前，le 和 la 缩成 l’，如 je l’ai acheté。
 
 - **Ce téléphone, je l’ai acheté hier et il ne fonctionne déjà plus.**
   I bought this phone yesterday and it’s already stopped working. / 这部手机我是昨天买的，已经不能用了。

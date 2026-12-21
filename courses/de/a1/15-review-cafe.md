@@ -2,7 +2,7 @@
 
 German A1, lesson 15 of 30 (review / 复习课). Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a1/15-review-cafe.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a1/15-review-cafe.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a1/15-review-cafe.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a1/15-review-cafe.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a1/15-review-cafe.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a1/15-review-cafe.html).
 
 ## Key sentence / 关键句
 
@@ -66,17 +66,17 @@ Ask a price with Was kostet …? or Wie viel kostet …? Use kostet with a singu
 - Find the missing word / 补上缺的词: Einen Salat ___ Käse, bitte. Käse möchte ich nicht. (oh…)
   <details><summary>Answer / 答案</summary>ohne</details>
 - Say it, then write it / 先说再写: Politely order a tea and the soup. / 礼貌地点一杯茶和这份汤。
-  <details><summary>Answer / 答案</summary>Ich möchte einen Tee und die Suppe, bitte. / Ich nehme einen Tee und die Suppe, bitte. / Einen Tee und die Suppe, bitte. / Ich möchte bitte einen Tee und die Suppe. / Ich nehme bitte einen Tee und die Suppe.</details>
+  <details><summary>Answer / 答案</summary>Ich möchte einen Tee und die Suppe, bitte. / Ich nehme einen Tee und die Suppe, bitte. / Einen Tee und die Suppe, bitte.</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
 
 > Was kostet der Tee? Der Tee kostet drei Euro und die Suppe kostet acht Euro.
 
 - What price is given for the item asked about? You can write a number. / 所问的东西多少钱？可以写数字。
-  <details><summary>Answer / 答案</summary>drei / 3 / drei Euro / 3 Euro / 3 €</details>
-- Fill the gap / 填空: Ein Kaffee und ein Tee ___ fünf Euro. (kosten)
+  <details><summary>Answer / 答案</summary>drei / 3 / drei Euro</details>
+- Fill the gap / 填空: Ein Kaffee und ein Tee ___ fünf Euro. (kostet / kosten)
   <details><summary>Answer / 答案</summary>kosten</details>
 - Find the missing word / 补上缺的词: Der Tee kostet drei ___. (Eu…)
   <details><summary>Answer / 答案</summary>Euro</details>
 - Say it, then write it / 先说再写: Say that you like drinking tea but do not like drinking coffee. / 说你喜欢喝茶，但不喜欢喝咖啡。
-  <details><summary>Answer / 答案</summary>Ich trinke gern Tee, aber ich trinke nicht gern Kaffee. / Ich trinke gern Tee, aber nicht gern Kaffee. / Ich trinke gerne Tee, aber nicht gerne Kaffee. / Ich trinke gerne Tee, aber ich trinke nicht gerne Kaffee. / Ich trinke gern Tee, aber Kaffee trinke ich nicht gern.</details>
+  <details><summary>Answer / 答案</summary>Ich trinke gern Tee, aber ich trinke nicht gern Kaffee. / Ich trinke gern Tee, aber nicht gern Kaffee. / Ich trinke gerne Tee, aber nicht gerne Kaffee.</details>

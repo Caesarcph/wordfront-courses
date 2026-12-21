@@ -2,7 +2,7 @@
 
 English A2, lesson 25 of 30 (review / 复习课). Unit: Stories and plans / 经历与打算.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a2/25-review-stories.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a2/25-review-stories.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a2/25-review-stories.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a2/25-review-stories.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a2/25-review-stories.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a2/25-review-stories.html).
 
 ## Key sentence / 关键句
 
@@ -66,7 +66,7 @@ used to 后用动词原形。说 used to play，不说 used to played。
 > I was born in a small town near a river. I moved to a city near the ocean five years ago. I’ve swum in the ocean twice, but I’ve never been on a boat.
 
 - How many times has the speaker swum in the ocean? Answer in English. / 说话者在海里游过几次泳？请用英语回答。
-  <details><summary>Answer / 答案</summary>twice / two times / two / 2</details>
+  <details><summary>Answer / 答案</summary>twice / two times / two</details>
 - Fill the gap / 填空: Have you ever ___ a horse? (rode / ridden)
   <details><summary>Answer / 答案</summary>ridden</details>
 - Find the missing word / 补上缺的词: We saw elephants at the ___. (zoo / picnic)

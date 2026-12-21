@@ -2,7 +2,7 @@
 
 French A2, lesson 15 of 30 (review / 复习课). Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a2/15-review-travel.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a2/15-review-travel.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a2/15-review-travel.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a2/15-review-travel.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a2/15-review-travel.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a2/15-review-travel.html).
 
 ## Key sentence / 关键句
 
@@ -63,7 +63,7 @@ Use vouloir to ask if someone wants to do something, pouvoir to say whether some
 > Mon train arrive à Paris à midi. Pour aller à l’hôtel, je prends la ligne 4 du métro et je descends à Saint-Michel.
 
 - Which metro line does the speaker take to get to the hotel? / 说话的人坐哪条地铁线去酒店？
-  <details><summary>Answer / 答案</summary>4 / la ligne 4 / ligne 4 / la ligne 4 du métro / quatre / la ligne quatre</details>
+  <details><summary>Answer / 答案</summary>4 / la ligne 4 / ligne 4</details>
 - Fill the gap / 填空: Je ___ prendre le train à huit heures. (devoir)
   <details><summary>Answer / 答案</summary>dois</details>
 - Find the missing word / 补上缺的词: « Au guichet, je voudrais un ___ pour Lyon. » (a…-r…)
@@ -77,8 +77,8 @@ Use vouloir to ask if someone wants to do something, pouvoir to say whether some
 — Désolée, je dois prendre le train samedi après-midi. Mais je suis disponible vendredi soir.
 — Alors, on dîne vendredi soir !
 
-- When do the two people agree to have dinner together? / 两个人约好什么时候一起吃晚饭？
-  <details><summary>Answer / 答案</summary>vendredi soir / vendredi</details>
+- On which day and at what time of day do they agree to eat together? / 两人最后约在星期几的哪个时段吃饭？
+  <details><summary>Answer / 答案</summary>vendredi soir / le vendredi soir</details>
 - Fill the gap / 填空: Nous ___ venir dîner vendredi soir. (pouvoir)
   <details><summary>Answer / 答案</summary>pouvons</details>
 - Find the missing word / 补上缺的词: « Est-ce que vous avez une ___ disponible pour deux nuits ? » (ch…)

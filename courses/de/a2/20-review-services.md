@@ -2,7 +2,7 @@
 
 German A2, lesson 20 of 30 (review / 复习课). Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a2/20-review-services.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a2/20-review-services.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a2/20-review-services.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a2/20-review-services.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a2/20-review-services.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a2/20-review-services.html).
 
 ## Key sentence / 关键句
 
@@ -62,7 +62,7 @@ liegen lassen 的现在完成时通常说 Ich habe meine Tasche liegen lassen，
 > Guten Tag, hier ist Anna Klein. Ich habe gestern meine Tasche im Bus verloren. Bitte rufen Sie mich zurück. Ich bin ab drei Uhr erreichbar.
 
 - From what time can Anna Klein be reached by phone? Answer in German. / 几点起可以打电话联系到安娜·克莱因？请用德语回答。
-  <details><summary>Answer / 答案</summary>ab drei Uhr / Ab drei Uhr / drei Uhr / ab 3 Uhr / 3 Uhr</details>
+  <details><summary>Answer / 答案</summary>ab drei Uhr / Ab drei Uhr / drei Uhr</details>
 - Fill the gap / 填空: Ich habe ___ Rucksack im Zug liegen lassen. (ich → Besitz)
   <details><summary>Answer / 答案</summary>meinen</details>
 - Find the missing word / 补上缺的词: Frau Berger ist nicht da? Kann ich eine Nachricht ___? (hin…)
@@ -75,7 +75,7 @@ liegen lassen 的现在完成时通常说 Ich habe meine Tasche liegen lassen，
 > Schild am Schwimmbad: „Bitte benutzen Sie den Eingang rechts. Drücken Sie zuerst die Taste 3 und dann die Taste 5. Parken ist hier verboten.“
 
 - According to the notice, which button should you press first? Answer in German. / 按照告示，应该先按哪个键？请用德语回答。
-  <details><summary>Answer / 答案</summary>die Taste 3 / Taste 3 / 3 / die Taste drei / Taste drei / drei</details>
+  <details><summary>Answer / 答案</summary>die Taste 3 / Taste 3 / 3</details>
 - Fill the gap / 填空: Parken ist hier verboten. Man ___ hier nicht parken. (dürfen)
   <details><summary>Answer / 答案</summary>darf</details>
 - Find the missing word / 补上缺的词: Drücken Sie zuerst die ___ 5. (Ta…)

@@ -2,7 +2,7 @@
 
 English B1, lesson 24 of 30. Unit: Opinions and arguments / 观点与论证.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/b1/24-give-advice.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/b1/24-give-advice.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/b1/24-give-advice.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/b1/24-give-advice.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/b1/24-give-advice.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/b1/24-give-advice.html).
 
 ## Key sentence / 关键句
 
@@ -75,7 +75,7 @@ Eva: You should ask for a few days to think it over.
 Ben: Thanks for the advice. I’ll ask for three days.
 
 - How many days will Ben ask for to think about the job? / 本打算争取几天时间来考虑这份工作？
-  <details><summary>Answer / 答案</summary>three days / three / 3 days / 3</details>
+  <details><summary>Answer / 答案</summary>three days / three / 3 days</details>
 - Fill the gap / 填空: If I ___ you, I would ask for a few days to think it over. (am / were)
   <details><summary>Answer / 答案</summary>were</details>
 - Find the missing word / 补上缺的词: Thanks for the ___. I’ll think it over. (v, e, a, c, d, i)

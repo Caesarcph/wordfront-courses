@@ -2,7 +2,7 @@
 
 English A1, lesson 24 of 30. Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a1/24-leave-message.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/24-leave-message.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/24-leave-message.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/24-leave-message.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/24-leave-message.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/24-leave-message.html).
 
 ## Key sentence / 关键句
 
@@ -57,7 +57,7 @@ me 放在动词后面：说 call me，不说 me call，也不说 call I。
   <details><summary>Answer / 答案</summary>Mia</details>
 - Fill the gap / 填空: Please call ___ back tonight. (me / I)
   <details><summary>Answer / 答案</summary>me</details>
-- Find the missing word / 补上缺的词: Ben is not home. I leave a m___ for Ben.
+- Find the missing word / 补上缺的词: Ben is not home. I leave a ___ for Ben. (me…)
   <details><summary>Answer / 答案</summary>message</details>
 - Say it, then write it / 先说再写: Ask someone to call you back. / 请对方给你回电话。
   <details><summary>Answer / 答案</summary>Please call me back. / Call me back, please. / Please call me back soon.</details>
@@ -67,10 +67,10 @@ me 放在动词后面：说 call me，不说 me call，也不说 call I。
 > Hello, Lea. This is Tom. I am not home today. Please call me tonight at eight.
 
 - When should Lea call Tom? Answer in English. / 莉娅应该什么时候给汤姆打电话？请用英语回答。
-  <details><summary>Answer / 答案</summary>tonight at eight / tonight / at eight / at eight tonight / tonight at 8 / 8:00 / 20:00</details>
+  <details><summary>Answer / 答案</summary>tonight at eight / tonight / at eight</details>
 - Fill the gap / 填空: Hello, ___ is Jo. Please call me back. (this / I)
   <details><summary>Answer / 答案</summary>this</details>
-- Find the missing word / 补上缺的词: The class is at nine. It is half past nine. I am l___.
+- Find the missing word / 补上缺的词: The class is at nine. It is half past nine. I am ___. (la…)
   <details><summary>Answer / 答案</summary>late</details>
 - Say it, then write it / 先说再写: Say sorry and that you are late. / 道歉，并说你迟到了。
-  <details><summary>Answer / 答案</summary>Sorry, I am late. / Sorry, I’m late. / I am sorry, I am late. / I’m sorry, I’m late.</details>
+  <details><summary>Answer / 答案</summary>Sorry, I am late. / Sorry, I’m late. / I am sorry, I am late.</details>

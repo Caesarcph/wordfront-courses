@@ -2,7 +2,7 @@
 
 English A1, lesson 13 of 30. Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a1/13-order-food.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/13-order-food.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/13-order-food.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/13-order-food.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/13-order-food.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/13-order-food.html).
 
 ## Key sentence / 关键句
 
@@ -51,7 +51,7 @@ I would like 后接所点的食物。一个可数物用 a 或 an；不按个数�
 
 > Soup for Jo. For me, a salad without cheese, please.
 
-- Which food does the customer order? / 客人点了哪种食物？
+- What food does the customer order for themselves? / 说话者为自己点了哪种食物？
   <details><summary>Answer / 答案</summary>salad / a salad</details>
 - Fill the gap / 填空: I’d like ___ sandwich, please.
   <details><summary>Answer / 答案</summary>a</details>

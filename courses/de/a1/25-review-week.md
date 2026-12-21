@@ -2,7 +2,7 @@
 
 German A1, lesson 25 of 30 (review / 复习课). Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a1/25-review-week.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a1/25-review-week.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a1/25-review-week.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a1/25-review-week.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a1/25-review-week.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a1/25-review-week.html).
 
 ## Key sentence / 关键句
 
@@ -61,23 +61,23 @@ In a German statement the conjugated verb is always in second position. When the
 > Am Mittwoch habe ich am Nachmittag einen Kurs. Können wir uns am Freitag treffen?
 
 - On which day is the class? / 课在哪一天？
-  <details><summary>Answer / 答案</summary>Mittwoch / am Mittwoch / am Mittwochnachmittag / Mittwochnachmittag / am Mittwoch am Nachmittag</details>
-- Fill the gap / 填空: Am Dienstag ___ wir um acht Uhr einen Kurs. (haben)
+  <details><summary>Answer / 答案</summary>Mittwoch / am Mittwoch / am Mittwochnachmittag</details>
+- Fill the gap / 填空: Am Dienstag ___ wir um acht Uhr einen Kurs. (haben / hat)
   <details><summary>Answer / 答案</summary>haben</details>
 - Find the missing word / 补上缺的词: Ich schreibe eine ___ für Noah. (Nach…)
   <details><summary>Answer / 答案</summary>Nachricht</details>
 - Say it, then write it / 先说再写: Say that you have a class tomorrow afternoon. / 说你明天下午有一节课。
-  <details><summary>Answer / 答案</summary>Morgen habe ich am Nachmittag einen Kurs. / Ich habe morgen am Nachmittag einen Kurs. / Morgen Nachmittag habe ich einen Kurs. / Ich habe morgen Nachmittag einen Kurs. / Morgen am Nachmittag habe ich einen Kurs.</details>
+  <details><summary>Answer / 答案</summary>Morgen habe ich am Nachmittag einen Kurs. / Ich habe morgen am Nachmittag einen Kurs. / Morgen Nachmittag habe ich einen Kurs.</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
 
 > Morgens stehe ich früh auf. Dann dusche ich, und um acht Uhr ist das Frühstück.
 
 - What does the speaker do next after getting up? / 说话的人起床后接着做什么？
-  <details><summary>Answer / 答案</summary>duschen / sie duscht / er duscht / ich dusche / dusche / Die Person duscht</details>
+  <details><summary>Answer / 答案</summary>duschen / sie duscht / er duscht</details>
 - Fill the gap / 填空: Morgen ___ ich frei. (haben)
   <details><summary>Answer / 答案</summary>habe</details>
 - Find the missing word / 补上缺的词: Wir ___ uns morgen um drei Uhr im Park. (tre…)
   <details><summary>Answer / 答案</summary>treffen</details>
 - Say it, then write it / 先说再写: Say that you get up early in the morning. / 说你早上起得很早。
-  <details><summary>Answer / 答案</summary>Ich stehe morgens früh auf. / Morgens stehe ich früh auf. / Ich stehe früh auf. / Ich stehe am Morgen früh auf.</details>
+  <details><summary>Answer / 答案</summary>Ich stehe morgens früh auf. / Morgens stehe ich früh auf. / Ich stehe früh auf.</details>

@@ -2,7 +2,7 @@
 
 English A2, lesson 28 of 30. Unit: Stories and plans / 经历与打算.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a2/28-thank-apologize.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a2/28-thank-apologize.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a2/28-thank-apologize.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a2/28-thank-apologize.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a2/28-thank-apologize.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a2/28-thank-apologize.html).
 
 ## Key sentence / 关键句
 
@@ -65,7 +65,7 @@ Use Thank you for with a noun or a verb ending in -ing. To apologize, use I’m 
 > Leo: I’m sorry for being late. I waited twenty minutes for the bus. Ana: No problem. I just got here.
 
 - How long did Leo wait for the bus? / 利奥等了多长时间的公交车？
-  <details><summary>Answer / 答案</summary>twenty minutes / 20 minutes / for twenty minutes / for 20 minutes</details>
+  <details><summary>Answer / 答案</summary>twenty minutes / 20 minutes / for twenty minutes</details>
 - Fill the gap / 填空: I’m sorry for ___ late. (be)
   <details><summary>Answer / 答案</summary>being</details>
 - Find the missing word / 补上缺的词: I’m sorry. I made a ___. (mistake / gift)

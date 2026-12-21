@@ -2,7 +2,7 @@
 
 French A2, lesson 28 of 30. Unit: Stories and plans / 经历与打算.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a2/28-thank-apologize.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a2/28-thank-apologize.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a2/28-thank-apologize.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a2/28-thank-apologize.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a2/28-thank-apologize.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a2/28-thank-apologize.html).
 
 ## Key sentence / 关键句
 
@@ -51,7 +51,7 @@ To say thank you, use merci pour with a noun or merci de with an infinitive. To 
 > — Merci pour le cadeau ! J’aime beaucoup cette veste bleue. — De rien !
 
 - What gift did the speaker receive? / 说话者收到的礼物是什么？
-  <details><summary>Answer / 答案</summary>veste / une veste / veste bleue / une veste bleue / cette veste bleue / la veste bleue</details>
+  <details><summary>Answer / 答案</summary>veste / une veste / veste bleue</details>
 - Fill the gap / 填空: Merci ___ m’attendre à la gare.
   <details><summary>Answer / 答案</summary>de</details>
 - Find the missing word / 补上缺的词: — Merci pour ton aide ! — De ___ !
@@ -64,7 +64,7 @@ To say thank you, use merci pour with a noun or merci de with an infinitive. To 
 > — Désolée de te déranger au bureau. J’ai oublié mes clés à la maison. — Ce n’est pas grave. Je rentre à midi.
 
 - What did the woman forget at home? / 这位女士把什么忘在家里了？
-  <details><summary>Answer / 答案</summary>clés / mes clés / ses clés / les clés</details>
+  <details><summary>Answer / 答案</summary>clés / mes clés / ses clés</details>
 - Fill the gap / 填空: Je suis désolée ___ vous déranger.
   <details><summary>Answer / 答案</summary>de</details>
 - Find the missing word / 补上缺的词: — Désolé de te déranger. — Ce n’est pas ___ !

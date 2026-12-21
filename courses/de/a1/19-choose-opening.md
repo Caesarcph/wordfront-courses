@@ -2,7 +2,7 @@
 
 German A1, lesson 19 of 30. Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a1/19-choose-opening.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a1/19-choose-opening.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a1/19-choose-opening.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a1/19-choose-opening.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a1/19-choose-opening.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a1/19-choose-opening.html).
 
 ## Key sentence / 关键句
 
@@ -60,23 +60,23 @@ Ask about time with wann, followed directly by the conjugated verb: Wann öffnet
 > Wann öffnet das Geschäft am Montag? — Am Montag öffnet das Geschäft um acht Uhr.
 
 - At what time does the shop open on Monday? You can write a number. / 商店星期一几点开门？可以写数字。
-  <details><summary>Answer / 答案</summary>acht / 8 / um acht / um acht Uhr / acht Uhr / 8 Uhr / um 8 Uhr / 8:00 / 8:00 Uhr</details>
+  <details><summary>Answer / 答案</summary>acht / 8 / um acht</details>
 - Fill the gap / 填空: ___ schließt das Geschäft? — Um fünf Uhr. (Fragewort)
   <details><summary>Answer / 答案</summary>Wann</details>
 - Find the missing word / 补上缺的词: Das Geschäft ist von acht ___ fünf Uhr geöffnet. (b…)
   <details><summary>Answer / 答案</summary>bis</details>
 - Say it, then write it / 先说再写: Ask when the shop opens. / 问商店什么时候开门。
-  <details><summary>Answer / 答案</summary>Wann öffnet das Geschäft? / Wann öffnet das Geschäft, bitte? / Wann macht das Geschäft auf? / Wann ist das Geschäft geöffnet?</details>
+  <details><summary>Answer / 答案</summary>Wann öffnet das Geschäft? / Wann öffnet das Geschäft, bitte? / Wann macht das Geschäft auf?</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
 
 > Das Geschäft ist von Montag bis Samstag geöffnet. Am Samstag schließt es um zwei Uhr.
 
 - At what time does the shop close on Saturday? You can write a number. / 商店星期六几点关门？可以写数字。
-  <details><summary>Answer / 答案</summary>zwei / 2 / um zwei / um zwei Uhr / zwei Uhr / 2 Uhr / um 2 Uhr / 14 Uhr / um 14 Uhr / 14:00 / 14:00 Uhr</details>
+  <details><summary>Answer / 答案</summary>zwei / 2 / um zwei</details>
 - Fill the gap / 填空: Das Geschäft ___ um acht Uhr. (öffnen)
   <details><summary>Answer / 答案</summary>öffnet</details>
 - Find the missing word / 补上缺的词: Heute arbeiten wir nicht. Das Geschäft ist nicht ___. (geö…)
   <details><summary>Answer / 答案</summary>geöffnet</details>
 - Say it, then write it / 先说再写: Say that the shop closes at five o’clock. / 说商店五点关门。
-  <details><summary>Answer / 答案</summary>Das Geschäft schließt um fünf Uhr. / Das Geschäft schließt um fünf. / Das Geschäft schließt um 5 Uhr. / Das Geschäft macht um fünf Uhr zu. / Um fünf Uhr schließt das Geschäft.</details>
+  <details><summary>Answer / 答案</summary>Das Geschäft schließt um fünf Uhr. / Das Geschäft schließt um fünf. / Das Geschäft schließt um 5 Uhr.</details>

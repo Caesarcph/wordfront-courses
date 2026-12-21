@@ -2,7 +2,7 @@
 
 English A1, lesson 14 of 30. Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a1/14-confirm-price.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/14-confirm-price.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/14-confirm-price.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/14-confirm-price.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/14-confirm-price.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/14-confirm-price.html).
 
 ## Key sentence / 关键句
 
@@ -57,7 +57,7 @@ Use costs for one item and cost for a plural subject. Put the price straight aft
 > How much is the salad? The soup costs three euros and the salad costs five.
 
 - What price is quoted for the food in the question? You can write a number. / 所问食物的价格是多少？可以写数字。
-  <details><summary>Answer / 答案</summary>five / 5 / five euros / 5 euros</details>
+  <details><summary>Answer / 答案</summary>five / 5 / five euros</details>
 - Fill the gap / 填空: The bread ___ two euros. (cost)
   <details><summary>Answer / 答案</summary>costs</details>
 - Find the missing word / 补上缺的词: I pay in ___, with coins.
@@ -70,10 +70,10 @@ Use costs for one item and cost for a plural subject. Put the price straight aft
 > What is the price of the sandwich? The sandwich costs seven euros. The soup is four.
 
 - What price is quoted for the food in the question? You can write a number. / 所问食物的价格是多少？可以写数字。
-  <details><summary>Answer / 答案</summary>seven / 7 / seven euros / 7 euros</details>
-- Fill the gap / 填空: Two soups ___ six euros. (cost)
+  <details><summary>Answer / 答案</summary>seven / 7 / seven euros</details>
+- Fill the gap / 填空: Two soups ___ six euros. (cost / costs)
   <details><summary>Answer / 答案</summary>cost</details>
-- Find the missing word / 补上缺的词: The c___ is the money I get back after paying.
+- Find the missing word / 补上缺的词: The ___ is the money I get back after paying. (ch…)
   <details><summary>Answer / 答案</summary>change</details>
 - Say it, then write it / 先说再写: Say that two sandwiches cost ten euros. / 说两个三明治要十欧元。
   <details><summary>Answer / 答案</summary>Two sandwiches cost ten euros. / Two sandwiches are ten euros.</details>

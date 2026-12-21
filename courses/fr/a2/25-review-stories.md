@@ -2,7 +2,7 @@
 
 French A2, lesson 25 of 30 (review / 复习课). Unit: Stories and plans / 经历与打算.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a2/25-review-stories.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a2/25-review-stories.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a2/25-review-stories.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a2/25-review-stories.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a2/25-review-stories.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a2/25-review-stories.html).
 
 ## Key sentence / 关键句
 
@@ -61,7 +61,7 @@ Use the imperfect tense (imparfait) to describe how things were or what you used
 > Quand j’étais petite, j’habitais dans un village près d’un lac. J’ai obtenu mon diplôme en 2018 et j’ai déménagé à Lyon en 2019.
 
 - What year did the speaker move to Lyon? / 说话的人是哪一年搬到里昂的？
-  <details><summary>Answer / 答案</summary>2019 / en 2019</details>
+  <details><summary>Answer / 答案</summary>2019 / en 2019 / deux mille dix-neuf</details>
 - Fill the gap / 填空: Quand j’___ petite, je jouais souvent dans le jardin. (être, imparfait)
   <details><summary>Answer / 答案</summary>étais</details>
 - Find the missing word / 补上缺的词: « J’ai obtenu mon ___ à l’université en 2020. » (d…)
@@ -74,7 +74,7 @@ Use the imperfect tense (imparfait) to describe how things were or what you used
 > Hier, nous sommes allés au lac. D’abord, nous avons pris des photos, puis nous avons nagé. Nous sommes rentrés à dix-huit heures.
 
 - What time did they get home? / 他们几点回家的？
-  <details><summary>Answer / 答案</summary>dix-huit heures / à dix-huit heures / 18 heures / à 18 heures / 18 h / à 18 h / 18 h 00 / 18:00</details>
+  <details><summary>Answer / 答案</summary>dix-huit heures / à dix-huit heures / 18 heures</details>
 - Fill the gap / 填空: Quand j’étais petit, je ___ souvent dans le lac. (nager, imparfait)
   <details><summary>Answer / 答案</summary>nageais</details>
 - Find the missing word / 补上缺的词: « J’ai déjà voyagé en avion, mais je n’ai jamais voyagé en ___ sur la mer. » (b…)

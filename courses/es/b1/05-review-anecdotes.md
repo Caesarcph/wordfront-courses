@@ -2,7 +2,7 @@
 
 Spanish B1, lesson 5 of 30 (review / 复习课). Unit: Experiences and feelings / 经历与感受.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/b1/05-review-anecdotes.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/b1/05-review-anecdotes.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/b1/05-review-anecdotes.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/b1/05-review-anecdotes.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/b1/05-review-anecdotes.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/b1/05-review-anecdotes.html).
 
 ## Key sentence / 关键句
 
@@ -63,7 +63,7 @@ When telling a story about the past, use the past perfect for something that had
 > La película cuenta la historia de una médica que viaja a Chile. En el tren, la protagonista encuentra una carta en su maleta. Su padre la había escrito antes del viaje. La carta revela un secreto de familia.
 
 - Where did the main character find the letter? / 女主角在哪里找到了那封信？
-  <details><summary>Answer / 答案</summary>en su maleta / su maleta / en la maleta / la maleta / maleta / en el tren / el tren / en su maleta en el tren</details>
+  <details><summary>Answer / 答案</summary>en su maleta / su maleta / en la maleta</details>
 - Fill the gap / 填空: Cuando llegué al andén, mis amigos ya ___ al tren. (subir, pluscuamperfecto)
   <details><summary>Answer / 答案</summary>habían subido</details>
 - Find the missing word / 补上缺的词: La médica es el personaje principal de la película. Es la ___. (protagonista o pasajera)
@@ -76,7 +76,7 @@ When telling a story about the past, use the past perfect for something that had
 > Ayer esperaba el autobús cuando de repente oí un grito. Un pasajero estaba preocupado porque había perdido su maleta. Al final, la encontró en la taquilla, donde había comprado el billete.
 
 - Where did the passenger finally find his suitcase? / 那位乘客最后在哪里找到了行李箱？
-  <details><summary>Answer / 答案</summary>en la taquilla / la taquilla / taquilla / en la taquilla donde había comprado el billete</details>
+  <details><summary>Answer / 答案</summary>en la taquilla / la taquilla / taquilla</details>
 - Fill the gap / 填空: Cuando llegó el autobús, yo ya ___ el billete. (comprar, pluscuamperfecto)
   <details><summary>Answer / 答案</summary>había comprado</details>
 - Find the missing word / 补上缺的词: El pasajero no encontraba su pasaporte y estaba muy ___. (preocupado o contento)

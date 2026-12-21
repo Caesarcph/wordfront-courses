@@ -2,7 +2,7 @@
 
 Spanish B1, lesson 11 of 30. Unit: Sorting things out / 解决问题.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/b1/11-make-complaint.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/b1/11-make-complaint.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/b1/11-make-complaint.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/b1/11-make-complaint.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/b1/11-make-complaint.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/b1/11-make-complaint.html).
 
 ## Key sentence / 关键句
 
@@ -64,7 +64,7 @@ Use the direct object pronoun lo for a masculine singular noun and la for a femi
 —No, gracias. Prefiero un reembolso.
 
 - What would the person who bought the bicycle prefer? Answer in Spanish. / 买自行车的人更想要什么？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>un reembolso / reembolso / prefiero un reembolso / prefiere un reembolso</details>
+  <details><summary>Answer / 答案</summary>un reembolso / reembolso / prefiero un reembolso</details>
 - Fill the gap / 填空: Esta bicicleta ___ compré aquí el lunes. (lo o la)
   <details><summary>Answer / 答案</summary>la</details>
 - Find the missing word / 补上缺的词: Quisiera hacer una ___ porque el teléfono no funciona. (reclamación o reserva)

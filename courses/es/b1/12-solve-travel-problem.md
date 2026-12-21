@@ -2,7 +2,7 @@
 
 Spanish B1, lesson 12 of 30. Unit: Sorting things out / 解决问题.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/b1/12-solve-travel-problem.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/b1/12-solve-travel-problem.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/b1/12-solve-travel-problem.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/b1/12-solve-travel-problem.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/b1/12-solve-travel-problem.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/b1/12-solve-travel-problem.html).
 
 ## Key sentence / 关键句
 
@@ -59,7 +59,7 @@ To say what will happen if a possible future situation arises, use si with the p
 > El tren lleva treinta minutos de retraso. Si cancelan el tren, tomaré el autobús de las nueve. Si llego después de la medianoche, llamaré al hotel.
 
 - If the train is cancelled, which bus will the traveller take? Give the departure time in Spanish. / 如果火车取消了，旅客会坐几点的公共汽车？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>el autobús de las nueve / el de las nueve / de las nueve / a las nueve / las nueve</details>
+  <details><summary>Answer / 答案</summary>el autobús de las nueve / el de las nueve / de las nueve</details>
 - Fill the gap / 填空: Si ___ el tren, tomaré el autobús. (cancelan o cancelarán)
   <details><summary>Answer / 答案</summary>cancelan</details>
 - Find the missing word / 补上缺的词: El primer tren llegó tarde y perdí la ___. (conexión o aerolínea)
@@ -73,10 +73,10 @@ To say what will happen if a possible future situation arises, use si with the p
 —Déjeme su número de teléfono. Si encontramos su maleta, le enviaremos un mensaje y la llevaremos a su hotel.
 
 - If the staff find the suitcase, where will they take it? Answer in Spanish. / 如果找到行李箱，工作人员会把它送到哪里？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>a su hotel / al hotel / su hotel / el hotel</details>
+  <details><summary>Answer / 答案</summary>a su hotel / al hotel / su hotel</details>
 - Fill the gap / 填空: Si encontramos su maleta, le ___ un mensaje. (enviar, nosotros, futuro simple)
   <details><summary>Answer / 答案</summary>enviaremos</details>
 - Find the missing word / 补上缺的词: Mi maleta no ha llegado. ¿Dónde está el ___ de la aerolínea? (mostrador o equipaje)
   <details><summary>Answer / 答案</summary>mostrador</details>
 - Say it, then write it / 先说再写: Tell a passenger that if you find their suitcase, you’ll let them know by phone. Start with si, speak as “we,” and use the simple future for your action. / 用西班牙语告诉旅客，如果你们找到他的行李箱，就会打电话通知他。用 si 开头，以“我们”的口吻说话，并用简单将来时说明你们会做什么。
-  <details><summary>Answer / 答案</summary>Si encontramos su maleta, lo avisaremos por teléfono. / Si encontramos su maleta, lo llamaremos por teléfono. / Si encontramos su maleta, le avisaremos por teléfono. / Si encontramos su maleta, le llamaremos por teléfono.</details>
+  <details><summary>Answer / 答案</summary>Si encontramos su maleta, lo avisaremos por teléfono. / Si encontramos su maleta, lo llamaremos por teléfono. / Si encontramos su maleta, le avisaremos por teléfono.</details>

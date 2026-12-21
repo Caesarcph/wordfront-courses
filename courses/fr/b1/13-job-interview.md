@@ -2,7 +2,7 @@
 
 French B1, lesson 13 of 30. Unit: Sorting things out / 解决问题.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/b1/13-job-interview.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/b1/13-job-interview.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/b1/13-job-interview.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/b1/13-job-interview.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/b1/13-job-interview.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/b1/13-job-interview.html).
 
 ## Key sentence / 关键句
 
@@ -72,7 +72,7 @@ savoir 和 pouvoir 后直接接动词原形：je sais gérer、je peux commencer
 — Parce que j’aime le contact avec les clients. J’ai déjà travaillé dans un magasin et j’ai l’habitude de me lever tôt. Je peux commencer à six heures du matin.
 
 - What time can the applicant start work in the morning? / 应聘者早上几点可以开始工作？
-  <details><summary>Answer / 答案</summary>à six heures du matin / six heures du matin / à six heures / six heures / à 6 heures / 6 heures</details>
+  <details><summary>Answer / 答案</summary>à six heures du matin / six heures du matin / à six heures</details>
 - Fill the gap / 填空: J’ai l’habitude ___ me lever tôt pour aller travailler.
   <details><summary>Answer / 答案</summary>de</details>
 - Find the missing word / 补上缺的词: Pourquoi voulez-vous ce ___ dans notre boulangerie ? (pos…)

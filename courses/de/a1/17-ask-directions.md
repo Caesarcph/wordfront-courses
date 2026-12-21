@@ -2,7 +2,7 @@
 
 German A1, lesson 17 of 30. Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a1/17-ask-directions.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a1/17-ask-directions.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a1/17-ask-directions.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a1/17-ask-directions.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a1/17-ask-directions.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a1/17-ask-directions.html).
 
 ## Key sentence / 关键句
 
@@ -60,12 +60,12 @@ To give directions politely, use the Sie imperative: the verb comes first and Si
 
 - On which side is the station? / 火车站在哪一边？
   <details><summary>Answer / 答案</summary>rechts / auf der rechten Seite / der Bahnhof ist rechts</details>
-- Fill the gap / 填空: ___ Sie an der Ecke links. (gehen)
+- Fill the gap / 填空: ___ Sie an der Ecke links. (Gehen / Gehst)
   <details><summary>Answer / 答案</summary>Gehen</details>
 - Find the missing word / 补上缺的词: Nicht links und nicht rechts: Gehen Sie ___. (ger…)
   <details><summary>Answer / 答案</summary>geradeaus</details>
 - Say it, then write it / 先说再写: Politely ask where the station is. / 礼貌地问火车站在哪里。
-  <details><summary>Answer / 答案</summary>Entschuldigung, wo ist der Bahnhof? / Entschuldigung, wo ist der Bahnhof, bitte? / Wo ist der Bahnhof, bitte? / Entschuldigung, wo ist bitte der Bahnhof? / Wo ist bitte der Bahnhof?</details>
+  <details><summary>Answer / 答案</summary>Entschuldigung, wo ist der Bahnhof? / Entschuldigung, wo ist der Bahnhof, bitte? / Wo ist der Bahnhof, bitte?</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
 
@@ -78,4 +78,4 @@ To give directions politely, use the Sie imperative: the verb comes first and Si
 - Find the missing word / 补上缺的词: Das Haus ist an der ___, wo zwei Straßen sind. (Ec…)
   <details><summary>Answer / 答案</summary>Ecke</details>
 - Say it, then write it / 先说再写: Politely tell someone to go straight ahead. / 礼貌地请对方一直往前走。
-  <details><summary>Answer / 答案</summary>Gehen Sie geradeaus. / Gehen Sie bitte geradeaus. / Gehen Sie geradeaus, bitte. / Bitte gehen Sie geradeaus.</details>
+  <details><summary>Answer / 答案</summary>Gehen Sie geradeaus. / Gehen Sie bitte geradeaus. / Gehen Sie geradeaus, bitte.</details>

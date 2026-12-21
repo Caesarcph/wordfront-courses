@@ -2,7 +2,7 @@
 
 Spanish A2, lesson 7 of 30. Unit: People and places / 人与地方.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a2/07-buy-clothes.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a2/07-buy-clothes.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a2/07-buy-clothes.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a2/07-buy-clothes.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a2/07-buy-clothes.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a2/07-buy-clothes.html).
 
 ## Key sentence / 关键句
 
@@ -61,7 +61,7 @@ To point out something nearby, use este (masculine) or esta (feminine) before a 
 > —¿Tiene esta camisa blanca en la talla M? —Sí, cuesta veinte pesos. —De acuerdo. Quisiera pagar en efectivo.
 
 - What shirt size does the customer ask for? Answer in Spanish. / 顾客要什么尺码的衬衫？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>M / talla M / la talla M / en la talla M</details>
+  <details><summary>Answer / 答案</summary>M / talla M / la talla M</details>
 - Fill the gap / 填空: ¿Cuánto cuestan ___ camisas blancas? (estos o estas)
   <details><summary>Answer / 答案</summary>estas</details>
 - Find the missing word / 补上缺的词: ¿Tiene este vestido en la ___ M? (talla o tienda)
@@ -74,7 +74,7 @@ To point out something nearby, use este (masculine) or esta (feminine) before a 
 > Mi hermana compra estos zapatos blancos para la playa. Yo compro estos zapatos negros para el trabajo.
 
 - What colour shoes does the speaker buy for work? Answer in Spanish. / 说话的人买什么颜色的鞋上班穿？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>negros / zapatos negros / estos zapatos negros / negro</details>
+  <details><summary>Answer / 答案</summary>negros / zapatos negros / estos zapatos negros</details>
 - Fill the gap / 填空: Quisiera estos zapatos ___, por favor. (blancos o blancas)
   <details><summary>Answer / 答案</summary>blancos</details>
 - Find the missing word / 补上缺的词: ¿De qué ___ es la camisa? ¿Es blanca o roja? (color o precio)

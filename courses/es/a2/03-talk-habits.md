@@ -2,7 +2,7 @@
 
 Spanish A2, lesson 3 of 30. Unit: People and places / 人与地方.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a2/03-talk-habits.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a2/03-talk-habits.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a2/03-talk-habits.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a2/03-talk-habits.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a2/03-talk-habits.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a2/03-talk-habits.html).
 
 ## Key sentence / 关键句
 
@@ -76,7 +76,7 @@ Use soler in the present tense followed by an infinitive to describe a habit. On
 > Mi hermana y yo solemos caminar por el barrio los domingos. A menudo cenamos con nuestros padres. Nunca cenamos en el parque.
 
 - Who do the speaker and their sister often have dinner with? Answer in Spanish. / 说话的人和姐妹经常跟谁一起吃晚饭？请用西班牙语回答。
-  <details><summary>Answer / 答案</summary>con nuestros padres / nuestros padres / con sus padres / sus padres / los padres / padres</details>
+  <details><summary>Answer / 答案</summary>con nuestros padres / nuestros padres / con sus padres</details>
 - Fill the gap / 填空: Mi hermana y yo ___ caminar los domingos. (solemos o suelen)
   <details><summary>Answer / 答案</summary>solemos</details>
 - Find the missing word / 补上缺的词: Por la noche suelo ___ sopa o ensalada. (cenar o caminar)

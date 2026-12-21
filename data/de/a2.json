@@ -479,7 +479,7 @@
       "Herr Bauer hat lange Haare."
      ],
      "grammar": {
-      "stem": "Die Augen von Herrn Klein sind ___. (blau)",
+      "stem": "Die Augen von Herrn Klein sind ___. (blaue / blau)",
       "answers": [
        "blau"
       ]
@@ -3330,7 +3330,9 @@
      "answers": [
       "L",
       "Größe L",
-      "in Größe L"
+      "in Größe L",
+      "Grösse L",
+      "in Grösse L"
      ],
      "grammar": {
       "stem": "Ich nehme ___ Pullover in Größe L. (dies…)",
@@ -3389,7 +3391,7 @@
      },
      "writing": {
       "cue": {
-       "zh-CN": "问店员这件衬衫也有没有红色的。",
+       "zh-CN": "问店员这件衬衫有没有红色款。",
        "en": "Ask the shop assistant if this shirt is also available in red.",
        "fr": "Demandez au vendeur si cette chemise existe aussi en rouge.",
        "es": "Pregunta al dependiente si también tiene esta camisa en rojo.",
@@ -5230,7 +5232,21 @@
       "um acht Uhr",
       "acht Uhr",
       "um 8 Uhr",
-      "8 Uhr"
+      "8 Uhr",
+      "8",
+      "um 8",
+      "8:00",
+      "8:00 Uhr",
+      "um 8:00",
+      "um 8:00 Uhr",
+      "20:00",
+      "20:00 Uhr",
+      "um 20:00",
+      "um 20:00 Uhr",
+      "20",
+      "um 20",
+      "20 Uhr",
+      "um 20 Uhr"
      ],
      "grammar": {
       "stem": "Wann ___ der Zug nach Hamburg? (fahren)",
@@ -6197,7 +6213,12 @@
       "90 Euro pro Nacht",
       "90",
       "neunzig Euro",
-      "neunzig Euro pro Nacht"
+      "neunzig Euro pro Nacht",
+      "90 €",
+      "90€",
+      "90 € pro Nacht",
+      "90€ pro Nacht",
+      "neunzig"
      ],
      "grammar": {
       "stem": "___ Sie am Freitag noch ein Einzelzimmer frei? (haben, Konjunktiv II)",
@@ -6660,7 +6681,21 @@
       "bis neun",
       "neun",
       "bis 9 Uhr",
-      "9 Uhr"
+      "9 Uhr",
+      "9",
+      "bis 9",
+      "9:00",
+      "9:00 Uhr",
+      "bis 9:00",
+      "bis 9:00 Uhr",
+      "21:00",
+      "21:00 Uhr",
+      "bis 21:00",
+      "bis 21:00 Uhr",
+      "21",
+      "bis 21",
+      "21 Uhr",
+      "bis 21 Uhr"
      ],
      "grammar": {
       "stem": "Ich ___ am Samstag arbeiten. (müssen)",
@@ -6705,10 +6740,16 @@
       "um halb vier Uhr",
       "halb vier Uhr",
       "um 15:30 Uhr",
-      "15:30 Uhr"
+      "15:30 Uhr",
+      "3:30",
+      "3:30 Uhr",
+      "um 3:30",
+      "um 3:30 Uhr",
+      "15:30",
+      "um 15:30"
      ],
      "grammar": {
-      "stem": "___ wir morgen zusammen schwimmen gehen? (wollen)",
+      "stem": "___ wir morgen zusammen schwimmen gehen? (Wollen / Will)",
       "answers": [
        "Wollen"
       ]
@@ -7225,7 +7266,7 @@
       "für 3 Nächte"
      ],
      "grammar": {
-      "stem": "Wir ___ am Freitag mit dem Zug nach Hamburg fahren. (wollen)",
+      "stem": "Wir ___ am Freitag mit dem Zug nach Hamburg fahren. (wollt / wollen)",
       "answers": [
        "wollen"
       ]
@@ -7679,7 +7720,21 @@
       "um vier",
       "vier",
       "um 4 Uhr",
-      "4 Uhr"
+      "4 Uhr",
+      "4",
+      "um 4",
+      "4:00",
+      "4:00 Uhr",
+      "um 4:00",
+      "um 4:00 Uhr",
+      "16:00",
+      "16:00 Uhr",
+      "um 16:00",
+      "um 16:00 Uhr",
+      "16",
+      "um 16",
+      "16 Uhr",
+      "um 16 Uhr"
      ],
      "grammar": {
       "stem": "Frau Berger ist nicht da. Ich rufe ___ später zurück. (Frau Berger → Pronomen)",
@@ -9611,7 +9666,21 @@
       "Ab drei Uhr",
       "drei Uhr",
       "ab 3 Uhr",
-      "3 Uhr"
+      "3 Uhr",
+      "3",
+      "ab 3",
+      "3:00",
+      "3:00 Uhr",
+      "ab 3:00",
+      "ab 3:00 Uhr",
+      "15:00",
+      "15:00 Uhr",
+      "ab 15:00",
+      "ab 15:00 Uhr",
+      "15",
+      "ab 15",
+      "15 Uhr",
+      "ab 15 Uhr"
      ],
      "grammar": {
       "stem": "Ich habe ___ Rucksack im Zug liegen lassen. (ich → Besitz)",
@@ -13371,7 +13440,15 @@
       "um halb acht",
       "halb acht",
       "erst um halb acht",
-      "um halb acht Uhr"
+      "um halb acht Uhr",
+      "7:30",
+      "7:30 Uhr",
+      "um 7:30",
+      "um 7:30 Uhr",
+      "19:30",
+      "19:30 Uhr",
+      "um 19:30",
+      "um 19:30 Uhr"
      ],
      "grammar": {
       "stem": "Es tut mir leid, dass ich dich so spät ___. (anrufen)",

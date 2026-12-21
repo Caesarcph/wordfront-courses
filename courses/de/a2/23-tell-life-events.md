@@ -2,7 +2,7 @@
 
 German A2, lesson 23 of 30. Unit: Stories and plans / 经历与打算.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a2/23-tell-life-events.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a2/23-tell-life-events.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a2/23-tell-life-events.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a2/23-tell-life-events.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a2/23-tell-life-events.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a2/23-tell-life-events.html).
 
 ## Key sentence / 关键句
 
@@ -73,7 +73,7 @@ vor 表示过去某个时间发生的事，seit 表示从过去持续到现在�
 > Nach der Schule habe ich eine Ausbildung zur Köchin gemacht. Vor einem Jahr habe ich eine Stelle in einem Hotel gefunden. Jetzt arbeite ich in einem Café.
 
 - Where did the speaker find a job a year ago? / 说话的人一年前在哪里找到了一份工作？
-  <details><summary>Answer / 答案</summary>in einem Hotel / Hotel / einem Hotel / im Hotel</details>
+  <details><summary>Answer / 答案</summary>in einem Hotel / Hotel / einem Hotel</details>
 - Fill the gap / 填空: Vor ___ Jahr habe ich eine Stelle gefunden. (ein)
   <details><summary>Answer / 答案</summary>einem</details>
 - Find the missing word / 补上缺的词: Nach meiner Ausbildung habe ich eine ___ als Köchin gefunden. (St…)

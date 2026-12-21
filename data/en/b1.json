@@ -1338,7 +1338,14 @@
      "answers": [
       "an hour",
       "one hour",
-      "for an hour"
+      "for an hour",
+      "for one hour",
+      "1 hour",
+      "for 1 hour",
+      "60 minutes",
+      "for 60 minutes",
+      "sixty minutes",
+      "for sixty minutes"
      ],
      "grammar": {
       "stem": "Our train ___ already left when we reached the station. (past perfect of leave)",
@@ -6159,7 +6166,21 @@
       "five",
       "at five",
       "five in the morning",
-      "at five in the morning"
+      "at five in the morning",
+      "5",
+      "05:00",
+      "5:00",
+      "5 am",
+      "5 a.m.",
+      "5:00 am",
+      "5:00 a.m.",
+      "at 5",
+      "at 05:00",
+      "at 5:00",
+      "at 5 am",
+      "at 5 a.m.",
+      "at 5:00 am",
+      "at 5:00 a.m."
      ],
      "grammar": {
       "stem": "I’m used to ___ up early. (get)",
@@ -9743,7 +9764,20 @@
      },
      "answers": [
       "ten",
-      "at ten"
+      "at ten",
+      "until ten",
+      "until 10",
+      "10",
+      "10:00",
+      "22:00",
+      "10 pm",
+      "at 10 pm",
+      "until 10 pm",
+      "10 p.m.",
+      "at 10 p.m.",
+      "until 10 p.m.",
+      "ten o’clock",
+      "at ten o’clock"
      ],
      "grammar": {
       "stem": "___ my opinion, the library should stay open until ten. (In / On)",
@@ -10196,7 +10230,10 @@
       "de": "Was ist in der Miete enthalten?"
      },
      "answers": [
-      "water"
+      "water",
+      "the water bill",
+      "water bill",
+      "the cost of water"
      ],
      "grammar": {
       "stem": "On the one hand, the apartment is quiet. On the ___ hand, it’s expensive. (one / other)",

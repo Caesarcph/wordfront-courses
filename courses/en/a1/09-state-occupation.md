@@ -2,7 +2,7 @@
 
 English A1, lesson 9 of 30. Unit: Getting acquainted / 认识彼此.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a1/09-state-occupation.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/09-state-occupation.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/09-state-occupation.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/09-state-occupation.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/09-state-occupation.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/09-state-occupation.html).
 
 ## Key sentence / 关键句
 

@@ -2,7 +2,7 @@
 
 English B1, lesson 10 of 30 (review / 复习课). Unit: Experiences and feelings / 经历与感受.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/b1/10-review-feelings.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/b1/10-review-feelings.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/b1/10-review-feelings.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/b1/10-review-feelings.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/b1/10-review-feelings.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/b1/10-review-feelings.html).
 
 ## Key sentence / 关键句
 
@@ -62,7 +62,7 @@ Use said to report what someone said, with or without that. Use asked if to repo
 > Ben used to commute to work by train. Yesterday he said he had a new job at a café near his house. He no longer has to get up at five. What a relief! He hopes to own a café someday.
 
 - How did Ben use to get to work? Answer in English. / 本以前乘坐什么交通工具上班？请用英语回答。
-  <details><summary>Answer / 答案</summary>by train / train / the train / on the train / by taking the train</details>
+  <details><summary>Answer / 答案</summary>by train / train / the train</details>
 - Fill the gap / 填空: Ben said he ___ a new job near his house. (had / have)
   <details><summary>Answer / 答案</summary>had</details>
 - Find the missing word / 补上缺的词: I used to get up at five, but now I can sleep until eight. What a ___! (relief / shame)
@@ -75,7 +75,7 @@ Use said to report what someone said, with or without that. Use asked if to repo
 > My brother Leo called yesterday. He said he was sick and asked if I could cancel his hotel reservation. What a shame! He used to visit us every summer, but he no longer travels very often. He hopes to come in the fall.
 
 - What season does Leo hope to visit his family this time? Answer in English. / 利奥希望哪个季节来看望家人？请用英语回答。
-  <details><summary>Answer / 答案</summary>fall / the fall / in the fall / in fall / autumn / the autumn / in autumn / in the autumn</details>
+  <details><summary>Answer / 答案</summary>fall / the fall / in the fall</details>
 - Fill the gap / 填空: Leo asked ___ I could cancel his hotel reservation. (if / that)
   <details><summary>Answer / 答案</summary>if</details>
 - Find the missing word / 补上缺的词: Leo used to travel every month, but he ___ travels that often. (no longer / always)

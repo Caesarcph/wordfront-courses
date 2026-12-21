@@ -2,7 +2,7 @@
 
 English B1, lesson 3 of 30. Unit: Experiences and feelings / 经历与感受.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/b1/03-recount-journey.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/b1/03-recount-journey.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/b1/03-recount-journey.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/b1/03-recount-journey.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/b1/03-recount-journey.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/b1/03-recount-journey.html).
 
 ## Key sentence / 关键句
 

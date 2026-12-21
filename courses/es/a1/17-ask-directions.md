@@ -2,7 +2,7 @@
 
 Spanish A1, lesson 17 of 30. Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a1/17-ask-directions.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a1/17-ask-directions.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a1/17-ask-directions.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a1/17-ask-directions.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a1/17-ask-directions.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a1/17-ask-directions.html).
 
 ## Key sentence / 关键句
 

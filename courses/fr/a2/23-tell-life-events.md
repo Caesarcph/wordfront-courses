@@ -2,7 +2,7 @@
 
 French A2, lesson 23 of 30. Unit: Stories and plans / 经历与打算.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a2/23-tell-life-events.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a2/23-tell-life-events.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a2/23-tell-life-events.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a2/23-tell-life-events.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a2/23-tell-life-events.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a2/23-tell-life-events.html).
 
 ## Key sentence / 关键句
 
@@ -67,7 +67,7 @@ Use the passé composé for past life events: a man says je suis né and a woman
 > J’ai déménagé à Lille il y a quatre ans. J’ai trouvé mon premier emploi dans un hôtel il y a trois ans. Aujourd’hui, je travaille dans un café.
 
 - How long ago did the speaker move to Lille? / 说话者多久以前搬到了里尔？
-  <details><summary>Answer / 答案</summary>quatre ans / il y a quatre ans</details>
+  <details><summary>Answer / 答案</summary>quatre ans / il y a quatre ans / 4 ans</details>
 - Fill the gap / 填空: J’ai commencé à travailler dans cet hôtel il y ___ trois ans.
   <details><summary>Answer / 答案</summary>a</details>
 - Find the missing word / 补上缺的词: Nous avons ___ à Lille il y a quatre ans. (déménager)

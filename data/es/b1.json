@@ -897,7 +897,9 @@
       },
       "examples": [
        "Estoy preocupada porque mi hermano tiene fiebre. Esperar la llamada del médico me pone nerviosa.",
-       "Estoy preocupado porque mi hermano tiene fiebre y esperar la llamada del médico me pone nervioso."
+       "Estoy preocupado porque mi hermano tiene fiebre y esperar la llamada del médico me pone nervioso.",
+       "Estoy preocupado porque mi hermano tiene fiebre. Esperar la llamada del médico me pone nervioso.",
+       "Estoy preocupada porque mi hermano tiene fiebre y esperar la llamada del médico me pone nerviosa."
       ]
      }
     },
@@ -942,7 +944,9 @@
       },
       "examples": [
        "Estoy sorprendida porque mis amigos organizaron una fiesta para mí. Me alegra verlos.",
-       "Estoy sorprendido porque mis amigos organizaron una fiesta para mí. Me alegra mucho verlos."
+       "Estoy sorprendido porque mis amigos organizaron una fiesta para mí. Me alegra mucho verlos.",
+       "Estoy sorprendido porque mis amigos organizaron una fiesta para mí. Me alegra verlos.",
+       "Estoy sorprendida porque mis amigos organizaron una fiesta para mí. Me alegra mucho verlos."
       ]
      }
     }
@@ -1351,7 +1355,10 @@
      "answers": [
       "el tren a Madrid",
       "tren a Madrid",
-      "el tren a Madrid ya había salido"
+      "el tren a Madrid ya había salido",
+      "el de Madrid",
+      "el tren que iba a Madrid",
+      "el tren con destino a Madrid"
      ],
      "grammar": {
       "stem": "Cuando llegamos al andén, el tren ya ___ salido. (había o habían)",
@@ -3262,7 +3269,13 @@
       "diez minutos",
       "diez minutos a pie",
       "tardo diez minutos",
-      "tardo diez minutos a pie"
+      "tardo diez minutos a pie",
+      "10 minutos",
+      "10 minutos a pie",
+      "tarda 10 minutos",
+      "tarda diez minutos",
+      "tarda diez minutos a pie",
+      "tarda 10 minutos a pie"
      ],
      "grammar": {
       "stem": "Antes ___ lejos de la oficina, pero ahora vivo cerca. (vivía o vivo)",
@@ -3763,7 +3776,15 @@
      "answers": [
       "a las ocho",
       "las ocho",
-      "ocho"
+      "ocho",
+      "a las 8",
+      "las 8",
+      "8",
+      "8:00",
+      "a las 8:00",
+      "20:00",
+      "a las 20:00",
+      "a las ocho de la noche"
      ],
      "grammar": {
       "stem": "Mi hermana pregunta ___ podemos cenar con ella. (si o que)",
@@ -5552,7 +5573,14 @@
       "el de las nueve",
       "de las nueve",
       "a las nueve",
-      "las nueve"
+      "las nueve",
+      "el autobús de las 9",
+      "el de las 9",
+      "de las 9",
+      "a las 9",
+      "las 9",
+      "el autobús de las 9:00",
+      "el de las 9:00"
      ],
      "grammar": {
       "stem": "Si ___ el tren, tomaré el autobús. (cancelan o cancelarán)",
@@ -6078,7 +6106,12 @@
       "tres años",
       "desde hace tres años",
       "lleva tres años",
-      "lleva tres años trabajando en el hotel del centro"
+      "lleva tres años trabajando en el hotel del centro",
+      "3 años",
+      "desde hace 3 años",
+      "lleva 3 años",
+      "lleva tres años trabajando",
+      "lleva 3 años trabajando"
      ],
      "grammar": {
       "stem": "Llevo tres años ___ en un hotel. (trabajar o trabajando)",
@@ -6562,7 +6595,10 @@
      },
      "answers": [
       "después de cenar",
-      "Después de cenar"
+      "Después de cenar",
+      "después de la cena",
+      "tras cenar",
+      "tras la cena"
      ],
      "grammar": {
       "stem": "¿Cuándo tengo ___ tomar la pastilla? (que o de)",
@@ -7493,7 +7529,15 @@
       "a las tres de la tarde",
       "a las tres",
       "las tres de la tarde",
-      "las tres"
+      "las tres",
+      "15:00",
+      "las 15:00",
+      "a las 15:00",
+      "a las 15",
+      "a las 3 de la tarde",
+      "las 3 de la tarde",
+      "a las 3",
+      "las 3"
      ],
      "grammar": {
       "stem": "Necesito que el técnico ___ hoy a las tres. (viene o venga)",
@@ -7981,7 +8025,10 @@
      },
      "answers": [
       "el próximo sábado",
-      "próximo sábado"
+      "próximo sábado",
+      "el sábado que viene",
+      "sábado que viene",
+      "el sábado siguiente"
      ],
      "grammar": {
       "stem": "¿Y si ___ al lago el domingo? (vamos o ir)",
@@ -8363,7 +8410,14 @@
       "la oficina número tres",
       "oficina número tres",
       "en la oficina tres",
-      "la oficina tres"
+      "la oficina tres",
+      "oficina 3",
+      "oficina tres",
+      "la oficina 3",
+      "en la oficina 3",
+      "oficina número 3",
+      "la oficina número 3",
+      "en la oficina número 3"
      ],
      "grammar": {
       "stem": "¿___ indicarme dónde está la oficina, por favor? (poder, en condicional, usted)",
@@ -8859,7 +8913,10 @@
      "answers": [
       "veinte hojas",
       "veinte",
-      "veinte hojas de papel"
+      "veinte hojas de papel",
+      "20",
+      "20 hojas",
+      "20 hojas de papel"
      ],
      "grammar": {
       "stem": "Primero se ___ el papel para los cuadernos. (corta o cortan)",
@@ -9808,7 +9865,13 @@
       "que el autobús tarda una hora en llegar a la oficina",
       "tarda una hora en llegar a la oficina",
       "el autobús tarda una hora",
-      "tarda una hora"
+      "tarda una hora",
+      "tarda 1 hora",
+      "el autobús tarda 1 hora",
+      "tarda 1 hora en llegar a la oficina",
+      "el autobús tarda 1 hora en llegar a la oficina",
+      "que tarda una hora",
+      "que tarda 1 hora"
      ],
      "grammar": {
       "stem": "No creo que el autobús ___ la mejor opción. (es o sea)",
@@ -10327,7 +10390,15 @@
      "answers": [
       "a las ocho",
       "las ocho",
-      "a las ocho de la noche"
+      "a las ocho de la noche",
+      "a las 8",
+      "las 8",
+      "8",
+      "8:00",
+      "a las 8:00",
+      "20:00",
+      "a las 20:00",
+      "las 20:00"
      ],
      "grammar": {
       "stem": "___ el billete es caro, puedo leer durante el trayecto. (Aunque o Sin embargo)",
@@ -10725,9 +10796,10 @@
       "bicicleta"
      ],
      "grammar": {
-      "stem": "Si yo ___ más dinero, compraría una bicicleta. (tuviera o tendría)",
+      "stem": "Si yo ___ más dinero, compraría una bicicleta. (tener, imperfecto de subjuntivo)",
       "answers": [
-       "tuviera"
+       "tuviera",
+       "tuviese"
       ]
      },
      "vocabulary": {
@@ -10763,7 +10835,12 @@
      "answers": [
       "dos días a la semana",
       "dos días",
-      "dos"
+      "dos",
+      "2",
+      "2 días",
+      "2 días a la semana",
+      "dos días por semana",
+      "2 días por semana"
      ],
      "grammar": {
       "stem": "Si pudiera elegir, yo ___ en casa los viernes. (trabajaría o trabajaré)",
@@ -12668,7 +12745,10 @@
      "answers": [
       "tres días",
       "durará tres días",
-      "dicen que durará tres días"
+      "dicen que durará tres días",
+      "3 días",
+      "durará 3 días",
+      "dicen que durará 3 días"
      ],
      "grammar": {
       "stem": "___ el periódico, mañana empieza una huelga. (Según o Dicen que)",
@@ -13139,7 +13219,10 @@
      "answers": [
       "El billete es barato",
       "el billete es barato",
-      "El billete es barato."
+      "El billete es barato.",
+      "porque el billete es barato",
+      "que el billete es barato",
+      "el bajo precio del billete"
      ],
      "grammar": {
       "stem": "En ___ lugar, el billete es barato. (primer o primero)",
@@ -13638,7 +13721,10 @@
       "el horario y el precio",
       "horario y precio",
       "el precio y el horario",
-      "el precio y el horario del curso"
+      "el precio y el horario del curso",
+      "precio y horario",
+      "precio y horario del curso",
+      "horario y precio del curso"
      ],
      "grammar": {
       "stem": "Estimada señora Martín:\nLe escribo para ___ información sobre el curso. (solicitar o solicito)",

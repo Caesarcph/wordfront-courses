@@ -2,7 +2,7 @@
 
 English A2, lesson 8 of 30. Unit: People and places / 人与地方.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a2/08-talk-weather.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a2/08-talk-weather.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a2/08-talk-weather.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a2/08-talk-weather.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a2/08-talk-weather.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a2/08-talk-weather.html).
 
 ## Key sentence / 关键句
 
@@ -68,7 +68,7 @@ Use it is (or it’s) and an adjective to describe the weather: It’s cold. Say
 > It’s cold this morning, and it’s raining. Let’s meet at the café near the station, not at the park.
 
 - Where does the speaker want to meet? / 说话者建议在哪里见面？
-  <details><summary>Answer / 答案</summary>the café near the station / at the café near the station / the café / at the café / café / the cafe near the station / at the cafe near the station / the cafe / at the cafe / cafe</details>
+  <details><summary>Answer / 答案</summary>the café near the station / at the café near the station / the café</details>
 - Fill the gap / 填空: It’s usually sunny here ___ spring. (in / on)
   <details><summary>Answer / 答案</summary>in</details>
 - Find the missing word / 补上缺的词: The season after fall is ___.

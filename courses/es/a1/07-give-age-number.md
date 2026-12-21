@@ -2,7 +2,7 @@
 
 Spanish A1, lesson 7 of 30. Unit: Getting acquainted / 认识彼此.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a1/07-give-age-number.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a1/07-give-age-number.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a1/07-give-age-number.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a1/07-give-age-number.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a1/07-give-age-number.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a1/07-give-age-number.html).
 
 ## Key sentence / 关键句
 
@@ -60,7 +60,7 @@ Give age with tener, a number and años. Use tengo for yourself and tiene for so
 > Soy Paz. Tengo treinta años. Mi número termina en dos.
 
 - How old is the speaker? Digits are fine. / 说话的人几岁？数字也可以。
-  <details><summary>Answer / 答案</summary>treinta / 30 / treinta años / 30 años</details>
+  <details><summary>Answer / 答案</summary>treinta / 30 / treinta años</details>
 - Fill the gap / 填空: Sara ___ treinta años.
   <details><summary>Answer / 答案</summary>tiene</details>
 - Find the missing word / 补上缺的词: Mi número de ___ termina en cero.
@@ -76,7 +76,7 @@ Give age with tener, a number and años. Use tengo for yourself and tiene for so
   <details><summary>Answer / 答案</summary>cero / 0</details>
 - Fill the gap / 填空: Yo ___ veinte años.
   <details><summary>Answer / 答案</summary>tengo</details>
-- Find the missing word / 补上缺的词: Mi teléfono termina en ___. (0)
+- Find the missing word / 补上缺的词: Mi teléfono termina en ___. (el número que va justo antes del uno)
   <details><summary>Answer / 答案</summary>cero / 0</details>
 - Say it, then write it / 先说再写: Say Alba is twenty years old. / 说 Alba 二十岁。
   <details><summary>Answer / 答案</summary>Alba tiene veinte años. / Alba tiene 20 años.</details>

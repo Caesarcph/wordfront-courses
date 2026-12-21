@@ -2,7 +2,7 @@
 
 French B1, lesson 25 of 30 (review / 复习课). Unit: Opinions and arguments / 观点与论证.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/b1/25-review-opinions.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/b1/25-review-opinions.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/b1/25-review-opinions.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/b1/25-review-opinions.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/b1/25-review-opinions.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/b1/25-review-opinions.html).
 
 ## Key sentence / 关键句
 
@@ -62,7 +62,7 @@ Use si with the imperfect to imagine a situation different from reality, then us
 > Léa hésite à prendre un appartement près de la gare. Son frère lui dit : « À mon avis, il est très bien. D’un côté, il est spacieux ; de l’autre, le loyer est élevé. À ta place, je prendrais le temps de réfléchir. »
 
 - What does Léa’s brother see as the drawback of the flat? / 在莱娅的哥哥看来，这套公寓有什么缺点？
-  <details><summary>Answer / 答案</summary>le loyer est élevé / le loyer élevé / le loyer / un loyer élevé</details>
+  <details><summary>Answer / 答案</summary>le loyer est élevé / le loyer élevé / un loyer élevé</details>
 - Fill the gap / 填空: Si le loyer était moins élevé, je ___ cet appartement. (prendre)
   <details><summary>Answer / 答案</summary>prendrais</details>
 - Find the missing word / 补上缺的词: Pour cet appartement, je paie un ___ de 800 euros par mois. (lo…)
@@ -75,7 +75,7 @@ Use si with the imperfect to imagine a situation different from reality, then us
 > Paul aimerait prendre des cours de peinture. Il dit à Nina : « L’atelier du samedi est gratuit, mais je travaille le samedi matin. » Nina lui répond : « Si j’étais à ta place, je demanderais les horaires. L’atelier commence peut-être l’après-midi. »
 
 - What does Nina advise Paul to ask about? / 妮娜建议保罗询问什么？
-  <details><summary>Answer / 答案</summary>les horaires / horaires / les horaires de l’atelier / les horaires de l’atelier du samedi</details>
+  <details><summary>Answer / 答案</summary>les horaires / horaires / les horaires de l’atelier</details>
 - Fill the gap / 填空: Je ne pense pas que cet atelier ___ gratuit. (être)
   <details><summary>Answer / 答案</summary>soit</details>
 - Find the missing word / 补上缺的词: L’atelier de peinture est ___ : il ne coûte rien. (gr…)

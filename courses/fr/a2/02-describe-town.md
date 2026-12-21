@@ -2,7 +2,7 @@
 
 French A2, lesson 2 of 30. Unit: People and places / 人与地方.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a2/02-describe-town.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a2/02-describe-town.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a2/02-describe-town.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a2/02-describe-town.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a2/02-describe-town.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a2/02-describe-town.html).
 
 ## Key sentence / 关键句
 
@@ -66,7 +66,7 @@ Use il y a to say what there is in a place and il n’y a pas de to say what the
 > Le dimanche, il y a un peu de circulation près du marché. Dans ma rue, il n’y a pas de circulation.
 
 - Where is there a little traffic on Sundays? / 星期天，哪里有一点车流？
-  <details><summary>Answer / 答案</summary>près du marché / du marché / le marché / marché</details>
+  <details><summary>Answer / 答案</summary>près du marché / du marché / le marché</details>
 - Fill the gap / 填空: Le matin, il y a un peu ___ circulation près du marché.
   <details><summary>Answer / 答案</summary>de</details>
 - Find the missing word / 补上缺的词: Le samedi, je vais lire à la ___. (lieu avec beaucoup de livres)

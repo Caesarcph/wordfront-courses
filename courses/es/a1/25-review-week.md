@@ -2,7 +2,7 @@
 
 Spanish A1, lesson 25 of 30 (review / 复习课). Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a1/25-review-week.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a1/25-review-week.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a1/25-review-week.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a1/25-review-week.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a1/25-review-week.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a1/25-review-week.html).
 
 ## Key sentence / 关键句
 
@@ -60,7 +60,7 @@ despertarse 和 vestirse 变位时词干会变化：me despierto、me visto。
 > —La clase es el viernes por la tarde. —¿Quedamos después? —De acuerdo.
 
 - When is the class? Answer in Spanish. / 课在什么时候？用西语回答。
-  <details><summary>Answer / 答案</summary>el viernes por la tarde / viernes por la tarde / el viernes / viernes</details>
+  <details><summary>Answer / 答案</summary>el viernes por la tarde / viernes por la tarde / el viernes</details>
 - Fill the gap / 填空: Los lunes me ___ a las ocho. (levanto o levantas)
   <details><summary>Answer / 答案</summary>levanto</details>
 - Find the missing word / 补上缺的词: Dejo un ___ para Leo: llego más tarde. (mensaje o martes)
@@ -73,7 +73,7 @@ despertarse 和 vestirse 变位时词干会变化：me despierto、me visto。
 > Me levanto temprano y desayuno. Los martes tengo clase a las diez.
 
 - At what time does the speaker have class on Tuesdays? Answer in Spanish. / 说话的人每周二几点有课？用西语回答。
-  <details><summary>Answer / 答案</summary>a las diez / las diez / diez / 10 / a las 10 / las 10</details>
+  <details><summary>Answer / 答案</summary>a las diez / las diez / diez</details>
 - Fill the gap / 填空: Mi hermana ___ levanta temprano. (me, te o se)
   <details><summary>Answer / 答案</summary>se</details>
 - Find the missing word / 补上缺的词: ¿___ mañana a las tres en el café? (Quedamos o Semana)

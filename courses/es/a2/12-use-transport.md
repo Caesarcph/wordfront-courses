@@ -2,7 +2,7 @@
 
 Spanish A2, lesson 12 of 30. Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a2/12-use-transport.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a2/12-use-transport.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a2/12-use-transport.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a2/12-use-transport.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a2/12-use-transport.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a2/12-use-transport.html).
 
 ## Key sentence / 关键句
 
@@ -75,7 +75,7 @@ Use tomar with an article and a vehicle or line: tomo el metro, tomo la línea 2
 > Hoy voy a la universidad en autobús. Bajo en la parada del parque y después sigo a pie.
 
 - Which bus stop does the speaker get off at? Answer in Spanish. / 说话的人在哪个公交车站下车？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>la parada del parque / en la parada del parque / parada del parque / del parque</details>
+  <details><summary>Answer / 答案</summary>la parada del parque / en la parada del parque / parada del parque</details>
 - Fill the gap / 填空: Voy ___ autobús a la universidad. (en o a)
   <details><summary>Answer / 答案</summary>en</details>
 - Find the missing word / 补上缺的词: La ___ de autobús está en la esquina. (parada o línea)

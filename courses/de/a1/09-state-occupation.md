@@ -2,7 +2,7 @@
 
 German A1, lesson 9 of 30. Unit: Getting acquainted / 认识彼此.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a1/09-state-occupation.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a1/09-state-occupation.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a1/09-state-occupation.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a1/09-state-occupation.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a1/09-state-occupation.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a1/09-state-occupation.html).
 
 ## Key sentence / 关键句
 
@@ -57,7 +57,7 @@ State a profession with sein. A profession on its own usually takes no article: 
 - Find the missing word / 补上缺的词: Herr Braun unterrichtet. Er ist ___. (Leh…)
   <details><summary>Answer / 答案</summary>Lehrer</details>
 - Say it, then write it / 先说再写: Say that Tom is a teacher. / 说 Tom 的职业是男教师。
-  <details><summary>Answer / 答案</summary>Tom ist Lehrer. / Tom ist Lehrer von Beruf. / Tom ist von Beruf Lehrer. / Tom arbeitet als Lehrer.</details>
+  <details><summary>Answer / 答案</summary>Tom ist Lehrer. / Tom ist Lehrer von Beruf. / Tom ist von Beruf Lehrer.</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
 

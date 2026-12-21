@@ -2,7 +2,7 @@
 
 German A1, lesson 23 of 30. Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a1/23-arrange-meeting.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a1/23-arrange-meeting.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a1/23-arrange-meeting.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a1/23-arrange-meeting.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a1/23-arrange-meeting.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a1/23-arrange-meeting.html).
 
 ## Key sentence / 关键句
 
@@ -61,7 +61,7 @@ ich 和 er/sie 的形式都是 kann，没有词尾：说 sie kann，不说 sie k
 > Hast du morgen Zeit? Können wir uns um fünf Uhr im Park treffen?
 
 - Where does the speaker want to meet? / 说话的人想在哪里见面？
-  <details><summary>Answer / 答案</summary>im Park / Park / in dem Park / im Park treffen</details>
+  <details><summary>Answer / 答案</summary>im Park / Park / in dem Park</details>
 - Fill the gap / 填空: ___ du morgen kommen? (können)
   <details><summary>Answer / 答案</summary>Kannst</details>
 - Find the missing word / 补上缺的词: Heute ist Montag, ___ ist Dienstag. (mor…)
@@ -74,10 +74,10 @@ ich 和 er/sie 的形式都是 kann，没有词尾：说 sie kann，不说 sie k
 > Am Freitag kann ich leider nicht. Wir können uns am Samstag um drei Uhr am Kino treffen.
 
 - On which day can they meet? / 他们哪天可以见面？
-  <details><summary>Answer / 答案</summary>Samstag / am Samstag / am Samstag um drei Uhr / am Samstag um drei</details>
-- Fill the gap / 填空: Wir ___ uns morgen im Park treffen. (können)
+  <details><summary>Answer / 答案</summary>Samstag / am Samstag / am Samstag um drei Uhr</details>
+- Fill the gap / 填空: Wir ___ uns morgen im Park treffen. (können / kann)
   <details><summary>Answer / 答案</summary>können</details>
 - Find the missing word / 补上缺的词: Am Montag arbeite ich. Ich habe ___ keine Zeit. (lei…)
   <details><summary>Answer / 答案</summary>leider</details>
 - Say it, then write it / 先说再写: Say that you can come tomorrow at three o’clock. / 说你明天三点能来。
-  <details><summary>Answer / 答案</summary>Ich kann morgen um drei Uhr kommen. / Ich kann morgen um drei kommen. / Morgen kann ich um drei Uhr kommen. / Ich kann morgen um 3 Uhr kommen. / Morgen um drei Uhr kann ich kommen.</details>
+  <details><summary>Answer / 答案</summary>Ich kann morgen um drei Uhr kommen. / Ich kann morgen um drei kommen. / Morgen kann ich um drei Uhr kommen.</details>

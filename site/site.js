@@ -11,18 +11,19 @@
   };
 
   // ----- explanation language -----
-  var pick = document.getElementById('ui');
-  function applyUi(ui) {
-    html.setAttribute('data-ui', ui);
-    document.querySelectorAll('a[data-anki]').forEach(function (a) {
-      a.setAttribute('href', a.getAttribute('href').replace(/-(?:en|zh-CN|fr|es|de)\.tsv$/, '-' + ui + '.tsv'));
-    });
-    paintDate();
+  // Each language is its own page. Choosing one remembers it; a page in another language only offers the way
+  // there, and never sends a reader (or a search engine) away on its own.
+  var ui = html.lang;
+  document.querySelectorAll('.langs a, .offer a').forEach(function (a) {
+    a.addEventListener('click', function () { store.set('wfc.ui', a.lang); });
+  });
+  var want = store.get('wfc.ui');
+  if (!want) {
+    var spoken = (navigator.language || 'en').toLowerCase();
+    want = spoken.indexOf('zh') === 0 ? 'zh-CN' : spoken.slice(0, 2);
   }
-  if (pick) {
-    pick.value = html.getAttribute('data-ui');
-    pick.addEventListener('change', function () { store.set('wfc.ui', pick.value); applyUi(pick.value); });
-  }
+  var offer = Array.prototype.filter.call(document.querySelectorAll('.offer a'), function (a) { return a.lang === want; })[0];
+  if (offer) { offer.hidden = false; offer.parentNode.hidden = false; }
 
   // ----- recordings: one player for the whole page -----
   var player = new Audio(), playing = null;
@@ -97,7 +98,7 @@
     var time = document.getElementById('next-date');
     if (!time || !article) return;
     var due = nextDue(load()[article.getAttribute('data-lesson')]);
-    time.textContent = due ? day(due).toLocaleDateString(html.getAttribute('data-ui'), {weekday: 'long', day: 'numeric', month: 'long'}) : '';
+    time.textContent = due ? day(due).toLocaleDateString(ui, {weekday: 'long', day: 'numeric', month: 'long'}) : '';
     if (due) time.setAttribute('datetime', due);
   }
   function paint() {
@@ -140,5 +141,4 @@
     });
   }
   paint();
-  if (pick) applyUi(pick.value);
 })();

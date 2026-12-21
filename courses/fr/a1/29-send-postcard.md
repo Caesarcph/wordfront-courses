@@ -2,7 +2,7 @@
 
 French A1, lesson 29 of 30. Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a1/29-send-postcard.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a1/29-send-postcard.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a1/29-send-postcard.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a1/29-send-postcard.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a1/29-send-postcard.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a1/29-send-postcard.html).
 
 ## Key sentence / 关键句
 
@@ -51,11 +51,11 @@ envoyer 表示“寄、发送”。je t’envoie 中 te 在元音前缩写为 t�
 
 > Salut Noé, je suis en voyage. Le soleil est beau et la plage est près de la mer.
 
-- Where is the speaker? / 说话者在哪里？
+- Which two words mean “on a trip”? / 原文用哪两个词表示“在旅行中”？
   <details><summary>Answer / 答案</summary>en voyage</details>
 - Fill the gap / 填空: Je t’___ une carte postale.
   <details><summary>Answer / 答案</summary>envoie</details>
-- Find the missing word / 补上缺的词: La plage est près de la m___.
+- Find the missing word / 补上缺的词: La plage est près de la ___. (m…)
   <details><summary>Answer / 答案</summary>mer</details>
 - Say it, then write it / 先说再写: Say you are sending a postcard to a friend. / 说你给朋友寄一张明信片。
   <details><summary>Answer / 答案</summary>Je t’envoie une carte postale. / J’envoie une carte postale à un ami.</details>
@@ -65,10 +65,10 @@ envoyer 表示“寄、发送”。je t’envoie 中 te 在元音前缩写为 t�
 > Hier, j’ai regardé la mer. Aujourd’hui, j’envoie une carte postale à ma sœur.
 
 - To whom am I sending a postcard? / 我给谁寄明信片？
-  <details><summary>Answer / 答案</summary>à ma sœur / ma sœur</details>
+  <details><summary>Answer / 答案</summary>à ma sœur / ma sœur / à ma soeur</details>
 - Fill the gap / 填空: Nous ___ une carte postale.
   <details><summary>Answer / 答案</summary>envoyons</details>
-- Find the missing word / 补上缺的词: Je suis en v___ à Nice.
+- Find the missing word / 补上缺的词: Je suis en ___ à Nice. (vo…)
   <details><summary>Answer / 答案</summary>voyage</details>
 - Say it, then write it / 先说再写: Say today you are sending a postcard to your brother. / 说你今天给哥哥寄一张明信片。
   <details><summary>Answer / 答案</summary>Aujourd’hui, j’envoie une carte postale à mon frère. / J’envoie une carte postale à mon frère.</details>

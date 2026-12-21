@@ -2,7 +2,7 @@
 
 French A1, lesson 21 of 30. Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a1/21-morning-routine.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a1/21-morning-routine.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a1/21-morning-routine.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a1/21-morning-routine.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a1/21-morning-routine.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a1/21-morning-routine.html).
 
 ## Key sentence / 关键句
 
@@ -52,8 +52,8 @@ Reflexive verbs take me, te, se before the verb: je me lève, tu te lèves, il s
 
 > Le matin, je me réveille à six heures et je me lève.
 
-- At what time does the speaker get up? / 说话者几点起床？
-  <details><summary>Answer / 答案</summary>à six heures / six heures</details>
+- What time does the speaker wake up? / 说话者早上几点醒来？
+  <details><summary>Answer / 答案</summary>à six heures / six heures / 06:00</details>
 - Fill the gap / 填空: Tu ___ lèves à six heures.
   <details><summary>Answer / 答案</summary>te</details>
 - Find the missing word / 补上缺的词: Je prends mon petit-___ le matin.
@@ -67,9 +67,9 @@ Reflexive verbs take me, te, se before the verb: je me lève, tu te lèves, il s
 
 - What does she do then? / 她然后做什么？
   <details><summary>Answer / 答案</summary>elle prend une douche / une douche / elle s’habille</details>
-- Fill the gap / 填空: Je me lève, ___ je prends mon petit-déjeuner.
-  <details><summary>Answer / 答案</summary>ensuite</details>
-- Find the missing word / 补上缺的词: Le matin, je prends une d___.
+- Fill the gap / 填空: Je me lève, ___ je prends mon petit-déjeuner. (un mot qui indique la suite)
+  <details><summary>Answer / 答案</summary>ensuite / puis</details>
+- Find the missing word / 补上缺的词: Le matin, je prends une ___. (dou…)
   <details><summary>Answer / 答案</summary>douche</details>
 - Say it, then write it / 先说再写: Say she takes a shower, then gets dressed. / 说她淋浴，然后穿衣服。
   <details><summary>Answer / 答案</summary>Elle prend une douche, ensuite elle s’habille.</details>

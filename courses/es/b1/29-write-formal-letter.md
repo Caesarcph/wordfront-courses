@@ -2,7 +2,7 @@
 
 Spanish B1, lesson 29 of 30. Unit: Opinions and arguments / 观点与论证.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/b1/29-write-formal-letter.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/b1/29-write-formal-letter.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/b1/29-write-formal-letter.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/b1/29-write-formal-letter.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/b1/29-write-formal-letter.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/b1/29-write-formal-letter.html).
 
 ## Key sentence / 关键句
 
@@ -96,7 +96,7 @@ Atentamente,
 Carlos Vega
 
 - Which two pieces of information would Carlos like to receive? Answer in Spanish. / 卡洛斯想收到哪两项信息？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>el horario y el precio del curso / el horario y el precio / horario y precio / el precio y el horario / el precio y el horario del curso</details>
+  <details><summary>Answer / 答案</summary>el horario y el precio del curso / el horario y el precio / horario y precio</details>
 - Fill the gap / 填空: Estimada señora Martín:
 Le escribo para ___ información sobre el curso. (solicitar o solicito)
   <details><summary>Answer / 答案</summary>solicitar</details>
@@ -119,7 +119,7 @@ Atentamente,
 Elena Ruiz
 
 - Why can’t Elena attend the interview on Tuesday? Answer in Spanish. / 埃莱娜为什么星期二不能去参加面试？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>porque tiene una cita médica / tiene una cita médica / una cita médica / porque tengo una cita médica / tengo una cita médica</details>
+  <details><summary>Answer / 答案</summary>porque tiene una cita médica / tiene una cita médica / una cita médica</details>
 - Fill the gap / 填空: Estimado señor López:
 ¿___ usted hacer la entrevista el jueves? (Podría o Podrías)
   <details><summary>Answer / 答案</summary>Podría</details>

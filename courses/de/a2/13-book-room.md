@@ -2,7 +2,7 @@
 
 German A2, lesson 13 of 30. Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a2/13-book-room.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a2/13-book-room.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a2/13-book-room.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a2/13-book-room.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a2/13-book-room.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a2/13-book-room.html).
 
 ## Key sentence / 关键句
 
@@ -60,7 +60,7 @@ Use the Konjunktiv II to be polite: Ich würde gern … expresses a wish and Kö
 > Guten Tag! Ich würde gern ein Einzelzimmer für drei Nächte buchen. Wie viel kostet das Zimmer mit Frühstück?
 
 - How many nights would the guest like to book the room for? / 这位客人想预订几晚的房间？
-  <details><summary>Answer / 答案</summary>drei Nächte / für drei Nächte / drei / 3 Nächte / für 3 Nächte / 3</details>
+  <details><summary>Answer / 答案</summary>drei Nächte / für drei Nächte / drei</details>
 - Fill the gap / 填空: Ich ___ gern ein Zimmer für zwei Nächte buchen. (werden, Konjunktiv II)
   <details><summary>Answer / 答案</summary>würde</details>
 - Find the missing word / 补上缺的词: Ich brauche ein Zimmer für eine Person, also ein ___. (Einzel…)
@@ -73,7 +73,7 @@ Use the Konjunktiv II to be polite: Ich würde gern … expresses a wish and Kö
 > Hätten Sie am Wochenende noch ein Doppelzimmer frei? – Ja, ein Doppelzimmer kostet 90 Euro pro Nacht. – Gut, dann nehme ich es. Könnten Sie mir eine Bestätigung schicken?
 
 - How much does the double room cost per night? / 这间双人间每晚多少钱？
-  <details><summary>Answer / 答案</summary>90 Euro / 90 Euro pro Nacht / 90 / neunzig Euro / neunzig Euro pro Nacht</details>
+  <details><summary>Answer / 答案</summary>90 Euro / 90 Euro pro Nacht / 90</details>
 - Fill the gap / 填空: ___ Sie am Freitag noch ein Einzelzimmer frei? (haben, Konjunktiv II)
   <details><summary>Answer / 答案</summary>Hätten</details>
 - Find the missing word / 补上缺的词: Könnten Sie mir eine ___ für meine Buchung schicken? (Bestä…)

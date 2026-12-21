@@ -2,7 +2,7 @@
 
 Spanish A1, lesson 22 of 30. Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a1/22-read-schedule.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a1/22-read-schedule.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a1/22-read-schedule.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a1/22-read-schedule.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a1/22-read-schedule.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a1/22-read-schedule.html).
 
 ## Key sentence / 关键句
 
@@ -73,7 +73,7 @@ Use el before a weekday for one particular day and los for every week. Weekdays 
 > Mi hermano tiene clase de francés los miércoles por la tarde. Los domingos no tiene clase.
 
 - Which language class does the brother have on Wednesdays? Answer in Spanish. / 兄弟每周三上什么语言课？用西语回答。
-  <details><summary>Answer / 答案</summary>francés / de francés / clase de francés / el francés</details>
+  <details><summary>Answer / 答案</summary>francés / de francés / clase de francés</details>
 - Fill the gap / 填空: Los ___ no tengo clase. (domingo o domingos)
   <details><summary>Answer / 答案</summary>domingos</details>
 - Find the missing word / 补上缺的词: El lunes es un ___ de la semana. (día o queso)

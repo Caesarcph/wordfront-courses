@@ -2,7 +2,7 @@
 
 Spanish B1, lesson 16 of 30. Unit: Sorting things out / 解决问题.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/b1/16-arrange-repair.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/b1/16-arrange-repair.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/b1/16-arrange-repair.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/b1/16-arrange-repair.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/b1/16-arrange-repair.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/b1/16-arrange-repair.html).
 
 ## Key sentence / 关键句
 
@@ -63,7 +63,7 @@ To say that you need or want someone else to do something, use necesito que or q
 —De acuerdo, a las tres está bien.
 
 - What time did they agree on for the technician’s visit? Answer in Spanish. / 双方约好维修技师几点上门？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>a las tres de la tarde / a las tres / las tres de la tarde / las tres</details>
+  <details><summary>Answer / 答案</summary>a las tres de la tarde / a las tres / las tres de la tarde</details>
 - Fill the gap / 填空: Necesito que el técnico ___ hoy a las tres. (viene o venga)
   <details><summary>Answer / 答案</summary>venga</details>
 - Find the missing word / 补上缺的词: La ___ no funciona y no puedo lavar la ropa. (lavadora o fuga)

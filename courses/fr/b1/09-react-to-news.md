@@ -2,7 +2,7 @@
 
 French B1, lesson 9 of 30. Unit: Experiences and feelings / 经历与感受.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/b1/09-react-to-news.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/b1/09-react-to-news.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/b1/09-react-to-news.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/b1/09-react-to-news.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/b1/09-react-to-news.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/b1/09-react-to-news.html).
 
 ## Key sentence / 关键句
 
@@ -52,7 +52,7 @@ Use an exclamation to express surprise, pleasure or sadness. Before a noun, quel
 — Quelle bonne nouvelle ! Félicitations à ta sœur !
 
 - Which exam did she pass? / 她通过了什么考试？
-  <details><summary>Answer / 答案</summary>son examen de français / l’examen de français / examen de français / de français / français</details>
+  <details><summary>Answer / 答案</summary>son examen de français / l’examen de français / examen de français</details>
 - Fill the gap / 填空: ___ bonne nouvelle pour ta sœur ! (Quel / Quelle)
   <details><summary>Answer / 答案</summary>Quelle</details>
 - Find the missing word / 补上缺的词: J’ai une bonne ___ pour toi : j’ai réussi mon examen ! (n…)

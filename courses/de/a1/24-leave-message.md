@@ -2,7 +2,7 @@
 
 German A1, lesson 24 of 30. Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a1/24-leave-message.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a1/24-leave-message.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a1/24-leave-message.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a1/24-leave-message.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a1/24-leave-message.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a1/24-leave-message.html).
 
 ## Key sentence / 关键句
 
@@ -61,20 +61,20 @@ To ask a friend to do something, use the du imperative: drop du and the ending -
 > Hallo Tom, hier ist Lena. Ich habe jetzt leider keine Zeit. Bitte ruf mich später an.
 
 - What should Tom do? / 汤姆应该做什么？
-  <details><summary>Answer / 答案</summary>Lena anrufen / anrufen / später anrufen / Lena später anrufen / sie anrufen / sie später anrufen / Er soll Lena anrufen / Er soll Lena später anrufen</details>
+  <details><summary>Answer / 答案</summary>Lena anrufen / anrufen / später anrufen</details>
 - Fill the gap / 填空: Bitte ___ mich morgen an. (anrufen, du)
   <details><summary>Answer / 答案</summary>ruf / rufe</details>
 - Find the missing word / 补上缺的词: Ich schreibe dir eine ___ auf dem Handy. (Nach…)
   <details><summary>Answer / 答案</summary>Nachricht</details>
 - Say it, then write it / 先说再写: Ask a friend to call you back later. / 请朋友晚些时候给你回电话。
-  <details><summary>Answer / 答案</summary>Bitte ruf mich später zurück. / Ruf mich bitte später zurück. / Ruf mich später zurück. / Ruf mich später bitte zurück. / Bitte rufe mich später zurück. / Kannst du mich später zurückrufen? / Kannst du mich bitte später zurückrufen?</details>
+  <details><summary>Answer / 答案</summary>Bitte ruf mich später zurück. / Ruf mich bitte später zurück. / Ruf mich später zurück.</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
 
 > Guten Tag, hier ist Herr Braun. Ich habe eine Nachricht für Frau Kern: Der Kurs beginnt morgen um drei Uhr.
 
 - At what time does the class begin tomorrow? You can write a number. / 课程明天几点开始？可以写数字。
-  <details><summary>Answer / 答案</summary>drei / 3 / um drei / um drei Uhr / drei Uhr / 3 Uhr / um 3 Uhr / 15 Uhr / um 15 Uhr / 15:00 / 15:00 Uhr</details>
+  <details><summary>Answer / 答案</summary>drei / 3 / um drei</details>
 - Fill the gap / 填空: ___ mir bitte eine Nachricht. (schreiben, du)
   <details><summary>Answer / 答案</summary>Schreib / Schreibe</details>
 - Find the missing word / 补上缺的词: Nicht jetzt. Ich rufe ___ an. (spä…)

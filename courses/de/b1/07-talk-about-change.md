@@ -2,7 +2,7 @@
 
 German B1, lesson 7 of 30. Unit: Experiences and feelings / 经历与感受.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/b1/07-talk-about-change.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/b1/07-talk-about-change.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/b1/07-talk-about-change.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/b1/07-talk-about-change.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/b1/07-talk-about-change.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/b1/07-talk-about-change.html).
 
 ## Key sentence / 关键句
 
@@ -75,7 +75,7 @@ früher 或 heute 放在句首时，变位动词仍然在第二位：Früher hat
 > Mein Alltag hat sich verändert. Früher habe ich samstags in einem Café gearbeitet. Heute arbeite ich samstags nicht mehr. Jetzt gehe ich jeden Samstag mit meiner Schwester schwimmen.
 
 - Who does the speaker go swimming with every Saturday now? / 说话的人现在每周六和谁一起去游泳？
-  <details><summary>Answer / 答案</summary>mit meiner Schwester / meiner Schwester / mit ihrer Schwester / ihrer Schwester</details>
+  <details><summary>Answer / 答案</summary>mit meiner Schwester / meiner Schwester / mit ihrer Schwester</details>
 - Fill the gap / 填空: Früher habe ich samstags gearbeitet, heute arbeite ich samstags nicht ___. (m…)
   <details><summary>Answer / 答案</summary>mehr</details>
 - Find the missing word / 补上缺的词: Seit ich von zu Hause aus arbeite, hat sich mein ___ verändert. (Allt…)

@@ -2,7 +2,7 @@
 
 English A1, lesson 27 of 30. Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a1/27-weekend-plan.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/27-weekend-plan.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/27-weekend-plan.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/27-weekend-plan.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/27-weekend-plan.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/27-weekend-plan.html).
 
 ## Key sentence / 关键句
 
@@ -54,23 +54,23 @@ For a plan, use am, is or are + going to + the base verb: I am going to stay hom
 > This weekend I am going to stay home on Saturday. On Sunday I am going to walk in the park with a friend.
 
 - What is the speaker going to do on Sunday? Answer in English. / 说话者星期日打算做什么？请用英语回答。
-  <details><summary>Answer / 答案</summary>walk in the park / walk in the park with a friend / walk / walk with a friend / go to the park</details>
+  <details><summary>Answer / 答案</summary>walk in the park / walk in the park with a friend / walk</details>
 - Fill the gap / 填空: On Sunday I am ___ to visit my parents. (going / go)
   <details><summary>Answer / 答案</summary>going</details>
-- Find the missing word / 补上缺的词: Saturday and Sunday are the w___.
+- Find the missing word / 补上缺的词: Saturday and Sunday are the ___. (week…)
   <details><summary>Answer / 答案</summary>weekend</details>
 - Say it, then write it / 先说再写: Say you are going to stay home this weekend. / 说你这个周末打算待在家里。
-  <details><summary>Answer / 答案</summary>I am going to stay home this weekend. / I’m going to stay home this weekend. / This weekend I am going to stay home. / This weekend I’m going to stay home. / I am going to stay at home this weekend. / I’m going to stay at home this weekend.</details>
+  <details><summary>Answer / 答案</summary>I am going to stay home this weekend. / I’m going to stay home this weekend. / This weekend I am going to stay home.</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
 
 > What are your plans for the weekend? My friend and I are going to watch a movie on Saturday evening.
 
 - When are they going to watch a movie? Answer in English. / 他们打算什么时候看电影？请用英语回答。
-  <details><summary>Answer / 答案</summary>on Saturday evening / Saturday evening / on Saturday / Saturday</details>
+  <details><summary>Answer / 答案</summary>on Saturday evening / Saturday evening / on Saturday</details>
 - Fill the gap / 填空: My sister ___ going to visit a friend. (is / are)
   <details><summary>Answer / 答案</summary>is</details>
-- Find the missing word / 补上缺的词: We walk in the p___ near my house.
+- Find the missing word / 补上缺的词: We walk in the ___ near my house. (pa…)
   <details><summary>Answer / 答案</summary>park</details>
 - Say it, then write it / 先说再写: Say she is going to visit a friend on Sunday. / 说她星期日打算去看望一位朋友。
-  <details><summary>Answer / 答案</summary>She is going to visit a friend on Sunday. / She’s going to visit a friend on Sunday. / On Sunday she is going to visit a friend. / On Sunday she’s going to visit a friend.</details>
+  <details><summary>Answer / 答案</summary>She is going to visit a friend on Sunday. / She’s going to visit a friend on Sunday. / On Sunday she is going to visit a friend.</details>

@@ -2,7 +2,7 @@
 
 Spanish A1, lesson 16 of 30. Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a1/16-say-where-live.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a1/16-say-where-live.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a1/16-say-where-live.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a1/16-say-where-live.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a1/16-say-where-live.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a1/16-say-where-live.html).
 
 ## Key sentence / 关键句
 
@@ -72,7 +72,7 @@ de 和 el 要合写成 del：cerca del café。de la 保持不变：cerca de la 
 > Vivo en la calle Sol, cerca del café. Mi padre vive cerca de la estación.
 
 - Who lives near the station? Answer in Spanish. / 谁住在车站附近？用西语回答。
-  <details><summary>Answer / 答案</summary>mi padre / padre / el padre / su padre</details>
+  <details><summary>Answer / 答案</summary>mi padre / padre / el padre</details>
 - Fill the gap / 填空: Vivo cerca ___ café. (del o de la)
   <details><summary>Answer / 答案</summary>del</details>
 - Find the missing word / 补上缺的词: Mi familia vive en una ___. (casa o cuenta)

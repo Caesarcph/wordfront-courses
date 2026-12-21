@@ -2,7 +2,7 @@
 
 German B1, lesson 9 of 30. Unit: Experiences and feelings / 经历与感受.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/b1/09-react-to-news.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/b1/09-react-to-news.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/b1/09-react-to-news.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/b1/09-react-to-news.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/b1/09-react-to-news.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/b1/09-react-to-news.html).
 
 ## Key sentence / 关键句
 
@@ -60,7 +60,7 @@ Use exclamations to express surprise, pleasure or regret when you hear news. Wit
 > Lena: Ich habe die Stelle in Hamburg bekommen! Ich fange schon am Montag an.
 Tom: Was für eine Überraschung! Herzlichen Glückwunsch! Wie schön, dass du bald in meiner Nähe arbeitest!
 
-- When does Lena start her new job? / 莱娜什么时候开始上新班？
+- When does Lena start her new job? / 莱娜什么时候开始新工作？
   <details><summary>Answer / 答案</summary>am Montag / Montag / schon am Montag</details>
 - Fill the gap / 填空: Was für ___ Überraschung! (ein/eine)
   <details><summary>Answer / 答案</summary>eine</details>
@@ -75,7 +75,7 @@ Tom: Was für eine Überraschung! Herzlichen Glückwunsch! Wie schön, dass du b
 Sara: Wie schade! Das tut mir leid. Ich hoffe, dass du bald wieder wandern kannst.
 
 - What part of Ben’s body still hurts? / 本哪里还疼？
-  <details><summary>Answer / 答案</summary>Bein / das Bein / sein Bein / Mein Bein</details>
+  <details><summary>Answer / 答案</summary>Bein / das Bein / sein Bein</details>
 - Fill the gap / 填空: ___ schade, dass du nicht mitkommen kannst! (Wie/Was für)
   <details><summary>Answer / 答案</summary>Wie</details>
 - Find the missing word / 补上缺的词: Du musst die Reise absagen? Das ist aber ___! (scha…)

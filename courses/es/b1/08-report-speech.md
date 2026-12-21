@@ -2,7 +2,7 @@
 
 Spanish B1, lesson 8 of 30. Unit: Experiences and feelings / 经历与感受.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/b1/08-report-speech.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/b1/08-report-speech.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/b1/08-report-speech.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/b1/08-report-speech.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/b1/08-report-speech.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/b1/08-report-speech.html).
 
 ## Key sentence / 关键句
 
@@ -60,7 +60,7 @@ Use dice que followed by the present tense to report what someone says about a c
 > Tu compañero Luis llamó esta mañana y dejó un recado. Dijo que estaba en la oficina y preguntó si podías ir a la reunión de las tres.
 
 - Where did Luis say he was? Answer in Spanish. / 路易斯说他当时在哪里？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>en la oficina / la oficina / oficina / estaba en la oficina</details>
+  <details><summary>Answer / 答案</summary>en la oficina / la oficina / oficina</details>
 - Fill the gap / 填空: Luis dijo que ___ en la oficina en ese momento. (estaba o estoy)
   <details><summary>Answer / 答案</summary>estaba</details>
 - Find the missing word / 补上缺的词: Luis llamó y dejó un ___ para ti. (recado o retraso)

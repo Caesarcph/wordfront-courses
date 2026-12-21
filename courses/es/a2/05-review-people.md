@@ -2,7 +2,7 @@
 
 Spanish A2, lesson 5 of 30 (review / 复习课). Unit: People and places / 人与地方.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a2/05-review-people.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a2/05-review-people.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a2/05-review-people.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a2/05-review-people.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a2/05-review-people.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a2/05-review-people.html).
 
 ## Key sentence / 关键句
 
@@ -63,7 +63,7 @@ Use soler in the present tense followed by an infinitive to describe a habit. On
 > Mi amigo Pablo es simpático y tiene el pelo oscuro. Trabaja en una oficina desde hace dos años. Suele desayunar en la plaza de mi barrio.
 
 - Where does Pablo usually have breakfast? / 巴勃罗通常在哪里吃早餐？
-  <details><summary>Answer / 答案</summary>en la plaza de mi barrio / la plaza de mi barrio / en la plaza / la plaza / plaza</details>
+  <details><summary>Answer / 答案</summary>en la plaza de mi barrio / la plaza de mi barrio / en la plaza</details>
 - Fill the gap / 填空: Mi hermana ___ caminar por la mañana. (soler)
   <details><summary>Answer / 答案</summary>suele</details>
 - Find the missing word / 补上缺的词: Mi hermano tiene el ___ corto y oscuro. (pelo u ojos)
@@ -76,7 +76,7 @@ Use soler in the present tense followed by an infinitive to describe a habit. On
 > Mi hermana Laura es alta y tranquila. Estudia medicina en la universidad desde hace tres meses. En su barrio hay un parque. A menudo caminamos allí.
 
 - How long has Laura been studying medicine? / 劳拉学医多久了？
-  <details><summary>Answer / 答案</summary>desde hace tres meses / tres meses / desde hace 3 meses / 3 meses</details>
+  <details><summary>Answer / 答案</summary>desde hace tres meses / tres meses / desde hace 3 meses</details>
 - Fill the gap / 填空: Yo ___ cenar en casa los domingos. (soler)
   <details><summary>Answer / 答案</summary>suelo</details>
 - Find the missing word / 补上缺的词: En mi ___ hay muchas tiendas y una plaza. (barrio u oficina)

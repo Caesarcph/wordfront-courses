@@ -2,7 +2,7 @@
 
 French B1, lesson 18 of 30. Unit: Sorting things out / 解决问题.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/b1/18-make-polite-request.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/b1/18-make-polite-request.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/b1/18-make-polite-request.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/b1/18-make-polite-request.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/b1/18-make-polite-request.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/b1/18-make-polite-request.html).
 
 ## Key sentence / 关键句
 
@@ -71,7 +71,7 @@ In formal situations, the present conditional makes a request more polite. To as
 — Bien sûr. C’est soixante euros.
 
 - How many beds are there in the room? / 房间里有几张床？
-  <details><summary>Answer / 答案</summary>deux lits / deux / 2 lits / 2</details>
+  <details><summary>Answer / 答案</summary>deux lits / deux / 2 lits</details>
 - Fill the gap / 填空: J’___ savoir si vous avez une chambre disponible ce soir. (aimer au conditionnel présent)
   <details><summary>Answer / 答案</summary>aimerais</details>
 - Find the missing word / 补上缺的词: Pourriez-vous ___ si le prix est correct ? (v…)

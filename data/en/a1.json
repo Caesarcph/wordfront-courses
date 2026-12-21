@@ -4240,11 +4240,11 @@
      "text": "Tea for Jo. I would like water, please.",
      "audio": "audio/en/a1.en.order_drink.check.primary.mp3",
      "question": {
-      "zh-CN": "说话者点了哪种饮料？请用英语写。",
-      "en": "Which drink does the speaker order? Give its English name.",
-      "fr": "Quelle boisson la personne commande-t-elle ? Répondez en anglais.",
-      "es": "¿Qué bebida pide la persona? Responde en inglés.",
-      "de": "Welches Getränk bestellt die Person? Antworte auf Englisch."
+      "zh-CN": "说话者自己想喝什么？请用英语写。",
+      "en": "What does the speaker want to drink? Answer in English.",
+      "fr": "Que veut boire la personne qui parle ? Répondez en anglais.",
+      "es": "¿Qué quiere beber la persona que habla? Responde en inglés.",
+      "de": "Was möchte die sprechende Person trinken? Antworte auf Englisch."
      },
      "answers": [
       "water",
@@ -4281,11 +4281,11 @@
      "text": "Coffee for Kim. I’d like tea, please.",
      "audio": "audio/en/a1.en.order_drink.check.transfer.mp3",
      "question": {
-      "zh-CN": "说话者点了哪种饮料？请用英语写。",
-      "en": "Which drink does the speaker order? Give its English name.",
-      "fr": "Quelle boisson la personne commande-t-elle ? Répondez en anglais.",
-      "es": "¿Qué bebida pide la persona? Responde en inglés.",
-      "de": "Welches Getränk bestellt die Person? Antworte auf Englisch."
+      "zh-CN": "说话者自己想喝什么？请用英语写。",
+      "en": "What does the speaker want to drink? Answer in English.",
+      "fr": "Que veut boire la personne qui parle ? Répondez en anglais.",
+      "es": "¿Qué quiere beber la persona que habla? Responde en inglés.",
+      "de": "Was möchte die sprechende Person trinken? Antworte auf Englisch."
      },
      "answers": [
       "tea",
@@ -4988,11 +4988,11 @@
      "text": "Soup for Jo. For me, a salad without cheese, please.",
      "audio": "audio/en/a1.en.order_food.check.primary.mp3",
      "question": {
-      "zh-CN": "客人点了哪种食物？",
-      "en": "Which food does the customer order?",
-      "fr": "Quel aliment la personne commande-t-elle ?",
-      "es": "¿Qué comida pide la persona?",
-      "de": "Welche Speise bestellt die Person?"
+      "zh-CN": "说话者为自己点了哪种食物？",
+      "en": "What food does the customer order for themselves?",
+      "fr": "Quel plat la personne commande-t-elle pour elle-même ?",
+      "es": "¿Qué comida pide la persona para sí misma?",
+      "de": "Welches Gericht bestellt die Person für sich selbst?"
      },
      "answers": [
       "salad",
@@ -5448,13 +5448,13 @@
       "7 euros"
      ],
      "grammar": {
-      "stem": "Two soups ___ six euros. (cost)",
+      "stem": "Two soups ___ six euros. (cost / costs)",
       "answers": [
        "cost"
       ]
      },
      "vocabulary": {
-      "stem": "The c___ is the money I get back after paying.",
+      "stem": "The ___ is the money I get back after paying. (ch…)",
       "answers": [
        "change"
       ]
@@ -5848,7 +5848,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "I’d like soup w___ bread. No bread today.",
+      "stem": "I’d like soup ___ bread. No bread today. (wi…)",
       "answers": [
        "without"
       ]
@@ -5890,7 +5890,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Here is your tea. You can pay in c___ with coins.",
+      "stem": "Here is your tea. You can pay in ___ with coins. (ca…)",
       "answers": [
        "cash"
       ]
@@ -6231,7 +6231,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "My apartment is on a quiet s___.",
+      "stem": "My apartment is on a quiet ___. (str…)",
       "answers": [
        "street"
       ]
@@ -6271,7 +6271,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Trains stop at the s___.",
+      "stem": "Trains stop at the ___. (sta…)",
       "answers": [
        "station"
       ]
@@ -6599,13 +6599,13 @@
       "to the right"
      ],
      "grammar": {
-      "stem": "___ left at the café. (turn)",
+      "stem": "___ left at the café. (Turns / Turn)",
       "answers": [
        "Turn"
       ]
      },
      "vocabulary": {
-      "stem": "We cross the river on a b___.",
+      "stem": "We cross the river on a ___. (br…)",
       "answers": [
        "bridge"
       ]
@@ -6640,13 +6640,13 @@
       "the bridge"
      ],
      "grammar": {
-      "stem": "___ straight ahead to the café. (go)",
+      "stem": "___ straight ahead to the café. (Go / Goes)",
       "answers": [
        "Go"
       ]
      },
      "vocabulary": {
-      "stem": "The c___ is where these two streets meet.",
+      "stem": "The ___ is where these two streets meet. (co…)",
       "answers": [
        "corner"
       ]
@@ -6962,7 +6962,8 @@
      "answers": [
       "3:15",
       "three fifteen",
-      "a quarter past three"
+      "a quarter past three",
+      "quarter past three"
      ],
      "grammar": {
       "stem": "Six thirty is half ___ six.",
@@ -6971,7 +6972,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Twelve o’clock in the daytime is n___.",
+      "stem": "Twelve o’clock in the daytime is ___. (no…)",
       "answers": [
        "noon"
       ]
@@ -7013,7 +7014,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "An hour is sixty m___.",
+      "stem": "An hour is sixty ___. (mi…)",
       "answers": [
        "minutes"
       ]
@@ -7365,7 +7366,15 @@
       "5:30",
       "17:30",
       "half past five",
-      "five thirty"
+      "five thirty",
+      "at half past five",
+      "at five thirty",
+      "at 5:30",
+      "at 17:30",
+      "5:30 pm",
+      "at 5:30 pm",
+      "5:30 p.m.",
+      "at 5:30 p.m."
      ],
      "grammar": {
       "stem": "The café closes ___ noon.",
@@ -7374,7 +7383,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Before noon we call this part of the day the m___.",
+      "stem": "Before noon we call this part of the day the ___. (mo…)",
       "answers": [
        "morning"
       ]
@@ -7398,7 +7407,7 @@
      "audio": "audio/en/a1.en.choose_opening.check.transfer.mp3",
      "question": {
       "zh-CN": "咖啡馆说的是每周哪一天？",
-      "en": "Which weekday does the café mention?",
+      "en": "Which day of the week does the café mention?",
       "fr": "Quel jour de la semaine le café indique-t-il ?",
       "es": "¿Qué día de la semana menciona la cafetería?",
       "de": "Welchen Wochentag nennt das Café?"
@@ -7415,7 +7424,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "The café c___ at night; no one can go in.",
+      "stem": "The café ___ at night; no one can go in. (cl…)",
       "answers": [
        "closes"
       ]
@@ -7809,13 +7818,13 @@
       "to the right"
      ],
      "grammar": {
-      "stem": "On this street, ___ right at the house. (turn)",
+      "stem": "On this street, ___ right at the house. (turns / turn)",
       "answers": [
        "turn"
       ]
      },
      "vocabulary": {
-      "stem": "I live n___ the station, a minute away.",
+      "stem": "I live ___ the station, a minute away. (ne…)",
       "answers": [
        "near"
       ]
@@ -7847,7 +7856,17 @@
       "6:15",
       "18:15",
       "a quarter past six",
-      "six fifteen"
+      "six fifteen",
+      "quarter past six",
+      "at a quarter past six",
+      "at quarter past six",
+      "at six fifteen",
+      "at 6:15",
+      "at 18:15",
+      "6:15 pm",
+      "at 6:15 pm",
+      "6:15 p.m.",
+      "at 6:15 p.m."
      ],
      "grammar": {
       "stem": "The café opens ___ eight in the morning.",
@@ -7856,7 +7875,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "At twelve at night it is m___.",
+      "stem": "At twelve at night it is ___. (mi…)",
       "answers": [
        "midnight"
       ]
@@ -8228,7 +8247,17 @@
       "6:30",
       "half past six",
       "six thirty",
-      "at half past six"
+      "at half past six",
+      "06:30",
+      "at 6:30",
+      "at 06:30",
+      "at six thirty",
+      "six-thirty",
+      "at six-thirty",
+      "6:30 am",
+      "6:30 a.m.",
+      "at 6:30 am",
+      "at 6:30 a.m."
      ],
      "grammar": {
       "stem": "My brother ___ up at seven. (get)",
@@ -8237,7 +8266,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "The first meal of the day is b___.",
+      "stem": "The first meal of the day is ___. (br…)",
       "answers": [
        "breakfast"
       ]
@@ -8277,7 +8306,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "I w___ up at six, but I get up at seven.",
+      "stem": "I ___ up at six, but I get up at seven. (wa…)",
       "answers": [
        "wake"
       ]
@@ -8655,7 +8684,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Seven days are one w___.",
+      "stem": "Seven days make a ___. (we…)",
       "answers": [
        "week"
       ]
@@ -8691,7 +8720,17 @@
       "2",
       "two",
       "at two",
-      "two o’clock"
+      "two o’clock",
+      "at 2:00",
+      "at 14:00",
+      "two in the afternoon",
+      "at two in the afternoon",
+      "2 pm",
+      "2 p.m.",
+      "at 2 pm",
+      "at 2 p.m.",
+      "2:00 pm",
+      "2:00 p.m."
      ],
      "grammar": {
       "stem": "I have class ___ the afternoon. (in / on)",
@@ -8700,7 +8739,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "I have no class today. I am f___.",
+      "stem": "I have no class today. I am ___ to meet you. (fr…)",
       "answers": [
        "free"
       ]
@@ -9075,7 +9114,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Today is Monday. T___ is Tuesday.",
+      "stem": "Today is Monday. ___ is Tuesday. (Tom…)",
       "answers": [
        "Tomorrow"
       ]
@@ -9513,7 +9552,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Ben is not home. I leave a m___ for Ben.",
+      "stem": "Ben is not home. I leave a ___ for Ben. (me…)",
       "answers": [
        "message"
       ]
@@ -9550,7 +9589,16 @@
       "at eight tonight",
       "tonight at 8",
       "8:00",
-      "20:00"
+      "20:00",
+      "8 pm",
+      "8 p.m.",
+      "at 8 pm",
+      "at 8 p.m.",
+      "at 20:00",
+      "8:00 pm",
+      "8:00 p.m.",
+      "at 8 tonight",
+      "eight tonight"
      ],
      "grammar": {
       "stem": "Hello, ___ is Jo. Please call me back. (this / I)",
@@ -9559,7 +9607,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "The class is at nine. It is half past nine. I am l___.",
+      "stem": "The class is at nine. It is half past nine. I am ___. (la…)",
       "answers": [
        "late"
       ]
@@ -9923,7 +9971,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Sam is not home. I call and leave a m___ for Sam.",
+      "stem": "Sam is not home. I call and leave a ___ for Sam. (me…)",
       "answers": [
        "message"
       ]
@@ -9958,7 +10006,15 @@
       "8",
       "eight",
       "at eight",
-      "eight o’clock"
+      "eight o’clock",
+      "08:00",
+      "at 8:00",
+      "at 08:00",
+      "at eight o’clock",
+      "8 am",
+      "8 a.m.",
+      "at 8 am",
+      "at 8 a.m."
      ],
      "grammar": {
       "stem": "___ can we meet? At noon. (When / Where)",
@@ -9967,7 +10023,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "In the morning I have b___, then I go to class.",
+      "stem": "In the morning I have ___, then I go to class. (br…)",
       "answers": [
        "breakfast"
       ]
@@ -10371,7 +10427,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Today is Tuesday. Y___ was Monday.",
+      "stem": "Today is Tuesday. ___ was Monday. (Ye…)",
       "answers": [
        "Yesterday"
       ]
@@ -10412,7 +10468,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Last week I v___ my sister in Japan.",
+      "stem": "Last week I ___ my sister in Japan. (vi…)",
       "answers": [
        "visited"
       ]
@@ -10813,7 +10869,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Saturday and Sunday are the w___.",
+      "stem": "Saturday and Sunday are the ___. (week…)",
       "answers": [
        "weekend"
       ]
@@ -10859,7 +10915,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "We walk in the p___ near my house.",
+      "stem": "We walk in the ___ near my house. (pa…)",
       "answers": [
        "park"
       ]
@@ -11299,7 +11355,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "You think the movie is good, and I think it is good. I a___ with you.",
+      "stem": "You think the movie is good, and I think it is good. I ___ with you. (ag…)",
       "answers": [
        "agree"
       ]
@@ -11672,7 +11728,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "I am on a trip in Japan. I send a p___ to my family.",
+      "stem": "I am on a trip in Japan. I send a ___ to my family. (post…)",
       "answers": [
        "postcard"
       ]
@@ -11715,7 +11771,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "D___ Sam, I am in Canada. See you soon! Kit",
+      "stem": "___ Sam, I am in Canada. See you soon! Kit (De…)",
       "answers": [
        "Dear"
       ]
@@ -12118,7 +12174,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "I am not home this week. I am on a t___ in Japan.",
+      "stem": "I am not home this week. I am on a ___ in Japan. (tr…)",
       "answers": [
        "trip"
       ]
@@ -12159,7 +12215,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "My w___ plan: a movie on Saturday and the park on Sunday.",
+      "stem": "My ___ plan: a movie on Saturday and the park on Sunday. (week…)",
       "answers": [
        "weekend"
       ]

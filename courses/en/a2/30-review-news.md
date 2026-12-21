@@ -2,7 +2,7 @@
 
 English A2, lesson 30 of 30 (review / 复习课). Unit: Stories and plans / 经历与打算.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a2/30-review-news.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a2/30-review-news.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a2/30-review-news.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a2/30-review-news.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a2/30-review-news.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a2/30-review-news.html).
 
 ## Key sentence / 关键句
 
@@ -80,7 +80,7 @@ See you soon,
 Anna
 
 - Why does Anna want to meet at the park? Answer in English. / 安娜为什么想在公园见面？请用英语回答。
-  <details><summary>Answer / 答案</summary>because the café is too noisy / the café is too noisy / because the cafe is too noisy / the cafe is too noisy / it’s too noisy / too noisy</details>
+  <details><summary>Answer / 答案</summary>because the café is too noisy / the café is too noisy / because the cafe is too noisy</details>
 - Fill the gap / 填空: I’m going ___ call you after work. (to / for)
   <details><summary>Answer / 答案</summary>to</details>
 - Find the missing word / 补上缺的词: This café is not quiet. It’s too ___ for me. (noisy / slow)

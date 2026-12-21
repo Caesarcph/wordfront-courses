@@ -2,7 +2,7 @@
 
 English B1, lesson 1 of 30. Unit: Experiences and feelings / 经历与感受.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/b1/01-tell-anecdote.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/b1/01-tell-anecdote.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/b1/01-tell-anecdote.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/b1/01-tell-anecdote.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/b1/01-tell-anecdote.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/b1/01-tell-anecdote.html).
 
 ## Key sentence / 关键句
 
@@ -60,7 +60,7 @@ Use the past continuous (was or were + the -ing form of a verb) to describe what
 > Yesterday I was walking to the station when a woman shouted, “You dropped your wallet!” I turned around. She picked up my wallet and gave it to me. I thanked her.
 
 - What did the woman pick up? / 那名女子捡起了什么？
-  <details><summary>Answer / 答案</summary>wallet / my wallet / the wallet / a wallet</details>
+  <details><summary>Answer / 答案</summary>wallet / my wallet / the wallet</details>
 - Fill the gap / 填空: I ___ walking to the station when a woman shouted my name. (was / were)
   <details><summary>Answer / 答案</summary>was</details>
 - Find the missing word / 补上缺的词: I ___ my wallet, and a woman picked it up. (p, d, r, o, p, e, d)

@@ -2,7 +2,7 @@
 
 Spanish B1, lesson 17 of 30. Unit: Sorting things out / 解决问题.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/b1/17-suggest-solution.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/b1/17-suggest-solution.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/b1/17-suggest-solution.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/b1/17-suggest-solution.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/b1/17-suggest-solution.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/b1/17-suggest-solution.html).
 
 ## Key sentence / 关键句
 
@@ -76,7 +76,7 @@ Use ¿Por qué no…? or ¿Y si…? with the present indicative to make a sugges
 —De acuerdo, el próximo sábado estoy libre.
 
 - When do they finally agree to go to the lake? Answer in Spanish. / 他们最后同意什么时候去湖边？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>el próximo sábado / próximo sábado</details>
+  <details><summary>Answer / 答案</summary>el próximo sábado / próximo sábado / el sábado que viene</details>
 - Fill the gap / 填空: ¿Y si ___ al lago el domingo? (vamos o ir)
   <details><summary>Answer / 答案</summary>vamos</details>
 - Find the missing word / 补上缺的词: El sábado va a llover. Podríamos ___ la excursión hasta el domingo. (aplazar o repartir)

@@ -2,7 +2,7 @@
 
 French A2, lesson 24 of 30. Unit: Stories and plans / 经历与打算.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a2/24-share-experience.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a2/24-share-experience.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a2/24-share-experience.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a2/24-share-experience.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a2/24-share-experience.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a2/24-share-experience.html).
 
 ## Key sentence / 关键句
 
@@ -68,7 +68,7 @@ Use déjà with the passé composé to say you have done something before or to 
 
 - Which food has the speaker tasted before? / 说话者已经尝过哪种食物？
   <details><summary>Answer / 答案</summary>pain / ce pain / le pain</details>
-- Fill the gap / 填空: Tu as ___ goûté ce fromage ? (déjà / jamais)
+- Fill the gap / 填空: Tu as ___ goûté ce fromage ? (au moins une fois avant aujourd’hui, en d…)
   <details><summary>Answer / 答案</summary>déjà</details>
 - Find the missing word / 补上缺的词: Avant d’acheter ce fromage, je voudrais le ___. (g…)
   <details><summary>Answer / 答案</summary>goûter</details>

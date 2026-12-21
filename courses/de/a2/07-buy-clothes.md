@@ -2,7 +2,7 @@
 
 German A2, lesson 7 of 30. Unit: People and places / 人与地方.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a2/07-buy-clothes.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a2/07-buy-clothes.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a2/07-buy-clothes.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a2/07-buy-clothes.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a2/07-buy-clothes.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a2/07-buy-clothes.html).
 
 ## Key sentence / 关键句
 
@@ -73,10 +73,10 @@ To point out a particular item, use dieser (masculine), diese (feminine) or dies
 > Ich möchte ein Hemd für meinen Bruder kaufen. Dieses Hemd ist schön, aber zu teuer. – Das Hemd in Blau kostet nur zwanzig Euro. – Gut, ich nehme das Hemd in Blau.
 
 - What colour is the shirt the customer buys? / 顾客买的衬衫是什么颜色的？
-  <details><summary>Answer / 答案</summary>Blau / blau / in Blau / das Hemd in Blau</details>
+  <details><summary>Answer / 答案</summary>Blau / blau / in Blau</details>
 - Fill the gap / 填空: Dieses Hemd ist mir ___ klein. Haben Sie es eine Nummer größer? (z…)
   <details><summary>Answer / 答案</summary>zu</details>
 - Find the missing word / 补上缺的词: Das Hemd ist nicht zu groß und nicht zu klein. Es ___ mir gut. (pa…)
   <details><summary>Answer / 答案</summary>passt</details>
-- Say it, then write it / 先说再写: Ask the shop assistant if this shirt is also available in red. / 问店员这件衬衫也有没有红色的。
+- Say it, then write it / 先说再写: Ask the shop assistant if this shirt is also available in red. / 问店员这件衬衫有没有红色款。
   <details><summary>Answer / 答案</summary>Haben Sie dieses Hemd auch in Rot? / Gibt es dieses Hemd auch in Rot?</details>

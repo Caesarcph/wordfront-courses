@@ -2,7 +2,7 @@
 
 German A2, lesson 4 of 30. Unit: People and places / 人与地方.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a2/04-describe-work-study.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a2/04-describe-work-study.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a2/04-describe-work-study.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a2/04-describe-work-study.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a2/04-describe-work-study.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a2/04-describe-work-study.html).
 
 ## Key sentence / 关键句
 
@@ -63,7 +63,7 @@ Use seit with the dative and a verb in the present tense for something that bega
 > Ich heiße Anna. Ich arbeite seit zwei Jahren als Köchin in einem Café. Am Montag habe ich frei.
 
 - How long has Anna been working as a cook in the café? / 安娜在咖啡馆当厨师多久了？
-  <details><summary>Answer / 答案</summary>seit zwei Jahren / zwei Jahre / seit 2 Jahren / 2 Jahre</details>
+  <details><summary>Answer / 答案</summary>seit zwei Jahren / zwei Jahre / seit 2 Jahren</details>
 - Fill the gap / 填空: Ich arbeite seit drei ___ in Berlin. (Jahr)
   <details><summary>Answer / 答案</summary>Jahren</details>
 - Find the missing word / 补上缺的词: Meine Schwester macht eine ___ zur Köchin. (Ausb…)

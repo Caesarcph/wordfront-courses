@@ -2,7 +2,7 @@
 
 Spanish B1, lesson 2 of 30. Unit: Experiences and feelings / 经历与感受.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/b1/02-describe-feelings.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/b1/02-describe-feelings.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/b1/02-describe-feelings.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/b1/02-describe-feelings.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/b1/02-describe-feelings.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/b1/02-describe-feelings.html).
 
 ## Key sentence / 关键句
 
@@ -62,13 +62,13 @@ Use estar with an adjective to describe a mood, making the adjective agree in ge
 —Estoy preocupada porque mi madre tiene fiebre. Esperar la llamada del médico me pone nerviosa. Me alegra poder hablar contigo.
 
 - Whose call is Ana waiting for? Answer in Spanish. / 安娜在等谁打来的电话？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>del médico / el médico / médico / la llamada del médico</details>
+  <details><summary>Answer / 答案</summary>del médico / el médico / médico</details>
 - Fill the gap / 填空: Ana: Esperar la llamada me pone ___. (nervioso o nerviosa)
   <details><summary>Answer / 答案</summary>nerviosa</details>
 - Find the missing word / 补上缺的词: Mi madre tiene fiebre y no sé qué hacer. Estoy ___. (preocupada o contenta)
   <details><summary>Answer / 答案</summary>preocupada</details>
 - Say it, then write it / 先说再写: Say that you’re worried because your brother has a fever and that waiting for the doctor’s call makes you nervous. / 说你很担心，因为你弟弟发烧了，等医生的电话让你紧张。
-  <details><summary>Answer / 答案</summary>Estoy preocupada porque mi hermano tiene fiebre. Esperar la llamada del médico me pone nerviosa. / Estoy preocupado porque mi hermano tiene fiebre y esperar la llamada del médico me pone nervioso.</details>
+  <details><summary>Answer / 答案</summary>Estoy preocupada porque mi hermano tiene fiebre. Esperar la llamada del médico me pone nerviosa. / Estoy preocupado porque mi hermano tiene fiebre y esperar la llamada del médico me pone nervioso. / Estoy preocupado porque mi hermano tiene fiebre. Esperar la llamada del médico me pone nervioso.</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
 
@@ -76,10 +76,10 @@ Use estar with an adjective to describe a mood, making the adjective agree in ge
 —Estoy sorprendido porque mis amigos organizaron una fiesta para mí. Me alegra ver a mis amigos de la escuela, pero bailar delante de tanta gente me pone nervioso.
 
 - Which friends is Pablo glad to see? Answer in Spanish. / 巴勃罗很高兴见到哪些朋友？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>a mis amigos de la escuela / mis amigos de la escuela / a sus amigos de la escuela / sus amigos de la escuela / a los amigos de la escuela / los amigos de la escuela / amigos de la escuela</details>
+  <details><summary>Answer / 答案</summary>a mis amigos de la escuela / mis amigos de la escuela / a sus amigos de la escuela</details>
 - Fill the gap / 填空: Me alegra ___ a mis amigos de la escuela. (ver o veo)
   <details><summary>Answer / 答案</summary>ver</details>
 - Find the missing word / 补上缺的词: ¡No esperaba una fiesta para mí! Estoy muy ___. (sorprendido o aburrido)
   <details><summary>Answer / 答案</summary>sorprendido</details>
 - Say it, then write it / 先说再写: Say that you’re surprised because your friends organized a party for you. Add that you’re glad to see them. / 说朋友们为你办了一场聚会，你感到很惊讶。再说见到他们让你很开心。
-  <details><summary>Answer / 答案</summary>Estoy sorprendida porque mis amigos organizaron una fiesta para mí. Me alegra verlos. / Estoy sorprendido porque mis amigos organizaron una fiesta para mí. Me alegra mucho verlos.</details>
+  <details><summary>Answer / 答案</summary>Estoy sorprendida porque mis amigos organizaron una fiesta para mí. Me alegra verlos. / Estoy sorprendido porque mis amigos organizaron una fiesta para mí. Me alegra mucho verlos. / Estoy sorprendido porque mis amigos organizaron una fiesta para mí. Me alegra verlos.</details>

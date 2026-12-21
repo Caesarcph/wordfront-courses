@@ -2,7 +2,7 @@
 
 German A2, lesson 22 of 30. Unit: Stories and plans / 经历与打算.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a2/22-describe-childhood.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a2/22-describe-childhood.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a2/22-describe-childhood.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a2/22-describe-childhood.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a2/22-describe-childhood.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a2/22-describe-childhood.html).
 
 ## Key sentence / 关键句
 
@@ -75,7 +75,7 @@ To describe how things used to be, use the simple past of sein and haben: ich wa
 > Meine Oma hatte ein Haus am See. Als ich klein war, war ich im Sommer oft bei ihr. Wir waren dann immer draußen.
 
 - Where was the grandmother's house? / 奶奶的房子在哪里？
-  <details><summary>Answer / 答案</summary>am See / See / der See / an dem See</details>
+  <details><summary>Answer / 答案</summary>am See / See / der See</details>
 - Fill the gap / 填空: Im Sommer ___ wir oft bei meiner Oma. (sein, Präteritum)
   <details><summary>Answer / 答案</summary>waren</details>
 - Find the missing word / 补上缺的词: Wir waren nicht im Haus. Wir waren ___. (drau…)

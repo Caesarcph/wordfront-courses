@@ -2,7 +2,7 @@
 
 French A1, lesson 13 of 30. Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a1/13-order-food.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a1/13-order-food.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a1/13-order-food.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a1/13-order-food.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a1/13-order-food.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a1/13-order-food.html).
 
 ## Key sentence / 关键句
 
@@ -51,7 +51,7 @@ pain 是阳性，说 du pain；soupe 是阴性，说 de la soupe。
 
 > De la soupe pour Jo. Pour moi, une salade sans fromage, s’il vous plaît.
 
-- Which food does the customer order? / 客人点了哪种食物？
+- What food does the customer order for themselves? / 说话者为自己点了哪种食物？
   <details><summary>Answer / 答案</summary>salade / une salade</details>
 - Fill the gap / 填空: Je voudrais ___ soupe. (une quantité, pas une portion)
   <details><summary>Answer / 答案</summary>de la</details>

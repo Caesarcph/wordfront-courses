@@ -2,7 +2,7 @@
 
 German B1, lesson 27 of 30. Unit: Opinions and arguments / 观点与论证.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/b1/27-discuss-news.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/b1/27-discuss-news.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/b1/27-discuss-news.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/b1/27-discuss-news.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/b1/27-discuss-news.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/b1/27-discuss-news.html).
 
 ## Key sentence / 关键句
 
@@ -60,7 +60,7 @@ Use laut with the dative to name your source, as in laut dem Bericht (according 
 > Laut der Zeitung wird die Brücke am Montag gesperrt. Die Stadt lässt die Brücke reparieren. Angeblich dauert die Reparatur zwei Wochen. Die Stadt hat aber noch nicht bestätigt, wie lange die Brücke gesperrt bleibt.
 
 - How long are the repairs supposed to take? / 据说维修需要多长时间？
-  <details><summary>Answer / 答案</summary>zwei Wochen / Zwei Wochen</details>
+  <details><summary>Answer / 答案</summary>zwei Wochen / Zwei Wochen / 2 Wochen</details>
 - Fill the gap / 填空: Laut ___ Bericht wird die Brücke am Montag gesperrt. (der)
   <details><summary>Answer / 答案</summary>dem</details>
 - Find the missing word / 补上缺的词: Die Stadt hat die Meldung noch nicht ___. (bestä…)
@@ -73,7 +73,7 @@ Use laut with the dative to name your source, as in laut dem Bericht (according 
 > Man sagt, dass das Museum bald schließt. Ich habe aber einen Bericht in der Zeitung gelesen. Laut dem Bericht schließt nur das Café im Museum. Das Museum selbst bleibt geöffnet.
 
 - According to the report, what is the only place in the museum that is closing? / 据报道，博物馆里只有什么地方要关闭？
-  <details><summary>Answer / 答案</summary>das Café / Café / das Café im Museum / nur das Café / nur das Café im Museum</details>
+  <details><summary>Answer / 答案</summary>das Café / Café / das Café im Museum</details>
 - Fill the gap / 填空: Man sagt, ___ das Museum bald schließt. (da…)
   <details><summary>Answer / 答案</summary>dass</details>
 - Find the missing word / 补上缺的词: Ich habe in der Zeitung einen ___ über das Museum gelesen. (Ber…)

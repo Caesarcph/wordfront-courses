@@ -2,7 +2,7 @@
 
 German B1, lesson 12 of 30. Unit: Sorting things out / 解决问题.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/b1/12-solve-travel-problem.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/b1/12-solve-travel-problem.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/b1/12-solve-travel-problem.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/b1/12-solve-travel-problem.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/b1/12-solve-travel-problem.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/b1/12-solve-travel-problem.html).
 
 ## Key sentence / 关键句
 
@@ -59,7 +59,7 @@ Use wenn to introduce a condition. The conjugated verb goes at the end of the we
 > Mein Zug nach Leipzig fällt aus. Am Schalter frage ich nach dem Ersatzbus. Er fährt um halb drei vor dem Bahnhof ab. Wenn ich den Bus nehme, komme ich um fünf Uhr in Leipzig an.
 
 - What time does the replacement bus leave? / 替代巴士几点发车？
-  <details><summary>Answer / 答案</summary>um halb drei / halb drei</details>
+  <details><summary>Answer / 答案</summary>um halb drei / halb drei / 2:30</details>
 - Fill the gap / 填空: Wenn der Zug nach Leipzig ___, nehme ich den Ersatzbus. (ausfallen)
   <details><summary>Answer / 答案</summary>ausfällt</details>
 - Find the missing word / 补上缺的词: Der Zug fährt heute nicht. Wo fährt der ___ ab? (Ersatz…)
@@ -72,7 +72,7 @@ Use wenn to introduce a condition. The conjugated verb goes at the end of the we
 > Nach dem Flug ist meine Tasche da, aber mein Koffer fehlt. Ich melde das am Schalter. Die Frau dort fragt nach meiner Adresse und sagt: „Wenn Ihr Koffer ankommt, schicken wir ihn zu Ihnen ins Hotel.“
 
 - Where will the staff send the suitcase when it arrives? / 行李箱运到后，工作人员会把它送到哪里？
-  <details><summary>Answer / 答案</summary>ins Hotel / zu Ihnen ins Hotel</details>
+  <details><summary>Answer / 答案</summary>ins Hotel / zu Ihnen ins Hotel / in das Hotel</details>
 - Fill the gap / 填空: Wenn mein Koffer fehlt, ___ das am Schalter. (ich / melden)
   <details><summary>Answer / 答案</summary>melde ich</details>
 - Find the missing word / 补上缺的词: Meine Tasche ist da, aber mein ___ fehlt. (Kof…)

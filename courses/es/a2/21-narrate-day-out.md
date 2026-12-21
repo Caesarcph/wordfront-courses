@@ -2,7 +2,7 @@
 
 Spanish A2, lesson 21 of 30. Unit: Stories and plans / 经历与打算.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a2/21-narrate-day-out.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a2/21-narrate-day-out.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a2/21-narrate-day-out.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a2/21-narrate-day-out.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a2/21-narrate-day-out.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a2/21-narrate-day-out.html).
 
 ## Key sentence / 关键句
 

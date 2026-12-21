@@ -1135,7 +1135,7 @@
       "Basel"
      ],
      "grammar": {
-      "stem": "Wir ___ aus Riga. (kommen)",
+      "stem": "Wir ___ aus Riga. (kommen / kommt)",
       "answers": [
        "kommen"
       ]
@@ -1922,7 +1922,7 @@
       "Potsdam"
      ],
      "grammar": {
-      "stem": "Wir ___ aus Lübeck. (kommen)",
+      "stem": "Wir ___ aus Lübeck. (komme / kommen)",
       "answers": [
        "kommen"
       ]
@@ -3932,7 +3932,8 @@
       "de": "Was ist Rita von Beruf?"
      },
      "answers": [
-      "Köchin"
+      "Köchin",
+      "eine Köchin"
      ],
      "grammar": {
       "stem": "___ Mutter ist Lehrerin. (ich → Besitz)",
@@ -3974,7 +3975,10 @@
      "answers": [
       "20",
       "zwanzig",
-      "zwanzig Jahre alt"
+      "zwanzig Jahre",
+      "20 Jahre",
+      "zwanzig Jahre alt",
+      "20 Jahre alt"
      ],
      "grammar": {
       "stem": "___ Kind ist acht Jahre alt. (ich → Besitz)",
@@ -4380,7 +4384,8 @@
      "answers": [
       "Tee",
       "eine Tasse Tee",
-      "der Tee"
+      "der Tee",
+      "einen Tee"
      ],
      "grammar": {
       "stem": "Ich möchte ___ Tasse Tee für Eva. (ein)",
@@ -4763,7 +4768,7 @@
       "ein Wasser"
      ],
      "grammar": {
-      "stem": "Wir ___ nicht gern Kaffee. (trinken)",
+      "stem": "Wir ___ nicht gern Kaffee. (trinkt / trinken)",
       "answers": [
        "trinken"
       ]
@@ -5701,7 +5706,7 @@
       "3 €"
      ],
      "grammar": {
-      "stem": "Zwei Kaffee ___ fünf Euro. (kosten)",
+      "stem": "Zwei Kaffee ___ fünf Euro. (kosten / kostet)",
       "answers": [
        "kosten"
       ]
@@ -6159,7 +6164,7 @@
       "3 €"
      ],
      "grammar": {
-      "stem": "Ein Kaffee und ein Tee ___ fünf Euro. (kosten)",
+      "stem": "Ein Kaffee und ein Tee ___ fünf Euro. (kostet / kosten)",
       "answers": [
        "kosten"
       ]
@@ -6633,10 +6638,12 @@
       "vom Bahnhof",
       "der Bahnhof",
       "in der Nähe vom Bahnhof",
-      "am Bahnhof"
+      "am Bahnhof",
+      "in der Nähe des Bahnhofs",
+      "des Bahnhofs"
      ],
      "grammar": {
-      "stem": "Wir ___ in Bern. (wohnen)",
+      "stem": "Wir ___ in Bern. (wohne / wohnen)",
       "answers": [
        "wohnen"
       ]
@@ -7067,7 +7074,7 @@
       "der Bahnhof ist rechts"
      ],
      "grammar": {
-      "stem": "___ Sie an der Ecke links. (gehen)",
+      "stem": "___ Sie an der Ecke links. (Gehen / Gehst)",
       "answers": [
        "Gehen"
       ]
@@ -8513,7 +8520,7 @@
       "nach links"
      ],
      "grammar": {
-      "stem": "___ Sie an der Brücke rechts. (gehen)",
+      "stem": "___ Sie an der Brücke rechts. (Gehst / Gehen)",
       "answers": [
        "Gehen"
       ]
@@ -9536,7 +9543,7 @@
       "am Freitag am Nachmittag"
      ],
      "grammar": {
-      "stem": "Am Mittwoch ___ wir frei. (haben)",
+      "stem": "Am Mittwoch ___ wir frei. (habt / haben)",
       "answers": [
        "haben"
       ]
@@ -10002,7 +10009,7 @@
       "am Samstag um drei"
      ],
      "grammar": {
-      "stem": "Wir ___ uns morgen im Park treffen. (können)",
+      "stem": "Wir ___ uns morgen im Park treffen. (können / kann)",
       "answers": [
        "können"
       ]
@@ -10899,7 +10906,7 @@
       "am Mittwoch am Nachmittag"
      ],
      "grammar": {
-      "stem": "Am Dienstag ___ wir um acht Uhr einen Kurs. (haben)",
+      "stem": "Am Dienstag ___ wir um acht Uhr einen Kurs. (haben / hat)",
       "answers": [
        "haben"
       ]
@@ -11441,7 +11448,7 @@
       "das Brot"
      ],
      "grammar": {
-      "stem": "Wir ___ gestern im Park gespielt. (haben)",
+      "stem": "Wir ___ gestern im Park gespielt. (sind / haben)",
       "answers": [
        "haben"
       ]

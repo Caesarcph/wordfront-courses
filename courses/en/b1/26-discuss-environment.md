@@ -2,7 +2,7 @@
 
 English B1, lesson 26 of 30. Unit: Opinions and arguments / 观点与论证.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/b1/26-discuss-environment.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/b1/26-discuss-environment.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/b1/26-discuss-environment.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/b1/26-discuss-environment.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/b1/26-discuss-environment.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/b1/26-discuss-environment.html).
 
 ## Key sentence / 关键句
 
@@ -62,7 +62,7 @@ Ben: I think we need to bring our own cups.
 Mia: I agree. Let’s start this Saturday.
 
 - What does Ben think people need to bring? / 本认为大家需要自带什么？
-  <details><summary>Answer / 答案</summary>cups / our own cups / own cups / their own cups</details>
+  <details><summary>Answer / 答案</summary>cups / our own cups / own cups</details>
 - Fill the gap / 填空: We must ___ plastic waste in the park. (reduce / to reduce)
   <details><summary>Answer / 答案</summary>reduce</details>
 - Find the missing word / 补上缺的词: These cups are made of ___. (s, t, p, i, l, c, a)

@@ -2,7 +2,7 @@
 
 English A1, lesson 30 of 30 (review / 复习课). Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a1/30-review-trip.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/30-review-trip.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/30-review-trip.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/30-review-trip.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/30-review-trip.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/30-review-trip.html).
 
 ## Key sentence / 关键句
 
@@ -54,10 +54,10 @@ go 的过去式是 went，不说 goed。过去式在 he、she 后面也不加 -s
 > Yesterday my friend and I went to the beach. I think the beach is very beautiful.
 
 - What does the speaker think of the beach? Answer in English. / 说话者觉得海滩怎么样？请用英语回答。
-  <details><summary>Answer / 答案</summary>very beautiful / beautiful / it is very beautiful / it is beautiful</details>
+  <details><summary>Answer / 答案</summary>very beautiful / beautiful / it is very beautiful</details>
 - Fill the gap / 填空: Yesterday we ___ a small town. (visit)
   <details><summary>Answer / 答案</summary>visited</details>
-- Find the missing word / 补上缺的词: I am not home this week. I am on a t___ in Japan.
+- Find the missing word / 补上缺的词: I am not home this week. I am on a ___ in Japan. (tr…)
   <details><summary>Answer / 答案</summary>trip</details>
 - Say it, then write it / 先说再写: Say in one sentence that you went to the beach yesterday. / 用一句话说你昨天去了海滩。
   <details><summary>Answer / 答案</summary>I went to the beach yesterday. / Yesterday I went to the beach.</details>
@@ -70,7 +70,7 @@ go 的过去式是 went，不说 goed。过去式在 he、she 后面也不加 -s
   <details><summary>Answer / 答案</summary>stay home / stay at home / the speaker is going to stay home</details>
 - Fill the gap / 填空: Last night I ___ at the beach with my friend. (am)
   <details><summary>Answer / 答案</summary>was</details>
-- Find the missing word / 补上缺的词: My w___ plan: a movie on Saturday and the park on Sunday.
+- Find the missing word / 补上缺的词: My ___ plan: a movie on Saturday and the park on Sunday. (week…)
   <details><summary>Answer / 答案</summary>weekend</details>
 - Say it, then write it / 先说再写: Say in one sentence that you think the trip was good. / 用一句话说你觉得这次旅行很好。
   <details><summary>Answer / 答案</summary>I think the trip was good. / I think that the trip was good.</details>

@@ -4909,11 +4909,11 @@
      "text": "De la soupe pour Jo. Pour moi, une salade sans fromage, s’il vous plaît.",
      "audio": "audio/fr/a1.fr.order_food.check.primary.mp3",
      "question": {
-      "zh-CN": "客人点了哪种食物？",
-      "en": "Which food does the customer order?",
-      "fr": "Quel aliment la personne commande-t-elle ?",
-      "es": "¿Qué comida pide la persona?",
-      "de": "Welche Speise bestellt die Person?"
+      "zh-CN": "说话者为自己点了哪种食物？",
+      "en": "What food does the customer order for themselves?",
+      "fr": "Quel plat la personne commande-t-elle pour elle-même ?",
+      "es": "¿Qué comida pide la persona para sí misma?",
+      "de": "Welches Gericht bestellt die Person für sich selbst?"
      },
      "answers": [
       "salade",
@@ -5376,7 +5376,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "La m___, c’est ce qu’on me rend après le paiement.",
+      "stem": "La ___, c’est ce qu’on me rend après le paiement. (mo…)",
       "answers": [
        "monnaie"
       ]
@@ -5771,7 +5771,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Une salade s___ fromage. Pas de fromage aujourd’hui.",
+      "stem": "Une salade ___ fromage. Pas de fromage aujourd’hui. (sa…)",
       "answers": [
        "sans"
       ]
@@ -5813,7 +5813,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Je paie en e___, avec des pièces.",
+      "stem": "Je paie en ___, avec des pièces. (es…)",
       "answers": [
        "espèces"
       ]
@@ -6154,7 +6154,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Ma maison est dans une petite r___.",
+      "stem": "Ma maison est dans une petite ___. (r…)",
       "answers": [
        "rue"
       ]
@@ -6194,7 +6194,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Les trains s’arrêtent à la g___.",
+      "stem": "Les trains s’arrêtent à la ___. (ga…)",
       "answers": [
        "gare"
       ]
@@ -6528,7 +6528,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "On traverse la rivière sur un p___.",
+      "stem": "On traverse la rivière sur un ___. (po…)",
       "answers": [
        "pont"
       ]
@@ -6569,7 +6569,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Le c___ de la rue est tout près.",
+      "stem": "Le ___ de la rue est tout près. (co…)",
       "answers": [
        "coin"
       ]
@@ -6895,7 +6895,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Douze heures en journée, c’est m___.",
+      "stem": "Douze heures en journée, c’est ___. (mi…)",
       "answers": [
        "midi"
       ]
@@ -6937,7 +6937,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Une heure dure soixante m___.",
+      "stem": "Une heure dure soixante ___. (mi…)",
       "answers": [
        "minutes"
       ]
@@ -7298,7 +7298,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Avant midi, c’est le m___.",
+      "stem": "Avant midi, c’est le ___. (ma…)",
       "answers": [
        "matin"
       ]
@@ -7322,7 +7322,7 @@
      "audio": "audio/fr/a1.fr.choose_opening.check.transfer.mp3",
      "question": {
       "zh-CN": "咖啡馆说的是每周哪一天？",
-      "en": "Which weekday does the café mention?",
+      "en": "Which day of the week does the café mention?",
       "fr": "Quel jour de la semaine le café indique-t-il ?",
       "es": "¿Qué día de la semana menciona la cafetería?",
       "de": "Welchen Wochentag nennt das Café?"
@@ -7338,7 +7338,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Le café f___ le soir ; personne ne peut entrer.",
+      "stem": "Le café ___ le soir ; personne ne peut entrer. (fe…)",
       "answers": [
        "ferme"
       ]
@@ -7737,7 +7737,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "J’habite p___ de la gare, à une minute.",
+      "stem": "J’habite ___ de la gare, à une minute. (pr…)",
       "answers": [
        "près"
       ]
@@ -7780,7 +7780,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "À douze heures de la nuit, il est m___.",
+      "stem": "À douze heures de la nuit, il est ___. (mi…)",
       "answers": [
        "minuit"
       ]
@@ -8124,15 +8124,24 @@
      "text": "Le matin, je me réveille à six heures et je me lève.",
      "audio": "audio/fr/a1.fr.morning_routine.check.primary.mp3",
      "question": {
-      "zh-CN": "说话者几点起床？",
-      "en": "At what time does the speaker get up?",
-      "fr": "À quelle heure la personne se lève-t-elle ?",
-      "es": "¿A qué hora se levanta la persona?",
-      "de": "Um wie viel Uhr steht die Person auf?"
+      "zh-CN": "说话者早上几点醒来？",
+      "en": "What time does the speaker wake up?",
+      "fr": "À quelle heure la personne se réveille-t-elle ?",
+      "es": "¿A qué hora se despierta la persona?",
+      "de": "Um wie viel Uhr wacht die Person auf?"
      },
      "answers": [
       "à six heures",
-      "six heures"
+      "six heures",
+      "06:00",
+      "6:00",
+      "6 h",
+      "6h",
+      "6 heures",
+      "à 6 h",
+      "à 6h",
+      "à 6 heures",
+      "à 6:00"
      ],
      "grammar": {
       "stem": "Tu ___ lèves à six heures.",
@@ -8172,16 +8181,23 @@
      "answers": [
       "elle prend une douche",
       "une douche",
-      "elle s’habille"
+      "elle s’habille",
+      "elle prend une douche et elle s’habille",
+      "elle prend une douche et s’habille",
+      "prendre une douche",
+      "s’habiller",
+      "prend une douche",
+      "s’habille"
      ],
      "grammar": {
-      "stem": "Je me lève, ___ je prends mon petit-déjeuner.",
+      "stem": "Je me lève, ___ je prends mon petit-déjeuner. (un mot qui indique la suite)",
       "answers": [
-       "ensuite"
+       "ensuite",
+       "puis"
       ]
      },
      "vocabulary": {
-      "stem": "Le matin, je prends une d___.",
+      "stem": "Le matin, je prends une ___. (dou…)",
       "answers": [
        "douche"
       ]
@@ -8485,18 +8501,18 @@
      }
     ],
     "rule": {
-     "zh-CN": "星期前不加冠词，时刻前用 à。",
-     "en": "Do not use an article before the day; use à before the time.",
-     "fr": "Pas d’article devant le jour ; à devant l’heure.",
-     "es": "Sin artículo delante del día; à delante de la hora.",
-     "de": "Kein Artikel vor dem Wochentag; à vor der Uhrzeit."
+     "zh-CN": "说某个星期二用 mardi，表示每周二常用 le mardi。钟点前用 à，例如 mardi à neuf heures。",
+     "en": "Use mardi for a specific Tuesday and le mardi for Tuesdays in general. Use à before the time, as in mardi à neuf heures.",
+     "fr": "Pour un mardi précis, dites mardi. Pour une habitude, dites le mardi. Placez à devant l’heure, comme dans mardi à neuf heures.",
+     "es": "Usa mardi para un martes concreto y le mardi para los martes en general. Pon à delante de la hora, como en mardi à neuf heures.",
+     "de": "Für einen bestimmten Dienstag sagt man mardi, für eine Gewohnheit le mardi. Vor der Uhrzeit steht à, wie in mardi à neuf heures."
     },
     "caution": {
-     "zh-CN": "说“星期二九点”写作 mardi à neuf heures，不要加 le。",
-     "en": "Say mardi à neuf heures, without le before mardi.",
-     "fr": "Dites mardi à neuf heures, sans le devant mardi.",
-     "es": "Di mardi à neuf heures, sin le delante de mardi.",
-     "de": "Sage mardi à neuf heures, ohne le vor mardi."
+     "zh-CN": "le mardi à neuf heures 表示每周二九点。请留意是不是每周重复。",
+     "en": "Le mardi à neuf heures means every Tuesday at nine. Check whether the event repeats.",
+     "fr": "Le mardi à neuf heures signifie tous les mardis à neuf heures. Vérifiez si le cours se répète.",
+     "es": "Le mardi à neuf heures significa todos los martes a las nueve. Comprueba si la clase se repite.",
+     "de": "Le mardi à neuf heures bedeutet jeden Dienstag um neun. Achte darauf, ob sich der Termin wiederholt."
     },
     "examples": [
      {
@@ -8548,7 +8564,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Le cours est jeudi à dix h___.",
+      "stem": "Le cours est jeudi à dix ___. (he…)",
       "answers": [
        "heures"
       ]
@@ -8578,7 +8594,18 @@
      },
      "answers": [
       "à deux heures",
-      "deux heures"
+      "deux heures",
+      "14 h",
+      "14h",
+      "14 heures",
+      "14:00",
+      "à 14 h",
+      "à 14h",
+      "à 14 heures",
+      "à 14:00",
+      "deux heures de l’après-midi",
+      "à deux heures de l’après-midi",
+      "2 h de l’après-midi"
      ],
      "grammar": {
       "stem": "Le cours est mercredi ___ deux heures.",
@@ -8587,7 +8614,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Mon h___ : mercredi après-midi.",
+      "stem": "Mon ___ : mercredi après-midi. (ho…)",
       "answers": [
        "horaire"
       ]
@@ -8683,7 +8710,7 @@
      "gender": "masculine",
      "ipa": "/ʁɑ̃.de.vu/",
      "gloss": {
-      "zh-CN": "约定的见面",
+      "zh-CN": "约会；预约",
       "en": "a meeting arranged for a specific time",
       "fr": "moment fixé pour se rencontrer",
       "es": "cita acordada",
@@ -8693,7 +8720,7 @@
       "text": "J’ai un rendez-vous demain.",
       "focus": "rendez-vous",
       "meaning": {
-       "zh-CN": "我明天有一个约定的见面。",
+       "zh-CN": "我明天有个约会。",
        "en": "I have a meeting tomorrow.",
        "es": "Tengo una cita mañana.",
        "de": "Ich habe morgen eine Verabredung.",
@@ -8873,8 +8900,7 @@
    ],
    "grammar": {
     "pattern": [
-     "Quand",
-     "on se voit",
+     "On se voit",
      {
       "zh-CN": "时间",
       "en": "time",
@@ -8942,7 +8968,7 @@
       "à midi"
      ],
      "grammar": {
-      "stem": "___ on se voit demain ?",
+      "stem": "— ___ est-ce qu’on se voit ? — Demain à midi. (Quand / Où)",
       "answers": [
        "Quand"
       ]
@@ -8982,13 +9008,13 @@
       "café"
      ],
      "grammar": {
-      "stem": "___ on se voit, samedi ou dimanche ?",
+      "stem": "___ est-ce qu’on se voit, samedi ou dimanche ? (Quand / Où)",
       "answers": [
        "Quand"
       ]
      },
      "vocabulary": {
-      "stem": "Je propose un rendez-vous cette s___.",
+      "stem": "Je propose un rendez-vous cette ___. (se…)",
       "answers": [
        "semaine"
       ]
@@ -9349,7 +9375,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Je laisse un m___ pour Noé.",
+      "stem": "Je laisse un ___ pour Noé. (me…)",
       "answers": [
        "message"
       ]
@@ -9379,7 +9405,11 @@
      },
      "answers": [
       "occupé",
-      "je suis occupé"
+      "je suis occupé",
+      "occupée",
+      "je suis occupée",
+      "elle est occupée",
+      "il est occupé"
      ],
      "grammar": {
       "stem": "Je laisse un message ___ ma sœur.",
@@ -9388,7 +9418,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Je suis occupé, je ne peux pas r___.",
+      "stem": "Je suis occupé, je ne peux pas ___. (rép…)",
       "answers": [
        "répondre"
       ]
@@ -9587,7 +9617,7 @@
      "gender": "masculine",
      "ipa": "/ʁɑ̃.de.vu/",
      "gloss": {
-      "zh-CN": "约定的见面",
+      "zh-CN": "约会；预约",
       "en": "a meeting arranged for a specific time",
       "fr": "moment fixé pour se rencontrer",
       "es": "cita acordada",
@@ -9597,7 +9627,7 @@
       "text": "J’ai un rendez-vous demain.",
       "focus": "rendez-vous",
       "meaning": {
-       "zh-CN": "我明天有一个约定的见面。",
+       "zh-CN": "我明天有个约会。",
        "en": "I have a meeting tomorrow.",
        "es": "Tengo una cita mañana.",
        "de": "Ich habe morgen eine Verabredung.",
@@ -9683,18 +9713,18 @@
      }
     ],
     "rule": {
-     "zh-CN": "星期前不加冠词，时刻前用 à。",
-     "en": "Do not use an article before the day; use à before the time.",
-     "fr": "Pas d’article devant le jour ; à devant l’heure.",
-     "es": "Sin artículo delante del día; à delante de la hora.",
-     "de": "Kein Artikel vor dem Wochentag; à vor der Uhrzeit."
+     "zh-CN": "说某个星期二用 mardi，表示每周二常用 le mardi。钟点前用 à，例如 mardi à neuf heures。",
+     "en": "Use mardi for a specific Tuesday and le mardi for Tuesdays in general. Use à before the time, as in mardi à neuf heures.",
+     "fr": "Pour un mardi précis, dites mardi. Pour une habitude, dites le mardi. Placez à devant l’heure, comme dans mardi à neuf heures.",
+     "es": "Usa mardi para un martes concreto y le mardi para los martes en general. Pon à delante de la hora, como en mardi à neuf heures.",
+     "de": "Für einen bestimmten Dienstag sagt man mardi, für eine Gewohnheit le mardi. Vor der Uhrzeit steht à, wie in mardi à neuf heures."
     },
     "caution": {
-     "zh-CN": "说“星期二九点”写作 mardi à neuf heures，不要加 le。",
-     "en": "Say mardi à neuf heures, without le before mardi.",
-     "fr": "Dites mardi à neuf heures, sans le devant mardi.",
-     "es": "Di mardi à neuf heures, sin le delante de mardi.",
-     "de": "Sage mardi à neuf heures, ohne le vor mardi."
+     "zh-CN": "le mardi à neuf heures 表示每周二九点。请留意是不是每周重复。",
+     "en": "Le mardi à neuf heures means every Tuesday at nine. Check whether the event repeats.",
+     "fr": "Le mardi à neuf heures signifie tous les mardis à neuf heures. Vérifiez si le cours se répète.",
+     "es": "Le mardi à neuf heures significa todos los martes a las nueve. Comprueba si la clase se repite.",
+     "de": "Le mardi à neuf heures bedeutet jeden Dienstag um neun. Achte darauf, ob sich der Termin wiederholt."
     },
     "examples": [
      {
@@ -9729,19 +9759,18 @@
      "text": "— Le cours est mercredi après-midi. — On se voit demain ?",
      "audio": "audio/fr/a1.fr.review_week.check.primary.mp3",
      "question": {
-      "zh-CN": "课程在什么时候？",
-      "en": "When is the class?",
-      "fr": "Quand est le cours ?",
-      "es": "¿Cuándo es la clase?",
-      "de": "Wann ist der Kurs?"
+      "zh-CN": "课程在星期几的哪个时段？",
+      "en": "What day and part of the day is the class scheduled for?",
+      "fr": "Quel jour et à quel moment de la journée le cours a-t-il lieu ?",
+      "es": "¿Qué día y en qué momento del día es la clase?",
+      "de": "An welchem Wochentag und zu welcher Tageszeit ist der Kurs?"
      },
      "answers": [
       "mercredi après-midi",
-      "mercredi",
       "le mercredi après-midi"
      ],
      "grammar": {
-      "stem": "Le cours est ___ à neuf heures.",
+      "stem": "Le cours est ___ à neuf heures. (le jour entre lundi et mercredi)",
       "answers": [
        "mardi"
       ]
@@ -9778,7 +9807,14 @@
      "answers": [
       "petit-déjeuner",
       "le petit-déjeuner",
-      "prend le petit-déjeuner"
+      "prend le petit-déjeuner",
+      "elle prend le petit-déjeuner",
+      "elle prend son petit-déjeuner",
+      "prendre le petit-déjeuner",
+      "prend son petit-déjeuner",
+      "je prends le petit-déjeuner",
+      "petit déjeuner",
+      "le petit déjeuner"
      ],
      "grammar": {
       "stem": "Je me ___ tôt le matin.",
@@ -10147,13 +10183,13 @@
       "film"
      ],
      "grammar": {
-      "stem": "Hier, j’ai ___ un film.",
+      "stem": "Hier, j’ai ___ un film. (regarder)",
       "answers": [
        "regardé"
       ]
      },
      "vocabulary": {
-      "stem": "Hier, j’ai regardé un f___.",
+      "stem": "Hier, j’ai regardé un ___. (fi…)",
       "answers": [
        "film"
       ]
@@ -10186,13 +10222,13 @@
       "sandwich"
      ],
      "grammar": {
-      "stem": "Hier, elle a ___ la gare.",
+      "stem": "Hier, elle a ___ la gare. (visiter)",
       "answers": [
        "visité"
       ]
      },
      "vocabulary": {
-      "stem": "Elle a ___ un sandwich hier.",
+      "stem": "Elle a ___ un sandwich hier. (acheter)",
       "answers": [
        "acheté"
       ]
@@ -10569,7 +10605,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Je vais au p___ dimanche.",
+      "stem": "Je vais au ___ dimanche. (pa…)",
       "answers": [
        "parc"
       ]
@@ -10608,7 +10644,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Je fais une p___ au parc.",
+      "stem": "Je fais une ___ au parc. (pro…)",
       "answers": [
        "promenade"
       ]
@@ -10969,13 +11005,13 @@
       "livre"
      ],
      "grammar": {
-      "stem": "Je trouve ce livre ___.",
+      "stem": "Je trouve ce livre ___. (intéressant / intéressante)",
       "answers": [
        "intéressant"
       ]
      },
      "vocabulary": {
-      "stem": "C’est mon o___ sur le film.",
+      "stem": "C’est mon ___ sur le film. (op…)",
       "answers": [
        "opinion"
       ]
@@ -11009,13 +11045,13 @@
       "travail"
      ],
      "grammar": {
-      "stem": "Je trouve ce travail ___.",
+      "stem": "Je trouve ce travail ___. (difficile / difficiles)",
       "answers": [
        "difficile"
       ]
      },
      "vocabulary": {
-      "stem": "Le film est e___.",
+      "stem": "Je veux partir. Le film est ___. (enn…)",
       "answers": [
        "ennuyeux"
       ]
@@ -11347,11 +11383,11 @@
      "text": "Salut Noé, je suis en voyage. Le soleil est beau et la plage est près de la mer.",
      "audio": "audio/fr/a1.fr.send_postcard.check.primary.mp3",
      "question": {
-      "zh-CN": "说话者在哪里？",
-      "en": "Where is the speaker?",
-      "fr": "Où est la personne ?",
-      "es": "¿Dónde está la persona?",
-      "de": "Wo ist die Person?"
+      "zh-CN": "原文用哪两个词表示“在旅行中”？",
+      "en": "Which two words mean “on a trip”?",
+      "fr": "Quels sont les deux mots qui indiquent que la personne voyage ?",
+      "es": "¿Qué dos palabras significan «de viaje»?",
+      "de": "Welche zwei Wörter bedeuten „auf Reisen“?"
      },
      "answers": [
       "en voyage"
@@ -11363,7 +11399,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "La plage est près de la m___.",
+      "stem": "La plage est près de la ___. (m…)",
       "answers": [
        "mer"
       ]
@@ -11394,7 +11430,13 @@
      },
      "answers": [
       "à ma sœur",
-      "ma sœur"
+      "ma sœur",
+      "à ma soeur",
+      "ma soeur",
+      "à sa sœur",
+      "sa sœur",
+      "à sa soeur",
+      "sa soeur"
      ],
      "grammar": {
       "stem": "Nous ___ une carte postale.",
@@ -11403,7 +11445,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Je suis en v___ à Nice.",
+      "stem": "Je suis en ___ à Nice. (vo…)",
       "answers": [
        "voyage"
       ]
@@ -11793,7 +11835,7 @@
       "plage"
      ],
      "grammar": {
-      "stem": "Hier, j’ai ___ la plage.",
+      "stem": "Hier, j’ai ___ la plage. (visiter)",
       "answers": [
        "visité"
       ]
@@ -11821,19 +11863,21 @@
      "text": "Ce week-end, je vais rester au parc. Je trouve le marché intéressant.",
      "audio": "audio/fr/a1.fr.review_trip.check.transfer.mp3",
      "question": {
-      "zh-CN": "说话的人这个周末要做什么？",
-      "en": "What will the speaker do this weekend?",
-      "fr": "Que va faire la personne ce week-end ?",
-      "es": "¿Qué va a hacer la persona este fin de semana?",
-      "de": "Was wird die Person dieses Wochenende machen?"
+      "zh-CN": "周末说话人打算做什么？请写出动作和地点。",
+      "en": "What does the speaker plan to do this weekend? Include the action and the place.",
+      "fr": "Que va faire la personne ce week-end ? Précisez l’action et le lieu.",
+      "es": "¿Qué va a hacer la persona este fin de semana? Indica la acción y el lugar.",
+      "de": "Was hat die Person am Wochenende vor? Nenne die Tätigkeit und den Ort."
      },
      "answers": [
       "rester au parc",
-      "rester",
-      "au parc"
+      "elle va rester au parc",
+      "je vais rester au parc",
+      "il va rester au parc",
+      "rester au parc ce week-end"
      ],
      "grammar": {
-      "stem": "Ce week-end, je vais ___ au parc.",
+      "stem": "Ce week-end, je vais ___ au parc. (rester / reste)",
       "answers": [
        "rester"
       ]

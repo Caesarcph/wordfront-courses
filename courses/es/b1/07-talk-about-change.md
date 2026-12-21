@@ -2,7 +2,7 @@
 
 Spanish B1, lesson 7 of 30. Unit: Experiences and feelings / 经历与感受.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/b1/07-talk-about-change.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/b1/07-talk-about-change.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/b1/07-talk-about-change.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/b1/07-talk-about-change.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/b1/07-talk-about-change.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/b1/07-talk-about-change.html).
 
 ## Key sentence / 关键句
 
@@ -61,7 +61,7 @@ To compare the past with the present, use antes with the imperfect to describe a
 > Antes vivía lejos de la oficina y tardaba una hora en llegar. Ahora vivo cerca y ya no tomo el autobús. Tardo diez minutos a pie.
 
 - How long does it take to walk to the office now? Answer in Spanish. / 现在步行到办公室要多长时间？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>diez minutos / diez minutos a pie / tardo diez minutos / tardo diez minutos a pie</details>
+  <details><summary>Answer / 答案</summary>diez minutos / diez minutos a pie / tardo diez minutos</details>
 - Fill the gap / 填空: Antes ___ lejos de la oficina, pero ahora vivo cerca. (vivía o vivo)
   <details><summary>Answer / 答案</summary>vivía</details>
 - Find the missing word / 补上缺的词: Ahora ___ diez minutos en llegar a la oficina. (tardo o vivo)
@@ -75,7 +75,7 @@ To compare the past with the present, use antes with the imperfect to describe a
 —Sí. Antes desayunaba en la oficina a las ocho. Ahora desayuno en casa a las nueve y ya no me levanto tan temprano.
 
 - Where did this person use to have breakfast? Answer in Spanish. / 以前这个人在哪里吃早餐？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>en la oficina / la oficina / desayunaba en la oficina / en la oficina a las ocho</details>
+  <details><summary>Answer / 答案</summary>en la oficina / la oficina / desayunaba en la oficina</details>
 - Fill the gap / 填空: Antes me levantaba a las seis, pero ahora ya no me ___ tan temprano. (levanto o levantaba)
   <details><summary>Answer / 答案</summary>levanto</details>
 - Find the missing word / 补上缺的词: Tengo el ___ de leer un poco después de desayunar. (hábito o cambio)

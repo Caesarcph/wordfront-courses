@@ -2,7 +2,7 @@
 
 German A2, lesson 9 of 30. Unit: People and places / 人与地方.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a2/09-see-doctor.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a2/09-see-doctor.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a2/09-see-doctor.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a2/09-see-doctor.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a2/09-see-doctor.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a2/09-see-doctor.html).
 
 ## Key sentence / 关键句
 
@@ -61,7 +61,7 @@ Use Mir tut … weh or Mir tun … weh to say where you hurt. Use tut for a sing
 > Arzt: Was tut Ihnen weh? – Patient: Mir tut seit gestern der Hals weh. – Arzt: Trinken Sie bitte warmen Tee.
 
 - What does the doctor advise the patient to drink? / 医生建议病人喝什么？
-  <details><summary>Answer / 答案</summary>warmen Tee / Tee / Warmer Tee / warmer Tee</details>
+  <details><summary>Answer / 答案</summary>warmen Tee / Tee / Warmer Tee</details>
 - Fill the gap / 填空: Mir ___ der Hals weh. (wehtun)
   <details><summary>Answer / 答案</summary>tut</details>
 - Find the missing word / 补上缺的词: Mir tut der ___ weh. (Ha…)

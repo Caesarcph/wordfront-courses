@@ -2,7 +2,7 @@
 
 French B1, lesson 6 of 30. Unit: Experiences and feelings / 经历与感受.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/b1/06-express-hopes.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/b1/06-express-hopes.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/b1/06-express-hopes.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/b1/06-express-hopes.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/b1/06-express-hopes.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/b1/06-express-hopes.html).
 
 ## Key sentence / 关键句
 
@@ -54,7 +54,7 @@ Use j’aimerais and je voudrais, the present conditional forms of aimer and vou
 > Je travaille dans une boulangerie à Paris. J’aimerais ouvrir un café dans mon village parce que je voudrais habiter près de mes parents. Mon frère et moi, nous avons déjà trouvé un petit local près du marché.
 
 - Who would the speaker like to live near? / 说话的人想住在谁附近？
-  <details><summary>Answer / 答案</summary>mes parents / près de mes parents / ses parents / près de ses parents</details>
+  <details><summary>Answer / 答案</summary>mes parents / près de mes parents / ses parents</details>
 - Fill the gap / 填空: J’___ ouvrir un café dans mon village. (aimer au conditionnel présent)
   <details><summary>Answer / 答案</summary>aimerais</details>
 - Find the missing word / 补上缺的词: Mon plus grand ___, c’est de faire le tour du monde en bateau. (r…)

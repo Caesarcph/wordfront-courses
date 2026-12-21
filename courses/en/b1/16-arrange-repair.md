@@ -2,7 +2,7 @@
 
 English B1, lesson 16 of 30. Unit: Sorting things out / 解决问题.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/b1/16-arrange-repair.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/b1/16-arrange-repair.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/b1/16-arrange-repair.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/b1/16-arrange-repair.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/b1/16-arrange-repair.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/b1/16-arrange-repair.html).
 
 ## Key sentence / 关键句
 
@@ -74,7 +74,7 @@ Use have + object + past participle when you arrange for someone else to do some
 > The kitchen faucet was leaking, so I asked a plumber for an estimate. She said a new faucet would cost $60. I had the faucet replaced yesterday, and now it works fine.
 
 - How much did the plumber say a new faucet would cost? / 水管工说一个新水龙头要多少钱？
-  <details><summary>Answer / 答案</summary>$60 / 60 dollars / sixty dollars / 60</details>
+  <details><summary>Answer / 答案</summary>$60 / 60 dollars / sixty dollars</details>
 - Fill the gap / 填空: I had the kitchen faucet ___ yesterday. (replace)
   <details><summary>Answer / 答案</summary>replaced</details>
 - Find the missing word / 补上缺的词: Could you give me an ___ before you start the work? (t, e, m, s, a, i, t, e)

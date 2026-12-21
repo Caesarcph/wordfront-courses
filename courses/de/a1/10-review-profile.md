@@ -2,7 +2,7 @@
 
 German A1, lesson 10 of 30 (review / 复习课). Unit: Getting acquainted / 认识彼此.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a1/10-review-profile.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a1/10-review-profile.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a1/10-review-profile.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a1/10-review-profile.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a1/10-review-profile.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a1/10-review-profile.html).
 
 ## Key sentence / 关键句
 
@@ -58,7 +58,7 @@ mein/meine 的形式取决于后面名词的语法性，和说话者本人的性
 > Meine Mutter heißt Rita. Sie ist Köchin.
 
 - What does Rita do for a living? Answer in German. / Rita 是什么职业？请用德语写。
-  <details><summary>Answer / 答案</summary>Köchin</details>
+  <details><summary>Answer / 答案</summary>Köchin / eine Köchin</details>
 - Fill the gap / 填空: ___ Mutter ist Lehrerin. (ich → Besitz)
   <details><summary>Answer / 答案</summary>Meine</details>
 - Find the missing word / 补上缺的词: Mein Vater ist ___ von Beruf. Er kocht. (Ko…)
@@ -71,7 +71,7 @@ mein/meine 的形式取决于后面名词的语法性，和说话者本人的性
 > Mein Bruder Tilo ist zwanzig Jahre alt.
 
 - How old is Tilo? Digits are fine. / Tilo 多大？可以用数字回答。
-  <details><summary>Answer / 答案</summary>20 / zwanzig / zwanzig Jahre alt</details>
+  <details><summary>Answer / 答案</summary>20 / zwanzig / zwanzig Jahre</details>
 - Fill the gap / 填空: ___ Kind ist acht Jahre alt. (ich → Besitz)
   <details><summary>Answer / 答案</summary>Mein</details>
 - Find the missing word / 补上缺的词: Das Kind ist acht ___ alt. (Ja…)

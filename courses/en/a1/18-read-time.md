@@ -2,7 +2,7 @@
 
 English A1, lesson 18 of 30. Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a1/18-read-time.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/18-read-time.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/18-read-time.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/18-read-time.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/18-read-time.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/18-read-time.html).
 
 ## Key sentence / 关键句
 
@@ -54,7 +54,7 @@ half past 后说已经开始的那一小时，不能提前说下一小时。
   <details><summary>Answer / 答案</summary>3:15 / three fifteen / a quarter past three</details>
 - Fill the gap / 填空: Six thirty is half ___ six.
   <details><summary>Answer / 答案</summary>past</details>
-- Find the missing word / 补上缺的词: Twelve o’clock in the daytime is n___.
+- Find the missing word / 补上缺的词: Twelve o’clock in the daytime is ___. (no…)
   <details><summary>Answer / 答案</summary>noon</details>
 - Say it, then write it / 先说再写: Say it is eight thirty. / 说现在是八点半。
   <details><summary>Answer / 答案</summary>It is half past eight. / It’s half past eight. / It is eight thirty.</details>
@@ -67,7 +67,7 @@ half past 后说已经开始的那一小时，不能提前说下一小时。
   <details><summary>Answer / 答案</summary>2:30 / two thirty / half past two</details>
 - Fill the gap / 填空: It’s a ___ past eight: 8:15.
   <details><summary>Answer / 答案</summary>quarter</details>
-- Find the missing word / 补上缺的词: An hour is sixty m___.
+- Find the missing word / 补上缺的词: An hour is sixty ___. (mi…)
   <details><summary>Answer / 答案</summary>minutes</details>
 - Say it, then write it / 先说再写: Say it is four fifteen. / 说现在是四点一刻。
   <details><summary>Answer / 答案</summary>It is a quarter past four. / It’s a quarter past four. / It is four fifteen.</details>

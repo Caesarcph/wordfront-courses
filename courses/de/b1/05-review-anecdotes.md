@@ -2,7 +2,7 @@
 
 German B1, lesson 5 of 30 (review / 复习课). Unit: Experiences and feelings / 经历与感受.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/b1/05-review-anecdotes.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/b1/05-review-anecdotes.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/b1/05-review-anecdotes.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/b1/05-review-anecdotes.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/b1/05-review-anecdotes.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/b1/05-review-anecdotes.html).
 
 ## Key sentence / 关键句
 
@@ -74,7 +74,7 @@ When recounting two past events, use the past perfect for what had already happe
 > Am Samstag war ich mit meiner Schwester im Kino. Der Film handelt von einer Lehrerin, die ihren Hund sucht. Die Hauptfigur fährt mit dem Bus durch die ganze Stadt. Am Ende findet sie den Hund im Garten ihrer Oma. Meine Schwester war erleichtert.
 
 - Where does the teacher in the film find her dog? Answer in German. / 电影里的老师在哪里找到了她的狗？请用德语回答。
-  <details><summary>Answer / 答案</summary>im Garten ihrer Oma / Im Garten ihrer Oma / im Garten / Im Garten</details>
+  <details><summary>Answer / 答案</summary>im Garten ihrer Oma / Im Garten ihrer Oma / im Garten</details>
 - Fill the gap / 填空: Der Film handelt von einer Lehrerin, ___ ihren Hund sucht. (der, die oder das)
   <details><summary>Answer / 答案</summary>die</details>
 - Find the missing word / 补上缺的词: Die ___ im Film ist eine Lehrerin. (Hauptf…)

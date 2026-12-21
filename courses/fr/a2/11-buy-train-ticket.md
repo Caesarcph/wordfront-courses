@@ -2,7 +2,7 @@
 
 French A2, lesson 11 of 30. Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a2/11-buy-train-ticket.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a2/11-buy-train-ticket.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a2/11-buy-train-ticket.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a2/11-buy-train-ticket.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a2/11-buy-train-ticket.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a2/11-buy-train-ticket.html).
 
 ## Key sentence / 关键句
 
@@ -53,7 +53,7 @@ heure 是阴性名词，所以要写 À quelle heure。注意问句中的语序�
 > — Bonjour, je voudrais un aller simple pour Lyon. À quelle heure part le train ? — Il part à dix heures. Le billet coûte vingt euros.
 
 - What time does the train to Lyon leave? / 去里昂的火车几点发车？
-  <details><summary>Answer / 答案</summary>dix heures / à dix heures</details>
+  <details><summary>Answer / 答案</summary>dix heures / à dix heures / 10 h</details>
 - Fill the gap / 填空: À ___ heure part le train pour Paris ?
   <details><summary>Answer / 答案</summary>quelle</details>
 - Find the missing word / 补上缺的词: À la gare, j’achète mon billet au ___. (g…)

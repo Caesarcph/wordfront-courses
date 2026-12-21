@@ -2,7 +2,7 @@
 
 English A1, lesson 10 of 30 (review / 复习课). Unit: Getting acquainted / 认识彼此.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a1/10-review-profile.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/10-review-profile.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/10-review-profile.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/10-review-profile.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/10-review-profile.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/10-review-profile.html).
 
 ## Key sentence / 关键句
 
@@ -64,7 +64,7 @@ For one person’s countable job title, use be plus a or an and the job. Choose 
 - Find the missing word / 补上缺的词: ___ are you, Ray? I am fine, thanks. (What / How)
   <details><summary>Answer / 答案</summary>How</details>
 - Say it, then write it / 先说再写: Introduce your brother Ari and say he is a cook. / 介绍自己的兄弟 Ari，然后说他是厨师。
-  <details><summary>Answer / 答案</summary>This is my brother, Ari. Ari is a cook. / This is my brother, Ari. He is a cook. / My brother Ari is a cook. / Ari is my brother. He is a cook.</details>
+  <details><summary>Answer / 答案</summary>This is my brother, Ari. Ari is a cook. / This is my brother, Ari. He is a cook. / My brother Ari is a cook.</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
 
@@ -77,4 +77,4 @@ For one person’s countable job title, use be plus a or an and the job. Choose 
 - Find the missing word / 补上缺的词: Hello, Mel! ___ are you? I am tired. (How / What)
   <details><summary>Answer / 答案</summary>How</details>
 - Say it, then write it / 先说再写: Say you are nineteen and work as an artist. / 说自己十九岁，是一名艺术家。
-  <details><summary>Answer / 答案</summary>I am nineteen. I am an artist. / I’m nineteen. I’m an artist. / I am nineteen years old and I am an artist. / I am nineteen and I am an artist.</details>
+  <details><summary>Answer / 答案</summary>I am nineteen. I am an artist. / I’m nineteen. I’m an artist. / I am nineteen years old and I am an artist.</details>

@@ -2,7 +2,7 @@
 
 English B1, lesson 21 of 30. Unit: Opinions and arguments / 观点与论证.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/b1/21-give-opinion.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/b1/21-give-opinion.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/b1/21-give-opinion.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/b1/21-give-opinion.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/b1/21-give-opinion.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/b1/21-give-opinion.html).
 
 ## Key sentence / 关键句
 
@@ -60,7 +60,7 @@ Start with In my opinion, or I think (that) to give your opinion, and use I don�
 > In my opinion, the library should stay open until ten. My evening class finishes at eight, and I’d like to study at the library after class. It’s quieter there than at home.
 
 - What time does the speaker think the library should close? / 说话的人希望图书馆开到几点？
-  <details><summary>Answer / 答案</summary>ten / at ten</details>
+  <details><summary>Answer / 答案</summary>ten / at ten / until ten</details>
 - Fill the gap / 填空: ___ my opinion, the library should stay open until ten. (In / On)
   <details><summary>Answer / 答案</summary>In</details>
 - Find the missing word / 补上缺的词: One ___ I study at the library is that it’s quiet. (s, e, r, n, a, o)

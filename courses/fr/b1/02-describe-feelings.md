@@ -2,7 +2,7 @@
 
 French B1, lesson 2 of 30. Unit: Experiences and feelings / 经历与感受.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/b1/02-describe-feelings.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/b1/02-describe-feelings.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/b1/02-describe-feelings.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/b1/02-describe-feelings.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/b1/02-describe-feelings.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/b1/02-describe-feelings.html).
 
 ## Key sentence / 关键句
 
@@ -62,7 +62,7 @@ Use être with an adjective such as content, surpris or soulagé, then add de an
 
 > Ma sœur devait rentrer à huit heures. À dix heures, je me sentais inquiète. Enfin, le téléphone a sonné. J’étais soulagée d’entendre sa voix.
 
-- How did the speaker feel at ten o’clock? / 晚上十点时，说话的人感觉怎么样？
+- How did the speaker feel at ten o’clock? / 十点时，讲述者感觉怎么样？
   <details><summary>Answer / 答案</summary>inquiète / je me sentais inquiète / elle se sentait inquiète</details>
 - Fill the gap / 填空: Je suis soulagée ___ retrouver ma sœur à la gare.
   <details><summary>Answer / 答案</summary>de</details>

@@ -2,7 +2,7 @@
 
 German A1, lesson 26 of 30. Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a1/26-describe-yesterday.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a1/26-describe-yesterday.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a1/26-describe-yesterday.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a1/26-describe-yesterday.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a1/26-describe-yesterday.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a1/26-describe-yesterday.html).
 
 ## Key sentence / 关键句
 
@@ -77,7 +77,7 @@ Talk about the past with the Perfekt: the conjugated form of haben stands in sec
 
 - What did the person buy yesterday? / 这个人昨天买了什么？
   <details><summary>Answer / 答案</summary>Brot / ein Brot / das Brot</details>
-- Fill the gap / 填空: Wir ___ gestern im Park gespielt. (haben)
+- Fill the gap / 填空: Wir ___ gestern im Park gespielt. (sind / haben)
   <details><summary>Answer / 答案</summary>haben</details>
 - Find the missing word / 补上缺的词: Ich bin nicht im Geschäft, ich bin zu ___. (Ha…)
   <details><summary>Answer / 答案</summary>Hause</details>

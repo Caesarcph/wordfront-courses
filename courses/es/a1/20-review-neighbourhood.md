@@ -2,7 +2,7 @@
 
 Spanish A1, lesson 20 of 30 (review / 复习课). Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a1/20-review-neighbourhood.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a1/20-review-neighbourhood.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a1/20-review-neighbourhood.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a1/20-review-neighbourhood.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a1/20-review-neighbourhood.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a1/20-review-neighbourhood.html).
 
 ## Key sentence / 关键句
 
@@ -68,7 +68,7 @@ For polite directions, start with the usted command gire or siga, then add a la 
 > Los sábados, el café abre a mediodía. Cierra a las ocho y cuarto.
 
 - At what time does the café close? Write the time in Spanish; digits are fine too. / 咖啡馆几点关门？用西语写出钟点，也可以写数字。
-  <details><summary>Answer / 答案</summary>a las ocho y cuarto / las ocho y cuarto / ocho y cuarto / 8:15 / 8.15 / a las 8:15</details>
+  <details><summary>Answer / 答案</summary>a las ocho y cuarto / las ocho y cuarto / ocho y cuarto</details>
 - Fill the gap / 填空: ___ todo recto hasta la esquina. (Siga o Son)
   <details><summary>Answer / 答案</summary>Siga</details>
 - Find the missing word / 补上缺的词: El café abre a las tres y ___: las 3:30. (media o calle)

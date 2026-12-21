@@ -2,7 +2,7 @@
 
 French A2, lesson 10 of 30 (review / 复习课). Unit: People and places / 人与地方.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a2/10-review-errands.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a2/10-review-errands.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a2/10-review-errands.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a2/10-review-errands.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a2/10-review-errands.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a2/10-review-errands.html).
 
 ## Key sentence / 关键句
 
@@ -61,7 +61,7 @@ Put plus (more), moins (less) or aussi (as) before the adjective, then use que t
 > Il fait froid aujourd’hui. Au magasin, j’essaie deux vestes. La veste bleue est plus confortable que la veste noire. Je prends la veste bleue.
 
 - Which jacket does the speaker buy? / 说话的人买了哪件外套？
-  <details><summary>Answer / 答案</summary>la veste bleue / veste bleue / la bleue / bleue</details>
+  <details><summary>Answer / 答案</summary>la veste bleue / veste bleue / la bleue</details>
 - Fill the gap / 填空: Cette veste est plus confortable ___ la veste noire.
   <details><summary>Answer / 答案</summary>que</details>
 - Find the missing word / 补上缺的词: « Au printemps, il ___ souvent. » (p…)
@@ -74,7 +74,7 @@ Put plus (more), moins (less) or aussi (as) before the adjective, then use que t
 > Il pleut ce matin. Je vais chez le médecin à dix heures. J’ai mal au dos depuis trois jours et à la tête depuis hier.
 
 - How long has the speaker had back pain? / 说话的人背疼多久了？
-  <details><summary>Answer / 答案</summary>depuis trois jours / trois jours / depuis 3 jours / 3 jours</details>
+  <details><summary>Answer / 答案</summary>depuis trois jours / trois jours / depuis 3 jours</details>
 - Fill the gap / 填空: Le pantalon noir coûte 30 euros et le pantalon bleu coûte 50 euros. Le pantalon noir est ___ cher que le pantalon bleu.
   <details><summary>Answer / 答案</summary>moins</details>
 - Find the missing word / 补上缺的词: « J’ai mal au ___ depuis deux jours. » (d…)

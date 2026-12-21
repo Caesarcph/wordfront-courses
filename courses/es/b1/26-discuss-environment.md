@@ -2,7 +2,7 @@
 
 Spanish B1, lesson 26 of 30. Unit: Opinions and arguments / 观点与论证.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/b1/26-discuss-environment.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/b1/26-discuss-environment.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/b1/26-discuss-environment.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/b1/26-discuss-environment.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/b1/26-discuss-environment.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/b1/26-discuss-environment.html).
 
 ## Key sentence / 关键句
 
@@ -63,7 +63,7 @@ hay 后面要加 que，再接动词不定式；es importante 后面则直接接�
 —Estoy de acuerdo. Además, podríamos ir a pie al trabajo.
 
 - Which form of transport does the second speaker think people should take more often? Answer in Spanish. / 第二个人认为应该更经常乘坐哪种交通工具？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>el metro / metro / tomar el metro / tomar más a menudo el metro</details>
+  <details><summary>Answer / 答案</summary>el metro / metro / tomar el metro</details>
 - Fill the gap / 填空: Hay ___ tomar más a menudo el metro para reducir la contaminación. (que o de)
   <details><summary>Answer / 答案</summary>que</details>
 - Find the missing word / 补上缺的词: Hay que reducir la ___ del aire en la ciudad. (contaminación o basura)

@@ -2,7 +2,7 @@
 
 Spanish A1, lesson 10 of 30 (review / 复习课). Unit: Getting acquainted / 认识彼此.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a1/10-review-profile.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a1/10-review-profile.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a1/10-review-profile.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a1/10-review-profile.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a1/10-review-profile.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a1/10-review-profile.html).
 
 ## Key sentence / 关键句
 
@@ -58,7 +58,7 @@ Give age with tener, a number and años. Use tengo for yourself and tiene for so
 > Soy Lola. Mi hermano es médico. Tengo veinte años.
 
 - How old is the speaker? Digits are fine. / 说话的人几岁？数字也可以。
-  <details><summary>Answer / 答案</summary>veinte / 20 / veinte años / 20 años</details>
+  <details><summary>Answer / 答案</summary>veinte / 20 / veinte años</details>
 - Fill the gap / 填空: Mi hermana ___ treinta años.
   <details><summary>Answer / 答案</summary>tiene</details>
 - Find the missing word / 补上缺的词: Estoy bien hoy, ___. (agradecimiento)

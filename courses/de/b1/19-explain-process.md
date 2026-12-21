@@ -2,7 +2,7 @@
 
 German B1, lesson 19 of 30. Unit: Sorting things out / 解决问题.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/b1/19-explain-process.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/b1/19-explain-process.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/b1/19-explain-process.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/b1/19-explain-process.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/b1/19-explain-process.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/b1/19-explain-process.html).
 
 ## Key sentence / 关键句
 
@@ -62,7 +62,7 @@ Use the passive to explain a process when what happens matters more than who doe
 – Zuerst werden die Zutaten für den Teig gemischt. Dann wird der Teig zehn Minuten lang geknetet. Danach wird die Pizza mit Tomaten und Käse belegt. Zum Schluss wird sie im Ofen gebacken.
 
 - How long is the dough kneaded for? / 面团要揉多长时间？
-  <details><summary>Answer / 答案</summary>zehn Minuten / zehn Minuten lang</details>
+  <details><summary>Answer / 答案</summary>zehn Minuten / zehn Minuten lang / 10 Minuten</details>
 - Fill the gap / 填空: Zuerst ___ die Zutaten gemischt. (Passiv im Präsens)
   <details><summary>Answer / 答案</summary>werden</details>
 - Find the missing word / 补上缺的词: Für die Pizza brauchen wir einen ___. (Te…)
@@ -75,7 +75,7 @@ Use the passive to explain a process when what happens matters more than who doe
 > In unserem Café machen wir morgens Brote für die Gäste. Zuerst wird das Brot geschnitten. Dann werden die Tomaten geschnitten. Danach werden die Brote mit Käse und Tomaten belegt. Dazu gibt es Kaffee oder Tee.
 
 - Which two ingredients does the café put on the bread? / 咖啡馆在面包上放哪两种食材？
-  <details><summary>Answer / 答案</summary>Käse und Tomaten / mit Käse und Tomaten</details>
+  <details><summary>Answer / 答案</summary>Käse und Tomaten / mit Käse und Tomaten / Tomaten und Käse</details>
 - Fill the gap / 填空: Zuerst ___ das Brot geschnitten. (werden, Passiv im Präsens)
   <details><summary>Answer / 答案</summary>wird</details>
 - Find the missing word / 补上缺的词: Die Brote werden mit Käse und Tomaten ___. (bel…)

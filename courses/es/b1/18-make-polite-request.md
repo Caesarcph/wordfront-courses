@@ -2,7 +2,7 @@
 
 Spanish B1, lesson 18 of 30. Unit: Sorting things out / 解决问题.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/b1/18-make-polite-request.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/b1/18-make-polite-request.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/b1/18-make-polite-request.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/b1/18-make-polite-request.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/b1/18-make-polite-request.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/b1/18-make-polite-request.html).
 
 ## Key sentence / 关键句
 
@@ -59,7 +59,7 @@ When addressing one person formally, use the conditional ¿Podría + infinitive�
 —En la oficina número tres. Primero tiene que firmar el formulario.
 
 - Where should the form be left? Answer in Spanish. / 应该把表格交到哪里？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>en la oficina número tres / la oficina número tres / oficina número tres / en la oficina tres / la oficina tres</details>
+  <details><summary>Answer / 答案</summary>en la oficina número tres / la oficina número tres / oficina número tres</details>
 - Fill the gap / 填空: ¿___ indicarme dónde está la oficina, por favor? (poder, en condicional, usted)
   <details><summary>Answer / 答案</summary>Podría</details>
 - Find the missing word / 补上缺的词: Antes de dejar el formulario, tengo que ___ al final con mi nombre y apellido. (firmar o esperar)

@@ -2,7 +2,7 @@
 
 German A1, lesson 12 of 30. Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a1/12-express-preference.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a1/12-express-preference.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a1/12-express-preference.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a1/12-express-preference.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a1/12-express-preference.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a1/12-express-preference.html).
 
 ## Key sentence / 关键句
 
@@ -66,7 +66,7 @@ gern 本身不是动词。要保留表示活动的动词，例如 Ich lese gern�
 
 - What does the speaker prefer to drink? Answer in German. / 说话的人更喜欢喝什么？请用德语写。
   <details><summary>Answer / 答案</summary>Wasser / ein Wasser</details>
-- Fill the gap / 填空: Wir ___ nicht gern Kaffee. (trinken)
+- Fill the gap / 填空: Wir ___ nicht gern Kaffee. (trinkt / trinken)
   <details><summary>Answer / 答案</summary>trinken</details>
 - Find the missing word / 补上缺的词: Für mich lieber Tee. Ich trinke Kaffee ___ gern. (ni…)
   <details><summary>Answer / 答案</summary>nicht</details>

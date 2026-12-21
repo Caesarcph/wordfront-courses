@@ -2,7 +2,7 @@
 
 German B1, lesson 23 of 30. Unit: Opinions and arguments / 观点与论证.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/b1/23-imagine-situation.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/b1/23-imagine-situation.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/b1/23-imagine-situation.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/b1/23-imagine-situation.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/b1/23-imagine-situation.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/b1/23-imagine-situation.html).
 
 ## Key sentence / 关键句
 
@@ -75,7 +75,7 @@ Use wenn and the Konjunktiv II to imagine a situation that is different from rea
 > Ich wohne in einer kleinen Wohnung in der Stadt. Wenn ich reich wäre, würde ich ein Haus mit Garten kaufen. Im Garten würde ich mit meinem Hund spielen.
 
 - What would the speaker buy if they were rich? / 说话的人如果很有钱，会买什么？
-  <details><summary>Answer / 答案</summary>ein Haus mit Garten / Haus mit Garten / ein Haus / Haus</details>
+  <details><summary>Answer / 答案</summary>ein Haus mit Garten / Haus mit Garten / ein Haus</details>
 - Fill the gap / 填空: Wenn wir reich ___, würden wir ein Haus am Meer kaufen. (sein, Konjunktiv II)
   <details><summary>Answer / 答案</summary>wären</details>
 - Find the missing word / 补上缺的词: Wer sehr viel Geld hat, ist ___. (rei…)

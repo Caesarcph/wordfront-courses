@@ -2,7 +2,7 @@
 
 Spanish A2, lesson 18 of 30. Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a2/18-follow-recipe.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a2/18-follow-recipe.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a2/18-follow-recipe.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a2/18-follow-recipe.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a2/18-follow-recipe.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a2/18-follow-recipe.html).
 
 ## Key sentence / 关键句
 
@@ -65,7 +65,7 @@ poner 的 tú 肯定命令式是不规则的：用 pon，不用 pone。发出指
 
 - Which ingredient do you add at the end? Answer in Spanish. / 最后要加入什么食材？用西班牙语回答。
   <details><summary>Answer / 答案</summary>el queso / queso</details>
-- Fill the gap / 填空: Primero ___ la manzana. (corta o cortas)
+- Fill the gap / 填空: Primero ___ la manzana. (cortar, imperativo de tú)
   <details><summary>Answer / 答案</summary>corta</details>
 - Find the missing word / 补上缺的词: ___ un poco de queso a la ensalada. (Añade o Pulsa)
   <details><summary>Answer / 答案</summary>Añade</details>
@@ -77,8 +77,8 @@ poner 的 tú 肯定命令式是不规则的：用 pon，不用 pone。发出指
 > ¿Quieres un café? Primero pon la taza aquí. Luego pulsa el botón negro. Al final añade un poco de leche.
 
 - Which button do you press? Answer in Spanish. / 要按哪个按钮？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>el botón negro / botón negro / el negro / negro</details>
-- Fill the gap / 填空: Primero ___ la taza aquí. (pon o pone)
+  <details><summary>Answer / 答案</summary>el botón negro / botón negro / el negro</details>
+- Fill the gap / 填空: Primero ___ la taza aquí. (poner, imperativo de tú)
   <details><summary>Answer / 答案</summary>pon</details>
 - Find the missing word / 补上缺的词: Luego pulsa el ___ rojo. (botón o queso)
   <details><summary>Answer / 答案</summary>botón</details>

@@ -2,7 +2,7 @@
 
 Ninety lessons over eighteen weeks. Each week is four new lessons and one review lesson. [Study on the site](https://caesarcph.github.io/wordfront-courses/es/) to hear every line and keep a review schedule, or read the lessons here.
 
-九十课，十八周。每周四节新课加一节复习课。[在网站上学](https://caesarcph.github.io/wordfront-courses/es/)可以听每句话的录音并安排复习，也可以直接在这里读。
+九十课，十八周。每周四节新课加一节复习课。[在网站上学](https://caesarcph.github.io/wordfront-courses/from-zh/es/)可以听每句话的录音并安排复习，也可以直接在这里读。
 
 ## A1
 

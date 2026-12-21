@@ -2,7 +2,7 @@
 
 German B1, lesson 28 of 30. Unit: Opinions and arguments / 观点与论证.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/b1/28-build-argument.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/b1/28-build-argument.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/b1/28-build-argument.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/b1/28-build-argument.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/b1/28-build-argument.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/b1/28-build-argument.html).
 
 ## Key sentence / 关键句
 
@@ -59,7 +59,7 @@ Use erstens to introduce your first reason and außerdem to add another one. Use
 > Ich finde, wir sollten den Kurs auf Samstag verschieben. Erstens müssen viele von uns am Freitag arbeiten. Außerdem fährt der letzte Bus am Freitag schon um acht. Deshalb ist der Samstag für uns praktischer.
 
 - What time does the last bus leave on Friday? / 星期五末班车几点发车？
-  <details><summary>Answer / 答案</summary>um acht / acht / um acht Uhr / schon um acht</details>
+  <details><summary>Answer / 答案</summary>um acht / acht / um acht Uhr</details>
 - Fill the gap / 填空: Außerdem ___ am Samstag mehr Zeit. (wir / haben)
   <details><summary>Answer / 答案</summary>haben wir</details>
 - Find the missing word / 补上缺的词: Der letzte Bus fährt sehr früh. Das ist ein gutes ___ für einen Kurs am Samstag. (Arg…)
@@ -74,7 +74,7 @@ Use erstens to introduce your first reason and außerdem to add another one. Use
 – Deine Argumente haben mich überzeugt.
 
 - What will the speaker no longer need if they rent this flat? / 说话的人租下这套公寓后就不再需要什么了？
-  <details><summary>Answer / 答案</summary>ein Auto / Auto / kein Auto / kein Auto mehr</details>
+  <details><summary>Answer / 答案</summary>ein Auto / Auto / kein Auto</details>
 - Fill the gap / 填空: Die Wohnung liegt in der Nähe vom Büro. Also ___ zu Fuß zur Arbeit gehen. (ich / kann)
   <details><summary>Answer / 答案</summary>kann ich</details>
 - Find the missing word / 补上缺的词: Deine Argumente haben mich ___. Ich bin jetzt mit deinem Vorschlag einverstanden. (überz…)

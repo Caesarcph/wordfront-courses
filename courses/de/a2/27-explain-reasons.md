@@ -2,7 +2,7 @@
 
 German A2, lesson 27 of 30. Unit: Stories and plans / 经历与打算.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a2/27-explain-reasons.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a2/27-explain-reasons.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a2/27-explain-reasons.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a2/27-explain-reasons.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a2/27-explain-reasons.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a2/27-explain-reasons.html).
 
 ## Key sentence / 关键句
 
@@ -61,7 +61,7 @@ Say Ich bin einverstanden to agree and Ich bin nicht einverstanden to disagree. 
 > Tom möchte sich mit uns im Café am Bahnhof treffen. Ich bin nicht einverstanden, weil es dort zu laut ist. Ich gehe lieber ins Café am Park.
 
 - Why doesn't the speaker want to meet at the café by the station? / 说话的人为什么不想在火车站旁边的咖啡馆见面？
-  <details><summary>Answer / 答案</summary>weil es dort zu laut ist / Weil es dort zu laut ist. / Es ist dort zu laut. / Dort ist es zu laut. / zu laut</details>
+  <details><summary>Answer / 答案</summary>weil es dort zu laut ist / Weil es dort zu laut ist. / Es ist dort zu laut.</details>
 - Fill the gap / 填空: Ich gehe gern ins Café am Park, weil es dort ruhig ___. (sein)
   <details><summary>Answer / 答案</summary>ist</details>
 - Find the missing word / 补上缺的词: Ich finde deinen Plan gut. Ich bin ___. (einver…)
@@ -74,7 +74,7 @@ Say Ich bin einverstanden to agree and Ich bin nicht einverstanden to disagree. 
 > Wir wollen das Hotel am See buchen. Ich bin einverstanden. Ich finde, dass die Zimmer gemütlich sind. Außerdem ist das Hotel günstiger als das Hotel in der Altstadt.
 
 - What does the speaker think of the rooms? / 说话的人觉得房间怎么样？
-  <details><summary>Answer / 答案</summary>gemütlich / Die Zimmer sind gemütlich. / dass die Zimmer gemütlich sind / Ich finde, dass die Zimmer gemütlich sind.</details>
+  <details><summary>Answer / 答案</summary>gemütlich / Die Zimmer sind gemütlich. / dass die Zimmer gemütlich sind</details>
 - Fill the gap / 填空: Ich finde, ___ die Zimmer gemütlich sind. (d…)
   <details><summary>Answer / 答案</summary>dass</details>
 - Find the missing word / 补上缺的词: Das Zimmer ist bequem und schön. Ich finde es sehr ___. (gem…)

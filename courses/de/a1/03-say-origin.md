@@ -2,7 +2,7 @@
 
 German A1, lesson 3 of 30. Unit: Getting acquainted / 认识彼此.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a1/03-say-origin.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a1/03-say-origin.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a1/03-say-origin.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a1/03-say-origin.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a1/03-say-origin.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a1/03-say-origin.html).
 
 ## Key sentence / 关键句
 
@@ -72,7 +72,7 @@ To give a city of origin, use kommen plus aus and the city name. Match the verb 
 
 - Which city does the speaker come from? / 说话的人来自哪座城市？
   <details><summary>Answer / 答案</summary>Basel</details>
-- Fill the gap / 填空: Wir ___ aus Riga. (kommen)
+- Fill the gap / 填空: Wir ___ aus Riga. (kommen / kommt)
   <details><summary>Answer / 答案</summary>kommen</details>
 - Find the missing word / 补上缺的词: Toni kommt ___ Kiel. (a…)
   <details><summary>Answer / 答案</summary>aus</details>

@@ -2,7 +2,7 @@
 
 French B1, lesson 4 of 30. Unit: Experiences and feelings / 经历与感受.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/b1/04-summarize-story.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/b1/04-summarize-story.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/b1/04-summarize-story.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/b1/04-summarize-story.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/b1/04-summarize-story.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/b1/04-summarize-story.html).
 
 ## Key sentence / 关键句
 
@@ -54,10 +54,10 @@ Use the relative pronouns qui, que or où to add information about a noun. Use q
 > Ce film raconte l’histoire d’une femme qui part au Maroc pour retrouver son frère. Elle le retrouve enfin dans un café près de la gare. J’ai trouvé cette scène très émouvante.
 
 - Where does the woman find her brother? / 这位女士在哪里找到了她的兄弟？
-  <details><summary>Answer / 答案</summary>dans un café près de la gare / un café près de la gare / dans un café / un café / au café / près de la gare</details>
+  <details><summary>Answer / 答案</summary>dans un café près de la gare / un café près de la gare / dans un café</details>
 - Fill the gap / 填空: C’est l’histoire d’une femme ___ part au Maroc pour retrouver son frère.
   <details><summary>Answer / 答案</summary>qui</details>
-- Find the missing word / 补上缺的词: À la ___ du film, les deux frères rentrent chez eux. (f…)
+- Find the missing word / 补上缺的词: À la ___ du film, la femme et son frère rentrent chez eux. (f…)
   <details><summary>Answer / 答案</summary>fin</details>
 - Say it, then write it / 先说再写: Say that this film tells the story of a nurse who goes to Morocco. / 说这部电影讲述了一位去摩洛哥的护士的故事。
   <details><summary>Answer / 答案</summary>Ce film raconte l’histoire d’une infirmière qui part au Maroc. / C’est l’histoire d’une infirmière qui va au Maroc.</details>
@@ -67,7 +67,7 @@ Use the relative pronouns qui, que or où to add information about a noun. Use q
 > Dans ce roman, un boulanger retourne dans le village où il est né. Il veut ouvrir une boulangerie, mais il devient professeur de musique. J’ai été très surpris par la fin de l’histoire.
 
 - What does the main character end up doing for a living? / 故事的主人公最后做了什么工作？
-  <details><summary>Answer / 答案</summary>professeur de musique / professeur / Il devient professeur de musique. / Il est professeur de musique.</details>
+  <details><summary>Answer / 答案</summary>professeur de musique / professeur / Il devient professeur de musique.</details>
 - Fill the gap / 填空: Le roman ___ je préfère raconte l’histoire d’un boulanger.
   <details><summary>Answer / 答案</summary>que</details>
 - Find the missing word / 补上缺的词: Dans ce roman, mon ___ préféré est le boulanger. (p…)

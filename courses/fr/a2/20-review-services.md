@@ -2,7 +2,7 @@
 
 French A2, lesson 20 of 30 (review / 复习课). Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a2/20-review-services.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a2/20-review-services.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a2/20-review-services.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a2/20-review-services.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a2/20-review-services.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a2/20-review-services.html).
 
 ## Key sentence / 关键句
 
@@ -74,7 +74,7 @@ Form the passé composé of these four verbs with the present tense of avoir and
 > Avis : fermeture de l’entrée de gauche à 18 heures. Après 18 heures, prenez l’entrée de droite. Appuyez sur le bouton, puis patientez.
 
 - Which entrance should you use after 6 p.m.? / 18点以后要走哪个入口？
-  <details><summary>Answer / 答案</summary>l’entrée de droite / entrée de droite / de droite / à droite</details>
+  <details><summary>Answer / 答案</summary>l’entrée de droite / entrée de droite / de droite</details>
 - Fill the gap / 填空: Nous avons ___ nos clés à l’hôtel. (oublier)
   <details><summary>Answer / 答案</summary>oublié</details>
 - Find the missing word / 补上缺的词: « ___, c’est bien l’hôtel du Parc ? » (A…)

@@ -2,7 +2,7 @@
 
 English A2, lesson 15 of 30 (review / 复习课). Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a2/15-review-travel.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a2/15-review-travel.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a2/15-review-travel.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a2/15-review-travel.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a2/15-review-travel.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a2/15-review-travel.html).
 
 ## Key sentence / 关键句
 
@@ -68,7 +68,7 @@ Hotel: Take the bus and get off at King Street. The hotel is near the bus stop.
 > My sister and I have a room at the Park Hotel for two nights. Our friends invited us to dinner on Sunday. We can’t go because our train leaves at noon on Sunday.
 
 - How many nights is the room for? A number is fine. / 这个房间订了几晚？可写数字。
-  <details><summary>Answer / 答案</summary>two nights / two / 2 / 2 nights / for two nights</details>
+  <details><summary>Answer / 答案</summary>two nights / two / 2</details>
 - Fill the gap / 填空: Would you like ___ come to dinner on Sunday?
   <details><summary>Answer / 答案</summary>to</details>
 - Find the missing word / 补上缺的词: I would like a ___ for two nights, please. (room / night)

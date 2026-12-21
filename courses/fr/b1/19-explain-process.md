@@ -2,7 +2,7 @@
 
 French B1, lesson 19 of 30. Unit: Sorting things out / 解决问题.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/b1/19-explain-process.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/b1/19-explain-process.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/b1/19-explain-process.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/b1/19-explain-process.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/b1/19-explain-process.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/b1/19-explain-process.html).
 
 ## Key sentence / 关键句
 
@@ -63,7 +63,7 @@ To explain a step without saying who does it, use on with a verb in the third pe
 > Dans notre boulangerie, on mélange d’abord la farine et l’eau. Ensuite, la pâte est pétrie à la main pendant quinze minutes. On la laisse reposer une heure. Enfin, on met le pain au four.
 
 - How long is the dough kneaded by hand? / 手工揉面要揉多长时间？
-  <details><summary>Answer / 答案</summary>quinze minutes / pendant quinze minutes / 15 minutes / pendant 15 minutes</details>
+  <details><summary>Answer / 答案</summary>quinze minutes / pendant quinze minutes / 15 minutes</details>
 - Fill the gap / 填空: La pâte est ___ à la main pendant quinze minutes. (pétrir)
   <details><summary>Answer / 答案</summary>pétrie</details>
 - Find the missing word / 补上缺的词: Pour faire cuire le pain, on le met au ___. (f…)

@@ -2,7 +2,7 @@
 
 English B1, lesson 8 of 30. Unit: Experiences and feelings / 经历与感受.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/b1/08-report-speech.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/b1/08-report-speech.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/b1/08-report-speech.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/b1/08-report-speech.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/b1/08-report-speech.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/b1/08-report-speech.html).
 
 ## Key sentence / 关键句
 
@@ -74,7 +74,7 @@ Use said to report what someone said, with or without that. Use asked if to repo
 > Leo called from the station. He said his train was late and asked if I could meet him at the café near the bridge instead of at the station.
 
 - Where did Leo ask the speaker to meet him instead of at the station? / 利奥想让说话的人改到哪里和他见面？
-  <details><summary>Answer / 答案</summary>the café near the bridge / at the café near the bridge / the café / at the café / café / the cafe near the bridge / at the cafe near the bridge / the cafe / at the cafe / cafe</details>
+  <details><summary>Answer / 答案</summary>the café near the bridge / at the café near the bridge / the café</details>
 - Fill the gap / 填空: Leo asked ___ I could meet him at the café. (if / that)
   <details><summary>Answer / 答案</summary>if</details>
 - Find the missing word / 补上缺的词: Leo said he had to ___ his hotel reservation. (n, c, l, a, e, c)

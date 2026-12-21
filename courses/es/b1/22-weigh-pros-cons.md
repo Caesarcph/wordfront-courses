@@ -2,7 +2,7 @@
 
 Spanish B1, lesson 22 of 30. Unit: Opinions and arguments / 观点与论证.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/b1/22-weigh-pros-cons.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/b1/22-weigh-pros-cons.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/b1/22-weigh-pros-cons.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/b1/22-weigh-pros-cons.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/b1/22-weigh-pros-cons.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/b1/22-weigh-pros-cons.html).
 
 ## Key sentence / 关键句
 
@@ -61,7 +61,7 @@ Use por un lado …; por otro, … to present two sides of an option, such as an
 > Quiero compartir un apartamento con mi hermana. Por un lado, vamos a pagar menos de alquiler; por otro, voy a tener menos espacio para trabajar en casa.
 
 - Who does the speaker want to share a flat with? Answer in Spanish. / 说话人想和谁合租公寓？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>con mi hermana / mi hermana / con su hermana / su hermana</details>
+  <details><summary>Answer / 答案</summary>con mi hermana / mi hermana / con su hermana</details>
 - Fill the gap / 填空: Por un lado, vamos a ahorrar; por ___, vamos a tener menos espacio. (otro o embargo)
   <details><summary>Answer / 答案</summary>otro</details>
 - Find the missing word / 补上缺的词: Cada mes pagamos el ___ del apartamento. (alquiler o espacio)

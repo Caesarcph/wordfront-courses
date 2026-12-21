@@ -2,7 +2,7 @@
 
 English B1, lesson 15 of 30 (review / 复习课). Unit: Sorting things out / 解决问题.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/b1/15-review-problems.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/b1/15-review-problems.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/b1/15-review-problems.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/b1/15-review-problems.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/b1/15-review-problems.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/b1/15-review-problems.html).
 
 ## Key sentence / 关键句
 
@@ -61,7 +61,7 @@ Use the first conditional to say what will happen if a possible future situation
 > At my job interview, I talked about a customer who brought a faulty lamp back to our store. I asked if she wanted a new lamp, but she asked for a refund. I gave her the money back.
 
 - What did the customer ask for? Answer in English. / 顾客提出了什么要求？请用英语回答。
-  <details><summary>Answer / 答案</summary>a refund / refund / her money back / the money back</details>
+  <details><summary>Answer / 答案</summary>a refund / refund / her money back</details>
 - Fill the gap / 填空: If a customer ___ for a refund, I’ll ask for the receipt. (asks / will ask)
   <details><summary>Answer / 答案</summary>asks</details>
 - Find the missing word / 补上缺的词: The customer couldn’t turn the lamp on because it was ___. (faulty / dizzy)

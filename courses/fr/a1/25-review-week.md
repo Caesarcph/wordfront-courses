@@ -2,7 +2,7 @@
 
 French A1, lesson 25 of 30 (review / 复习课). Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a1/25-review-week.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a1/25-review-week.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a1/25-review-week.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a1/25-review-week.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a1/25-review-week.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a1/25-review-week.html).
 
 ## Key sentence / 关键句
 
@@ -24,21 +24,21 @@ French A1, lesson 25 of 30 (review / 复习课). Unit: Routines and plans / 生�
 | **le petit-déjeuner** (pl. petits-déjeuners) | /pə.ti.de.ʒœ.ne/ | breakfast | 早餐 | Je prends mon petit-déjeuner.<br>I have breakfast.<br>我吃早餐。 |
 | **le cours** (pl. cours) | /kuʁ/ | a lesson or class | 课程；课 | Le cours commence à neuf heures.<br>The class starts at nine o’clock.<br>课程九点开始。 |
 | **l’après-midi** (pl. après-midi) | /a.pʁɛ.mi.di/ | the afternoon | 下午 | Le cours est mercredi après-midi.<br>The class is on Wednesday afternoon.<br>课程在星期三下午。 |
-| **le rendez-vous** (pl. rendez-vous) | /ʁɑ̃.de.vu/ | a meeting arranged for a specific time | 约定的见面 | J’ai un rendez-vous demain.<br>I have a meeting tomorrow.<br>我明天有一个约定的见面。 |
+| **le rendez-vous** (pl. rendez-vous) | /ʁɑ̃.de.vu/ | a meeting arranged for a specific time | 约会；预约 | J’ai un rendez-vous demain.<br>I have a meeting tomorrow.<br>我明天有个约会。 |
 | **demain** | /də.mɛ̃/ | tomorrow | 明天 | On se voit demain matin.<br>We meet tomorrow morning.<br>我们明早见面。 |
 | **le message** (pl. messages) | /me.saʒ/ | a short note or spoken words for someone | 口信；留言 | Je laisse un message pour ma sœur.<br>I leave a message for my sister.<br>我给我姐姐留个口信。 |
 
 ## Grammar / 语法
 
-Do not use an article before the day; use à before the time.
+Use mardi for a specific Tuesday and le mardi for Tuesdays in general. Use à before the time, as in mardi à neuf heures.
 
-星期前不加冠词，时刻前用 à。
+说某个星期二用 mardi，表示每周二常用 le mardi。钟点前用 à，例如 mardi à neuf heures。
 
 **Pattern / 句型:** `Le cours est` + `day of the week / 星期` + `à` + `time / 时刻`
 
-**Watch out / 注意:** Say mardi à neuf heures, without le before mardi.
+**Watch out / 注意:** Le mardi à neuf heures means every Tuesday at nine. Check whether the event repeats.
 
-说“星期二九点”写作 mardi à neuf heures，不要加 le。
+le mardi à neuf heures 表示每周二九点。请留意是不是每周重复。
 
 - **Le cours est jeudi à dix heures.**
   The class is on Thursday at ten o’clock. / 课程在星期四十点。
@@ -51,9 +51,9 @@ Do not use an article before the day; use à before the time.
 
 > — Le cours est mercredi après-midi. — On se voit demain ?
 
-- When is the class? / 课程在什么时候？
-  <details><summary>Answer / 答案</summary>mercredi après-midi / mercredi / le mercredi après-midi</details>
-- Fill the gap / 填空: Le cours est ___ à neuf heures.
+- What day and part of the day is the class scheduled for? / 课程在星期几的哪个时段？
+  <details><summary>Answer / 答案</summary>mercredi après-midi / le mercredi après-midi</details>
+- Fill the gap / 填空: Le cours est ___ à neuf heures. (le jour entre lundi et mercredi)
   <details><summary>Answer / 答案</summary>mardi</details>
 - Find the missing word / 补上缺的词: « Je laisse un ___ pour Noé. » (m…)
   <details><summary>Answer / 答案</summary>message</details>

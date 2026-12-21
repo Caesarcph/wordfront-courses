@@ -2,7 +2,7 @@
 
 French A1, lesson 24 of 30. Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a1/24-leave-message.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a1/24-leave-message.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a1/24-leave-message.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a1/24-leave-message.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a1/24-leave-message.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a1/24-leave-message.html).
 
 ## Key sentence / 关键句
 
@@ -56,7 +56,7 @@ Use laisser un message pour + a person to leave a message. Pour is followed dire
   <details><summary>Answer / 答案</summary>Noé</details>
 - Fill the gap / 填空: Je laisse un message ___ Noé.
   <details><summary>Answer / 答案</summary>pour</details>
-- Find the missing word / 补上缺的词: Je laisse un m___ pour Noé.
+- Find the missing word / 补上缺的词: Je laisse un ___ pour Noé. (me…)
   <details><summary>Answer / 答案</summary>message</details>
 - Say it, then write it / 先说再写: Say you leave a message for your sister. / 说你给姐姐留个口信。
   <details><summary>Answer / 答案</summary>Je laisse un message pour ma sœur.</details>
@@ -66,10 +66,10 @@ Use laisser un message pour + a person to leave a message. Pour is followed dire
 > — Allô, je suis occupé. — Rappelez-moi demain, s’il vous plaît.
 
 - How is the speaker now? / 说话者现在怎么样？
-  <details><summary>Answer / 答案</summary>occupé / je suis occupé</details>
+  <details><summary>Answer / 答案</summary>occupé / je suis occupé / occupée</details>
 - Fill the gap / 填空: Je laisse un message ___ ma sœur.
   <details><summary>Answer / 答案</summary>pour</details>
-- Find the missing word / 补上缺的词: Je suis occupé, je ne peux pas r___.
+- Find the missing word / 补上缺的词: Je suis occupé, je ne peux pas ___. (rép…)
   <details><summary>Answer / 答案</summary>répondre</details>
 - Say it, then write it / 先说再写: Say you will call back tomorrow. / 说你明天会回电话。
   <details><summary>Answer / 答案</summary>Je vais rappeler demain. / Je te rappelle demain.</details>

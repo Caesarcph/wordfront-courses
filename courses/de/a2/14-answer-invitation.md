@@ -2,7 +2,7 @@
 
 German A2, lesson 14 of 30. Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a2/14-answer-invitation.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a2/14-answer-invitation.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a2/14-answer-invitation.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a2/14-answer-invitation.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a2/14-answer-invitation.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a2/14-answer-invitation.html).
 
 ## Key sentence / 关键句
 
@@ -63,7 +63,7 @@ Use können to say whether you can come, wollen to make a suggestion and müssen
 > Lena: Willst du am Samstag zu meiner Party kommen? Tom: Danke für die Einladung! Ich kann leider nicht kommen. Ich muss bis neun Uhr arbeiten.
 
 - Until what time does Tom have to work? / 汤姆必须工作到几点？
-  <details><summary>Answer / 答案</summary>bis neun Uhr / neun Uhr / bis neun / neun / bis 9 Uhr / 9 Uhr</details>
+  <details><summary>Answer / 答案</summary>bis neun Uhr / neun Uhr / bis neun</details>
 - Fill the gap / 填空: Ich ___ am Samstag arbeiten. (müssen)
   <details><summary>Answer / 答案</summary>muss</details>
 - Find the missing word / 补上缺的词: Danke für die ___ zu deiner Party! (Einl…)
@@ -76,8 +76,8 @@ Use können to say whether you can come, wollen to make a suggestion and müssen
 > Mira: Wollen wir morgen zusammen ins Schwimmbad gehen? Felix: Ja, gern! Ich kann ab drei Uhr mitkommen. Mira: Gut, dann treffen wir uns um halb vier am Schwimmbad.
 
 - What time are Mira and Felix meeting? / 米拉和费利克斯几点见面？
-  <details><summary>Answer / 答案</summary>um halb vier / halb vier / um halb vier Uhr / halb vier Uhr / um 15:30 Uhr / 15:30 Uhr</details>
-- Fill the gap / 填空: ___ wir morgen zusammen schwimmen gehen? (wollen)
+  <details><summary>Answer / 答案</summary>um halb vier / halb vier / um halb vier Uhr</details>
+- Fill the gap / 填空: ___ wir morgen zusammen schwimmen gehen? (Wollen / Will)
   <details><summary>Answer / 答案</summary>Wollen</details>
 - Find the missing word / 补上缺的词: Wir gehen ins Kino. Willst du ___? (mitk…)
   <details><summary>Answer / 答案</summary>mitkommen</details>

@@ -2,7 +2,7 @@
 
 Spanish A1, lesson 19 of 30. Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a1/19-choose-opening.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a1/19-choose-opening.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a1/19-choose-opening.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a1/19-choose-opening.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a1/19-choose-opening.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a1/19-choose-opening.html).
 
 ## Key sentence / 关键句
 
@@ -59,20 +59,20 @@ cerrar 变位时 e 变成 ie：cierra。星期的名称小写；lunes 的复数�
 > Los lunes, el café abre a las ocho y cierra a las diez de la noche.
 
 - At what time does the café close on Mondays? Write the time in Spanish; digits are fine too. / 咖啡馆星期一几点关门？用西语写出钟点，也可以写数字。
-  <details><summary>Answer / 答案</summary>a las diez / las diez / diez / a las diez de la noche / 10 / a las 10 / las 10</details>
+  <details><summary>Answer / 答案</summary>a las diez / las diez / diez</details>
 - Fill the gap / 填空: El café ___ a las ocho y media. (abre o abrir)
   <details><summary>Answer / 答案</summary>abre</details>
 - Find the missing word / 补上缺的词: Los ___ el café cierra a las tres de la tarde. (sábados o precios)
   <details><summary>Answer / 答案</summary>sábados</details>
 - Say it, then write it / 先说再写: Say that the café opens at eight on Saturdays. / 说咖啡馆每周六八点开门。
-  <details><summary>Answer / 答案</summary>El café abre a las ocho los sábados. / Los sábados el café abre a las ocho. / Los sábados, el café abre a las ocho. / El café abre los sábados a las ocho.</details>
+  <details><summary>Answer / 答案</summary>El café abre a las ocho los sábados. / Los sábados el café abre a las ocho. / Los sábados, el café abre a las ocho.</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
 
 > El café no abre los lunes. Los sábados abre a mediodía y cierra a las diez de la noche.
 
 - When does the café open on Saturdays? Answer in Spanish. / 咖啡馆星期六什么时候开门？用西语回答。
-  <details><summary>Answer / 答案</summary>a mediodía / mediodía / al mediodía / a las doce / 12 / a las 12</details>
+  <details><summary>Answer / 答案</summary>a mediodía / mediodía / al mediodía</details>
 - Fill the gap / 填空: La estación ___ a medianoche. (cierra o cerrar)
   <details><summary>Answer / 答案</summary>cierra</details>
 - Find the missing word / 补上缺的词: El café abre por la ___, a las tres. (tarde o esquina)

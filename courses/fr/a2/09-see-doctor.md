@@ -2,7 +2,7 @@
 
 French A2, lesson 9 of 30. Unit: People and places / 人与地方.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a2/09-see-doctor.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a2/09-see-doctor.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a2/09-see-doctor.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a2/09-see-doctor.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a2/09-see-doctor.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a2/09-see-doctor.html).
 
 ## Key sentence / 关键句
 
@@ -59,7 +59,7 @@ Use avoir mal à to say where it hurts. Use au (à + le) before a masculine sing
 > — Bonjour, où avez-vous mal ? — J’ai mal à la tête depuis trois jours. — Vous avez de la fièvre ? — Non.
 
 - How long has the patient had a headache? / 这位患者头疼多久了？
-  <details><summary>Answer / 答案</summary>trois jours / depuis trois jours</details>
+  <details><summary>Answer / 答案</summary>trois jours / depuis trois jours / 3 jours</details>
 - Fill the gap / 填空: J’ai mal ___ dos depuis deux jours. (à + le)
   <details><summary>Answer / 答案</summary>au</details>
 - Find the missing word / 补上缺的词: J’ai 39 °C. J’ai de la ___.

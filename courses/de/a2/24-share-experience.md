@@ -2,7 +2,7 @@
 
 German A2, lesson 24 of 30. Unit: Stories and plans / 经历与打算.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a2/24-share-experience.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a2/24-share-experience.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a2/24-share-experience.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a2/24-share-experience.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a2/24-share-experience.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a2/24-share-experience.html).
 
 ## Key sentence / 关键句
 
@@ -57,7 +57,7 @@ noch nie 本身就表示否定，不要再加 nicht。说 Ich bin noch nie geflo
 > Ich habe schon mal mit meiner Schwester am See gezeltet. Im Wald habe ich noch nie gezeltet.
 
 - Where has the speaker camped with their sister? / 说话的人和姐妹在哪里露过营？
-  <details><summary>Answer / 答案</summary>am See / Am See / See / der See</details>
+  <details><summary>Answer / 答案</summary>am See / Am See / See</details>
 - Fill the gap / 填空: Ich ___ schon einmal am Strand gezeltet. (Perfekt von zelten)
   <details><summary>Answer / 答案</summary>habe</details>
 - Find the missing word / 补上缺的词: Wir wollen am See zelten. Dafür brauchen wir ein ___. (Ze…)
@@ -70,7 +70,7 @@ noch nie 本身就表示否定，不要再加 nicht。说 Ich bin noch nie geflo
 > Meine Mutter ist schon einmal nach Wien geflogen. Ich bin noch nie geflogen. Ich bin mit dem Zug nach Wien gefahren.
 
 - How did the speaker travel to Vienna? / 说话的人是乘什么交通工具去维也纳的？
-  <details><summary>Answer / 答案</summary>mit dem Zug / Mit dem Zug / Zug / der Zug</details>
+  <details><summary>Answer / 答案</summary>mit dem Zug / Mit dem Zug / Zug</details>
 - Fill the gap / 填空: Meine Eltern ___ noch nie nach Wien geflogen. (Perfekt von fliegen)
   <details><summary>Answer / 答案</summary>sind</details>
 - Find the missing word / 补上缺的词: Wir fliegen nach Wien. Im ___ habe ich gern einen Platz am Fenster. (Flugz…)

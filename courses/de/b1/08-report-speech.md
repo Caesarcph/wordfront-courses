@@ -2,7 +2,7 @@
 
 German B1, lesson 8 of 30. Unit: Experiences and feelings / 经历与感受.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/b1/08-report-speech.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/b1/08-report-speech.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/b1/08-report-speech.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/b1/08-report-speech.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/b1/08-report-speech.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/b1/08-report-speech.html).
 
 ## Key sentence / 关键句
 
@@ -61,7 +61,7 @@ Use sagen, dass … to report what someone said. Use fragen, ob … to report a 
 > Lena hat gerade angerufen. Sie hat gesagt, dass sie bis sechs Uhr arbeiten muss. Sie hat gefragt, ob wir uns um sieben Uhr im Café treffen können.
 
 - What time did Lena suggest meeting at the café? / 莱娜提议几点在咖啡馆见面？
-  <details><summary>Answer / 答案</summary>um sieben Uhr / sieben Uhr / um sieben / sieben</details>
+  <details><summary>Answer / 答案</summary>um sieben Uhr / sieben Uhr / um sieben</details>
 - Fill the gap / 填空: Lena sagt, ___ sie bis sechs Uhr arbeiten muss. (dass / ob)
   <details><summary>Answer / 答案</summary>dass</details>
 - Find the missing word / 补上缺的词: Kannst du Lena bitte ___, dass ich später komme? (aus…)

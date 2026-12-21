@@ -2,7 +2,7 @@
 
 English A1, lesson 6 of 30. Unit: Getting acquainted / 认识彼此.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a1/06-ask-name-wellbeing.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/06-ask-name-wellbeing.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/06-ask-name-wellbeing.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/06-ask-name-wellbeing.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/06-ask-name-wellbeing.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/06-ask-name-wellbeing.html).
 
 ## Key sentence / 关键句
 
@@ -77,4 +77,4 @@ In a be question the verb comes before the subject. How are you? asks how someon
 - Find the missing word / 补上缺的词: ___ is your last name, Fay? (What / How)
   <details><summary>Answer / 答案</summary>What</details>
 - Say it, then write it / 先说再写: Ask a colleague for their last name. / 向一位同事询问其姓氏。
-  <details><summary>Answer / 答案</summary>What is your last name? / What’s your last name? / What is your surname? / What is your family name?</details>
+  <details><summary>Answer / 答案</summary>What is your last name? / What’s your last name? / What is your surname?</details>

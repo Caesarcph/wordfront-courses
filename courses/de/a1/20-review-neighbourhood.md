@@ -2,7 +2,7 @@
 
 German A1, lesson 20 of 30 (review / 复习课). Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a1/20-review-neighbourhood.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a1/20-review-neighbourhood.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a1/20-review-neighbourhood.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a1/20-review-neighbourhood.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a1/20-review-neighbourhood.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a1/20-review-neighbourhood.html).
 
 ## Key sentence / 关键句
 
@@ -60,22 +60,22 @@ To give directions politely, use the Sie imperative: the verb comes first and Si
 
 - Which way do you go at the station? / 到了火车站要往哪边走？
   <details><summary>Answer / 答案</summary>links / nach links</details>
-- Fill the gap / 填空: ___ Sie an der Brücke rechts. (gehen)
+- Fill the gap / 填空: ___ Sie an der Brücke rechts. (Gehst / Gehen)
   <details><summary>Answer / 答案</summary>Gehen</details>
 - Find the missing word / 补上缺的词: Wir wohnen in der ___ vom Bahnhof. (Nä…)
   <details><summary>Answer / 答案</summary>Nähe</details>
 - Say it, then write it / 先说再写: Politely ask where the bridge is. / 礼貌地问桥在哪里。
-  <details><summary>Answer / 答案</summary>Entschuldigung, wo ist die Brücke? / Entschuldigung, wo ist die Brücke, bitte? / Wo ist die Brücke, bitte? / Entschuldigung, wo ist bitte die Brücke? / Wo ist bitte die Brücke?</details>
+  <details><summary>Answer / 答案</summary>Entschuldigung, wo ist die Brücke? / Entschuldigung, wo ist die Brücke, bitte? / Wo ist die Brücke, bitte?</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
 
 > Wann öffnet das Geschäft am Samstag? — Um halb acht. Um Viertel nach zwei schließt es.
 
 - At what time does the shop open on Saturday? You can write it in figures. / 商店星期六几点开门？可以写数字。
-  <details><summary>Answer / 答案</summary>halb acht / um halb acht / 7:30 / 7.30 / 7:30 Uhr / um 7:30 Uhr</details>
+  <details><summary>Answer / 答案</summary>halb acht / um halb acht / 7:30</details>
 - Fill the gap / 填空: Entschuldigung, ___ ist das Geschäft? — An der Ecke links. (Fragewort)
   <details><summary>Answer / 答案</summary>wo</details>
 - Find the missing word / 补上缺的词: Es ist 2:15 Uhr. Es ist ___ nach zwei. (Vier…)
   <details><summary>Answer / 答案</summary>Viertel</details>
 - Say it, then write it / 先说再写: Say that the shop opens at eight o’clock. / 说商店八点开门。
-  <details><summary>Answer / 答案</summary>Das Geschäft öffnet um acht Uhr. / Das Geschäft öffnet um acht. / Das Geschäft öffnet um 8 Uhr. / Das Geschäft macht um acht Uhr auf. / Um acht Uhr öffnet das Geschäft.</details>
+  <details><summary>Answer / 答案</summary>Das Geschäft öffnet um acht Uhr. / Das Geschäft öffnet um acht. / Das Geschäft öffnet um 8 Uhr.</details>

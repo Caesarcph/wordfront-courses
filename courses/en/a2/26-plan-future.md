@@ -2,7 +2,7 @@
 
 English A2, lesson 26 of 30. Unit: Stories and plans / 经历与打算.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a2/26-plan-future.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a2/26-plan-future.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a2/26-plan-future.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a2/26-plan-future.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a2/26-plan-future.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a2/26-plan-future.html).
 
 ## Key sentence / 关键句
 
@@ -54,7 +54,7 @@ Use am/is/are going to + verb for a plan you already have. Use will + verb to sa
 > I’m going to study in Canada next year. I’ll apply for a new passport in two weeks. My brother is going to stay here.
 
 - When will the speaker apply for a new passport? / 说话者什么时候会申请新护照？
-  <details><summary>Answer / 答案</summary>in two weeks / two weeks / in 2 weeks / 2 weeks</details>
+  <details><summary>Answer / 答案</summary>in two weeks / two weeks / in 2 weeks</details>
 - Fill the gap / 填空: My sister ___ going to study abroad next year. (am / is / are)
   <details><summary>Answer / 答案</summary>is</details>
 - Find the missing word / 补上缺的词: There are twelve ___ in a year.

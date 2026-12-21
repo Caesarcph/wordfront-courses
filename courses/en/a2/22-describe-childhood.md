@@ -2,7 +2,7 @@
 
 English A2, lesson 22 of 30. Unit: Stories and plans / 经历与打算.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a2/22-describe-childhood.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a2/22-describe-childhood.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a2/22-describe-childhood.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a2/22-describe-childhood.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a2/22-describe-childhood.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a2/22-describe-childhood.html).
 
 ## Key sentence / 关键句
 
@@ -69,7 +69,7 @@ used to 后用动词原形。说 used to play，不说 used to played。
 
 - Who went to the beach with the speaker by bike? / 说话者小时候常和谁一起骑自行车去海滩？
   <details><summary>Answer / 答案</summary>my brother / brother / the speaker’s brother</details>
-- Fill the gap / 填空: When I was a child, we used to ___ near the beach. (live)
+- Fill the gap / 填空: When I was a child, we used to ___ near the beach. (live / lived)
   <details><summary>Answer / 答案</summary>live</details>
 - Find the missing word / 补上缺的词: I used to ___ my bike to school. (d i r e)
   <details><summary>Answer / 答案</summary>ride</details>

@@ -2,7 +2,7 @@
 
 French B1, lesson 27 of 30. Unit: Opinions and arguments / 观点与论证.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/b1/27-discuss-news.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/b1/27-discuss-news.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/b1/27-discuss-news.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/b1/27-discuss-news.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/b1/27-discuss-news.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/b1/27-discuss-news.html).
 
 ## Key sentence / 关键句
 
@@ -54,7 +54,7 @@ Use selon or d’après followed by a noun or noun phrase to name the source, as
 > Selon le journal, le pont fermera lundi pour deux semaines. Les voitures ne pourront plus passer, mais on pourra toujours traverser le pont à pied.
 
 - What is the source of the news about the bridge closure? / 关于大桥关闭的消息来自哪里？
-  <details><summary>Answer / 答案</summary>le journal / journal / selon le journal / Selon le journal</details>
+  <details><summary>Answer / 答案</summary>le journal / journal / selon le journal</details>
 - Fill the gap / 填空: Il paraît ___ le pont fermera lundi.
   <details><summary>Answer / 答案</summary>que</details>
 - Find the missing word / 补上缺的词: J’ai lu un ___ sur la fermeture du pont dans le journal. (a…)

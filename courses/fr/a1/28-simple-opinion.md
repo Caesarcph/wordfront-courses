@@ -2,7 +2,7 @@
 
 French A1, lesson 28 of 30. Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/a1/28-simple-opinion.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a1/28-simple-opinion.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a1/28-simple-opinion.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a1/28-simple-opinion.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a1/28-simple-opinion.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a1/28-simple-opinion.html).
 
 ## Key sentence / 关键句
 
@@ -54,9 +54,9 @@ Use Je trouve + noun + adjective to give a simple opinion. The adjective agrees 
 
 - What does the speaker find interesting? / 说话者觉得什么很有意思？
   <details><summary>Answer / 答案</summary>ce livre / le livre / livre</details>
-- Fill the gap / 填空: Je trouve ce livre ___.
+- Fill the gap / 填空: Je trouve ce livre ___. (intéressant / intéressante)
   <details><summary>Answer / 答案</summary>intéressant</details>
-- Find the missing word / 补上缺的词: C’est mon o___ sur le film.
+- Find the missing word / 补上缺的词: C’est mon ___ sur le film. (op…)
   <details><summary>Answer / 答案</summary>opinion</details>
 - Say it, then write it / 先说再写: Say you find this book interesting. / 说你觉得这本书很有意思。
   <details><summary>Answer / 答案</summary>Je trouve ce livre intéressant.</details>
@@ -67,9 +67,9 @@ Use Je trouve + noun + adjective to give a simple opinion. The adjective agrees 
 
 - What does the speaker find difficult? / 说话者觉得什么很难？
   <details><summary>Answer / 答案</summary>ce travail / le travail / travail</details>
-- Fill the gap / 填空: Je trouve ce travail ___.
+- Fill the gap / 填空: Je trouve ce travail ___. (difficile / difficiles)
   <details><summary>Answer / 答案</summary>difficile</details>
-- Find the missing word / 补上缺的词: Le film est e___.
+- Find the missing word / 补上缺的词: Je veux partir. Le film est ___. (enn…)
   <details><summary>Answer / 答案</summary>ennuyeux</details>
 - Say it, then write it / 先说再写: Say you find this film boring. / 说你觉得这部电影很无聊。
   <details><summary>Answer / 答案</summary>Je trouve ce film ennuyeux.</details>

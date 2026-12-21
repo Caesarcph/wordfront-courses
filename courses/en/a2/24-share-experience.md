@@ -2,7 +2,7 @@
 
 English A2, lesson 24 of 30. Unit: Stories and plans / 经历与打算.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a2/24-share-experience.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a2/24-share-experience.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a2/24-share-experience.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a2/24-share-experience.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a2/24-share-experience.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a2/24-share-experience.html).
 
 ## Key sentence / 关键句
 

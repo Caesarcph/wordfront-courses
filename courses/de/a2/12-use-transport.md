@@ -2,7 +2,7 @@
 
 German A2, lesson 12 of 30. Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a2/12-use-transport.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a2/12-use-transport.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a2/12-use-transport.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a2/12-use-transport.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a2/12-use-transport.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a2/12-use-transport.html).
 
 ## Key sentence / 关键句
 
@@ -61,7 +61,7 @@ To say how you travel, use fahren with mit and the dative: mit dem Bus, mit der 
 > Ich fahre mit der Linie 3 zum Bahnhof. Am Bahnhof steige ich um und nehme die Linie 8. Am Markt steige ich aus.
 
 - Where does the speaker change? / 说话的人在哪里换乘？
-  <details><summary>Answer / 答案</summary>am Bahnhof / Bahnhof / der Bahnhof / Am Bahnhof</details>
+  <details><summary>Answer / 答案</summary>am Bahnhof / Bahnhof / der Bahnhof</details>
 - Fill the gap / 填空: Ich fahre mit ___ Bus zum Markt. (der)
   <details><summary>Answer / 答案</summary>dem</details>
 - Find the missing word / 补上缺的词: Am Bahnhof nehme ich einen anderen Bus. Ich ___ dort um. (st…)
@@ -74,7 +74,7 @@ To say how you travel, use fahren with mit and the dative: mit dem Bus, mit der 
 > Wie komme ich zum Schwimmbad? – Du fährst mit der U-Bahn, Linie 2. An der Universität steigst du aus. Dann gehst du zu Fuß zum Schwimmbad.
 
 - Which subway line do you take to get to the swimming pool? / 去游泳馆要坐哪条地铁线路？
-  <details><summary>Answer / 答案</summary>Linie 2 / die Linie 2 / 2 / Linie zwei / die Linie zwei</details>
+  <details><summary>Answer / 答案</summary>Linie 2 / die Linie 2 / 2</details>
 - Fill the gap / 填空: Wir fahren mit ___ U-Bahn zur Universität. (die)
   <details><summary>Answer / 答案</summary>der</details>
 - Find the missing word / 补上缺的词: Der Bus hält hier. Das ist die ___ vor dem Kino. (Halte…)

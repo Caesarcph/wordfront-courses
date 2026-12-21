@@ -2,7 +2,7 @@
 
 English A1, lesson 25 of 30 (review / 复习课). Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a1/25-review-week.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/25-review-week.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/25-review-week.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/25-review-week.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/25-review-week.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/25-review-week.html).
 
 ## Key sentence / 关键句
 
@@ -52,10 +52,10 @@ can 后面不加 to：说 Can we meet?，不说 Can we to meet?
 > Tomorrow I have class in the morning. Can we meet in the afternoon at the café?
 
 - When does the speaker want to meet? Answer in English. / 说话者想什么时候见面？请用英语回答。
-  <details><summary>Answer / 答案</summary>tomorrow afternoon / in the afternoon / tomorrow in the afternoon / afternoon / the afternoon</details>
+  <details><summary>Answer / 答案</summary>tomorrow afternoon / in the afternoon / tomorrow in the afternoon</details>
 - Fill the gap / 填空: Can we ___ tomorrow? (meet / meets)
   <details><summary>Answer / 答案</summary>meet</details>
-- Find the missing word / 补上缺的词: Sam is not home. I call and leave a m___ for Sam.
+- Find the missing word / 补上缺的词: Sam is not home. I call and leave a ___ for Sam. (me…)
   <details><summary>Answer / 答案</summary>message</details>
 - Say it, then write it / 先说再写: Say in one sentence that you have class tomorrow afternoon. / 用一句话说你明天下午有课。
   <details><summary>Answer / 答案</summary>I have class tomorrow afternoon. / I have a class tomorrow afternoon. / Tomorrow afternoon I have class.</details>
@@ -65,10 +65,10 @@ can 后面不加 to：说 Can we meet?，不说 Can we to meet?
 > On Thursday I get up at six. I have breakfast, then I have class at eight.
 
 - At what time is the class? Digits are fine. / 几点上课？可以用数字。
-  <details><summary>Answer / 答案</summary>8:00 / 8 / eight / at eight / eight o’clock</details>
+  <details><summary>Answer / 答案</summary>8:00 / 8 / eight</details>
 - Fill the gap / 填空: ___ can we meet? At noon. (When / Where)
   <details><summary>Answer / 答案</summary>When</details>
-- Find the missing word / 补上缺的词: In the morning I have b___, then I go to class.
+- Find the missing word / 补上缺的词: In the morning I have ___, then I go to class. (br…)
   <details><summary>Answer / 答案</summary>breakfast</details>
 - Say it, then write it / 先说再写: Ask in one sentence whether the two of you can meet tomorrow. / 用一句话问你们明天能不能见面。
   <details><summary>Answer / 答案</summary>Can we meet tomorrow?</details>

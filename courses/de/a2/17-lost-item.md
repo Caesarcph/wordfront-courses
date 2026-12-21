@@ -2,7 +2,7 @@
 
 German A2, lesson 17 of 30. Unit: Getting around / 出行与办事.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a2/17-lost-item.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a2/17-lost-item.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a2/17-lost-item.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a2/17-lost-item.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a2/17-lost-item.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a2/17-lost-item.html).
 
 ## Key sentence / 关键句
 
@@ -62,7 +62,7 @@ liegen lassen 的现在完成时通常说 Ich habe meine Tasche liegen lassen，
 > Guten Tag. Ich habe gestern um fünf Uhr meine Tasche im Bus verloren. Sie ist klein und blau.
 
 - Where did the speaker lose their bag? / 说话的人把包丢在哪里了？
-  <details><summary>Answer / 答案</summary>im Bus / in dem Bus / Bus / der Bus</details>
+  <details><summary>Answer / 答案</summary>im Bus / in dem Bus / Bus</details>
 - Fill the gap / 填空: Ich habe gestern ___ Schlüssel verloren. (mein)
   <details><summary>Answer / 答案</summary>meinen</details>
 - Find the missing word / 补上缺的词: Ich habe meine Tasche im Zug verloren. Wo ist das ___? (Fund…)

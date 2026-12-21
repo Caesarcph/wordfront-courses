@@ -2,7 +2,7 @@
 
 English A2, lesson 23 of 30. Unit: Stories and plans / 经历与打算.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/en/a2/23-tell-life-events.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a2/23-tell-life-events.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a2/23-tell-life-events.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a2/23-tell-life-events.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a2/23-tell-life-events.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a2/23-tell-life-events.html).
 
 ## Key sentence / 关键句
 
@@ -53,7 +53,7 @@ Use I was born in and a year to say when you were born. Use the past simple for 
 > I was born in Japan in 1997. My family moved to Canada in 2005. I finished school in 2015 and then went to college.
 
 - What year did the speaker’s family move to Canada? / 说话者一家是哪一年搬到加拿大的？
-  <details><summary>Answer / 答案</summary>2005 / in 2005</details>
+  <details><summary>Answer / 答案</summary>2005 / in 2005 / two thousand five</details>
 - Fill the gap / 填空: I ___ born in 1997.
   <details><summary>Answer / 答案</summary>was</details>
 - Find the missing word / 补上缺的词: My family ___ to Canada in 2005. (moved / finished)
@@ -66,7 +66,7 @@ Use I was born in and a year to say when you were born. Use the past simple for 
 > I finished college in 2018. My first job was at a small hospital. I started my job at this hotel three years ago.
 
 - Where was the speaker’s first job? / 说话者的第一份工作是在哪里做的？
-  <details><summary>Answer / 答案</summary>at a small hospital / a small hospital / at a hospital / a hospital / hospital</details>
+  <details><summary>Answer / 答案</summary>at a small hospital / a small hospital / at a hospital</details>
 - Fill the gap / 填空: I finished college ___ 2018.
   <details><summary>Answer / 答案</summary>in</details>
 - Find the missing word / 补上缺的词: I started this job three years ___. (ago / born)

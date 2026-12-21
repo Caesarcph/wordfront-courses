@@ -2,7 +2,7 @@
 
 Spanish B1, lesson 9 of 30. Unit: Experiences and feelings / 经历与感受.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/b1/09-react-to-news.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/b1/09-react-to-news.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/b1/09-react-to-news.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/b1/09-react-to-news.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/b1/09-react-to-news.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/b1/09-react-to-news.html).
 
 ## Key sentence / 关键句
 

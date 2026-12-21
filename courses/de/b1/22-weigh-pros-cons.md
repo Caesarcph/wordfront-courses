@@ -2,7 +2,7 @@
 
 German B1, lesson 22 of 30. Unit: Opinions and arguments / 观点与论证.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/b1/22-weigh-pros-cons.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/b1/22-weigh-pros-cons.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/b1/22-weigh-pros-cons.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/b1/22-weigh-pros-cons.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/b1/22-weigh-pros-cons.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/b1/22-weigh-pros-cons.html).
 
 ## Key sentence / 关键句
 
@@ -60,7 +60,7 @@ Use einerseits … andererseits to contrast two sides of an option, such as an a
 > Wir haben eine Wohnung in der Altstadt gefunden. Einerseits ist sie groß und hell, andererseits ist die Miete hoch. Sie kostet 950 Euro im Monat. Trotzdem möchten wir dort wohnen.
 
 - How much is the monthly rent for the flat? / 这套公寓每月的房租是多少？
-  <details><summary>Answer / 答案</summary>950 Euro / 950 Euro im Monat</details>
+  <details><summary>Answer / 答案</summary>950 Euro / 950 Euro im Monat / neunhundertfünfzig Euro</details>
 - Fill the gap / 填空: Einerseits ist die Wohnung groß, ___ ist die Miete hoch. (ander…)
   <details><summary>Answer / 答案</summary>andererseits</details>
 - Find the missing word / 补上缺的词: Wir zahlen jeden Monat 950 Euro ___. (Mie…)
@@ -73,7 +73,7 @@ Use einerseits … andererseits to contrast two sides of an option, such as an a
 > Die neue Stelle im Hotel finde ich interessant. Das Team ist freundlich, aber der Arbeitsweg ist lang. Ich muss mit dem Bus und der U-Bahn fahren. Obwohl ich zweimal umsteigen muss, möchte ich dort arbeiten.
 
 - How many times does the speaker have to change on the way to work? / 说话的人上班途中需要换乘几次？
-  <details><summary>Answer / 答案</summary>zweimal / zweimal umsteigen</details>
+  <details><summary>Answer / 答案</summary>zweimal / zweimal umsteigen / 2</details>
 - Fill the gap / 填空: Ich möchte dort arbeiten, obwohl ich zweimal ___. (muss / umsteigen)
   <details><summary>Answer / 答案</summary>umsteigen muss</details>
 - Find the missing word / 补上缺的词: Der Weg von zu Hause zur Arbeit ist der ___. (Arbeits…)

@@ -2,7 +2,7 @@
 
 German B1, lesson 6 of 30. Unit: Experiences and feelings / 经历与感受.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/b1/06-express-hopes.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/b1/06-express-hopes.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/b1/06-express-hopes.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/b1/06-express-hopes.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/b1/06-express-hopes.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/b1/06-express-hopes.html).
 
 ## Key sentence / 关键句
 
@@ -61,7 +61,7 @@ Use the Konjunktiv II to express a wish: use ich würde gern with an infinitive 
 > Ich würde gern am Meer wohnen, weil ich so gern schwimme. Meine Schwester wohnt schon in Kiel. Ich hoffe, dass ich dort bald eine Stelle als Köchin finde.
 
 - Why would the speaker like to live by the sea? / 说话的人为什么想住在海边？
-  <details><summary>Answer / 答案</summary>weil ich so gern schwimme / Weil ich so gern schwimme. / Weil sie so gern schwimmt. / Sie schwimmt so gern.</details>
+  <details><summary>Answer / 答案</summary>weil ich so gern schwimme / Weil ich so gern schwimme. / Weil sie so gern schwimmt.</details>
 - Fill the gap / 填空: Ich ___ gern am Meer wohnen. (werden, Konjunktiv II)
   <details><summary>Answer / 答案</summary>würde</details>
 - Find the missing word / 补上缺的词: Ein Haus am Meer ist mein großer ___. (Tra…)

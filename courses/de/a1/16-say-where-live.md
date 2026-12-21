@@ -2,7 +2,7 @@
 
 German A1, lesson 16 of 30. Unit: Everyday needs / 日常所需.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a1/16-say-where-live.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a1/16-say-where-live.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a1/16-say-where-live.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a1/16-say-where-live.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a1/16-say-where-live.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a1/16-say-where-live.html).
 
 ## Key sentence / 关键句
 
@@ -74,10 +74,10 @@ To say where you live, use wohnen plus in and the name of the town. The verb fol
 > Meine Mutter wohnt in Graz. Das Haus ist alt und in der Nähe vom Bahnhof.
 
 - What is the house near? / 房子在什么附近？
-  <details><summary>Answer / 答案</summary>Bahnhof / vom Bahnhof / der Bahnhof / in der Nähe vom Bahnhof / am Bahnhof</details>
-- Fill the gap / 填空: Wir ___ in Bern. (wohnen)
+  <details><summary>Answer / 答案</summary>Bahnhof / vom Bahnhof / der Bahnhof</details>
+- Fill the gap / 填空: Wir ___ in Bern. (wohne / wohnen)
   <details><summary>Answer / 答案</summary>wohnen</details>
 - Find the missing word / 补上缺的词: Wir wohnen in einer ___ in Köln, nicht in einem Haus. (Woh…)
   <details><summary>Answer / 答案</summary>Wohnung</details>
 - Say it, then write it / 先说再写: Say that your father lives near the station. / 说你父亲住在火车站附近。
-  <details><summary>Answer / 答案</summary>Mein Vater wohnt in der Nähe vom Bahnhof. / Mein Vater wohnt in der Nähe des Bahnhofs. / Mein Vater wohnt beim Bahnhof. / Mein Vater wohnt am Bahnhof.</details>
+  <details><summary>Answer / 答案</summary>Mein Vater wohnt in der Nähe vom Bahnhof. / Mein Vater wohnt in der Nähe des Bahnhofs. / Mein Vater wohnt beim Bahnhof.</details>

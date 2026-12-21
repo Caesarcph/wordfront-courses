@@ -2,7 +2,7 @@
 
 Spanish A2, lesson 23 of 30. Unit: Stories and plans / 经历与打算.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a2/23-tell-life-events.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a2/23-tell-life-events.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a2/23-tell-life-events.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a2/23-tell-life-events.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a2/23-tell-life-events.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a2/23-tell-life-events.html).
 
 ## Key sentence / 关键句
 
@@ -64,7 +64,7 @@ Use the Spanish simple past (pretérito indefinido) for completed events in your
 > Nací en 1997 en Chile. Estudié medicina en la universidad y me gradué en 2021. Hace dos años me mudé a México.
 
 - What year did the speaker graduate from university? / 说话的人哪一年大学毕业？
-  <details><summary>Answer / 答案</summary>2021 / en 2021</details>
+  <details><summary>Answer / 答案</summary>2021 / en 2021 / dos mil veintiuno</details>
 - Fill the gap / 填空: Nací ___ 1997. (en o hace)
   <details><summary>Answer / 答案</summary>en</details>
 - Find the missing word / 补上缺的词: Hace dos años me ___ a México para vivir allí. (mudé o gradué)
@@ -77,7 +77,7 @@ Use the Spanish simple past (pretérito indefinido) for completed events in your
 > —¿Cuándo empezaste a trabajar aquí? —Encontré un empleo en esta empresa en 2020, pero empecé a trabajar en esta oficina hace tres meses.
 
 - How long ago did the speaker start working in this office? Answer in Spanish. / 说话的人多久以前开始在这间办公室工作？请用西班牙语回答。
-  <details><summary>Answer / 答案</summary>hace tres meses / tres meses</details>
+  <details><summary>Answer / 答案</summary>hace tres meses / tres meses / hace 3 meses</details>
 - Fill the gap / 填空: Empecé a trabajar en esta oficina ___ tres meses. (hace o en)
   <details><summary>Answer / 答案</summary>hace</details>
 - Find the missing word / 补上缺的词: Después de terminar mis estudios, encontré un ___ en una empresa. (empleo o estudio)

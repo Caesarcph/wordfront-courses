@@ -2,7 +2,7 @@
 
 Spanish B1, lesson 13 of 30. Unit: Sorting things out / 解决问题.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/b1/13-job-interview.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/b1/13-job-interview.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/b1/13-job-interview.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/b1/13-job-interview.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/b1/13-job-interview.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/b1/13-job-interview.html).
 
 ## Key sentence / 关键句
 
@@ -65,7 +65,7 @@ Use the present tense of llevar followed by a duration and a gerund to say how l
 —Llevo tres años trabajando en un hotel del centro. Sé atender a los clientes en inglés y en francés.
 
 - How long has the applicant been working at the hotel in the city centre? Answer in Spanish. / 这位求职者在市中心的酒店工作多久了？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>tres años / desde hace tres años / lleva tres años / lleva tres años trabajando en el hotel del centro</details>
+  <details><summary>Answer / 答案</summary>tres años / desde hace tres años / lleva tres años</details>
 - Fill the gap / 填空: Llevo tres años ___ en un hotel. (trabajar o trabajando)
   <details><summary>Answer / 答案</summary>trabajando</details>
 - Find the missing word / 补上缺的词: Tengo dos años de ___ en hoteles. (experiencia o entrevista)
@@ -79,7 +79,7 @@ Use the present tense of llevar followed by a duration and a gerund to say how l
 —Porque quiero trabajar en inglés. Llevo ocho meses organizando reuniones y sé escribir correos electrónicos en inglés.
 
 - Why is the applicant interested in this position? Answer in Spanish. / 这位求职者为什么对这个职位感兴趣？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>porque quiero trabajar en inglés / quiero trabajar en inglés / porque quiere trabajar en inglés / quiere trabajar en inglés / para trabajar en inglés</details>
+  <details><summary>Answer / 答案</summary>porque quiero trabajar en inglés / quiero trabajar en inglés / porque quiere trabajar en inglés</details>
 - Fill the gap / 填空: Sé ___ reuniones en inglés. (organizar u organizando)
   <details><summary>Answer / 答案</summary>organizar</details>
 - Find the missing word / 补上缺的词: Me interesa este ___ porque quiero trabajar en una oficina. (puesto o cliente)

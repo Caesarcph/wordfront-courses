@@ -2,7 +2,7 @@
 
 German A1, lesson 30 of 30 (review / 复习课). Unit: Routines and plans / 生活与计划.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/a1/30-review-trip.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a1/30-review-trip.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a1/30-review-trip.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a1/30-review-trip.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a1/30-review-trip.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a1/30-review-trip.html).
 
 ## Key sentence / 关键句
 
@@ -63,7 +63,7 @@ Talk about the past with the Perfekt: the conjugated form of haben stands in sec
 > Gestern haben wir meinen Freund in Kiel besucht. Wir finden die Stadt sehr schön.
 
 - What do they think of the city? / 他们觉得这座城市怎么样？
-  <details><summary>Answer / 答案</summary>schön / sehr schön / Sie finden die Stadt sehr schön / Sie finden die Stadt schön</details>
+  <details><summary>Answer / 答案</summary>schön / sehr schön / Sie finden die Stadt sehr schön</details>
 - Fill the gap / 填空: Wir haben am Strand ___. (spielen)
   <details><summary>Answer / 答案</summary>gespielt</details>
 - Find the missing word / 补上缺的词: Wir fahren ans Meer. Die ___ ist sehr schön. (Rei…)
@@ -76,10 +76,10 @@ Talk about the past with the Perfekt: the conjugated form of haben stands in sec
 > Am Wochenende wollen wir nach Rostock fahren. Gestern habe ich eine Postkarte vom Strand gekauft.
 
 - What did the speaker buy yesterday? / 说话的人昨天买了什么？
-  <details><summary>Answer / 答案</summary>eine Postkarte / Postkarte / eine Postkarte vom Strand / die Postkarte</details>
+  <details><summary>Answer / 答案</summary>eine Postkarte / Postkarte / eine Postkarte vom Strand</details>
 - Fill the gap / 填空: Gestern ___ ich meine Schwester besucht. (haben)
   <details><summary>Answer / 答案</summary>habe</details>
 - Find the missing word / 补上缺的词: Am Meer spielen die Kinder am ___. (Str…)
   <details><summary>Answer / 答案</summary>Strand</details>
 - Say it, then write it / 先说再写: Say that you visited your friend yesterday. / 说你昨天看望了你的朋友。
-  <details><summary>Answer / 答案</summary>Gestern habe ich meinen Freund besucht. / Ich habe gestern meinen Freund besucht. / Gestern habe ich meine Freundin besucht. / Ich habe gestern meine Freundin besucht.</details>
+  <details><summary>Answer / 答案</summary>Gestern habe ich meinen Freund besucht. / Ich habe gestern meinen Freund besucht. / Gestern habe ich meine Freundin besucht.</details>

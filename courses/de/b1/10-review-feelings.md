@@ -2,7 +2,7 @@
 
 German B1, lesson 10 of 30 (review / 复习课). Unit: Experiences and feelings / 经历与感受.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/de/b1/10-review-feelings.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/b1/10-review-feelings.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/b1/10-review-feelings.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/b1/10-review-feelings.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/b1/10-review-feelings.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/b1/10-review-feelings.html).
 
 ## Key sentence / 关键句
 
@@ -61,8 +61,8 @@ Use sagen, dass … to report what someone said. Use fragen, ob … to report a 
 
 > Ben sagt, dass er samstags nicht mehr arbeiten muss. Wie toll! Er hofft, dass er bald wieder mit uns wandern kann. Er fragt, ob wir am Samstag zum See fahren.
 
-- Ben asks if we’re going somewhere on Saturday. Where? Answer in German. / 本问我们星期六是不是要去什么地方。去哪里？请用德语回答。
-  <details><summary>Answer / 答案</summary>zum See / Zum See / See / dem See</details>
+- Ben asks if we’re going somewhere on Saturday. Where? Answer in German. / 本问我们星期六是否要去哪儿？请用德语写出目的地。
+  <details><summary>Answer / 答案</summary>zum See / Zum See / See</details>
 - Fill the gap / 填空: Ben fragt, ___ wir am Samstag zum See fahren. (dass / ob)
   <details><summary>Answer / 答案</summary>ob</details>
 - Find the missing word / 补上缺的词: Ben hat jetzt jeden Samstag frei. Er muss samstags ___ arbeiten. (nicht m…)
@@ -75,7 +75,7 @@ Use sagen, dass … to report what someone said. Use fragen, ob … to report a 
 > Früher wollte Nora ein Auto kaufen. Inzwischen spart sie für eine Reise nach Japan. Sie sagt, dass sie nächstes Jahr nach Japan fliegen möchte. Was für eine Überraschung! Ich hoffe, dass ich mitkommen kann.
 
 - What is Nora saving up for now? Answer in German. / 诺拉现在为了什么存钱？请用德语回答。
-  <details><summary>Answer / 答案</summary>für eine Reise nach Japan / Für eine Reise nach Japan / eine Reise nach Japan / Eine Reise nach Japan / Reise nach Japan</details>
+  <details><summary>Answer / 答案</summary>für eine Reise nach Japan / Für eine Reise nach Japan / eine Reise nach Japan</details>
 - Fill the gap / 填空: Nora sagt, ___ sie nächstes Jahr nach Japan fliegen möchte. (dass / ob)
   <details><summary>Answer / 答案</summary>dass</details>
 - Find the missing word / 补上缺的词: Nora möchte nächstes Jahr nach Japan fliegen. Sie ___ für die Reise. (spa…)

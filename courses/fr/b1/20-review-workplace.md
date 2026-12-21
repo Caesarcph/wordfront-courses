@@ -2,7 +2,7 @@
 
 French B1, lesson 20 of 30 (review / 复习课). Unit: Sorting things out / 解决问题.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/b1/20-review-workplace.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/b1/20-review-workplace.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/b1/20-review-workplace.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/b1/20-review-workplace.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/b1/20-review-workplace.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/b1/20-review-workplace.html).
 
 ## Key sentence / 关键句
 

@@ -2,7 +2,7 @@
 
 Spanish A2, lesson 25 of 30 (review / 复习课). Unit: Stories and plans / 经历与打算.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a2/25-review-stories.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a2/25-review-stories.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a2/25-review-stories.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a2/25-review-stories.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a2/25-review-stories.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a2/25-review-stories.html).
 
 ## Key sentence / 关键句
 
@@ -76,10 +76,10 @@ Use the imperfect to describe how things were or what you used to do: era (I was
 > Me mudé a México hace dos años. He viajado en avión muchas veces, pero nunca he nadado en el mar.
 
 - How long ago did the speaker move to Mexico? / 说话的人多久以前搬到了墨西哥？
-  <details><summary>Answer / 答案</summary>hace dos años / dos años / hace 2 años / 2 años</details>
+  <details><summary>Answer / 答案</summary>hace dos años / dos años / hace 2 años</details>
 - Fill the gap / 填空: Cuando yo ___ pequeño, vivía cerca del mar. (ser, imperfecto)
   <details><summary>Answer / 答案</summary>era</details>
 - Find the missing word / 补上缺的词: Nunca he viajado en ___. (avión o pelota)
   <details><summary>Answer / 答案</summary>avión</details>
 - Say it, then write it / 先说再写: Say that you used to swim in the lake as a child but have never swum in the sea. / 说你小时候常在湖里游泳，但从来没有在海里游过泳。
-  <details><summary>Answer / 答案</summary>Cuando era pequeña, nadaba en el lago, pero nunca he nadado en el mar. / Cuando era pequeño, nadaba a menudo en el lago, pero nunca he nadado en el mar. / Cuando era pequeño, nadaba en el lago, pero nunca he nadado en el mar. / Cuando era pequeña, nadaba a menudo en el lago, pero nunca he nadado en el mar.</details>
+  <details><summary>Answer / 答案</summary>Cuando era pequeña, nadaba en el lago, pero nunca he nadado en el mar. / Cuando era pequeño, nadaba a menudo en el lago, pero nunca he nadado en el mar. / Cuando era pequeño, nadaba en el lago, pero nunca he nadado en el mar.</details>

@@ -2,7 +2,7 @@
 
 Spanish A2, lesson 27 of 30. Unit: Stories and plans / 经历与打算.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/es/a2/27-explain-reasons.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a2/27-explain-reasons.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a2/27-explain-reasons.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a2/27-explain-reasons.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a2/27-explain-reasons.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a2/27-explain-reasons.html).
 
 ## Key sentence / 关键句
 
@@ -61,7 +61,7 @@ Use «Creo que» or «Me parece que» to introduce your opinion. Use «porque» 
 > —Creo que este barrio es muy agradable. ¿Estás de acuerdo? —No estoy de acuerdo. No me gusta porque hay mucho tráfico.
 
 - Why doesn't the second speaker like the neighborhood? Answer in Spanish. / 第二个人为什么不喜欢这个街区？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>porque hay mucho tráfico / hay mucho tráfico / mucho tráfico / el tráfico</details>
+  <details><summary>Answer / 答案</summary>porque hay mucho tráfico / hay mucho tráfico / mucho tráfico</details>
 - Fill the gap / 填空: No me gusta esta calle ___ es muy ruidosa. (porque o por qué)
   <details><summary>Answer / 答案</summary>porque</details>
 - Find the missing word / 补上缺的词: Hay muchos autobuses en esta calle y hacen mucho ___. (ruido u horario)

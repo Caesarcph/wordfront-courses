@@ -2,7 +2,7 @@
 
 French B1, lesson 29 of 30. Unit: Opinions and arguments / 观点与论证.
 
-[Open this lesson on the site, with audio and answer checking](https://caesarcph.github.io/wordfront-courses/fr/b1/29-write-formal-letter.html). The site also explains it in French, Spanish and German.
+With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/b1/29-write-formal-letter.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/b1/29-write-formal-letter.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/b1/29-write-formal-letter.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/b1/29-write-formal-letter.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/b1/29-write-formal-letter.html).
 
 ## Key sentence / 关键句
 
@@ -79,7 +79,7 @@ Je vous prie d’agréer, Madame, Monsieur, mes salutations distinguées.
 Paul Bernard
 
 - Why did Paul miss Monday’s job interview? / 保罗为什么没能参加星期一的面试？
-  <details><summary>Answer / 答案</summary>Mon train a été annulé / Son train a été annulé / Le train a été annulé / Parce que son train a été annulé</details>
+  <details><summary>Answer / 答案</summary>Mon train a été annulé / Son train a été annulé / Le train a été annulé</details>
 - Fill the gap / 填空: Je vous ___ d’agréer, Madame, Monsieur, mes salutations distinguées.
   <details><summary>Answer / 答案</summary>prie</details>
 - Find the missing word / 补上缺的词: Je n’ai pas pu venir à la réunion. Je vous écris pour expliquer mon ___. (a…)
