@@ -2,7 +2,7 @@
 
 German A1, lesson 3 of 30. Unit: Getting acquainted / 认识彼此.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a1/03-say-origin.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a1/03-say-origin.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a1/03-say-origin.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a1/03-say-origin.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a1/03-say-origin.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/de/a1/03-say-origin), [中文](https://wordfront.ca/learn/from-zh/de/a1/03-say-origin), [Français](https://wordfront.ca/learn/from-fr/de/a1/03-say-origin), [Español](https://wordfront.ca/learn/from-es/de/a1/03-say-origin), [Deutsch](https://wordfront.ca/learn/from-de/de/a1/03-say-origin).
 
 ## Key sentence / 关键句
 

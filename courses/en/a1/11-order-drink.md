@@ -2,7 +2,7 @@
 
 English A1, lesson 11 of 30. Unit: Everyday needs / 日常所需.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/11-order-drink.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/11-order-drink.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/11-order-drink.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/11-order-drink.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/11-order-drink.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/en/a1/11-order-drink), [中文](https://wordfront.ca/learn/from-zh/en/a1/11-order-drink), [Français](https://wordfront.ca/learn/from-fr/en/a1/11-order-drink), [Español](https://wordfront.ca/learn/from-es/en/a1/11-order-drink), [Deutsch](https://wordfront.ca/learn/from-de/en/a1/11-order-drink).
 
 ## Key sentence / 关键句
 

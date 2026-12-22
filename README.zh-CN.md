@@ -4,18 +4,18 @@
 
 四门语言课，免费读、免费听：**法语、英语、西班牙语、德语**，每门从 A1 到 B1 共九十课。这些就是游戏 [Wordfront](https://wordfront.ca) 里的课程，整理成不玩游戏也能学习和复习的样子。
 
-**[在网站上学](https://caesarcph.github.io/wordfront-courses/from-zh/)**：可以听每一句的录音、检查答案、安排复习。也可以直接在 GitHub 上读课文。
+**[在网站上学](https://wordfront.ca/learn/from-zh/)**：可以听每一句的录音、检查答案、安排复习。也可以直接在 GitHub 上读课文。
 
-[![网站首页：四门课四个封面，每门都能播放第一句](.github/images/home-zh.png)](https://caesarcph.github.io/wordfront-courses/from-zh/)
+[![网站首页：四门课四个封面，每门都能播放第一句](.github/images/home-zh.png)](https://wordfront.ca/learn/from-zh/)
 
 | 课程 | 课数 | 在这里读 | 在网站上学 |
 |---|---|---|---|
-| 法语 Français | 90 课，A1 到 B1 | [courses/fr](courses/fr/README.md) | [打开](https://caesarcph.github.io/wordfront-courses/from-zh/fr/) |
-| 英语 English | 90 课，A1 到 B1 | [courses/en](courses/en/README.md) | [打开](https://caesarcph.github.io/wordfront-courses/from-zh/en/) |
-| 西班牙语 Español | 90 课，A1 到 B1 | [courses/es](courses/es/README.md) | [打开](https://caesarcph.github.io/wordfront-courses/from-zh/es/) |
-| 德语 Deutsch | 90 课，A1 到 B1 | [courses/de](courses/de/README.md) | [打开](https://caesarcph.github.io/wordfront-courses/from-zh/de/) |
+| 法语 Français | 90 课，A1 到 B1 | [courses/fr](courses/fr/README.md) | [打开](https://wordfront.ca/learn/from-zh/fr/) |
+| 英语 English | 90 课，A1 到 B1 | [courses/en](courses/en/README.md) | [打开](https://wordfront.ca/learn/from-zh/en/) |
+| 西班牙语 Español | 90 课，A1 到 B1 | [courses/es](courses/es/README.md) | [打开](https://wordfront.ca/learn/from-zh/es/) |
+| 德语 Deutsch | 90 课，A1 到 B1 | [courses/de](courses/de/README.md) | [打开](https://wordfront.ca/learn/from-zh/de/) |
 
-网站有五种语言，各有自己的网址：[English](https://caesarcph.github.io/wordfront-courses/)、[中文](https://caesarcph.github.io/wordfront-courses/from-zh/)、[Français](https://caesarcph.github.io/wordfront-courses/from-fr/)、[Español](https://caesarcph.github.io/wordfront-courses/from-es/)、[Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/)。
+网站有五种语言，各有自己的网址：[English](https://wordfront.ca/learn/)、[中文](https://wordfront.ca/learn/from-zh/)、[Français](https://wordfront.ca/learn/from-fr/)、[Español](https://wordfront.ca/learn/from-es/)、[Deutsch](https://wordfront.ca/learn/from-de/)。
 
 合计 360 课、约 2000 个词、3800 条录音。每一课都有英语、中文、法语、西班牙语、德语五种讲解。这里的 Markdown 文件显示英语和中文，网站上五种都有。
 
@@ -26,13 +26,13 @@
 - **一个语法点**：规则、句型、必要时的表格，以及容易犯的错。
 - **两轮练习**：听一小段话、填空、补上缺的词，再自己说一句、写一句。第二轮把同样的内容换到新的情境里。
 
-[![课文页：关键句逐段拆解，下面是词汇](.github/images/lesson-zh.png)](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a1/02-introduce-name.html)
+[![课文页：关键句逐段拆解，下面是词汇](.github/images/lesson-zh.png)](https://wordfront.ca/learn/from-zh/fr/a1/02-introduce-name)
 
 每五课有一节复习课，把前四课的词和语法放进新句子里再练一遍。
 
 ## 怎么学
 
-这里是简版，理由见[学习方法页](https://caesarcph.github.io/wordfront-courses/from-zh/method.html)：
+这里是简版，理由见[学习方法页](https://wordfront.ca/learn/from-zh/method)：
 
 1. **一周学一组五课。** 四天新课，第五天复习课，第六天补漏，休息一天。一个等级六周，一门课十八周。
 2. **每天二十到三十分钟。** 先做到期的复习，再学新课。每句话先听再看，并大声跟读。
@@ -47,7 +47,7 @@
 |---|---|
 | [`courses/`](courses) | Markdown 课文，一课一个文件。自动生成。 |
 | [`data/`](data) | JSON 课程数据，每门课每个等级一个文件。其他内容都由它生成。 |
-| [`docs/`](docs) | 网站，由 GitHub Pages 提供。自动生成。录音在 `docs/audio/`。 |
+| [`docs/`](docs) | 网站的完整副本，录音在 `docs/audio/`。自动生成。GitHub Pages 上有[镜像](https://caesarcph.github.io/wordfront-courses/)。 |
 | [`docs/downloads/anki/`](docs/downloads/anki) | Anki 词表，每门课每种讲解语言一份。自动生成。 |
 | [`site/`](site) | 网站的样式和脚本。 |
 | [`tools/`](tools) | 构建脚本和界面文字。 |
@@ -64,7 +64,7 @@
 node tools/build.mjs
 ```
 
-它会根据 `data/` 重新生成 `courses/`、`docs/` 里的页面和 Anki 词表。网站和仓库地址在 `tools/site.config.json` 里设置。分享链接时显示的图片由 `tools/share-images.mjs` 生成，需要 Chrome 或 Edge，只有改了标题或设计时才要重跑。`tools/export-from-game.mjs` 用来从游戏源码刷新 `data/` 和录音；游戏源码不公开，所以只有维护者能运行。
+它会根据 `data/` 重新生成 `courses/`、`docs/` 里的页面和 Anki 词表，并写出 `dist/learn/`，也就是 wordfront.ca/learn 上的同一套页面，那里的录音用的是游戏里的文件。网站和仓库地址在 `tools/site.config.json` 里设置。分享链接时显示的图片由 `tools/share-images.mjs` 生成，需要 Chrome 或 Edge，只有改了标题或设计时才要重跑。`tools/export-from-game.mjs` 用来从游戏源码刷新 `data/` 和录音；游戏源码不公开，所以只有维护者能运行。
 
 ## 发现错误？
 

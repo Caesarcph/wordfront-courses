@@ -2,7 +2,7 @@
 
 German B1, lesson 18 of 30. Unit: Sorting things out / 解决问题.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/b1/18-make-polite-request.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/b1/18-make-polite-request.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/b1/18-make-polite-request.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/b1/18-make-polite-request.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/b1/18-make-polite-request.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/de/b1/18-make-polite-request), [中文](https://wordfront.ca/learn/from-zh/de/b1/18-make-polite-request), [Français](https://wordfront.ca/learn/from-fr/de/b1/18-make-polite-request), [Español](https://wordfront.ca/learn/from-es/de/b1/18-make-polite-request), [Deutsch](https://wordfront.ca/learn/from-de/de/b1/18-make-polite-request).
 
 ## Key sentence / 关键句
 

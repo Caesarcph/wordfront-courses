@@ -2,7 +2,7 @@
 
 English A2, lesson 20 of 30 (review / 复习课). Unit: Getting around / 出行与办事.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a2/20-review-services.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a2/20-review-services.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a2/20-review-services.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a2/20-review-services.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a2/20-review-services.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/en/a2/20-review-services), [中文](https://wordfront.ca/learn/from-zh/en/a2/20-review-services), [Français](https://wordfront.ca/learn/from-fr/en/a2/20-review-services), [Español](https://wordfront.ca/learn/from-es/en/a2/20-review-services), [Deutsch](https://wordfront.ca/learn/from-de/en/a2/20-review-services).
 
 ## Key sentence / 关键句
 

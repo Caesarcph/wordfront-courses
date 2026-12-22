@@ -2,7 +2,7 @@
 
 English B1, lesson 17 of 30. Unit: Sorting things out / 解决问题.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/b1/17-suggest-solution.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/b1/17-suggest-solution.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/b1/17-suggest-solution.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/b1/17-suggest-solution.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/b1/17-suggest-solution.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/en/b1/17-suggest-solution), [中文](https://wordfront.ca/learn/from-zh/en/b1/17-suggest-solution), [Français](https://wordfront.ca/learn/from-fr/en/b1/17-suggest-solution), [Español](https://wordfront.ca/learn/from-es/en/b1/17-suggest-solution), [Deutsch](https://wordfront.ca/learn/from-de/en/b1/17-suggest-solution).
 
 ## Key sentence / 关键句
 

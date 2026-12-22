@@ -2,7 +2,7 @@
 
 French A1, lesson 16 of 30. Unit: Everyday needs / 日常所需.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a1/16-say-where-live.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a1/16-say-where-live.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a1/16-say-where-live.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a1/16-say-where-live.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a1/16-say-where-live.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/fr/a1/16-say-where-live), [中文](https://wordfront.ca/learn/from-zh/fr/a1/16-say-where-live), [Français](https://wordfront.ca/learn/from-fr/fr/a1/16-say-where-live), [Español](https://wordfront.ca/learn/from-es/fr/a1/16-say-where-live), [Deutsch](https://wordfront.ca/learn/from-de/fr/a1/16-say-where-live).
 
 ## Key sentence / 关键句
 

@@ -2,7 +2,7 @@
 
 German A2, lesson 11 of 30. Unit: Getting around / 出行与办事.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a2/11-buy-train-ticket.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a2/11-buy-train-ticket.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a2/11-buy-train-ticket.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a2/11-buy-train-ticket.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a2/11-buy-train-ticket.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/de/a2/11-buy-train-ticket), [中文](https://wordfront.ca/learn/from-zh/de/a2/11-buy-train-ticket), [Français](https://wordfront.ca/learn/from-fr/de/a2/11-buy-train-ticket), [Español](https://wordfront.ca/learn/from-es/de/a2/11-buy-train-ticket), [Deutsch](https://wordfront.ca/learn/from-de/de/a2/11-buy-train-ticket).
 
 ## Key sentence / 关键句
 

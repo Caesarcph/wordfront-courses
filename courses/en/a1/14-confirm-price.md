@@ -2,7 +2,7 @@
 
 English A1, lesson 14 of 30. Unit: Everyday needs / 日常所需.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/14-confirm-price.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/14-confirm-price.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/14-confirm-price.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/14-confirm-price.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/14-confirm-price.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/en/a1/14-confirm-price), [中文](https://wordfront.ca/learn/from-zh/en/a1/14-confirm-price), [Français](https://wordfront.ca/learn/from-fr/en/a1/14-confirm-price), [Español](https://wordfront.ca/learn/from-es/en/a1/14-confirm-price), [Deutsch](https://wordfront.ca/learn/from-de/en/a1/14-confirm-price).
 
 ## Key sentence / 关键句
 

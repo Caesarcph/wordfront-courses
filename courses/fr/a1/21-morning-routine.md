@@ -2,7 +2,7 @@
 
 French A1, lesson 21 of 30. Unit: Routines and plans / 生活与计划.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a1/21-morning-routine.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a1/21-morning-routine.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a1/21-morning-routine.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a1/21-morning-routine.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a1/21-morning-routine.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/fr/a1/21-morning-routine), [中文](https://wordfront.ca/learn/from-zh/fr/a1/21-morning-routine), [Français](https://wordfront.ca/learn/from-fr/fr/a1/21-morning-routine), [Español](https://wordfront.ca/learn/from-es/fr/a1/21-morning-routine), [Deutsch](https://wordfront.ca/learn/from-de/fr/a1/21-morning-routine).
 
 ## Key sentence / 关键句
 

@@ -2,7 +2,7 @@
 
 French B1, lesson 11 of 30. Unit: Sorting things out / 解决问题.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/b1/11-make-complaint.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/b1/11-make-complaint.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/b1/11-make-complaint.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/b1/11-make-complaint.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/b1/11-make-complaint.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/fr/b1/11-make-complaint), [中文](https://wordfront.ca/learn/from-zh/fr/b1/11-make-complaint), [Français](https://wordfront.ca/learn/from-fr/fr/b1/11-make-complaint), [Español](https://wordfront.ca/learn/from-es/fr/b1/11-make-complaint), [Deutsch](https://wordfront.ca/learn/from-de/fr/b1/11-make-complaint).
 
 ## Key sentence / 关键句
 

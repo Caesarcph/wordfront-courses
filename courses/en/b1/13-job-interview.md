@@ -2,7 +2,7 @@
 
 English B1, lesson 13 of 30. Unit: Sorting things out / 解决问题.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/b1/13-job-interview.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/b1/13-job-interview.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/b1/13-job-interview.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/b1/13-job-interview.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/b1/13-job-interview.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/en/b1/13-job-interview), [中文](https://wordfront.ca/learn/from-zh/en/b1/13-job-interview), [Français](https://wordfront.ca/learn/from-fr/en/b1/13-job-interview), [Español](https://wordfront.ca/learn/from-es/en/b1/13-job-interview), [Deutsch](https://wordfront.ca/learn/from-de/en/b1/13-job-interview).
 
 ## Key sentence / 关键句
 

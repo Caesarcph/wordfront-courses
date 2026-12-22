@@ -2,7 +2,7 @@
 
 German A2, lesson 16 of 30. Unit: Getting around / 出行与办事.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a2/16-make-phone-call.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a2/16-make-phone-call.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a2/16-make-phone-call.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a2/16-make-phone-call.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a2/16-make-phone-call.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/de/a2/16-make-phone-call), [中文](https://wordfront.ca/learn/from-zh/de/a2/16-make-phone-call), [Français](https://wordfront.ca/learn/from-fr/de/a2/16-make-phone-call), [Español](https://wordfront.ca/learn/from-es/de/a2/16-make-phone-call), [Deutsch](https://wordfront.ca/learn/from-de/de/a2/16-make-phone-call).
 
 ## Key sentence / 关键句
 

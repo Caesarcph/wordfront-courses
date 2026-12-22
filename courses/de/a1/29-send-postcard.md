@@ -2,7 +2,7 @@
 
 German A1, lesson 29 of 30. Unit: Routines and plans / 生活与计划.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a1/29-send-postcard.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a1/29-send-postcard.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a1/29-send-postcard.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a1/29-send-postcard.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a1/29-send-postcard.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/de/a1/29-send-postcard), [中文](https://wordfront.ca/learn/from-zh/de/a1/29-send-postcard), [Français](https://wordfront.ca/learn/from-fr/de/a1/29-send-postcard), [Español](https://wordfront.ca/learn/from-es/de/a1/29-send-postcard), [Deutsch](https://wordfront.ca/learn/from-de/de/a1/29-send-postcard).
 
 ## Key sentence / 关键句
 

@@ -2,7 +2,7 @@
 
 Spanish A2, lesson 1 of 30. Unit: People and places / 人与地方.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a2/01-describe-person.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a2/01-describe-person.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a2/01-describe-person.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a2/01-describe-person.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a2/01-describe-person.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/es/a2/01-describe-person), [中文](https://wordfront.ca/learn/from-zh/es/a2/01-describe-person), [Français](https://wordfront.ca/learn/from-fr/es/a2/01-describe-person), [Español](https://wordfront.ca/learn/from-es/es/a2/01-describe-person), [Deutsch](https://wordfront.ca/learn/from-de/es/a2/01-describe-person).
 
 ## Key sentence / 关键句
 

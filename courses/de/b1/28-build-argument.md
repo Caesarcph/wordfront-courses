@@ -2,7 +2,7 @@
 
 German B1, lesson 28 of 30. Unit: Opinions and arguments / 观点与论证.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/b1/28-build-argument.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/b1/28-build-argument.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/b1/28-build-argument.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/b1/28-build-argument.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/b1/28-build-argument.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/de/b1/28-build-argument), [中文](https://wordfront.ca/learn/from-zh/de/b1/28-build-argument), [Français](https://wordfront.ca/learn/from-fr/de/b1/28-build-argument), [Español](https://wordfront.ca/learn/from-es/de/b1/28-build-argument), [Deutsch](https://wordfront.ca/learn/from-de/de/b1/28-build-argument).
 
 ## Key sentence / 关键句
 

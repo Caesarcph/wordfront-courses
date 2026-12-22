@@ -2,7 +2,7 @@
 
 Spanish A1, lesson 22 of 30. Unit: Routines and plans / 生活与计划.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a1/22-read-schedule.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a1/22-read-schedule.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a1/22-read-schedule.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a1/22-read-schedule.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a1/22-read-schedule.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/es/a1/22-read-schedule), [中文](https://wordfront.ca/learn/from-zh/es/a1/22-read-schedule), [Français](https://wordfront.ca/learn/from-fr/es/a1/22-read-schedule), [Español](https://wordfront.ca/learn/from-es/es/a1/22-read-schedule), [Deutsch](https://wordfront.ca/learn/from-de/es/a1/22-read-schedule).
 
 ## Key sentence / 关键句
 

@@ -2,7 +2,7 @@
 
 Spanish A2, lesson 22 of 30. Unit: Stories and plans / 经历与打算.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a2/22-describe-childhood.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a2/22-describe-childhood.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a2/22-describe-childhood.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a2/22-describe-childhood.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a2/22-describe-childhood.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/es/a2/22-describe-childhood), [中文](https://wordfront.ca/learn/from-zh/es/a2/22-describe-childhood), [Français](https://wordfront.ca/learn/from-fr/es/a2/22-describe-childhood), [Español](https://wordfront.ca/learn/from-es/es/a2/22-describe-childhood), [Deutsch](https://wordfront.ca/learn/from-de/es/a2/22-describe-childhood).
 
 ## Key sentence / 关键句
 

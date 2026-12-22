@@ -1,5 +1,8 @@
-// Builds everything a reader sees from data/: the website in docs/, the Markdown lessons in courses/
-// and the Anki word lists. Needs Node 20 or later and nothing else.
+// Builds everything a reader sees from data/: the website, the Markdown lessons in courses/ and the Anki word
+// lists. Needs Node 20 or later and nothing else. The website is written twice from the same pages:
+//   docs/        the mirror on GitHub Pages, complete with its recordings;
+//   dist/learn/  the site at wordfront.ca/learn, where addresses have no .html and the recordings are the game's own.
+// Both name wordfront.ca/learn as the address of every page, so that a search engine counts them as one site.
 //   node tools/build.mjs
 import {mkdir, writeFile, readFile, readdir, rm} from 'node:fs/promises';
 import {existsSync} from 'node:fs';
@@ -12,6 +15,12 @@ const config = JSON.parse(await readFile(path.join(root, 'tools/site.config.json
 const LEVELS = ['a1', 'a2', 'b1'];
 const ORDER = ['fr', 'en', 'es', 'de'];
 const out = (...p) => path.join(root, 'docs', ...p);
+const main = (...p) => path.join(root, 'dist/learn', ...p);
+// A page's public address: no index.html, no .html.
+const tidy = at => at.replace(/(^|\/)index\.html(?=$|[?#])/, '$1').replace(/\.html(?=$|[?#])/, '');
+const forMain = html => html
+  .replace(/ (href|data-href)="(?!https?:|mailto:|#)([^"]*)"/g, (_, name, href) => ` ${name}="${tidy(href).replace(/^(?=#|$)/, './')}"`)
+  .replace(/ data-src="[./]*audio\//g, ' data-src="/assets/runtime/audio/speech/');
 
 const data = {};
 for (const c of ORDER) {
@@ -51,7 +60,7 @@ function shell({title, description, r, course, level, main, page, at}) {
   // `at` is the page's address inside a language; the page for a missing address has none.
   const s = shared(r), here = at ?? '';
   const languages = UI.map(u => `<a href="${s}${DIR[u]}${here || 'index.html'}" lang="${u}" hreflang="${u}"${u === L ? ' aria-current="true"' : ''}>${UI_NAMES[u]}</a>`).join('');
-  const url = u => `${config.siteUrl}/${DIR[u]}${here.replace(/(^|\/)index\.html$/, '$1')}`;
+  const url = u => `${config.siteUrl}/${DIR[u]}${tidy(here)}`;
   const head = at === undefined ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${url(L)}">
 ${UI.map(u => `<link rel="alternate" hreflang="${u}" href="${url(u)}">`).join('\n')}
 <link rel="alternate" hreflang="x-default" href="${url('en')}">
@@ -94,7 +103,7 @@ ${main}
 </main>
 <footer class="foot">
   <p>${ml(T.licence)} ${ml(T.voiceNote)}</p>
-  <p><a href="${esc(config.repoUrl)}/issues/new">${ml(T.report)}</a> <a href="${esc(config.repoUrl)}">${ml(T.source)}</a> <a href="${esc(gameUrl())}">${ml(T.playGame)}</a></p>
+  <p><a href="${esc(config.repoUrl)}/issues/new">${ml(T.report)}</a> <a href="${esc(config.repoUrl)}">${ml(T.source)}</a> <a href="${esc(config.gameUrl)}/apps/web/legal/privacy?lang=${L}">${ml(T.privacy)}</a> <a href="${esc(gameUrl())}">${ml(T.playGame)}</a></p>
 </footer>
 <script src="${s}assets/site.js" defer></script>
 </body>
@@ -274,7 +283,7 @@ const cellMd = t => String(t).replace(/\|/g, '\\|').replace(/\n/g, ' ');
 const either2 = x => typeof x === 'string' ? x : `${x.en} / ${x['zh-CN']}`;
 function lessonMd(c, v, l) {
   const g = l.grammar;
-  const site = u => `${config.siteUrl}/${DIR[u]}${c}/${v}/${slug(l)}.html`;
+  const site = u => `${config.siteUrl}/${DIR[u]}${c}/${v}/${slug(l)}`;
   const q = (stem, answers) => `- ${stem}\n  <details><summary>Answer / 答案</summary>${shown(answers).join(' / ')}</details>`;
   return `# ${l.title.en} / ${l.title['zh-CN']}
 
@@ -382,22 +391,24 @@ async function sweep(dir, skip = []) {
 
 const missing = new Set(), urls = [];
 for (L of UI) {
-  const page = async (at, html) => { urls.push(DIR[L] + at.replace(/(^|\/)index\.html$/, '$1')); await emit(out(DIR[L] + at), html); };
+  const page = async (at, html) => { urls.push(DIR[L] + tidy(at)); await emit(out(DIR[L] + at), html); await emit(main(DIR[L] + at), forMain(html)); };
   await page('index.html', homePage());
   await page('method.html', methodPage());
   for (const c of ORDER) {
     const all = LEVELS.flatMap(v => data[c][v].map(l => ({v, l})));
     await page(`${c}/index.html`, coursePage(c));
     for (const [i, {v, l}] of all.entries()) await page(`${c}/${v}/${slug(l)}.html`, lessonPage(c, v, l, all, i));
-    await emit(out('downloads/anki', `wordfront-${c}-${L}.tsv`), ankiTsv(c, L));
+    for (const to of [out, main]) await emit(to('downloads/anki', `wordfront-${c}-${L}.tsv`), ankiTsv(c, L));
   }
 }
 L = 'en';
-await emit(out('404.html'), shell({title: 'Page not found | Wordfront Courses', description: 'Page not found.', r: config.basePath, page: 'missing',
-  main: `<section class="prose"><h1>${ml(T.notFound)}</h1><p><a href="${config.basePath}index.html">${ml(T.courses)}</a></p></section>`}));
+const lost = base => shell({title: 'Page not found | Wordfront Courses', description: 'Page not found.', r: base, page: 'missing',
+  main: `<section class="prose"><h1>${ml(T.notFound)}</h1><p><a href="${base}index.html">${ml(T.courses)}</a></p></section>`});
+await emit(out('404.html'), lost(config.mirrorBase));
+await emit(main('404.html'), forMain(lost('/learn/')));
 await emit(out('.nojekyll'), '');
-for (const f of ['site.css', 'site.js', 'icon.svg']) await emit(out('assets', f), await readFile(path.join(root, 'site', f)));
-for (const c of ['home', ...ORDER]) for (const u of UI) await emit(out('assets/share', `${c}-${u}.png`), await readFile(path.join(root, 'site/share', `${c}-${u}.png`)));
+for (const to of [out, main]) for (const f of ['site.css', 'site.js', 'icon.svg']) await emit(to('assets', f), await readFile(path.join(root, 'site', f)));
+for (const to of [out, main]) for (const c of ['home', ...ORDER]) for (const u of UI) await emit(to('assets/share', `${c}-${u}.png`), await readFile(path.join(root, 'site/share', `${c}-${u}.png`)));
 for (const c of ORDER) {
   await emit(path.join(root, 'courses', c, 'README.md'), courseMd(c));
   for (const v of LEVELS) for (const l of data[c][v]) {
@@ -405,10 +416,10 @@ for (const c of ORDER) {
     for (const a of [l.sentence.audio, ...l.words.map(w => w.audio), ...l.grammar.examples.map(e => e.audio), ...l.practice.map(p => p.audio)]) if (!a || !existsSync(out(a))) missing.add(a);
   }
 }
-await emit(out('sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${config.siteUrl}/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
-await emit(out('robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${config.siteUrl}/sitemap.xml\n`);
+await emit(main('sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${config.siteUrl}/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 await Promise.all(jobs);
 if (missing.size) throw new Error(`${missing.size} recordings are missing from docs/audio`);
 await sweep(out(), ['audio', 'CNAME']);
+await sweep(main());
 await sweep(path.join(root, 'courses'));
 console.log(`${urls.length} pages in ${UI.length} languages, every recording present`);

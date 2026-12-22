@@ -2,7 +2,7 @@
 
 Spanish A2, lesson 4 of 30. Unit: People and places / 人与地方.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a2/04-describe-work-study.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a2/04-describe-work-study.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a2/04-describe-work-study.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a2/04-describe-work-study.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a2/04-describe-work-study.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/es/a2/04-describe-work-study), [中文](https://wordfront.ca/learn/from-zh/es/a2/04-describe-work-study), [Français](https://wordfront.ca/learn/from-fr/es/a2/04-describe-work-study), [Español](https://wordfront.ca/learn/from-es/es/a2/04-describe-work-study), [Deutsch](https://wordfront.ca/learn/from-de/es/a2/04-describe-work-study).
 
 ## Key sentence / 关键句
 

@@ -1,6 +1,6 @@
 {
-  "siteUrl": "https://caesarcph.github.io/wordfront-courses",
-  "basePath": "/wordfront-courses/",
+  "siteUrl": "https://wordfront.ca/learn",
+  "mirrorBase": "/wordfront-courses/",
   "repoUrl": "https://github.com/Caesarcph/wordfront-courses",
   "gameUrl": "https://wordfront.ca"
 }

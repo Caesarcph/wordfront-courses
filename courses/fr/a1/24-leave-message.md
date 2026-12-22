@@ -2,7 +2,7 @@
 
 French A1, lesson 24 of 30. Unit: Routines and plans / 生活与计划.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a1/24-leave-message.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a1/24-leave-message.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a1/24-leave-message.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a1/24-leave-message.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a1/24-leave-message.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/fr/a1/24-leave-message), [中文](https://wordfront.ca/learn/from-zh/fr/a1/24-leave-message), [Français](https://wordfront.ca/learn/from-fr/fr/a1/24-leave-message), [Español](https://wordfront.ca/learn/from-es/fr/a1/24-leave-message), [Deutsch](https://wordfront.ca/learn/from-de/fr/a1/24-leave-message).
 
 ## Key sentence / 关键句
 

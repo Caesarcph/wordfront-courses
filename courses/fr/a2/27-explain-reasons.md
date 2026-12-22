@@ -2,7 +2,7 @@
 
 French A2, lesson 27 of 30. Unit: Stories and plans / 经历与打算.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a2/27-explain-reasons.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a2/27-explain-reasons.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a2/27-explain-reasons.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a2/27-explain-reasons.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a2/27-explain-reasons.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/fr/a2/27-explain-reasons), [中文](https://wordfront.ca/learn/from-zh/fr/a2/27-explain-reasons), [Français](https://wordfront.ca/learn/from-fr/fr/a2/27-explain-reasons), [Español](https://wordfront.ca/learn/from-es/fr/a2/27-explain-reasons), [Deutsch](https://wordfront.ca/learn/from-de/fr/a2/27-explain-reasons).
 
 ## Key sentence / 关键句
 

@@ -2,7 +2,7 @@
 
 French A1, lesson 6 of 30. Unit: Getting acquainted / 认识彼此.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a1/06-ask-name-wellbeing.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a1/06-ask-name-wellbeing.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a1/06-ask-name-wellbeing.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a1/06-ask-name-wellbeing.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a1/06-ask-name-wellbeing.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/fr/a1/06-ask-name-wellbeing), [中文](https://wordfront.ca/learn/from-zh/fr/a1/06-ask-name-wellbeing), [Français](https://wordfront.ca/learn/from-fr/fr/a1/06-ask-name-wellbeing), [Español](https://wordfront.ca/learn/from-es/fr/a1/06-ask-name-wellbeing), [Deutsch](https://wordfront.ca/learn/from-de/fr/a1/06-ask-name-wellbeing).
 
 ## Key sentence / 关键句
 

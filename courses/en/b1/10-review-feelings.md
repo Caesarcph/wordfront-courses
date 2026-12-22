@@ -2,7 +2,7 @@
 
 English B1, lesson 10 of 30 (review / 复习课). Unit: Experiences and feelings / 经历与感受.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/b1/10-review-feelings.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/b1/10-review-feelings.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/b1/10-review-feelings.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/b1/10-review-feelings.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/b1/10-review-feelings.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/en/b1/10-review-feelings), [中文](https://wordfront.ca/learn/from-zh/en/b1/10-review-feelings), [Français](https://wordfront.ca/learn/from-fr/en/b1/10-review-feelings), [Español](https://wordfront.ca/learn/from-es/en/b1/10-review-feelings), [Deutsch](https://wordfront.ca/learn/from-de/en/b1/10-review-feelings).
 
 ## Key sentence / 关键句
 

@@ -2,7 +2,7 @@
 
 English A1, lesson 4 of 30. Unit: Getting acquainted / 认识彼此.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/04-speak-languages.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/04-speak-languages.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/04-speak-languages.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/04-speak-languages.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/04-speak-languages.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/en/a1/04-speak-languages), [中文](https://wordfront.ca/learn/from-zh/en/a1/04-speak-languages), [Français](https://wordfront.ca/learn/from-fr/en/a1/04-speak-languages), [Español](https://wordfront.ca/learn/from-es/en/a1/04-speak-languages), [Deutsch](https://wordfront.ca/learn/from-de/en/a1/04-speak-languages).
 
 ## Key sentence / 关键句
 

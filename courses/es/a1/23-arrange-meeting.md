@@ -2,7 +2,7 @@
 
 Spanish A1, lesson 23 of 30. Unit: Routines and plans / 生活与计划.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a1/23-arrange-meeting.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a1/23-arrange-meeting.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a1/23-arrange-meeting.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a1/23-arrange-meeting.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a1/23-arrange-meeting.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/es/a1/23-arrange-meeting), [中文](https://wordfront.ca/learn/from-zh/es/a1/23-arrange-meeting), [Français](https://wordfront.ca/learn/from-fr/es/a1/23-arrange-meeting), [Español](https://wordfront.ca/learn/from-es/es/a1/23-arrange-meeting), [Deutsch](https://wordfront.ca/learn/from-de/es/a1/23-arrange-meeting).
 
 ## Key sentence / 关键句
 

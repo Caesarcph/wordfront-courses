@@ -2,7 +2,7 @@
 
 English A2, lesson 25 of 30 (review / 复习课). Unit: Stories and plans / 经历与打算.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a2/25-review-stories.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a2/25-review-stories.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a2/25-review-stories.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a2/25-review-stories.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a2/25-review-stories.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/en/a2/25-review-stories), [中文](https://wordfront.ca/learn/from-zh/en/a2/25-review-stories), [Français](https://wordfront.ca/learn/from-fr/en/a2/25-review-stories), [Español](https://wordfront.ca/learn/from-es/en/a2/25-review-stories), [Deutsch](https://wordfront.ca/learn/from-de/en/a2/25-review-stories).
 
 ## Key sentence / 关键句
 

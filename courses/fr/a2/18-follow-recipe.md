@@ -2,7 +2,7 @@
 
 French A2, lesson 18 of 30. Unit: Getting around / 出行与办事.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a2/18-follow-recipe.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a2/18-follow-recipe.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a2/18-follow-recipe.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a2/18-follow-recipe.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a2/18-follow-recipe.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/fr/a2/18-follow-recipe), [中文](https://wordfront.ca/learn/from-zh/fr/a2/18-follow-recipe), [Français](https://wordfront.ca/learn/from-fr/fr/a2/18-follow-recipe), [Español](https://wordfront.ca/learn/from-es/fr/a2/18-follow-recipe), [Deutsch](https://wordfront.ca/learn/from-de/fr/a2/18-follow-recipe).
 
 ## Key sentence / 关键句
 

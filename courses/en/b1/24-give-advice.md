@@ -2,7 +2,7 @@
 
 English B1, lesson 24 of 30. Unit: Opinions and arguments / 观点与论证.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/b1/24-give-advice.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/b1/24-give-advice.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/b1/24-give-advice.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/b1/24-give-advice.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/b1/24-give-advice.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/en/b1/24-give-advice), [中文](https://wordfront.ca/learn/from-zh/en/b1/24-give-advice), [Français](https://wordfront.ca/learn/from-fr/en/b1/24-give-advice), [Español](https://wordfront.ca/learn/from-es/en/b1/24-give-advice), [Deutsch](https://wordfront.ca/learn/from-de/en/b1/24-give-advice).
 
 ## Key sentence / 关键句
 

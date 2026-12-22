@@ -2,7 +2,7 @@
 
 English A2, lesson 13 of 30. Unit: Getting around / 出行与办事.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a2/13-book-room.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a2/13-book-room.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a2/13-book-room.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a2/13-book-room.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a2/13-book-room.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/en/a2/13-book-room), [中文](https://wordfront.ca/learn/from-zh/en/a2/13-book-room), [Français](https://wordfront.ca/learn/from-fr/en/a2/13-book-room), [Español](https://wordfront.ca/learn/from-es/en/a2/13-book-room), [Deutsch](https://wordfront.ca/learn/from-de/en/a2/13-book-room).
 
 ## Key sentence / 关键句
 

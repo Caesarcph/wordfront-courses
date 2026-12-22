@@ -2,7 +2,7 @@
 
 English A1, lesson 28 of 30. Unit: Routines and plans / 生活与计划.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/28-simple-opinion.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/28-simple-opinion.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/28-simple-opinion.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/28-simple-opinion.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/28-simple-opinion.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/en/a1/28-simple-opinion), [中文](https://wordfront.ca/learn/from-zh/en/a1/28-simple-opinion), [Français](https://wordfront.ca/learn/from-fr/en/a1/28-simple-opinion), [Español](https://wordfront.ca/learn/from-es/en/a1/28-simple-opinion), [Deutsch](https://wordfront.ca/learn/from-de/en/a1/28-simple-opinion).
 
 ## Key sentence / 关键句
 

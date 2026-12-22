@@ -2,7 +2,7 @@
 
 English B1, lesson 7 of 30. Unit: Experiences and feelings / 经历与感受.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/b1/07-talk-about-change.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/b1/07-talk-about-change.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/b1/07-talk-about-change.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/b1/07-talk-about-change.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/b1/07-talk-about-change.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/en/b1/07-talk-about-change), [中文](https://wordfront.ca/learn/from-zh/en/b1/07-talk-about-change), [Français](https://wordfront.ca/learn/from-fr/en/b1/07-talk-about-change), [Español](https://wordfront.ca/learn/from-es/en/b1/07-talk-about-change), [Deutsch](https://wordfront.ca/learn/from-de/en/b1/07-talk-about-change).
 
 ## Key sentence / 关键句
 

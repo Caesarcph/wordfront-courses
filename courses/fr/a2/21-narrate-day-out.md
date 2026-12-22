@@ -2,7 +2,7 @@
 
 French A2, lesson 21 of 30. Unit: Stories and plans / 经历与打算.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a2/21-narrate-day-out.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a2/21-narrate-day-out.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a2/21-narrate-day-out.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a2/21-narrate-day-out.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a2/21-narrate-day-out.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/fr/a2/21-narrate-day-out), [中文](https://wordfront.ca/learn/from-zh/fr/a2/21-narrate-day-out), [Français](https://wordfront.ca/learn/from-fr/fr/a2/21-narrate-day-out), [Español](https://wordfront.ca/learn/from-es/fr/a2/21-narrate-day-out), [Deutsch](https://wordfront.ca/learn/from-de/fr/a2/21-narrate-day-out).
 
 ## Key sentence / 关键句
 

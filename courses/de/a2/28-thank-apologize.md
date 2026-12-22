@@ -2,7 +2,7 @@
 
 German A2, lesson 28 of 30. Unit: Stories and plans / 经历与打算.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a2/28-thank-apologize.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a2/28-thank-apologize.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a2/28-thank-apologize.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a2/28-thank-apologize.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a2/28-thank-apologize.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/de/a2/28-thank-apologize), [中文](https://wordfront.ca/learn/from-zh/de/a2/28-thank-apologize), [Français](https://wordfront.ca/learn/from-fr/de/a2/28-thank-apologize), [Español](https://wordfront.ca/learn/from-es/de/a2/28-thank-apologize), [Deutsch](https://wordfront.ca/learn/from-de/de/a2/28-thank-apologize).
 
 ## Key sentence / 关键句
 

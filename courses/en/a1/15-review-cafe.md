@@ -2,7 +2,7 @@
 
 English A1, lesson 15 of 30 (review / 复习课). Unit: Everyday needs / 日常所需.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/15-review-cafe.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/15-review-cafe.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/15-review-cafe.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/15-review-cafe.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/15-review-cafe.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/en/a1/15-review-cafe), [中文](https://wordfront.ca/learn/from-zh/en/a1/15-review-cafe), [Français](https://wordfront.ca/learn/from-fr/en/a1/15-review-cafe), [Español](https://wordfront.ca/learn/from-es/en/a1/15-review-cafe), [Deutsch](https://wordfront.ca/learn/from-de/en/a1/15-review-cafe).
 
 ## Key sentence / 关键句
 

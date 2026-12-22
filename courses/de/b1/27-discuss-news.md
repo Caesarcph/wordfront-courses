@@ -2,7 +2,7 @@
 
 German B1, lesson 27 of 30. Unit: Opinions and arguments / 观点与论证.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/b1/27-discuss-news.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/b1/27-discuss-news.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/b1/27-discuss-news.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/b1/27-discuss-news.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/b1/27-discuss-news.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/de/b1/27-discuss-news), [中文](https://wordfront.ca/learn/from-zh/de/b1/27-discuss-news), [Français](https://wordfront.ca/learn/from-fr/de/b1/27-discuss-news), [Español](https://wordfront.ca/learn/from-es/de/b1/27-discuss-news), [Deutsch](https://wordfront.ca/learn/from-de/de/b1/27-discuss-news).
 
 ## Key sentence / 关键句
 

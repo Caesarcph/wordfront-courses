@@ -97,6 +97,7 @@ export const T = {
   isLearned: s('Done, and reviewed five times. This one has stuck.', '已学完，并复习满五次。', 'Terminée et revue cinq fois. Celle-ci est acquise.', 'Hecha y repasada cinco veces. Esta ya se queda.', 'Erledigt und fünfmal wiederholt. Die sitzt.'),
   plural: s('pl.', '复数', 'pl.', 'pl.', 'Pl.'),
   notSaved: s('This browser is not letting the site save anything, so progress will be lost when you leave the page.', '这个浏览器不允许网站保存数据，离开页面后进度会丢失。', 'Ce navigateur empêche le site d’enregistrer quoi que ce soit : la progression sera perdue en quittant la page.', 'Este navegador no deja que el sitio guarde nada, así que el progreso se perderá al salir de la página.', 'Dieser Browser lässt die Seite nichts speichern, der Fortschritt geht beim Verlassen der Seite verloren.'),
+  privacy: s('Privacy', '隐私', 'Confidentialité', 'Privacidad', 'Datenschutz'),
   siteNav: s('Site', '本站', 'Site', 'Sitio', 'Website'),
   lessonsNav: s('Previous and next lesson', '上一课和下一课', 'Leçon précédente et suivante', 'Lección anterior y siguiente', 'Vorherige und nächste Lektion'),
   offer: s('This page is also available in English.', '这一页有中文版。', 'Cette page existe aussi en français.', 'Esta página también está en español.', 'Diese Seite gibt es auch auf Deutsch.'),

@@ -2,7 +2,7 @@
 
 German B1, lesson 4 of 30. Unit: Experiences and feelings / 经历与感受.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/b1/04-summarize-story.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/b1/04-summarize-story.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/b1/04-summarize-story.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/b1/04-summarize-story.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/b1/04-summarize-story.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/de/b1/04-summarize-story), [中文](https://wordfront.ca/learn/from-zh/de/b1/04-summarize-story), [Français](https://wordfront.ca/learn/from-fr/de/b1/04-summarize-story), [Español](https://wordfront.ca/learn/from-es/de/b1/04-summarize-story), [Deutsch](https://wordfront.ca/learn/from-de/de/b1/04-summarize-story).
 
 ## Key sentence / 关键句
 

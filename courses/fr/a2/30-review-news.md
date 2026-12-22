@@ -2,7 +2,7 @@
 
 French A2, lesson 30 of 30 (review / 复习课). Unit: Stories and plans / 经历与打算.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a2/30-review-news.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a2/30-review-news.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a2/30-review-news.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a2/30-review-news.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a2/30-review-news.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/fr/a2/30-review-news), [中文](https://wordfront.ca/learn/from-zh/fr/a2/30-review-news), [Français](https://wordfront.ca/learn/from-fr/fr/a2/30-review-news), [Español](https://wordfront.ca/learn/from-es/fr/a2/30-review-news), [Deutsch](https://wordfront.ca/learn/from-de/fr/a2/30-review-news).
 
 ## Key sentence / 关键句
 

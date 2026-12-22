@@ -2,7 +2,7 @@
 
 Spanish A1, lesson 19 of 30. Unit: Everyday needs / 日常所需.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a1/19-choose-opening.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a1/19-choose-opening.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a1/19-choose-opening.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a1/19-choose-opening.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a1/19-choose-opening.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/es/a1/19-choose-opening), [中文](https://wordfront.ca/learn/from-zh/es/a1/19-choose-opening), [Français](https://wordfront.ca/learn/from-fr/es/a1/19-choose-opening), [Español](https://wordfront.ca/learn/from-es/es/a1/19-choose-opening), [Deutsch](https://wordfront.ca/learn/from-de/es/a1/19-choose-opening).
 
 ## Key sentence / 关键句
 

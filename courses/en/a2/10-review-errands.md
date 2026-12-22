@@ -2,7 +2,7 @@
 
 English A2, lesson 10 of 30 (review / 复习课). Unit: People and places / 人与地方.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a2/10-review-errands.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a2/10-review-errands.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a2/10-review-errands.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a2/10-review-errands.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a2/10-review-errands.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/en/a2/10-review-errands), [中文](https://wordfront.ca/learn/from-zh/en/a2/10-review-errands), [Français](https://wordfront.ca/learn/from-fr/en/a2/10-review-errands), [Español](https://wordfront.ca/learn/from-es/en/a2/10-review-errands), [Deutsch](https://wordfront.ca/learn/from-de/en/a2/10-review-errands).
 
 ## Key sentence / 关键句
 

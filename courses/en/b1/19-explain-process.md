@@ -2,7 +2,7 @@
 
 English B1, lesson 19 of 30. Unit: Sorting things out / 解决问题.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/b1/19-explain-process.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/b1/19-explain-process.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/b1/19-explain-process.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/b1/19-explain-process.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/b1/19-explain-process.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/en/b1/19-explain-process), [中文](https://wordfront.ca/learn/from-zh/en/b1/19-explain-process), [Français](https://wordfront.ca/learn/from-fr/en/b1/19-explain-process), [Español](https://wordfront.ca/learn/from-es/en/b1/19-explain-process), [Deutsch](https://wordfront.ca/learn/from-de/en/b1/19-explain-process).
 
 ## Key sentence / 关键句
 

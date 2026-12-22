@@ -2,7 +2,7 @@
 
 French A2, lesson 2 of 30. Unit: People and places / 人与地方.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a2/02-describe-town.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a2/02-describe-town.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a2/02-describe-town.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a2/02-describe-town.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a2/02-describe-town.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/fr/a2/02-describe-town), [中文](https://wordfront.ca/learn/from-zh/fr/a2/02-describe-town), [Français](https://wordfront.ca/learn/from-fr/fr/a2/02-describe-town), [Español](https://wordfront.ca/learn/from-es/fr/a2/02-describe-town), [Deutsch](https://wordfront.ca/learn/from-de/fr/a2/02-describe-town).
 
 ## Key sentence / 关键句
 

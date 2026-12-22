@@ -2,7 +2,7 @@
 
 French A1, lesson 20 of 30 (review / 复习课). Unit: Everyday needs / 日常所需.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a1/20-review-neighbourhood.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a1/20-review-neighbourhood.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a1/20-review-neighbourhood.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a1/20-review-neighbourhood.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a1/20-review-neighbourhood.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/fr/a1/20-review-neighbourhood), [中文](https://wordfront.ca/learn/from-zh/fr/a1/20-review-neighbourhood), [Français](https://wordfront.ca/learn/from-fr/fr/a1/20-review-neighbourhood), [Español](https://wordfront.ca/learn/from-es/fr/a1/20-review-neighbourhood), [Deutsch](https://wordfront.ca/learn/from-de/fr/a1/20-review-neighbourhood).
 
 ## Key sentence / 关键句
 

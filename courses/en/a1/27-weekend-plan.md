@@ -2,7 +2,7 @@
 
 English A1, lesson 27 of 30. Unit: Routines and plans / 生活与计划.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/27-weekend-plan.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/27-weekend-plan.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/27-weekend-plan.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/27-weekend-plan.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/27-weekend-plan.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/en/a1/27-weekend-plan), [中文](https://wordfront.ca/learn/from-zh/en/a1/27-weekend-plan), [Français](https://wordfront.ca/learn/from-fr/en/a1/27-weekend-plan), [Español](https://wordfront.ca/learn/from-es/en/a1/27-weekend-plan), [Deutsch](https://wordfront.ca/learn/from-de/en/a1/27-weekend-plan).
 
 ## Key sentence / 关键句
 

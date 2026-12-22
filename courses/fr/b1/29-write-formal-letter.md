@@ -2,7 +2,7 @@
 
 French B1, lesson 29 of 30. Unit: Opinions and arguments / 观点与论证.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/b1/29-write-formal-letter.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/b1/29-write-formal-letter.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/b1/29-write-formal-letter.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/b1/29-write-formal-letter.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/b1/29-write-formal-letter.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/fr/b1/29-write-formal-letter), [中文](https://wordfront.ca/learn/from-zh/fr/b1/29-write-formal-letter), [Français](https://wordfront.ca/learn/from-fr/fr/b1/29-write-formal-letter), [Español](https://wordfront.ca/learn/from-es/fr/b1/29-write-formal-letter), [Deutsch](https://wordfront.ca/learn/from-de/fr/b1/29-write-formal-letter).
 
 ## Key sentence / 关键句
 

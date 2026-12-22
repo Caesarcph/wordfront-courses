@@ -2,7 +2,7 @@
 
 German A2, lesson 5 of 30 (review / 复习课). Unit: People and places / 人与地方.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a2/05-review-people.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a2/05-review-people.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a2/05-review-people.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a2/05-review-people.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a2/05-review-people.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/de/a2/05-review-people), [中文](https://wordfront.ca/learn/from-zh/de/a2/05-review-people), [Français](https://wordfront.ca/learn/from-fr/de/a2/05-review-people), [Español](https://wordfront.ca/learn/from-es/de/a2/05-review-people), [Deutsch](https://wordfront.ca/learn/from-de/de/a2/05-review-people).
 
 ## Key sentence / 关键句
 

@@ -2,7 +2,7 @@
 
 French A1, lesson 25 of 30 (review / 复习课). Unit: Routines and plans / 生活与计划.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a1/25-review-week.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a1/25-review-week.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a1/25-review-week.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a1/25-review-week.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a1/25-review-week.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/fr/a1/25-review-week), [中文](https://wordfront.ca/learn/from-zh/fr/a1/25-review-week), [Français](https://wordfront.ca/learn/from-fr/fr/a1/25-review-week), [Español](https://wordfront.ca/learn/from-es/fr/a1/25-review-week), [Deutsch](https://wordfront.ca/learn/from-de/fr/a1/25-review-week).
 
 ## Key sentence / 关键句
 

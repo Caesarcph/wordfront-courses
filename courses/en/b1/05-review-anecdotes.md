@@ -2,7 +2,7 @@
 
 English B1, lesson 5 of 30 (review / 复习课). Unit: Experiences and feelings / 经历与感受.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/b1/05-review-anecdotes.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/b1/05-review-anecdotes.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/b1/05-review-anecdotes.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/b1/05-review-anecdotes.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/b1/05-review-anecdotes.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/en/b1/05-review-anecdotes), [中文](https://wordfront.ca/learn/from-zh/en/b1/05-review-anecdotes), [Français](https://wordfront.ca/learn/from-fr/en/b1/05-review-anecdotes), [Español](https://wordfront.ca/learn/from-es/en/b1/05-review-anecdotes), [Deutsch](https://wordfront.ca/learn/from-de/en/b1/05-review-anecdotes).
 
 ## Key sentence / 关键句
 

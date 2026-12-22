@@ -2,7 +2,7 @@
 
 English A2, lesson 29 of 30. Unit: Stories and plans / 经历与打算.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a2/29-write-email.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a2/29-write-email.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a2/29-write-email.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a2/29-write-email.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a2/29-write-email.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/en/a2/29-write-email), [中文](https://wordfront.ca/learn/from-zh/en/a2/29-write-email), [Français](https://wordfront.ca/learn/from-fr/en/a2/29-write-email), [Español](https://wordfront.ca/learn/from-es/en/a2/29-write-email), [Deutsch](https://wordfront.ca/learn/from-de/en/a2/29-write-email).
 
 ## Key sentence / 关键句
 

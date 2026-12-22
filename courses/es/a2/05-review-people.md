@@ -2,7 +2,7 @@
 
 Spanish A2, lesson 5 of 30 (review / 复习课). Unit: People and places / 人与地方.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/es/a2/05-review-people.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/es/a2/05-review-people.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/es/a2/05-review-people.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/es/a2/05-review-people.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/es/a2/05-review-people.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/es/a2/05-review-people), [中文](https://wordfront.ca/learn/from-zh/es/a2/05-review-people), [Français](https://wordfront.ca/learn/from-fr/es/a2/05-review-people), [Español](https://wordfront.ca/learn/from-es/es/a2/05-review-people), [Deutsch](https://wordfront.ca/learn/from-de/es/a2/05-review-people).
 
 ## Key sentence / 关键句
 

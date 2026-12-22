@@ -2,7 +2,7 @@
 
 German A1, lesson 8 of 30. Unit: Getting acquainted / 认识彼此.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/a1/08-introduce-family.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/a1/08-introduce-family.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/a1/08-introduce-family.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/a1/08-introduce-family.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/a1/08-introduce-family.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/de/a1/08-introduce-family), [中文](https://wordfront.ca/learn/from-zh/de/a1/08-introduce-family), [Français](https://wordfront.ca/learn/from-fr/de/a1/08-introduce-family), [Español](https://wordfront.ca/learn/from-es/de/a1/08-introduce-family), [Deutsch](https://wordfront.ca/learn/from-de/de/a1/08-introduce-family).
 
 ## Key sentence / 关键句
 

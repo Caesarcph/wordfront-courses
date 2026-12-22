@@ -2,7 +2,7 @@
 
 French A1, lesson 2 of 30. Unit: Getting acquainted / 认识彼此.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a1/02-introduce-name.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a1/02-introduce-name.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a1/02-introduce-name.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a1/02-introduce-name.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a1/02-introduce-name.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/fr/a1/02-introduce-name), [中文](https://wordfront.ca/learn/from-zh/fr/a1/02-introduce-name), [Français](https://wordfront.ca/learn/from-fr/fr/a1/02-introduce-name), [Español](https://wordfront.ca/learn/from-es/fr/a1/02-introduce-name), [Deutsch](https://wordfront.ca/learn/from-de/fr/a1/02-introduce-name).
 
 ## Key sentence / 关键句
 

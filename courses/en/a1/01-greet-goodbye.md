@@ -2,7 +2,7 @@
 
 English A1, lesson 1 of 30. Unit: Getting acquainted / 认识彼此.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/01-greet-goodbye.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/01-greet-goodbye.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/01-greet-goodbye.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/01-greet-goodbye.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/01-greet-goodbye.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/en/a1/01-greet-goodbye), [中文](https://wordfront.ca/learn/from-zh/en/a1/01-greet-goodbye), [Français](https://wordfront.ca/learn/from-fr/en/a1/01-greet-goodbye), [Español](https://wordfront.ca/learn/from-es/en/a1/01-greet-goodbye), [Deutsch](https://wordfront.ca/learn/from-de/en/a1/01-greet-goodbye).
 
 ## Key sentence / 关键句
 

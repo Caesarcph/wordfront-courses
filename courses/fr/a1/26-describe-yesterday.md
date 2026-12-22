@@ -2,7 +2,7 @@
 
 French A1, lesson 26 of 30. Unit: Routines and plans / 生活与计划.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/fr/a1/26-describe-yesterday.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/fr/a1/26-describe-yesterday.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/fr/a1/26-describe-yesterday.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/fr/a1/26-describe-yesterday.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/fr/a1/26-describe-yesterday.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/fr/a1/26-describe-yesterday), [中文](https://wordfront.ca/learn/from-zh/fr/a1/26-describe-yesterday), [Français](https://wordfront.ca/learn/from-fr/fr/a1/26-describe-yesterday), [Español](https://wordfront.ca/learn/from-es/fr/a1/26-describe-yesterday), [Deutsch](https://wordfront.ca/learn/from-de/fr/a1/26-describe-yesterday).
 
 ## Key sentence / 关键句
 

@@ -2,7 +2,7 @@
 
 German B1, lesson 2 of 30. Unit: Experiences and feelings / 经历与感受.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/de/b1/02-describe-feelings.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/de/b1/02-describe-feelings.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/de/b1/02-describe-feelings.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/de/b1/02-describe-feelings.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/de/b1/02-describe-feelings.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/de/b1/02-describe-feelings), [中文](https://wordfront.ca/learn/from-zh/de/b1/02-describe-feelings), [Français](https://wordfront.ca/learn/from-fr/de/b1/02-describe-feelings), [Español](https://wordfront.ca/learn/from-es/de/b1/02-describe-feelings), [Deutsch](https://wordfront.ca/learn/from-de/de/b1/02-describe-feelings).
 
 ## Key sentence / 关键句
 

@@ -2,7 +2,7 @@
 
 English B1, lesson 25 of 30 (review / 复习课). Unit: Opinions and arguments / 观点与论证.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/b1/25-review-opinions.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/b1/25-review-opinions.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/b1/25-review-opinions.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/b1/25-review-opinions.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/b1/25-review-opinions.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/en/b1/25-review-opinions), [中文](https://wordfront.ca/learn/from-zh/en/b1/25-review-opinions), [Français](https://wordfront.ca/learn/from-fr/en/b1/25-review-opinions), [Español](https://wordfront.ca/learn/from-es/en/b1/25-review-opinions), [Deutsch](https://wordfront.ca/learn/from-de/en/b1/25-review-opinions).
 
 ## Key sentence / 关键句
 

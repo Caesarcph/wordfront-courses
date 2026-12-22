@@ -2,7 +2,7 @@
 
 English A2, lesson 26 of 30. Unit: Stories and plans / 经历与打算.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a2/26-plan-future.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a2/26-plan-future.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a2/26-plan-future.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a2/26-plan-future.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a2/26-plan-future.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/en/a2/26-plan-future), [中文](https://wordfront.ca/learn/from-zh/en/a2/26-plan-future), [Français](https://wordfront.ca/learn/from-fr/en/a2/26-plan-future), [Español](https://wordfront.ca/learn/from-es/en/a2/26-plan-future), [Deutsch](https://wordfront.ca/learn/from-de/en/a2/26-plan-future).
 
 ## Key sentence / 关键句
 

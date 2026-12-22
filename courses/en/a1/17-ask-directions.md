@@ -2,7 +2,7 @@
 
 English A1, lesson 17 of 30. Unit: Everyday needs / 日常所需.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/17-ask-directions.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/17-ask-directions.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/17-ask-directions.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/17-ask-directions.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/17-ask-directions.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/en/a1/17-ask-directions), [中文](https://wordfront.ca/learn/from-zh/en/a1/17-ask-directions), [Français](https://wordfront.ca/learn/from-fr/en/a1/17-ask-directions), [Español](https://wordfront.ca/learn/from-es/en/a1/17-ask-directions), [Deutsch](https://wordfront.ca/learn/from-de/en/a1/17-ask-directions).
 
 ## Key sentence / 关键句
 

@@ -2,7 +2,7 @@
 
 English A1, lesson 18 of 30. Unit: Everyday needs / 日常所需.
 
-With audio and answer checking on the site: [English](https://caesarcph.github.io/wordfront-courses/en/a1/18-read-time.html), [中文](https://caesarcph.github.io/wordfront-courses/from-zh/en/a1/18-read-time.html), [Français](https://caesarcph.github.io/wordfront-courses/from-fr/en/a1/18-read-time.html), [Español](https://caesarcph.github.io/wordfront-courses/from-es/en/a1/18-read-time.html), [Deutsch](https://caesarcph.github.io/wordfront-courses/from-de/en/a1/18-read-time.html).
+With audio and answer checking on the site: [English](https://wordfront.ca/learn/en/a1/18-read-time), [中文](https://wordfront.ca/learn/from-zh/en/a1/18-read-time), [Français](https://wordfront.ca/learn/from-fr/en/a1/18-read-time), [Español](https://wordfront.ca/learn/from-es/en/a1/18-read-time), [Deutsch](https://wordfront.ca/learn/from-de/en/a1/18-read-time).
 
 ## Key sentence / 关键句
 
