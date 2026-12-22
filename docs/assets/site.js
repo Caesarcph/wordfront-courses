@@ -186,18 +186,21 @@
       if (!id) { show('none'); return; }
       fetch(quiz.getAttribute('data-questions') + id.slice(3) + '.json').then(function (r) { if (r.status === 404) return null; if (!r.ok) throw r; return r.json(); }).then(function (lesson) {
         // A loaded file, or an old one, may name a lesson that does not exist: leave it out and go on.
-        if (!lesson || !lesson.words.length || !/^[ab][12]\/[a-z0-9-]+$/.test(lesson.page)) { open(); return; }
-        current = lesson; at = 0; right = 0;
-        // Each word is asked once, by ear or in its sentence; the lesson's own gaps make up the rest.
-        var words = mix(lesson.words.slice()).map(function (w, i) {
-          return i % 2 ? {ask: 'gap', stem: w.gap, hint: w.meaning[ui], answers: [w.focus]} : {ask: 'listen', audio: w.audio, hint: w.gloss[ui], answers: w.answers};
-        });
-        var fill = mix(lesson.fill.map(function (q) { return {ask: 'fill', stem: q.stem, hint: '', answers: q.answers}; }));
-        questions = mix(words.slice(0, 7).concat(fill).slice(0, 10));
-        get('lesson').textContent = lesson.title[ui];
-        get('again').setAttribute('href', lesson.page + ending);
-        show('run'); put(); get('lesson').focus();
-      }).catch(function () { waiting.unshift(id); show('broken'); });
+        if (!lesson || !lesson.words || !lesson.words.length || !/^[ab][12]\/[a-z0-9-]+$/.test(lesson.page)) { open(); return; }
+        try { begin(lesson); } catch (e) { open(); }   // a damaged lesson must not hold up the others
+      }).catch(function () { waiting.unshift(id); show('broken'); get('retry').focus(); });
+    }
+    function begin(lesson) {
+      current = lesson; at = 0; right = 0;
+      // Each word is asked once, by ear or in its sentence; the lesson's own gaps make up the rest.
+      var words = mix(lesson.words.slice()).map(function (w, i) {
+        return i % 2 ? {ask: 'gap', stem: w.gap, hint: w.meaning[ui], answers: [w.focus]} : {ask: 'listen', audio: w.audio, hint: w.gloss[ui], answers: w.answers};
+      });
+      var fill = mix(lesson.fill.map(function (q) { return {ask: 'fill', stem: q.stem, hint: '', answers: q.answers}; }));
+      questions = mix(words.slice(0, 7).concat(fill).slice(0, 10));
+      get('lesson').textContent = lesson.title[ui];
+      get('again').setAttribute('href', lesson.page + ending);
+      show('run'); put(); get('lesson').focus();
     }
     function put() {
       var q = questions[at];
