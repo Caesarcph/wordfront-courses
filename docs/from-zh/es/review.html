@@ -28,7 +28,7 @@
   <h1>做题复习</h1>
   <p>每节到期的课最多十道题。答对八成，这节课就排到下一次复习的日子。</p>
   <p id="quiz-none" hidden>今天没有要复习的。 <a href="index.html">全部课程</a></p>
-  <p id="quiz-broken" role="alert" hidden>题目没有加载出来，请检查网络后重试。</p>
+  <div id="quiz-broken" role="alert" hidden><p>题目没有加载出来，请检查网络后重试。</p><p><button type="button" class="primary" id="quiz-retry">开始复习</button></p></div>
   <div id="quiz-run" hidden>
     <h2 id="quiz-lesson" tabindex="-1"></h2>
     <p class="meta" id="quiz-count"></p>

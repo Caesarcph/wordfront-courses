@@ -297,7 +297,7 @@ function reviewPage(c) {
   <h1>${ml(T.quizTitle)}</h1>
   <p>${ml(T.quizLead)}</p>
   <p id="quiz-none" hidden>${ml(T.todayNone)} <a href="index.html">${ml(T.backToCourse)}</a></p>
-  <p id="quiz-broken" role="alert" hidden>${ml(T.quizBroken)}</p>
+  <div id="quiz-broken" role="alert" hidden><p>${ml(T.quizBroken)}</p><p><button type="button" class="primary" id="quiz-retry">${ml(T.quizStart)}</button></p></div>
   <div id="quiz-run" hidden>
     <h2 id="quiz-lesson" tabindex="-1"></h2>
     <p class="meta" id="quiz-count"></p>

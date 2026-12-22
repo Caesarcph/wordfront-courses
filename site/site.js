@@ -25,6 +25,29 @@
   var offer = Array.prototype.filter.call(document.querySelectorAll('.offer a'), function (a) { return a.lang === want; })[0];
   if (offer) { offer.hidden = false; offer.parentNode.hidden = false; }
 
+  // ----- counting -----
+  // At wordfront.ca only: one is added to a daily total for this page's language and the kind of site the reader came
+  // from. Nothing is stored here, nothing identifies anybody, and a browser that asks not to be tracked is not counted.
+  if (location.hostname === 'wordfront.ca' && navigator.doNotTrack !== '1' && !navigator.globalPrivacyControl) (function () {
+    var known = ['google', 'bing', 'youtube', 'tiktok', 'xiaohongshu', 'bilibili', 'reddit', 'instagram', 'facebook', 'discord'];
+    var from = 'direct';
+    try {
+      var host = document.referrer ? new URL(document.referrer).hostname : '';
+      if (host === 'wordfront.ca') from = 'direct';
+      else if (host === 'mp.weixin.qq.com') from = 'wechat';
+      else if (host) from = known.filter(function (k) { return new RegExp('(^|\\.)' + k + '\\.[a-z.]{2,6}$').test(host); })[0] || 'other';
+    } catch (e) { from = 'other'; }
+    function count(event) {
+      fetch('/api/metrics', {method: 'POST', keepalive: true, credentials: 'omit', headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({event: event, source: from, cohort: new Date().toISOString().slice(0, 10)})}).catch(function () { /* counting never matters to the reader */ });
+    }
+    count('learn-' + html.lang);
+    document.addEventListener('click', function (event) {
+      var link = event.target.closest('a[href]');
+      if (link && /utm_source=courses/.test(link.href)) count('learngame');
+    });
+  })();
+
   // ----- recordings: one player for the whole page -----
   var player = new Audio(), playing = null;
   function stop() { if (playing) { playing.classList.remove('on'); playing.setAttribute('aria-pressed', 'false'); } playing = null; }
@@ -161,7 +184,9 @@
     function open() {
       var id = waiting.shift();
       if (!id) { show('none'); return; }
-      fetch(quiz.getAttribute('data-questions') + id.slice(3) + '.json').then(function (r) { if (!r.ok) throw r; return r.json(); }).then(function (lesson) {
+      fetch(quiz.getAttribute('data-questions') + id.slice(3) + '.json').then(function (r) { if (r.status === 404) return null; if (!r.ok) throw r; return r.json(); }).then(function (lesson) {
+        // A loaded file, or an old one, may name a lesson that does not exist: leave it out and go on.
+        if (!lesson || !lesson.words.length || !/^[ab][12]\/[a-z0-9-]+$/.test(lesson.page)) { open(); return; }
         current = lesson; at = 0; right = 0;
         // Each word is asked once, by ear or in its sentence; the lesson's own gaps make up the rest.
         var words = mix(lesson.words.slice()).map(function (w, i) {
@@ -186,11 +211,12 @@
       box.value = ''; box.readOnly = false; get('next').hidden = true;
     }
     // The shared answer check above has already marked the form by the time this runs.
-    form.addEventListener('submit', function () {
+    form.addEventListener('submit', function (event) {
+      if (box.readOnly) { event.preventDefault(); event.stopPropagation(); get('next').click(); return; }
       setTimeout(function () {
         if (!form.classList.contains('answered') || box.readOnly) return;
         if (form.classList.contains('is-right')) right++;
-        box.readOnly = true; get('next').hidden = false; get('next').focus();
+        box.readOnly = true; get('next').hidden = false;   // the focus stays, so that a screen reader finishes the verdict; Enter goes on
       });
     });
     get('next').addEventListener('click', function () {
@@ -209,6 +235,7 @@
       show('end'); get('end').focus();
     });
     get('more').addEventListener('click', open);
+    get('retry').addEventListener('click', open);
     var asked = new URLSearchParams(location.search).get('lesson');
     waiting = dueNow();
     if (asked && /^[ab][12]\/[a-z_0-9]+$/.test(asked)) { asked = course + '/' + asked; waiting = [asked].concat(waiting.filter(function (id) { return id !== asked; })); }

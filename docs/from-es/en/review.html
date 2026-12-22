@@ -28,7 +28,7 @@
   <h1>Repasar con preguntas</h1>
   <p>Hasta diez preguntas por cada lección pendiente. Con cuatro de cada cinco aciertos, la lección pasa a su siguiente fecha.</p>
   <p id="quiz-none" hidden>Nada que repasar hoy. <a href="index.html">Todas las lecciones</a></p>
-  <p id="quiz-broken" role="alert" hidden>No se han podido cargar las preguntas. Comprueba tu conexión e inténtalo de nuevo.</p>
+  <div id="quiz-broken" role="alert" hidden><p>No se han podido cargar las preguntas. Comprueba tu conexión e inténtalo de nuevo.</p><p><button type="button" class="primary" id="quiz-retry">Empezar el repaso</button></p></div>
   <div id="quiz-run" hidden>
     <h2 id="quiz-lesson" tabindex="-1"></h2>
     <p class="meta" id="quiz-count"></p>
@@ -43,7 +43,7 @@
   </div>
   <div id="quiz-end" role="status" tabindex="-1" hidden>
     <p class="big" id="quiz-score"></p>
-    <p><span data-end="pass">Superado. Esta lección vuelve el <time id="quiz-date"></time></span><span data-end="last">Superado por quinta vez. Esta lección ya se queda.</span><span data-end="early">Superado. Aún no tocaba repasarla, así que su fecha no cambia.</span><span data-end="fail">Todavía no. Vuelve a leer la lección y regresa: sigue pendiente.</span></p>
+    <p><span data-end="pass">Superado. Esta lección vuelve el <time id="quiz-date"></time></span><span data-end="last">Superado por quinta vez. Esta lección ya está aprendida.</span><span data-end="early">Superado. Aún no tocaba repasarla, así que su fecha no cambia.</span><span data-end="fail">Todavía no. Vuelve a leer la lección y regresa: sigue pendiente.</span></p>
     <p><a class="primary" id="quiz-again" href="index.html">Leer la lección</a> <button type="button" class="primary" id="quiz-more">Siguiente lección pendiente</button> <a href="index.html">Todas las lecciones</a></p>
   </div>
 </section>

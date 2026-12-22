@@ -28,7 +28,7 @@
   <h1>Mit Fragen wiederholen</h1>
   <p>Bis zu zehn Fragen zu jeder fälligen Lektion. Mit vier von fünf richtigen Antworten rückt die Lektion auf ihren nächsten Termin.</p>
   <p id="quiz-none" hidden>Heute gibt es nichts zu wiederholen. <a href="index.html">Alle Lektionen</a></p>
-  <p id="quiz-broken" role="alert" hidden>Die Fragen konnten nicht geladen werden. Prüfe deine Verbindung und versuche es noch einmal.</p>
+  <div id="quiz-broken" role="alert" hidden><p>Die Fragen konnten nicht geladen werden. Prüfe deine Verbindung und versuche es noch einmal.</p><p><button type="button" class="primary" id="quiz-retry">Wiederholung starten</button></p></div>
   <div id="quiz-run" hidden>
     <h2 id="quiz-lesson" tabindex="-1"></h2>
     <p class="meta" id="quiz-count"></p>
@@ -43,7 +43,7 @@
   </div>
   <div id="quiz-end" role="status" tabindex="-1" hidden>
     <p class="big" id="quiz-score"></p>
-    <p><span data-end="pass">Geschafft. Diese Lektion kommt wieder am <time id="quiz-date"></time></span><span data-end="last">Zum fünften Mal geschafft. Diese Lektion sitzt.</span><span data-end="early">Geschafft. Die Lektion war noch nicht fällig, ihr Termin bleibt gleich.</span><span data-end="fail">Noch nicht. Lies die Lektion noch einmal und komm zurück: Sie bleibt fällig.</span></p>
+    <p><span data-end="pass">Geschafft. Diese Lektion kommt wieder am <time id="quiz-date"></time></span><span data-end="last">Zum fünften Mal geschafft. Diese Lektion sitzt.</span><span data-end="early">Geschafft. Die Lektion war noch nicht fällig, ihr Termin bleibt gleich.</span><span data-end="fail">Noch nicht. Lies die Lektion noch einmal und komm zurück, sie ist weiterhin fällig.</span></p>
     <p><a class="primary" id="quiz-again" href="index.html">Lektion lesen</a> <button type="button" class="primary" id="quiz-more">Nächste fällige Lektion</button> <a href="index.html">Alle Lektionen</a></p>
   </div>
 </section>
