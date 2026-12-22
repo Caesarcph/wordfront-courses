@@ -1,0 +1,29 @@
+# Looks at wordfront.ca once a day. When something is down the run fails and GitHub emails the maintainer.
+name: Site health
+on:
+  schedule:
+    - cron: '17 13 * * *'
+  workflow_dispatch:
+    inputs:
+      drill:
+        description: Fail on purpose, to see that the alarm works
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  actions: write # only to keep this schedule on: GitHub stops it after 60 days without a commit
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools/site-health.mjs
+          sparse-checkout-cone-mode: false
+      - run: gh workflow enable site-health.yml -R "$GITHUB_REPOSITORY"
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: node tools/site-health.mjs
+        env:
+          DRILL: ${{ inputs.drill }}
