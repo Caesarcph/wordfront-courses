@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repasar con preguntas: Inglés | Cursos Wordfront</title>
+<meta name="description" content="Hasta diez preguntas por cada lección pendiente. Con cuatro de cada cinco aciertos, la lección pasa a su siguiente fecha.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/site.css">
+<script>document.documentElement.className='js'</script>
+</head>
+<body data-page="review" data-course="en">
+<a class="skip" href="#main">Ir al contenido</a>
+<p class="offer" id="offer" hidden><a href="../../en/review.html" lang="en" hreflang="en" hidden>This page is also available in English.</a><a href="../../from-zh/en/review.html" lang="zh-CN" hreflang="zh-CN" hidden>这一页有中文版。</a><a href="../../from-fr/en/review.html" lang="fr" hreflang="fr" hidden>Cette page existe aussi en français.</a><a href="../../from-de/en/review.html" lang="de" hreflang="de" hidden>Diese Seite gibt es auch auf Deutsch.</a></p>
+<header class="top">
+  <a class="brand" href="../index.html">Cursos Wordfront</a>
+  <nav aria-label="Sitio">
+    <a href="../index.html#courses">Cursos</a>
+    <a href="../method.html">Cómo estudiar</a>
+    <a href="https://wordfront.ca/es?utm_source=courses">El juego</a>
+  </nav>
+  <details class="ui-pick"><summary>Explicaciones en <b>Español</b></summary><nav class="langs" aria-label="Explicaciones en"><a href="../../en/review.html" lang="en" hreflang="en">English</a><a href="../../from-zh/en/review.html" lang="zh-CN" hreflang="zh-CN">中文</a><a href="../../from-fr/en/review.html" lang="fr" hreflang="fr">Français</a><a href="../../from-es/en/review.html" lang="es" hreflang="es" aria-current="true">Español</a><a href="../../from-de/en/review.html" lang="de" hreflang="de">Deutsch</a></nav></details>
+</header>
+<main id="main">
+<section class="prose quiz" id="quiz" data-questions="../../quiz/en/" data-audio="../../audio/" data-lang="en">
+  <p class="crumbs"><a href="index.html" lang="en">English</a></p>
+  <h1>Repasar con preguntas</h1>
+  <p>Hasta diez preguntas por cada lección pendiente. Con cuatro de cada cinco aciertos, la lección pasa a su siguiente fecha.</p>
+  <p id="quiz-none" hidden>Nada que repasar hoy. <a href="index.html">Todas las lecciones</a></p>
+  <p id="quiz-broken" role="alert" hidden>No se han podido cargar las preguntas. Comprueba tu conexión e inténtalo de nuevo.</p>
+  <div id="quiz-run" hidden>
+    <h2 id="quiz-lesson" tabindex="-1"></h2>
+    <p class="meta" id="quiz-count"></p>
+    <form class="q" id="quiz-form" data-answers="[]">
+      <p class="q-label" id="qz"><span data-kind="listen">Escucha y escribe la palabra</span><span data-kind="gap">Completa la frase para que signifique esto</span><span data-kind="fill">Completa el hueco</span></p>
+      <p class="tr" id="quiz-hint"></p>
+      <div class="stem" id="quiz-stem"><button class="play" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><span class="vh">Reproducir la grabación: <span lang="es">Escucha y escribe la palabra</span></span></button><span class="tl" lang="en"></span></div>
+      <div class="q-row"><label><span class="vh">Tu respuesta</span><input name="a" aria-describedby="qz quiz-hint quiz-stem" lang="en" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></label><button type="submit">Comprobar</button></div>
+      <p class="fb" role="status"><span class="ok">Correcto.</span><span class="no">No del todo. Una respuesta posible es: <span class="tl" lang="en" id="quiz-answer"></span></span></p>
+      <p><button type="button" id="quiz-next" hidden>Siguiente pregunta</button></p>
+    </form>
+  </div>
+  <div id="quiz-end" role="status" tabindex="-1" hidden>
+    <p class="big" id="quiz-score"></p>
+    <p><span data-end="pass">Superado. Esta lección vuelve el <time id="quiz-date"></time></span><span data-end="last">Superado por quinta vez. Esta lección ya se queda.</span><span data-end="early">Superado. Aún no tocaba repasarla, así que su fecha no cambia.</span><span data-end="fail">Todavía no. Vuelve a leer la lección y regresa: sigue pendiente.</span></p>
+    <p><a class="primary" id="quiz-again" href="index.html">Leer la lección</a> <button type="button" class="primary" id="quiz-more">Siguiente lección pendiente</button> <a href="index.html">Todas las lecciones</a></p>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <p>Lecciones y grabaciones: CC BY-NC-SA 4.0. Código: MIT. Las grabaciones son voces sintéticas, no hablantes humanos.</p>
+  <p><a href="https://github.com/Caesarcph/wordfront-courses/issues/new">Avisar de un error</a> <a href="https://github.com/Caesarcph/wordfront-courses">Fuentes y datos en GitHub</a> <a href="https://wordfront.ca/apps/web/legal/privacy?lang=es">Privacidad</a> <a href="https://wordfront.ca/es?utm_source=courses">Jugar estas lecciones como una expedición</a></p>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

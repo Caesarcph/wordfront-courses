@@ -216,7 +216,7 @@ summary:hover { color: var(--ink); }
 .finish .status { margin-bottom: 0.9rem; }
 [data-when] { display: none; }
 [data-state="new"] [data-when="new"], [data-state="done"] [data-when="done"], [data-state="due"] [data-when="due"], [data-state="learned"] [data-when="learned"] { display: inline; }
-[data-state="new"] .status, [data-state="new"] #undo, [data-state="done"] #mark, [data-state="learned"] #mark { display: none; }
+[data-state="new"] .status, [data-state="new"] #undo, [data-state="done"] #mark, [data-state="due"] #mark, [data-state="learned"] #mark, [data-state="new"] #take-quiz { display: none; }
 
 .prevnext { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 3rem; }
 .prevnext a { text-decoration: none; padding: 1rem 0; border-top: 2px solid var(--ink); display: block; }
@@ -242,8 +242,33 @@ summary:hover { color: var(--ink); }
   .glance { position: static; margin-top: 3rem; max-width: 20rem; }
 }
 
+.lists { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin-top: 0.75rem; }
+.lists a { display: inline-block; padding: 0.65rem 0; font-weight: 600; }
+.course-cover .lists { margin-top: 0.25rem; }
+.lists-page section { margin-top: 2.5rem; }
+.lists-page .words { margin-top: 0.75rem; }
+.lists-page h2 { margin-top: 0; }
+.point { padding: 1.25rem 0; border-top: 1px solid var(--rule); }
+.point h3 { font-size: 1.1rem; }
+.point p { margin-top: 0.5rem !important; }
+.point .tr { display: block; }
+#start-review { margin-top: 1rem; }
+.backup { margin-top: 1rem; font-size: 0.95rem; max-width: var(--measure); }
+.backup summary { cursor: pointer; padding: 0.65rem 0; font-weight: 600; }
+.backup-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.75rem 0; }
+.backup label.primary { display: inline-flex; align-items: center; }
+.backup label.primary:focus-within { outline: 3px solid var(--c-ink); outline-offset: 3px; }
+.quiz [hidden], .quiz [data-kind], .quiz [data-end] { display: none; }
+.quiz #quiz-stem { display: flex; gap: 0.75rem; align-items: center; min-height: 2.75rem; }
+.quiz [data-ask="listen"] [data-kind="listen"], .quiz [data-ask="gap"] [data-kind="gap"], .quiz [data-ask="fill"] [data-kind="fill"],
+.quiz [data-got="pass"] [data-end="pass"], .quiz [data-got="last"] [data-end="last"], .quiz [data-got="early"] [data-end="early"], .quiz [data-got="fail"] [data-end="fail"] { display: inline; }
+.quiz form:not([data-ask="listen"]) .play, .quiz [data-got]:not([data-got="fail"]) #quiz-again { display: none; }
+.quiz #quiz-lesson { margin-top: 2rem; }
+.quiz .answered .q-row button { display: none; }
+.quiz #quiz-next { margin-top: 0.9rem; }
+
 /* Without JavaScript the lessons still read; the parts that need it step aside. */
-html:not(.js) .finish, html:not(.js) .q-row, html:not(.js) .q textarea, html:not(.js) .today { display: none; }
+html:not(.js) .finish, html:not(.js) .quiz, html:not(.js) .q-row, html:not(.js) .q textarea, html:not(.js) .today { display: none; }
 .not-saved { margin-bottom: 0.9rem; color: var(--bad); }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .cover { transition: none; } .cover:hover, .cover:focus-within { transform: none; } }
 @media print { .top, .foot, .glance, .play, .q-row, .q textarea, .finish, .prevnext, .skip { display: none !important; } body { font-size: 11pt; } .lesson-wrap { display: block; } }

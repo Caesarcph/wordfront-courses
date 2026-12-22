@@ -37,7 +37,7 @@ The short version, with the reasons on the [method page](https://wordfront.ca/le
 1. **One group of five lessons a week.** Four days of new lessons, a fifth day for the review lesson, a sixth to catch up, one day off. That is six weeks a level and eighteen weeks a course.
 2. **Twenty to thirty minutes a day.** Do the reviews that are due first, then the new lesson. Play each line before you read it and repeat it aloud.
 3. **Answer before you look.** The practice hides its answers on purpose. Type or say an answer even when you are unsure.
-4. **Come back after 1, 3, 7, 14 and 30 days.** The website schedules these returns when you mark a lesson as done. Progress stays in your browser; there is no account.
+4. **Come back after 1, 3, 7, 14 and 30 days.** The website schedules these returns when you mark a lesson as done, and tests you with up to ten questions each time: four in five right, and the lesson moves on. Progress stays in your browser, with no account; you can save it to a file and load it elsewhere.
 
 These lessons are a spine, not a whole education. Reaching B1 usually takes several hundred hours with the language, so read, listen and talk to people alongside them.
 
@@ -54,7 +54,7 @@ These lessons are a spine, not a whole education. Reaching B1 usually takes seve
 
 ### Anki
 
-Each file in `docs/downloads/anki/` holds every word of one course, about 500 cards, with the meaning in one language (`wordfront-fr-en.tsv` is French words with English meanings). In Anki choose **File, Import** and pick the file. The deck name, the note type and the tags are set by the file. Each card is tagged with its course, its level and its lesson, for example `wordfront fr a1 a1-07`. The cards carry no audio.
+Each file in `docs/downloads/anki/` holds every word of one course, about 500 cards, with the meaning in one language (`wordfront-fr-en.tsv` is French words with English meanings). In Anki choose **File, Import** and pick the file. The deck name, the note type and the tags are set by the file. Each card is tagged with its course, its level and its lesson, for example `wordfront fr a1 a1-07`. These lists carry no audio. For cards that speak, take a deck (`.apkg`) from the [releases](https://github.com/Caesarcph/wordfront-courses/releases/latest): two cards per word, one from hearing and reading it, one from its meaning. Importing a newer deck updates your cards and keeps your progress. `node tools/anki.mjs` builds the decks from `data/`; it needs Node 24.
 
 ### Building
 

@@ -87,6 +87,7 @@
     }
     return iso(due);
   }
+  function onDate(due) { return day(due).toLocaleDateString(ui, {weekday: 'long', day: 'numeric', month: 'long'}); }
   function stateOf(entry, today) {
     if (!entry) return 'new';
     var due = nextDue(entry);
@@ -98,7 +99,7 @@
     var time = document.getElementById('next-date');
     if (!time || !article) return;
     var due = nextDue(load()[article.getAttribute('data-lesson')]);
-    time.textContent = due ? day(due).toLocaleDateString(ui, {weekday: 'long', day: 'numeric', month: 'long'}) : '';
+    time.textContent = due ? onDate(due) : '';
     if (due) time.setAttribute('datetime', due);
   }
   function paint() {
@@ -119,6 +120,7 @@
     fill(document.getElementById('due'), due);
     document.getElementById('all-done').hidden = Boolean(fresh);
     document.getElementById('none-due').hidden = due.length > 0;
+    document.getElementById('start-review').hidden = !due.length;
     document.getElementById('done-n').textContent = cells.filter(function (c) { return c.classList.contains('done'); }).length;
   }
 
@@ -128,7 +130,6 @@
     mark.addEventListener('click', function () {
       var progress = load(), today = iso(new Date()), entry = progress[id];
       if (!entry) progress[id] = {d: today, r: []};
-      else if (stateOf(entry, today) === 'due') entry.r.push(today);
       save(progress); paint();
       document.getElementById('not-saved').hidden = saved;
       document.getElementById('status').focus();
@@ -141,4 +142,108 @@
     });
   }
   paint();
+
+  // ----- reviewing with questions -----
+  // A lesson that is due counts as reviewed only after a pass: reading it again is easy to mistake for knowing it.
+  var quiz = document.getElementById('quiz');
+  if (quiz) (function () {
+    var get = function (name) { return document.getElementById('quiz-' + name); };
+    var form = get('form'), box = form.elements.a, course = quiz.getAttribute('data-lang');
+    var waiting, current, questions, at, right;
+    var ending = /\.html$/.test(get('again').getAttribute('href')) ? '.html' : '';   // addresses at wordfront.ca have none
+    function mix(list) { for (var i = list.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = list[i]; list[i] = list[j]; list[j] = t; } return list; }
+    function dueNow() {
+      var progress = load(), today = iso(new Date());
+      return Object.keys(progress).filter(function (id) { return id.indexOf(course + '/') === 0 && stateOf(progress[id], today) === 'due'; })
+        .sort(function (a, b) { return nextDue(progress[a]) < nextDue(progress[b]) ? -1 : 1; });
+    }
+    function show(part) { ['none', 'broken', 'run', 'end'].forEach(function (n) { get(n).hidden = n !== part; }); }
+    function open() {
+      var id = waiting.shift();
+      if (!id) { show('none'); return; }
+      fetch(quiz.getAttribute('data-questions') + id.slice(3) + '.json').then(function (r) { if (!r.ok) throw r; return r.json(); }).then(function (lesson) {
+        current = lesson; at = 0; right = 0;
+        // Each word is asked once, by ear or in its sentence; the lesson's own gaps make up the rest.
+        var words = mix(lesson.words.slice()).map(function (w, i) {
+          return i % 2 ? {ask: 'gap', stem: w.gap, hint: w.meaning[ui], answers: [w.focus]} : {ask: 'listen', audio: w.audio, hint: w.gloss[ui], answers: w.answers};
+        });
+        var fill = mix(lesson.fill.map(function (q) { return {ask: 'fill', stem: q.stem, hint: '', answers: q.answers}; }));
+        questions = mix(words.slice(0, 7).concat(fill).slice(0, 10));
+        get('lesson').textContent = lesson.title[ui];
+        get('again').setAttribute('href', lesson.page + ending);
+        show('run'); put(); get('lesson').focus();
+      }).catch(function () { waiting.unshift(id); show('broken'); });
+    }
+    function put() {
+      var q = questions[at];
+      form.setAttribute('data-ask', q.ask); form.setAttribute('data-answers', JSON.stringify(q.answers));
+      form.classList.remove('answered', 'is-right');
+      get('count').textContent = (at + 1) + ' / ' + questions.length;
+      get('hint').textContent = q.hint; get('stem').lastElementChild.textContent = q.stem || '';
+      get('answer').textContent = q.answers[0];
+      var button = form.querySelector('.play');
+      if (q.audio) button.setAttribute('data-src', quiz.getAttribute('data-audio') + q.audio); else button.removeAttribute('data-src');
+      box.value = ''; box.readOnly = false; get('next').hidden = true;
+    }
+    // The shared answer check above has already marked the form by the time this runs.
+    form.addEventListener('submit', function () {
+      setTimeout(function () {
+        if (!form.classList.contains('answered') || box.readOnly) return;
+        if (form.classList.contains('is-right')) right++;
+        box.readOnly = true; get('next').hidden = false; get('next').focus();
+      });
+    });
+    get('next').addEventListener('click', function () {
+      if (++at < questions.length) { put(); box.focus(); return; }
+      var progress = load(), today = iso(new Date()), entry = progress[current.id], got = 'fail';
+      if (right >= Math.ceil(questions.length * 0.8)) {
+        got = 'early';
+        if (stateOf(entry, today) === 'due') {
+          entry.r.push(today); save(progress);
+          var due = nextDue(entry); got = due ? 'pass' : 'last';
+          if (due) { get('date').textContent = onDate(due); get('date').setAttribute('datetime', due); }
+        }
+      }
+      get('score').textContent = right + ' / ' + questions.length;
+      get('end').setAttribute('data-got', got); get('more').hidden = !waiting.length;
+      show('end'); get('end').focus();
+    });
+    get('more').addEventListener('click', open);
+    var asked = new URLSearchParams(location.search).get('lesson');
+    waiting = dueNow();
+    if (asked && /^[ab][12]\/[a-z_0-9]+$/.test(asked)) { asked = course + '/' + asked; waiting = [asked].concat(waiting.filter(function (id) { return id !== asked; })); }
+    open();
+  })();
+
+  // ----- a copy of the progress -----
+  var keep = document.getElementById('backup-save');
+  if (keep) {
+    keep.addEventListener('click', function () {
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([JSON.stringify({site: 'wordfront-courses', version: 1, progress: load()}, null, 1)], {type: 'application/json'}));
+      a.download = 'wordfront-courses-' + iso(new Date()) + '.json';
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 10000);
+    });
+    document.getElementById('backup-load').addEventListener('change', function () {
+      var input = this, file = input.files[0];
+      if (!file) return;
+      file.text().then(function (text) {
+        var copy = JSON.parse(text), mine = load(), real = /^\d{4}-\d\d-\d\d$/, ok = false;
+        if (copy && copy.site === 'wordfront-courses' && copy.progress && typeof copy.progress === 'object') {
+          ok = true;
+          Object.keys(copy.progress).forEach(function (id) {
+            var e = copy.progress[id];
+            if (!/^(fr|en|es|de)\/(a1|a2|b1)\/[a-z_0-9]+$/.test(id) || !e || !real.test(e.d) || !Array.isArray(e.r) || e.r.length > GAPS.length || !e.r.every(function (x) { return real.test(x); })) return;
+            if (!mine[id] || e.r.length > mine[id].r.length) mine[id] = {d: e.d, r: e.r.slice()};
+          });
+          save(mine); paint();
+        }
+        return ok;
+      }).catch(function () { return false; }).then(function (ok) {
+        document.querySelectorAll('[data-said]').forEach(function (s) { s.hidden = s.getAttribute('data-said') !== (ok ? 'done' : 'bad'); });
+        input.value = '';
+      });
+    });
+  }
 })();

@@ -20,7 +20,7 @@ const main = (...p) => path.join(root, 'dist/learn', ...p);
 const tidy = at => at.replace(/(^|\/)index\.html(?=$|[?#])/, '$1').replace(/\.html(?=$|[?#])/, '');
 const forMain = html => html
   .replace(/ (href|data-href)="(?!https?:|mailto:|#)([^"]*)"/g, (_, name, href) => ` ${name}="${tidy(href).replace(/^(?=#|$)/, './')}"`)
-  .replace(/ data-src="[./]*audio\//g, ' data-src="/assets/runtime/audio/speech/');
+  .replace(/ (data-src|data-audio)="[./]*audio\//g, ' $1="/assets/runtime/audio/speech/');
 
 const data = {};
 for (const c of ORDER) {
@@ -56,12 +56,12 @@ const play = (r, src, c, text) => src ? `<button class="play" type="button" aria
 const shown = answers => answers.slice(0, 3);
 const headword = w => (w.article ? w.article + (/[’']$/.test(w.article) ? '' : ' ') : '') + w.headword;
 
-function shell({title, description, r, course, level, main, page, at}) {
+function shell({title, description, r, course, level, main, page, at, listed = true, report}) {
   // `at` is the page's address inside a language; the page for a missing address has none.
   const s = shared(r), here = at ?? '';
   const languages = UI.map(u => `<a href="${s}${DIR[u]}${here || 'index.html'}" lang="${u}" hreflang="${u}"${u === L ? ' aria-current="true"' : ''}>${UI_NAMES[u]}</a>`).join('');
   const url = u => `${config.siteUrl}/${DIR[u]}${tidy(here)}`;
-  const head = at === undefined ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${url(L)}">
+  const head = at === undefined || !listed ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${url(L)}">
 ${UI.map(u => `<link rel="alternate" hreflang="${u}" href="${url(u)}">`).join('\n')}
 <link rel="alternate" hreflang="x-default" href="${url('en')}">
 <meta property="og:type" content="website">
@@ -103,7 +103,7 @@ ${main}
 </main>
 <footer class="foot">
   <p>${ml(T.licence)} ${ml(T.voiceNote)}</p>
-  <p><a href="${esc(config.repoUrl)}/issues/new">${ml(T.report)}</a> <a href="${esc(config.repoUrl)}">${ml(T.source)}</a> <a href="${esc(config.gameUrl)}/apps/web/legal/privacy?lang=${L}">${ml(T.privacy)}</a> <a href="${esc(gameUrl())}">${ml(T.playGame)}</a></p>
+  <p><a href="${esc(config.repoUrl)}/issues/new${report ?? ''}">${ml(T.report)}</a> <a href="${esc(config.repoUrl)}">${ml(T.source)}</a> <a href="${esc(config.gameUrl)}/apps/web/legal/privacy?lang=${L}">${ml(T.privacy)}</a> <a href="${esc(gameUrl())}">${ml(T.playGame)}</a></p>
 </footer>
 <script src="${s}assets/site.js" defer></script>
 </body>
@@ -168,21 +168,25 @@ function coursePage(c) {
 ${weeks.map(w => `<div class="week"><p class="week-n">${ml(T.week, String(++week))}</p><ol class="row">${w.map(l => cell(c, v, l, '../')).join('')}</ol></div>`).join('\n')}
 </div>`;
     }).join('\n');
-    return `<section class="level" id="${v}"><h2>${v.toUpperCase()}</h2>\n${body}\n</section>`;
+    return `<section class="level" id="${v}"><h2>${v.toUpperCase()}</h2>\n<p class="lists"><a href="words-${v}.html">${ml(T.wordList, v.toUpperCase())}</a></p>\n${body}\n</section>`;
   }).join('\n');
   const main = `<section class="course-cover">
   <h1 lang="${c}">${COURSES[c].endonym}</h1>
   <p class="facts"><span>${ml(COURSES[c].name)}</span><span>${ml(T.lessons90)}</span><span>${ml(COURSES[c].variety)}</span></p>
   <p class="jump">${LEVELS.map(v => `<a href="#${v}">${v.toUpperCase()}</a>`).join('')}<a href="${shared('../')}downloads/anki/wordfront-${c}-${L}.tsv" class="anki">${ml(T.anki)}</a></p>
+  <p class="lists"><a href="grammar.html">${ml(T.grammarList)}</a></p>
 </section>
 <section class="today" id="today">
   <h2>${ml(T.today)}</h2>
   <p class="count"><b id="done-n">0</b> ${ml(T.doneCount)}</p>
   <div class="today-cols">
     <div><h3>${ml(T.todayNew)}</h3><ol class="row" id="next-new"></ol><p id="all-done" hidden>${ml(T.todayAll)}</p></div>
-    <div><h3>${ml(T.todayDue)}</h3><ol class="row" id="due"></ol><p id="none-due">${ml(T.todayNone)}</p></div>
+    <div><h3>${ml(T.todayDue)}</h3><ol class="row" id="due"></ol><p id="none-due">${ml(T.todayNone)}</p><p id="start-review" hidden><a class="primary" href="review.html">${ml(T.quizStart)}</a></p></div>
   </div>
   <p class="hint">${ml(T.todayHint)} <a href="../method.html">${ml(T.method)}</a></p>
+  <details class="backup"><summary>${ml(T.backupTitle)}</summary><p>${ml(T.backupBody)}</p>
+  <p class="backup-row"><button type="button" id="backup-save" class="primary">${ml(T.backupSave)}</button> <label class="primary">${ml(T.backupLoad)}<input type="file" id="backup-load" class="vh" accept=".json,application/json"></label></p>
+  <p role="status" id="backup-said"><span data-said="done" hidden>${ml(T.backupDone)}</span><span data-said="bad" hidden>${ml(T.backupBad)}</span></p></details>
 </section>
 ${levels}
 <section class="onward"><h2>${ml(T.onwardTitle)}</h2><p>${ml(T.onwardBody)}</p><p><a class="primary" href="${esc(gameUrl())}">${ml(T.playGame)}</a></p></section>`;
@@ -265,7 +269,7 @@ ${rounds}
     <span data-when="learned">${ml(T.isLearned)}</span>
   </p>
   <p class="not-saved" id="not-saved" hidden>${ml(T.notSaved)}</p>
-  <p><button type="button" id="mark" class="primary"><span data-when="new">${ml(T.markDone)}</span><span data-when="due">${ml(T.markReviewed)}</span></button> <button type="button" id="undo" class="quiet">${ml(T.undo)}</button></p>
+  <p><button type="button" id="mark" class="primary">${ml(T.markDone)}</button> <a class="primary" id="take-quiz" href="../review.html?lesson=${v}/${l.id}">${ml(T.quizLesson)}</a> <button type="button" id="undo" class="quiet">${ml(T.undo)}</button></p>
 </section>
 <nav class="prevnext" aria-label="${ml(T.lessonsNav)}">${link(prev, T.prev, 'prev')}${link(next, T.next, 'next')}</nav>
 </article>
@@ -275,7 +279,67 @@ ${rounds}
   <a href="../index.html#${v}">${ml(T.backToCourse)}</a>
 </aside>
 </div>`;
-  return shell({...META.lesson(COURSES[c].name, v.toUpperCase(), l)[L], r, at: `${c}/${v}/${slug(l)}.html`, course: c, level: v, page: 'lesson', main});
+  return shell({...META.lesson(COURSES[c].name, v.toUpperCase(), l)[L], r, at: `${c}/${v}/${slug(l)}.html`, course: c, level: v, page: 'lesson', main,
+    report: esc('?' + new URLSearchParams({title: `${COURSES[c].name.en} ${v.toUpperCase()}, lesson ${l.position}: `,
+      body: `Lesson: ${config.siteUrl}/${DIR[L]}${c}/${v}/${slug(l)}\nWhich line, or which recording:\nWhat is wrong with it:\nWhat it should be, and how you know:\n`}))});
+}
+
+// The questions themselves, one small file per lesson; site.js picks ten of them. Shared by all five languages.
+function quizData(c, v, l) {
+  const gap = w => { const i = w.example.text.indexOf(w.example.focus); return w.example.text.slice(0, i) + '___' + w.example.text.slice(i + w.example.focus.length); };
+  return {id: key(c, v, l), page: `${v}/${slug(l)}`, title: l.title,
+    words: l.words.map(w => ({audio: w.audio.replace(/^audio\//, ''), answers: [...new Set([headword(w), w.headword])], gloss: w.gloss, gap: gap(w), focus: w.example.focus, meaning: w.example.meaning})),
+    fill: l.practice.flatMap(p => [p.grammar, p.vocabulary]).map(q => ({stem: q.stem, answers: q.answers}))};
+}
+function reviewPage(c) {
+  const main = `<section class="prose quiz" id="quiz" data-questions="${shared('../')}quiz/${c}/" data-audio="${shared('../')}audio/" data-lang="${c}">
+  <p class="crumbs"><a href="index.html" lang="${c}">${COURSES[c].endonym}</a></p>
+  <h1>${ml(T.quizTitle)}</h1>
+  <p>${ml(T.quizLead)}</p>
+  <p id="quiz-none" hidden>${ml(T.todayNone)} <a href="index.html">${ml(T.backToCourse)}</a></p>
+  <p id="quiz-broken" role="alert" hidden>${ml(T.quizBroken)}</p>
+  <div id="quiz-run" hidden>
+    <h2 id="quiz-lesson" tabindex="-1"></h2>
+    <p class="meta" id="quiz-count"></p>
+    <form class="q" id="quiz-form" data-answers="[]">
+      <p class="q-label" id="qz"><span data-kind="listen">${ml(T.quizListen)}</span><span data-kind="gap">${ml(T.quizGap)}</span><span data-kind="fill">${ml(T.gap)}</span></p>
+      <p class="tr" id="quiz-hint"></p>
+      <div class="stem" id="quiz-stem">${play('', 'audio/', null, T.quizListen[L]).replace(/ data-src="[^"]*"/, '')}<span class="tl" lang="${c}"></span></div>
+      <div class="q-row"><label><span class="vh">${ml(T.yourAnswer)}</span><input name="a" aria-describedby="qz quiz-hint quiz-stem" lang="${c}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></label><button type="submit">${ml(T.check)}</button></div>
+      <p class="fb" role="status"><span class="ok">${ml(T.right)}</span><span class="no">${ml(T.wrong)} <span class="tl" lang="${c}" id="quiz-answer"></span></span></p>
+      <p><button type="button" id="quiz-next" hidden>${ml(T.quizNext)}</button></p>
+    </form>
+  </div>
+  <div id="quiz-end" role="status" tabindex="-1" hidden>
+    <p class="big" id="quiz-score"></p>
+    <p><span data-end="pass">${ml(T.quizPass)} <time id="quiz-date"></time></span><span data-end="last">${ml(T.quizLast)}</span><span data-end="early">${ml(T.quizEarly)}</span><span data-end="fail">${ml(T.quizFail)}</span></p>
+    <p><a class="primary" id="quiz-again" href="index.html">${ml(T.quizAgain)}</a> <button type="button" class="primary" id="quiz-more">${ml(T.quizMore)}</button> <a href="index.html">${ml(T.backToCourse)}</a></p>
+  </div>
+</section>`;
+  return shell({title: `${T.quizTitle[L]}: ${COURSES[c].name[L]} | ${T.site[L]}`, description: T.quizLead[L], r: '../', at: `${c}/review.html`, listed: false, course: c, page: 'review', main});
+}
+
+// Everything on one page, for looking something up and for whoever searches for exactly that.
+function wordsPage(c, v) {
+  const lessons = data[c][v].filter(l => !l.isReview), count = lessons.reduce((n, l) => n + l.words.length, 0), m = META.words(COURSES[c].name, v.toUpperCase(), count)[L];
+  const rows = lessons.map(l => `<section><h2><a href="${v}/${slug(l)}.html">${l.position}. ${ml(l.title)}</a></h2>
+<ol class="words">${l.words.map(w => `<li>${play('../', w.audio, c, headword(w))}<div class="w-main"><span class="hw tl" lang="${c}">${esc(headword(w))}</span>${w.plural ? `<span class="pl"><span class="pl-label">${ml(T.plural)}</span> <span class="tl" lang="${c}">${esc(w.plural)}</span></span>` : ''} <span class="ipa">${esc(w.ipa)}</span></div><div class="w-gloss">${ml(w.gloss)} <span class="pos">${ml(POS[w.partOfSpeech])}</span></div></li>`).join('\n')}</ol></section>`).join('\n');
+  const others = LEVELS.filter(x => x !== v).map(x => `<a href="words-${x}.html">${ml(T.wordList, x.toUpperCase())}</a>`).join(' ');
+  return shell({...m, r: '../', at: `${c}/words-${v}.html`, course: c, level: v, page: 'words',
+    main: `<div class="prose lists-page"><p class="crumbs"><a href="index.html" lang="${c}">${COURSES[c].endonym}</a> <a href="index.html#${v}">${v.toUpperCase()}</a></p>
+<h1>${esc(m.title.split(' | ')[0])}</h1><p>${esc(m.description)}</p><p class="lists">${others} <a href="grammar.html">${ml(T.grammarList)}</a></p>
+${rows}</div>`});
+}
+function grammarPage(c) {
+  const m = META.grammar(COURSES[c].name)[L];
+  const body = LEVELS.map(v => `<section id="${v}"><h2>${v.toUpperCase()}</h2>${data[c][v].filter(l => !l.isReview).map(l => `<article class="point"><h3><a href="${v}/${slug(l)}.html">${ml(l.title)}</a></h3>
+<p>${ml(l.grammar.rule)}</p>
+<p class="pattern">${l.grammar.pattern.map(x => `<span class="slot">${either(c, x)}</span>`).join('<span class="plus" aria-hidden="true">+</span>')}</p>
+<p>${tl(c, l.grammar.examples[0].text)} <span class="tr">${ml(l.grammar.examples[0].meaning)}</span></p></article>`).join('\n')}</section>`).join('\n');
+  return shell({...m, r: '../', at: `${c}/grammar.html`, course: c, page: 'grammar',
+    main: `<div class="prose lists-page"><p class="crumbs"><a href="index.html" lang="${c}">${COURSES[c].endonym}</a></p>
+<h1>${esc(m.title.split(' | ')[0])}</h1><p>${esc(m.description)}</p><p class="lists">${LEVELS.map(v => `<a href="#${v}">${v.toUpperCase()}</a>`).join(' ')} ${LEVELS.map(v => `<a href="words-${v}.html">${ml(T.wordList, v.toUpperCase())}</a>`).join(' ')}</p>
+${body}</div>`});
 }
 
 // ---------- Markdown for reading on GitHub ----------
@@ -391,12 +455,15 @@ async function sweep(dir, skip = []) {
 
 const missing = new Set(), urls = [];
 for (L of UI) {
-  const page = async (at, html) => { urls.push(DIR[L] + tidy(at)); await emit(out(DIR[L] + at), html); await emit(main(DIR[L] + at), forMain(html)); };
+  const page = async (at, html, listed = true) => { if (listed) urls.push(DIR[L] + tidy(at)); await emit(out(DIR[L] + at), html); await emit(main(DIR[L] + at), forMain(html)); };
   await page('index.html', homePage());
   await page('method.html', methodPage());
   for (const c of ORDER) {
     const all = LEVELS.flatMap(v => data[c][v].map(l => ({v, l})));
     await page(`${c}/index.html`, coursePage(c));
+    await page(`${c}/grammar.html`, grammarPage(c));
+    for (const v of LEVELS) await page(`${c}/words-${v}.html`, wordsPage(c, v));
+    await page(`${c}/review.html`, reviewPage(c), false);
     for (const [i, {v, l}] of all.entries()) await page(`${c}/${v}/${slug(l)}.html`, lessonPage(c, v, l, all, i));
     for (const to of [out, main]) await emit(to('downloads/anki', `wordfront-${c}-${L}.tsv`), ankiTsv(c, L));
   }
@@ -413,6 +480,7 @@ for (const c of ORDER) {
   await emit(path.join(root, 'courses', c, 'README.md'), courseMd(c));
   for (const v of LEVELS) for (const l of data[c][v]) {
     await emit(path.join(root, 'courses', c, v, `${slug(l)}.md`), lessonMd(c, v, l));
+    for (const to of [out, main]) await emit(to('quiz', c, v, `${l.id}.json`), JSON.stringify(quizData(c, v, l)));
     for (const a of [l.sentence.audio, ...l.words.map(w => w.audio), ...l.grammar.examples.map(e => e.audio), ...l.practice.map(p => p.audio)]) if (!a || !existsSync(out(a))) missing.add(a);
   }
 }
