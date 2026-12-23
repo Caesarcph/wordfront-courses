@@ -1,4 +1,4 @@
-# Ask a name and how someone is / 询问名字与近况
+# Ask someone’s name and how they are / 询问名字与近况
 
 German A1, lesson 6 of 30. Unit: Getting acquainted / 认识彼此.
 
@@ -56,8 +56,8 @@ Ask a familiar person Wie geht es dir? Answer Mir geht es gut/schlecht. To ask t
 
 > Ich heiße Beate. Heute geht es mir gut.
 
-- How does the speaker feel? Give the word for well or unwell. / 说话的人感觉如何？请写表示好坏的词。
-  <details><summary>Answer / 答案</summary>gut / mir geht es gut</details>
+- How does the speaker feel? Give the word for well or unwell. Answer in German. / 说话的人感觉如何？请用德语写出表示好坏的词。
+  <details><summary>Answer / 答案</summary>gut / mir geht es gut / es geht mir gut</details>
 - Fill the gap / 填空: Wie geht es ___, Tessa? (du)
   <details><summary>Answer / 答案</summary>dir</details>
 - Find the missing word / 补上缺的词: ___, mir geht es gut. (Da…)
@@ -67,10 +67,10 @@ Ask a familiar person Wie geht es dir? Answer Mir geht es gut/schlecht. To ask t
 
 ### Second round, in a new situation / 第二轮：换一个情境
 
-> Danke, ich heiße Emre. Mir geht es heute schlecht.
+> Hallo, ich heiße Emre. Mir geht es heute schlecht.
 
-- How does the speaker feel? Give the word for well or unwell. / 说话的人感觉如何？请写表示好坏的词。
-  <details><summary>Answer / 答案</summary>schlecht / mir geht es schlecht</details>
+- How does the speaker feel? Give the word for well or unwell. Answer in German. / 说话的人感觉如何？请用德语写出表示好坏的词。
+  <details><summary>Answer / 答案</summary>schlecht / mir geht es schlecht / es geht mir schlecht</details>
 - Fill the gap / 填空: ___ geht es gut, danke. (ich)
   <details><summary>Answer / 答案</summary>Mir</details>
 - Find the missing word / 补上缺的词: Wie geht es dir? Sehr ___. (g…)

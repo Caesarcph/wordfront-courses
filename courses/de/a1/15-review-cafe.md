@@ -59,7 +59,7 @@ Ask a price with Was kostet …? or Wie viel kostet …? Use kostet with a singu
 
 > Ich trinke gern Kaffee. Heute nehme ich aber einen Tee und die Suppe ohne Brot.
 
-- Which drink does the customer order today? / 客人今天点了哪种饮料？
+- Which drink does the customer order today? Answer in German. / 客人今天点了哪种饮料？请用德语写。
   <details><summary>Answer / 答案</summary>Tee / einen Tee / den Tee</details>
 - Fill the gap / 填空: Die Suppe ___ acht Euro. (kosten)
   <details><summary>Answer / 答案</summary>kostet</details>

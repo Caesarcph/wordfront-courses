@@ -57,7 +57,7 @@ Me llamo 自带“我叫”的意思，后面直接接名字，无需再加 es�
   <details><summary>Answer / 答案</summary>Soto</details>
 - Fill the gap / 填空: Me ___ Elisa.
   <details><summary>Answer / 答案</summary>llamo</details>
-- Find the missing word / 补上缺的词: Mi ___ es Alba. (nombre de pila)
+- Find the missing word / 补上缺的词: Mi ___ es Alba. (no es el apellido)
   <details><summary>Answer / 答案</summary>nombre</details>
 - Say it, then write it / 先说再写: Introduce yourself as Mila. / 介绍自己叫 Mila。
   <details><summary>Answer / 答案</summary>Me llamo Mila. / Soy Mila. / Mi nombre es Mila.</details>

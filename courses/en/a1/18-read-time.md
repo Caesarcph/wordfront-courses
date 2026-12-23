@@ -1,4 +1,4 @@
-# Tell the time / 理解钟点
+# Tell the time / 看时间，说时间
 
 English A1, lesson 18 of 30. Unit: Everyday needs / 日常所需.
 

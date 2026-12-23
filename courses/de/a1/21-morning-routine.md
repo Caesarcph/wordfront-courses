@@ -26,7 +26,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **aufwachen** | /ˈaʊ̯fˌvaxn̩/ | to wake up | 醒来 | Ich möchte nicht um fünf Uhr aufwachen.<br>I do not want to wake up at five o’clock.<br>我不想五点就醒。 |
 | **duschen** | /ˈduːʃn̩/ | to have a shower | 淋浴 | Wir duschen morgens.<br>We shower in the morning.<br>我们早上淋浴。 |
 | **sich anziehen** | /zɪç ˈantsiːən/ | to get dressed | 穿衣服 | Ich möchte mich jetzt anziehen.<br>I would like to get dressed now.<br>我现在想穿衣服。 |
-| **das Frühstück** (pl. Frühstücke) | /ˈfʁyːʃtʏk/ | breakfast | 早餐 | Das Frühstück ist um acht Uhr.<br>Breakfast is at eight o’clock.<br>早餐在八点。 |
+| **das Frühstück** (pl. Frühstücke) | /ˈfʁyːʃtʏk/ | breakfast | 早餐 | Das Frühstück ist um acht Uhr.<br>Breakfast is at eight o’clock.<br>早餐八点开始。 |
 | **früh** | /fʁyː/ | early | 早 | Meine Mutter arbeitet früh.<br>My mother works early.<br>我母亲很早就上班。 |
 | **morgens** | /ˈmɔʁɡn̩s/ | in the morning; every morning | 在早上；每天早上 | Morgens trinke ich Kaffee.<br>In the morning I drink coffee.<br>早上我喝咖啡。 |
 | **dann** | /dan/ | then | 然后 | Ich dusche, dann trinke ich Tee.<br>I have a shower, then I drink tea.<br>我先淋浴，然后喝茶。 |
@@ -73,11 +73,11 @@ aufstehen、aufwachen 和 anziehen 是可分动词。在陈述句里，变位的
 
 > Meine Schwester duscht morgens. Dann zieht sie sich an und trinkt einen Kaffee.
 
-- What does she do first after her shower? / 她淋浴之后先做什么？
+- What does she do first after her shower? Answer in German. / 她淋浴之后先做什么？请用德语写。
   <details><summary>Answer / 答案</summary>sie zieht sich an / zieht sich an / sich anziehen</details>
 - Fill the gap / 填空: Ich ___ um acht Uhr auf. (aufwachen)
   <details><summary>Answer / 答案</summary>wache</details>
 - Find the missing word / 补上缺的词: Ich dusche, ___ ziehe ich mich an. (da…)
-  <details><summary>Answer / 答案</summary>dann</details>
+  <details><summary>Answer / 答案</summary>dann / danach</details>
 - Say it, then write it / 先说再写: Say that she wakes up at eight o’clock. / 说她八点醒来。
   <details><summary>Answer / 答案</summary>Sie wacht um acht Uhr auf. / Sie wacht um acht auf. / Um acht Uhr wacht sie auf.</details>

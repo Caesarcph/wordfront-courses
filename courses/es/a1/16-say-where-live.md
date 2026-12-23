@@ -48,7 +48,7 @@ vivir 的第一人称是 vivo，第三人称是 vive。用 en 加住所或城市
 de 和 el 要合写成 del：cerca del café。de la 保持不变：cerca de la estación。
 
 - **Mi hermana vive en Chile.**
-  My sister lives in Chile. / 我的姐妹住在智利。
+  My sister lives in Chile. / 我姐姐住在智利。
 - **Vivo cerca del café.**
   I live near the café. / 我住在咖啡馆附近。
 
@@ -77,5 +77,5 @@ de 和 el 要合写成 del：cerca del café。de la 保持不变：cerca de la 
   <details><summary>Answer / 答案</summary>del</details>
 - Find the missing word / 补上缺的词: Mi familia vive en una ___. (casa o cuenta)
   <details><summary>Answer / 答案</summary>casa</details>
-- Say it, then write it / 先说再写: Say that your sister lives near the station. / 说你的姐妹住在车站附近。
+- Say it, then write it / 先说再写: Say that your sister lives near the station. / 说你姐姐住在车站附近。
   <details><summary>Answer / 答案</summary>Mi hermana vive cerca de la estación.</details>

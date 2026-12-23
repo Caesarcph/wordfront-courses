@@ -96,9 +96,9 @@ et demie	media hora al dar la hora<br><small>/e də.mi/</small><br><br>Il est ci
 le midi	mediodía<br><small>/mi.di/</small><br><br>Nous mangeons à midi.<br><small>Comemos al mediodía.</small>	wordfront fr a1 a1-18
 le minuit	medianoche<br><small>/mi.nɥi/</small><br><br>Il est minuit maintenant.<br><small>Ahora es medianoche.</small>	wordfront fr a1 a1-18
 ouvrir	abrir<br><small>/u.vʁiʁ/</small><br><br>Le café ouvre à huit heures du matin.<br><small>La cafetería abre a las ocho de la mañana.</small>	wordfront fr a1 a1-19
-fermer	cerrar<br><small>/fɛʁ.me/</small><br><br>La gare ferme le soir.<br><small>La estación cierra por la tarde.</small>	wordfront fr a1 a1-19
+fermer	cerrar<br><small>/fɛʁ.me/</small><br><br>La gare ferme le soir.<br><small>La estación cierra por la noche.</small>	wordfront fr a1 a1-19
 le matin	mañana<br><small>/ma.tɛ̃/</small><br><br>Je bois du thé le matin.<br><small>Tomo té por la mañana.</small>	wordfront fr a1 a1-19
-le soir	tarde; noche<br><small>/swaʁ/</small><br><br>Nous lisons le soir.<br><small>Leemos por la tarde.</small>	wordfront fr a1 a1-19
+le soir	tarde; noche<br><small>/swaʁ/</small><br><br>Nous lisons le soir.<br><small>Leemos por la noche.</small>	wordfront fr a1 a1-19
 le lundi	lunes<br><small>/lœ̃.di/</small><br><br>Le café est ouvert lundi.<br><small>La cafetería abre el lunes.</small>	wordfront fr a1 a1-19
 le samedi	sábado<br><small>/sam.di/</small><br><br>Nous sommes à la maison samedi.<br><small>Estamos en casa el sábado.</small>	wordfront fr a1 a1-19
 se réveiller	despertarse<br><small>/sə ʁe.vɛ.je/</small><br><br>Je me réveille à six heures.<br><small>Me despierto a las seis.</small>	wordfront fr a1 a1-21
@@ -106,7 +106,7 @@ se lever	levantarse<br><small>/sə lə.ve/</small><br><br>Je me lève tôt le ma
 la douche	ducha<br><small>/duʃ/</small><br><br>Je prends une douche le matin.<br><small>Me ducho por la mañana.</small>	wordfront fr a1 a1-21
 se doucher	ducharse<br><small>/sə du.ʃe/</small><br><br>Elle se douche vite.<br><small>Ella se ducha rápido.</small>	wordfront fr a1 a1-21
 s’habiller	vestirse<br><small>/sa.bi.je/</small><br><br>Il s’habille vite.<br><small>Él se viste rápido.</small>	wordfront fr a1 a1-21
-le petit-déjeuner	desayuno<br><small>/pə.ti.de.ʒœ.ne/</small><br><br>Je prends mon petit-déjeuner.<br><small>Tomo mi desayuno.</small>	wordfront fr a1 a1-21
+le petit-déjeuner	desayuno<br><small>/pə.ti.de.ʒœ.ne/</small><br><br>Je prends mon petit-déjeuner.<br><small>Tomo el desayuno.</small>	wordfront fr a1 a1-21
 ensuite	luego; después<br><small>/ɑ̃.sɥit/</small><br><br>Ensuite, je bois un café.<br><small>Luego, bebo un café.</small>	wordfront fr a1 a1-21
 le mardi	martes<br><small>/maʁ.di/</small><br><br>Le cours est mardi.<br><small>La clase es el martes.</small>	wordfront fr a1 a1-22
 le mercredi	miércoles<br><small>/mɛʁ.kʁə.di/</small><br><br>Mon cours est mercredi.<br><small>Mi clase es el miércoles.</small>	wordfront fr a1 a1-22
@@ -117,15 +117,15 @@ le cours	clase; curso<br><small>/kuʁ/</small><br><br>Le cours commence à neuf 
 l’après-midi	tarde<br><small>/a.pʁɛ.mi.di/</small><br><br>Le cours est mercredi après-midi.<br><small>La clase es el miércoles por la tarde.</small>	wordfront fr a1 a1-22
 le rendez-vous	cita acordada<br><small>/ʁɑ̃.de.vu/</small><br><br>J’ai un rendez-vous demain.<br><small>Tengo una cita mañana.</small>	wordfront fr a1 a1-23
 demain	mañana<br><small>/də.mɛ̃/</small><br><br>On se voit demain matin.<br><small>Nos vemos mañana por la mañana.</small>	wordfront fr a1 a1-23
-quand	cuándo<br><small>/kɑ̃/</small><br><br>Quand on se voit ?<br><small>¿Cuándo nos vemos?</small>	wordfront fr a1 a1-23
+quand	cuándo<br><small>/kɑ̃/</small><br><br>Quand est-ce qu’on se voit ?<br><small>¿Cuándo nos vemos?</small>	wordfront fr a1 a1-23
 proposer	proponer<br><small>/pʁɔ.po.ze/</small><br><br>Je propose demain à midi.<br><small>Propongo mañana al mediodía.</small>	wordfront fr a1 a1-23
-le jour	día<br><small>/ʒuʁ/</small><br><br>Quel jour on se voit ?<br><small>¿Qué día nos vemos?</small>	wordfront fr a1 a1-23
+le jour	día<br><small>/ʒuʁ/</small><br><br>Quel jour est-ce qu’on se voit ?<br><small>¿Qué día nos vemos?</small>	wordfront fr a1 a1-23
 la semaine	semana<br><small>/sə.mɛn/</small><br><br>Cette semaine, je travaille samedi.<br><small>Esta semana trabajo el sábado.</small>	wordfront fr a1 a1-23
-où	dónde<br><small>/u/</small><br><br>Où on se voit ?<br><small>¿Dónde nos vemos?</small>	wordfront fr a1 a1-23
+où	dónde<br><small>/u/</small><br><br>Où est-ce qu’on se voit ?<br><small>¿Dónde nos vemos?</small>	wordfront fr a1 a1-23
 laisser	dejar<br><small>/le.se/</small><br><br>Je laisse un message pour Noé.<br><small>Dejo un mensaje para Noé.</small>	wordfront fr a1 a1-24
 le message	mensaje<br><small>/me.saʒ/</small><br><br>Je laisse un message pour ma sœur.<br><small>Dejo un mensaje para mi hermana.</small>	wordfront fr a1 a1-24
 pour	para<br><small>/puʁ/</small><br><br>C’est un message pour Noé.<br><small>Es un mensaje para Noé.</small>	wordfront fr a1 a1-24
-rappeler	volver a llamar<br><small>/ʁa.pə.le/</small><br><br>Je vais rappeler Noé demain.<br><small>Volveré a llamar a Noé mañana.</small>	wordfront fr a1 a1-24
+rappeler	volver a llamar<br><small>/ʁa.ple/</small><br><br>Je vais rappeler Noé demain.<br><small>Volveré a llamar a Noé mañana.</small>	wordfront fr a1 a1-24
 répondre	responder<br><small>/ʁe.pɔ̃dʁ/</small><br><br>Je peux répondre demain.<br><small>Puedo responder mañana.</small>	wordfront fr a1 a1-24
 absent	ausente<br><small>/ap.sɑ̃/</small><br><br>Noé est absent aujourd’hui.<br><small>Noé está ausente hoy.</small>	wordfront fr a1 a1-24
 occupé	ocupado<br><small>/ɔ.ky.pe/</small><br><br>Je suis occupé ce matin.<br><small>Estoy ocupado esta mañana.</small>	wordfront fr a1 a1-24

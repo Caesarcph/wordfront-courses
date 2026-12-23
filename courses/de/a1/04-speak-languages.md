@@ -1,4 +1,4 @@
-# Say which languages you speak / 说会哪些语言
+# Say which languages you speak / 说说自己会哪些语言
 
 German A1, lesson 4 of 30. Unit: Getting acquainted / 认识彼此.
 

@@ -26,7 +26,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **temprano** | /temˈpɾano/ | early | 早 | Hoy desayuno temprano.<br>Today I am having breakfast early.<br>今天我早餐吃得早。 |
 | **la clase** (pl. clases) | /ˈklase/ | class; lesson | 课 | Hoy tengo clase de español.<br>Today I have Spanish class.<br>今天我有西班牙语课。 |
 | **el viernes** (pl. viernes) | /ˈbjeɾnes/ | Friday | 星期五 | Me gustan los viernes.<br>I like Fridays.<br>我喜欢星期五。 |
-| **quedar** | /keˈdaɾ/ | to arrange to meet | 约好见面 | ¿Quedamos el sábado?<br>Shall we meet on Saturday?<br>我们星期六见面好吗？ |
+| **quedar** | /keˈdaɾ/ | to arrange to meet (mainly in Spain) | 约好见面（主要用于西班牙） | ¿Quedamos el sábado?<br>Shall we meet on Saturday?<br>我们星期六见面好吗？ |
 | **mañana** | /maˈɲana/ | tomorrow | 明天 | Mañana tengo clase de inglés.<br>Tomorrow I have English class.<br>明天我有英语课。 |
 | **el mensaje** (pl. mensajes) | /menˈsaxe/ | message | 留言；消息 | Tengo un mensaje de Ana.<br>I have a message from Ana.<br>我收到安娜的一条消息。 |
 
@@ -51,7 +51,7 @@ despertarse 和 vestirse 变位时词干会变化：me despierto、me visto。
 - **Te levantas a las ocho.**
   You get up at eight. / 你八点起床。
 - **Mi hermano se ducha por la mañana.**
-  My brother showers in the morning. / 我的兄弟早上洗澡。
+  My brother showers in the morning. / 我哥哥早上洗澡。
 
 ## Practice / 练习
 

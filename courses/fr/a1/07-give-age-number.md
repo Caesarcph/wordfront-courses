@@ -79,5 +79,5 @@ For age, use avoir followed by the number and ans. Je becomes j’ before ai. In
   <details><summary>Answer / 答案</summary>a</details>
 - Find the missing word / 补上缺的词: « Quel est votre ___ ? — Soixante ans. »
   <details><summary>Answer / 答案</summary>âge</details>
-- Say it, then write it / 先说再写: Tell a friend that your sister is twenty years old. / 告诉朋友，你的姐妹二十岁。
+- Say it, then write it / 先说再写: Tell a friend that your sister is twenty years old. / 告诉朋友，你姐姐二十岁。
   <details><summary>Answer / 答案</summary>Ma sœur a vingt ans. / Ma sœur a 20 ans.</details>

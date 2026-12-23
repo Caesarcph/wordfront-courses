@@ -24,7 +24,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **die Woche** (pl. Wochen) | /ˈvɔxə/ | week | 星期；周 | Die Woche beginnt am Montag.<br>The week begins on Monday.<br>一周从星期一开始。 |
 | **der Dienstag** (pl. Dienstage) | /ˈdiːnstaːk/ | Tuesday | 星期二 | Am Dienstag arbeite ich bis acht Uhr.<br>On Tuesday I work until eight o’clock.<br>星期二我工作到八点。 |
 | **der Mittwoch** (pl. Mittwoche) | /ˈmɪtvɔx/ | Wednesday | 星期三 | Heute ist Mittwoch.<br>Today is Wednesday.<br>今天是星期三。 |
-| **der Freitag** (pl. Freitage) | /ˈfʁaɪ̯taːk/ | Friday | 星期五 | Am Freitag kommt mein Bruder.<br>My brother is coming on Friday.<br>星期五我兄弟来。 |
+| **der Freitag** (pl. Freitage) | /ˈfʁaɪ̯taːk/ | Friday | 星期五 | Am Freitag kommt mein Bruder.<br>My brother is coming on Friday.<br>星期五我弟弟来。 |
 | **der Kurs** (pl. Kurse) | /kʊʁs/ | course; class | 课程 | Der Kurs beginnt um acht Uhr.<br>The class begins at eight o’clock.<br>课程八点开始。 |
 | **der Nachmittag** (pl. Nachmittage) | /ˈnaːxmɪˌtaːk/ | afternoon | 下午 | Am Nachmittag lese ich gern.<br>In the afternoon I like to read.<br>下午我喜欢看书。 |
 | **haben** | /ˈhaːbn̩/ | to have | 有 | Wir haben heute einen Kurs.<br>We have a class today.<br>我们今天有一节课。 |
@@ -60,7 +60,7 @@ In a German statement the conjugated verb is always in second position. When the
 
 > Am Dienstag habe ich um acht Uhr einen Kurs. Am Mittwoch habe ich frei.
 
-- On which day is the speaker free? / 说话的人哪天休息？
+- On which day is the speaker free? Answer in German. / 说话的人哪天休息？请用德语写。
   <details><summary>Answer / 答案</summary>Mittwoch / am Mittwoch</details>
 - Fill the gap / 填空: Am Freitag ___ ich einen Kurs. (haben)
   <details><summary>Answer / 答案</summary>habe</details>
@@ -73,7 +73,7 @@ In a German statement the conjugated verb is always in second position. When the
 
 > Die Woche von Lena: Am Montag arbeitet sie. Am Freitag hat sie am Nachmittag einen Kurs.
 
-- On which day does Lena have a class? / 莱娜哪天有课？
+- On which day does Lena have a class? Answer in German. / 莱娜哪天有课？请用德语写。
   <details><summary>Answer / 答案</summary>Freitag / am Freitag / am Freitagnachmittag</details>
 - Fill the gap / 填空: Am Mittwoch ___ wir frei. (habt / haben)
   <details><summary>Answer / 答案</summary>haben</details>

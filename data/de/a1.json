@@ -295,7 +295,13 @@
      },
      "answers": [
       "Horn",
-      "Herr Horn"
+      "Herr Horn",
+      "Mr Horn",
+      "Mr. Horn",
+      "monsieur Horn",
+      "M. Horn",
+      "señor Horn",
+      "Horn 先生"
      ],
      "grammar": {
       "stem": "19:00 — Guten ___, Frau Mann!",
@@ -306,7 +312,9 @@
      "vocabulary": {
       "stem": "Zum Abschied: ___, Olli! (tsch…)",
       "answers": [
-       "tschüss"
+       "tschüss",
+       "tschüs",
+       "tschau"
       ]
      },
      "writing": {
@@ -334,7 +342,15 @@
      },
      "answers": [
       "Stark",
-      "Frau Stark"
+      "Frau Stark",
+      "Ms Stark",
+      "Ms. Stark",
+      "Mrs Stark",
+      "Mrs. Stark",
+      "madame Stark",
+      "Mme Stark",
+      "señora Stark",
+      "Stark 女士"
      ],
      "grammar": {
       "stem": "Auf ___, Herr Jost! (Abschied)",
@@ -790,14 +806,14 @@
        "zh-CN": "我来",
        "en": "I come",
        "fr": "je viens",
-       "es": "vengo",
+       "es": "soy",
        "de": "ich stamme"
       }
      },
      {
       "text": "aus Bremen",
       "meaning": {
-       "zh-CN": "自不来梅",
+       "zh-CN": "来自不来梅",
        "en": "from Bremen",
        "fr": "de Brême",
        "es": "de Bremen",
@@ -809,7 +825,7 @@
      "zh-CN": "我来自不来梅。",
      "en": "I come from Bremen.",
      "fr": "Je viens de Brême.",
-     "es": "Vengo de Bremen.",
+     "es": "Soy de Bremen.",
      "de": "Ich komme aus Bremen."
     },
     "audio": "audio/de/a1.de.say_origin.sentence.mp3"
@@ -837,7 +853,7 @@
        "zh-CN": "我们来自维也纳。",
        "en": "We come from Vienna.",
        "fr": "Nous venons de Vienne.",
-       "es": "Venimos de Viena.",
+       "es": "Somos de Viena.",
        "de": "Wir kommen aus Wien."
       }
      },
@@ -865,7 +881,7 @@
        "zh-CN": "阿里来自伯尔尼。",
        "en": "Ali comes from Bern.",
        "fr": "Ali vient de Berne.",
-       "es": "Ali viene de Berna.",
+       "es": "Ali es de Berna.",
        "de": "Ali kommt aus Bern."
       }
      },
@@ -893,7 +909,7 @@
        "zh-CN": "米奥来自哪里？",
        "en": "Where does Mio come from?",
        "fr": "D’où vient Mio ?",
-       "es": "¿De dónde viene Mio?",
+       "es": "¿De dónde es Mio?",
        "de": "Woher kommt Mio?"
       }
      },
@@ -977,7 +993,7 @@
        "zh-CN": "我们来自奥斯陆。",
        "en": "We come from Oslo.",
        "fr": "Nous venons d’Oslo.",
-       "es": "Venimos de Oslo.",
+       "es": "Somos de Oslo.",
        "de": "Wir kommen aus Oslo."
       }
      },
@@ -1047,7 +1063,7 @@
      ]
     },
     "caution": {
-     "zh-CN": "说来自哪里用 aus。Woher 问来源，wo 问所在地点。",
+     "zh-CN": "说来自哪里用 aus。Woher 问从哪里来，wo 问在哪里。",
      "en": "Use aus for origin. Woher asks where someone comes from; wo asks where they are.",
      "fr": "La provenance s’exprime avec aus. Woher porte sur l’origine, wo sur le lieu où l’on se trouve.",
      "es": "Usa aus para el origen. Woher pregunta por la procedencia; wo, por la ubicación.",
@@ -1061,7 +1077,7 @@
        "zh-CN": "你来自格拉茨。",
        "en": "You come from Graz.",
        "fr": "Tu viens de Graz.",
-       "es": "Vienes de Graz.",
+       "es": "Eres de Graz.",
        "de": "Du kommst aus Graz."
       },
       "audio": "audio/de/a1.de.say_origin.grammar.1.mp3"
@@ -1073,7 +1089,7 @@
        "zh-CN": "米娅来自布拉格。",
        "en": "Mia comes from Prague.",
        "fr": "Mia vient de Prague.",
-       "es": "Mia viene de Praga.",
+       "es": "Mia es de Praga.",
        "de": "Mia kommt aus Prag."
       },
       "audio": "audio/de/a1.de.say_origin.grammar.2.mp3"
@@ -1088,11 +1104,12 @@
       "zh-CN": "说话的人来自哪座城市？",
       "en": "Which city does the speaker come from?",
       "fr": "De quelle ville vient la personne ?",
-      "es": "¿De qué ciudad viene la persona?",
+      "es": "¿De qué ciudad es la persona?",
       "de": "Aus welcher Stadt kommt die sprechende Person?"
      },
      "answers": [
-      "Halle"
+      "Halle",
+      "aus Halle"
      ],
      "grammar": {
       "stem": "Rike ___ aus Bonn. (kommen)",
@@ -1128,11 +1145,12 @@
       "zh-CN": "说话的人来自哪座城市？",
       "en": "Which city does the speaker come from?",
       "fr": "De quelle ville vient la personne ?",
-      "es": "¿De qué ciudad viene la persona?",
+      "es": "¿De qué ciudad es la persona?",
       "de": "Aus welcher Stadt kommt die sprechende Person?"
      },
      "answers": [
-      "Basel"
+      "Basel",
+      "aus Basel"
      ],
      "grammar": {
       "stem": "Wir ___ aus Riga. (kommen / kommt)",
@@ -1167,7 +1185,7 @@
    "id": "speak_languages",
    "position": 4,
    "title": {
-    "zh-CN": "说会哪些语言",
+    "zh-CN": "说说自己会哪些语言",
     "en": "Say which languages you speak",
     "fr": "Dire quelles langues on parle",
     "es": "Decir qué idiomas hablas",
@@ -1404,7 +1422,7 @@
      "zh-CN": "sprechen 在 du 和 er/sie 形式里把 e 变为 i。说会某种语言时，动词后直接放语言名。",
      "en": "Sprechen changes e to i with du and er/sie. To name a language you speak, put the language directly after the verb.",
      "fr": "Sprechen change e en i avec du et er/sie. Pour nommer la langue parlée, placez son nom directement après le verbe.",
-     "es": "Sprechen cambia e por i con du y er/sie. Para decir qué lengua hablas, pon el idioma directamente después del verbo.",
+     "es": "Sprechen cambia e por i con du y er/sie. Para decir qué lengua hablas, pon el idioma después del verbo, sin artículo; ein bisschen y auch van delante del idioma.",
      "de": "Bei du und er/sie wird das e in sprechen zu i. Den Namen der gesprochenen Sprache kann man direkt an das Verb anschließen."
     },
     "pattern": [
@@ -1627,7 +1645,7 @@
        "zh-CN": "我来自基尔",
        "en": "and I come from Kiel",
        "fr": "et je viens de Kiel",
-       "es": "y vengo de Kiel",
+       "es": "y soy de Kiel",
        "de": "und meine Herkunftsstadt ist Kiel"
       }
      }
@@ -1636,7 +1654,7 @@
      "zh-CN": "你好，我叫尼拉，来自基尔。",
      "en": "Hello, my name is Nila and I come from Kiel.",
      "fr": "Salut, je m’appelle Nila et je viens de Kiel.",
-     "es": "Hola, me llamo Nila y vengo de Kiel.",
+     "es": "Hola, me llamo Nila y soy de Kiel.",
      "de": "Hallo, ich heiße Nila und komme aus Kiel."
     },
     "audio": "audio/de/a1.de.review_meeting.sentence.mp3"
@@ -1748,7 +1766,7 @@
        "zh-CN": "阿里来自伯尔尼。",
        "en": "Ali comes from Bern.",
        "fr": "Ali vient de Berne.",
-       "es": "Ali viene de Berna.",
+       "es": "Ali es de Berna.",
        "de": "Ali kommt aus Bern."
       }
      },
@@ -1776,7 +1794,7 @@
        "zh-CN": "我们来自维也纳。",
        "en": "We come from Vienna.",
        "fr": "Nous venons de Vienne.",
-       "es": "Venimos de Viena.",
+       "es": "Somos de Viena.",
        "de": "Wir kommen aus Wien."
       }
      },
@@ -1874,7 +1892,7 @@
      ]
     },
     "caution": {
-     "zh-CN": "说来自哪里用 aus。Woher 问来源，wo 问所在地点。",
+     "zh-CN": "说来自哪里用 aus。Woher 问从哪里来，wo 问在哪里。",
      "en": "Use aus for origin. Woher asks where someone comes from; wo asks where they are.",
      "fr": "La provenance s’exprime avec aus. Woher porte sur l’origine, wo sur le lieu où l’on se trouve.",
      "es": "Usa aus para el origen. Woher pregunta por la procedencia; wo, por la ubicación.",
@@ -1888,7 +1906,7 @@
        "zh-CN": "你来自格拉茨。",
        "en": "You come from Graz.",
        "fr": "Tu viens de Graz.",
-       "es": "Vienes de Graz.",
+       "es": "Eres de Graz.",
        "de": "Du kommst aus Graz."
       },
       "audio": "audio/de/a1.de.review_meeting.grammar.1.mp3"
@@ -1900,7 +1918,7 @@
        "zh-CN": "米娅来自布拉格。",
        "en": "Mia comes from Prague.",
        "fr": "Mia vient de Prague.",
-       "es": "Mia viene de Praga.",
+       "es": "Mia es de Praga.",
        "de": "Mia kommt aus Prag."
       },
       "audio": "audio/de/a1.de.review_meeting.grammar.2.mp3"
@@ -1915,11 +1933,12 @@
       "zh-CN": "说话的人来自哪座城市？",
       "en": "Which city does the speaker come from?",
       "fr": "De quelle ville vient la personne ?",
-      "es": "¿De qué ciudad viene la persona?",
+      "es": "¿De qué ciudad es la persona?",
       "de": "Aus welcher Stadt kommt die sprechende Person?"
      },
      "answers": [
-      "Potsdam"
+      "Potsdam",
+      "aus Potsdam"
      ],
      "grammar": {
       "stem": "Wir ___ aus Lübeck. (komme / kommen)",
@@ -1994,7 +2013,7 @@
    "position": 6,
    "title": {
     "zh-CN": "询问名字与近况",
-    "en": "Ask a name and how someone is",
+    "en": "Ask someone’s name and how they are",
     "fr": "Demander le nom et prendre des nouvelles",
     "es": "Preguntar el nombre y cómo está alguien",
     "de": "Nach Namen und Befinden fragen"
@@ -2318,15 +2337,19 @@
      "text": "Ich heiße Beate. Heute geht es mir gut.",
      "audio": "audio/de/a1.de.ask_name_wellbeing.check.primary.mp3",
      "question": {
-      "zh-CN": "说话的人感觉如何？请写表示好坏的词。",
-      "en": "How does the speaker feel? Give the word for well or unwell.",
-      "fr": "Comment va la personne ? Donnez le mot qui indique si elle va bien ou mal.",
-      "es": "¿Cómo se siente la persona? Escribe la palabra que indica si se siente bien o mal.",
+      "zh-CN": "说话的人感觉如何？请用德语写出表示好坏的词。",
+      "en": "How does the speaker feel? Give the word for well or unwell. Answer in German.",
+      "fr": "Comment va la personne ? Donnez le mot qui indique si elle va bien ou mal. Répondez en allemand.",
+      "es": "¿Cómo se siente la persona? Escribe la palabra que indica si se siente bien o mal. Responde en alemán.",
       "de": "Wie geht es der sprechenden Person? Nenne das Wort für ihr Befinden."
      },
      "answers": [
       "gut",
-      "mir geht es gut"
+      "mir geht es gut",
+      "es geht mir gut",
+      "heute geht es mir gut",
+      "es geht ihr gut",
+      "ihr geht es gut"
      ],
      "grammar": {
       "stem": "Wie geht es ___, Tessa? (du)",
@@ -2356,18 +2379,24 @@
      }
     },
     {
-     "text": "Danke, ich heiße Emre. Mir geht es heute schlecht.",
+     "text": "Hallo, ich heiße Emre. Mir geht es heute schlecht.",
      "audio": "audio/de/a1.de.ask_name_wellbeing.check.transfer.mp3",
      "question": {
-      "zh-CN": "说话的人感觉如何？请写表示好坏的词。",
-      "en": "How does the speaker feel? Give the word for well or unwell.",
-      "fr": "Comment va la personne ? Donnez le mot qui indique si elle va bien ou mal.",
-      "es": "¿Cómo se siente la persona? Escribe la palabra que indica si se siente bien o mal.",
+      "zh-CN": "说话的人感觉如何？请用德语写出表示好坏的词。",
+      "en": "How does the speaker feel? Give the word for well or unwell. Answer in German.",
+      "fr": "Comment va la personne ? Donnez le mot qui indique si elle va bien ou mal. Répondez en allemand.",
+      "es": "¿Cómo se siente la persona? Escribe la palabra que indica si se siente bien o mal. Responde en alemán.",
       "de": "Wie geht es der sprechenden Person? Nenne das Wort für ihr Befinden."
      },
      "answers": [
       "schlecht",
-      "mir geht es schlecht"
+      "mir geht es schlecht",
+      "es geht mir schlecht",
+      "mir geht es heute schlecht",
+      "es geht ihm schlecht",
+      "ihm geht es schlecht",
+      "es geht ihr schlecht",
+      "ihr geht es schlecht"
      ],
      "grammar": {
       "stem": "___ geht es gut, danke. (ich)",
@@ -2431,7 +2460,7 @@
        "en": "I am",
        "fr": "je suis",
        "es": "tengo",
-       "de": "ich habe das Alter"
+       "de": "hier nenne ich mein Alter"
       }
      },
      {
@@ -2654,7 +2683,7 @@
    ],
    "grammar": {
     "rule": {
-     "zh-CN": "说年龄用 sein 加数字和 Jahre alt。电话号码可以分位读，开头的零也要读出，例如 null, zwei, acht。",
+     "zh-CN": "说年龄用 sein 加数字和 Jahre alt。电话号码可以逐位读，开头的零也要读出，例如 null, zwei, acht。",
      "en": "Give an age with sein, a number and Jahre alt. Read phone digits one by one, including an initial zero, for example null, zwei, acht.",
      "fr": "Pour l’âge, employez sein, le nombre puis Jahre alt. On peut lire un numéro chiffre par chiffre, y compris le zéro initial : null, zwei, acht.",
      "es": "Para la edad usa sein, el número y Jahre alt. Puedes leer un teléfono cifra por cifra, incluido el cero inicial: null, zwei, acht.",
@@ -2759,7 +2788,14 @@
       "8",
       "acht",
       "acht Jahre",
-      "acht Jahre alt"
+      "acht Jahre alt",
+      "8 Jahre",
+      "8 Jahre alt",
+      "sie ist acht Jahre alt",
+      "sie ist acht",
+      "sie ist 8 Jahre alt",
+      "sie ist 8",
+      "ich bin acht Jahre alt"
      ],
      "grammar": {
       "stem": "Du ___ zwanzig Jahre alt. (sein)",
@@ -2791,10 +2827,10 @@
      "text": "Meine Nummer beginnt mit zwei, null, acht.",
      "audio": "audio/de/a1.de.give_age_number.check.transfer.mp3",
      "question": {
-      "zh-CN": "号码前三位是什么？",
-      "en": "What are the first three digits?",
-      "fr": "Quels sont les trois premiers chiffres ?",
-      "es": "¿Cuáles son las tres primeras cifras?",
+      "zh-CN": "号码前三位是什么？可以写数字，也可以用德语写。",
+      "en": "What are the first three digits? Write figures or German words.",
+      "fr": "Quels sont les trois premiers chiffres ? Répondez en chiffres ou en lettres, en allemand.",
+      "es": "¿Cuáles son las tres primeras cifras? Escríbelas en cifras o con palabras en alemán.",
       "de": "Wie lauten die ersten drei Ziffern?"
      },
      "answers": [
@@ -2869,7 +2905,7 @@
      {
       "text": "meine Schwester Uta",
       "meaning": {
-       "zh-CN": "我的姐妹乌塔",
+       "zh-CN": "我的姐姐乌塔",
        "en": "my sister Uta",
        "fr": "ma sœur Uta",
        "es": "mi hermana Uta",
@@ -2878,7 +2914,7 @@
      }
     ],
     "meaning": {
-     "zh-CN": "这是我的姐妹乌塔。",
+     "zh-CN": "这是我的姐姐乌塔。",
      "en": "This is my sister Uta.",
      "fr": "Voici ma sœur Uta.",
      "es": "Esta es mi hermana Uta.",
@@ -3008,7 +3044,7 @@
      "gender": "masculine",
      "ipa": "/ˈbʁuːdɐ/",
      "gloss": {
-      "zh-CN": "兄弟",
+      "zh-CN": "哥哥；弟弟",
       "en": "brother",
       "fr": "frère",
       "es": "hermano",
@@ -3018,7 +3054,7 @@
       "text": "Mein Bruder ist acht.",
       "focus": "Bruder",
       "meaning": {
-       "zh-CN": "我兄弟八岁。",
+       "zh-CN": "我弟弟八岁。",
        "en": "My brother is eight.",
        "fr": "Mon frère a huit ans.",
        "es": "Mi hermano tiene ocho años.",
@@ -3036,7 +3072,7 @@
      "gender": "feminine",
      "ipa": "/ˈʃvɛstɐ/",
      "gloss": {
-      "zh-CN": "姐妹",
+      "zh-CN": "姐姐；妹妹",
       "en": "sister",
       "fr": "sœur",
       "es": "hermana",
@@ -3046,7 +3082,7 @@
       "text": "Meine Schwester spricht Englisch.",
       "focus": "Schwester",
       "meaning": {
-       "zh-CN": "我姐妹会说英语。",
+       "zh-CN": "我姐姐会说英语。",
        "en": "My sister speaks English.",
        "fr": "Ma sœur parle anglais.",
        "es": "Mi hermana habla inglés.",
@@ -3213,7 +3249,7 @@
      },
      "writing": {
       "cue": {
-       "zh-CN": "介绍你的儿女中的一个，使用 mein Kind 和名字 Lou。",
+       "zh-CN": "用 mein Kind 介绍你的孩子 Lou。",
        "en": "Introduce your child Lou using mein Kind.",
        "fr": "Présentez Lou, votre enfant, avec mein Kind.",
        "es": "Presenta a Lou, tu hijo o hija, usando mein Kind.",
@@ -3527,7 +3563,12 @@
      },
      "answers": [
       "Lehrerin",
-      "eine Lehrerin"
+      "eine Lehrerin",
+      "Lehrerin von Beruf",
+      "sie ist Lehrerin",
+      "sie ist Lehrerin von Beruf",
+      "ich bin Lehrerin",
+      "ich bin Lehrerin von Beruf"
      ],
      "grammar": {
       "stem": "Juri ___ Koch. (sein)",
@@ -3543,7 +3584,7 @@
      },
      "writing": {
       "cue": {
-       "zh-CN": "说 Tom 的职业是男教师。",
+       "zh-CN": "说 Tom 是教师。",
        "en": "Say that Tom is a teacher.",
        "fr": "Dites que Tom est enseignant.",
        "es": "Di que Tom es profesor.",
@@ -3569,7 +3610,13 @@
      },
      "answers": [
       "Koch",
-      "ein Koch"
+      "ein Koch",
+      "Koch von Beruf",
+      "er ist Koch",
+      "er ist Koch von Beruf",
+      "ich bin Koch",
+      "von Beruf bin ich Koch",
+      "von Beruf ist er Koch"
      ],
      "grammar": {
       "stem": "Ich ___ Köchin von Beruf. (sein)",
@@ -3933,7 +3980,10 @@
      },
      "answers": [
       "Köchin",
-      "eine Köchin"
+      "eine Köchin",
+      "Köchin von Beruf",
+      "sie ist Köchin",
+      "sie ist Köchin von Beruf"
      ],
      "grammar": {
       "stem": "___ Mutter ist Lehrerin. (ich → Besitz)",
@@ -3978,7 +4028,11 @@
       "zwanzig Jahre",
       "20 Jahre",
       "zwanzig Jahre alt",
-      "20 Jahre alt"
+      "20 Jahre alt",
+      "er ist zwanzig",
+      "er ist zwanzig Jahre alt",
+      "er ist 20",
+      "er ist 20 Jahre alt"
      ],
      "grammar": {
       "stem": "___ Kind ist acht Jahre alt. (ich → Besitz)",
@@ -3994,7 +4048,7 @@
      },
      "writing": {
       "cue": {
-       "zh-CN": "用两句话说你的姐妹叫 Jara，她是教师。",
+       "zh-CN": "用两句话说你的姐姐叫 Jara，她是教师。",
        "en": "Use two sentences to say that your sister is called Jara and is a teacher.",
        "fr": "Dites en deux phrases que votre sœur s’appelle Jara et qu’elle est enseignante.",
        "es": "Di en dos frases que tu hermana se llama Jara y es profesora.",
@@ -4344,7 +4398,8 @@
      "answers": [
       "Kaffee",
       "einen Kaffee",
-      "der Kaffee"
+      "der Kaffee",
+      "ein Kaffee"
      ],
      "grammar": {
       "stem": "Ich möchte ___ Kaffee für Uli. (ein)",
@@ -4385,7 +4440,8 @@
       "Tee",
       "eine Tasse Tee",
       "der Tee",
-      "einen Tee"
+      "einen Tee",
+      "ein Tee"
      ],
      "grammar": {
       "stem": "Ich möchte ___ Tasse Tee für Eva. (ein)",
@@ -4824,7 +4880,7 @@
      "zh-CN": "我要这份加奶酪的沙拉，谢谢。",
      "en": "I’ll take the salad with cheese, please.",
      "fr": "Je prends la salade avec du fromage, s’il vous plaît.",
-     "es": "Tomo la ensalada con queso, por favor.",
+     "es": "Tomaré la ensalada con queso, por favor.",
      "de": "Ich nehme den Salat mit Käse, bitte."
     },
     "chunks": [
@@ -4834,7 +4890,7 @@
        "zh-CN": "我要",
        "en": "I’ll take",
        "fr": "je prends",
-       "es": "tomo",
+       "es": "tomaré",
        "de": "ich wähle"
       }
      },
@@ -5006,7 +5062,7 @@
        "zh-CN": "我们要这份汤。",
        "en": "We will have the soup.",
        "fr": "Nous prenons la soupe.",
-       "es": "Tomamos la sopa.",
+       "es": "Tomaremos la sopa.",
        "de": "Wir nehmen die Suppe."
       }
      },
@@ -5031,7 +5087,7 @@
       "text": "Ein Brot mit Käse, bitte.",
       "focus": "mit",
       "meaning": {
-       "zh-CN": "请来一份奶酪面包。",
+       "zh-CN": "请来一份面包配奶酪。",
        "en": "Bread with cheese, please.",
        "fr": "Un pain au fromage, s’il vous plaît.",
        "es": "Un pan con queso, por favor.",
@@ -5143,7 +5199,7 @@
       "text": "Du nimmst die Suppe ohne Brot.",
       "focus": "nimmst",
       "meaning": {
-       "zh-CN": "你要不配面包的汤。",
+       "zh-CN": "你要汤，不配面包。",
        "en": "You are having the soup without bread.",
        "fr": "Tu prends la soupe sans pain.",
        "es": "Tomas la sopa sin pan.",
@@ -5170,16 +5226,19 @@
      "text": "Guten Tag! Ich nehme die Suppe und ein Brot ohne Käse, bitte.",
      "audio": "audio/de/a1.de.order_food.check.primary.mp3",
      "question": {
-      "zh-CN": "客人不要什么？",
-      "en": "What does the customer not want?",
-      "fr": "Que ne veut pas la personne ?",
-      "es": "¿Qué no quiere la persona?",
+      "zh-CN": "客人不要什么？请用德语写。",
+      "en": "What does the customer not want? Answer in German.",
+      "fr": "Que ne veut pas la personne ? Répondez en allemand.",
+      "es": "¿Qué no quiere la persona? Responde en alemán.",
       "de": "Was möchte die Person nicht?"
      },
      "answers": [
       "Käse",
       "den Käse",
-      "keinen Käse"
+      "keinen Käse",
+      "ohne Käse",
+      "kein Käse",
+      "der Käse"
      ],
      "grammar": {
       "stem": "Lea ___ den Salat mit Käse. (nehmen)",
@@ -5215,10 +5274,10 @@
      "text": "Meine Schwester nimmt den Salat ohne Käse. Ich nehme die Suppe mit Brot.",
      "audio": "audio/de/a1.de.order_food.check.transfer.mp3",
      "question": {
-      "zh-CN": "姐妹点了什么？",
-      "en": "What does the sister order?",
-      "fr": "Que commande la sœur ?",
-      "es": "¿Qué pide la hermana?",
+      "zh-CN": "说话人的姐姐点了什么？请用德语写。",
+      "en": "What does the sister order? Answer in German.",
+      "fr": "Que commande la sœur ? Répondez en allemand.",
+      "es": "¿Qué pide la hermana? Responde en alemán.",
       "de": "Was bestellt die Schwester?"
      },
      "answers": [
@@ -5227,7 +5286,11 @@
       "den Salat ohne Käse",
       "einen Salat",
       "Salat ohne Käse",
-      "einen Salat ohne Käse"
+      "einen Salat ohne Käse",
+      "der Salat",
+      "ein Salat",
+      "der Salat ohne Käse",
+      "ein Salat ohne Käse"
      ],
      "grammar": {
       "stem": "Ich nehme ___ Salat, bitte. (der)",
@@ -5243,7 +5306,7 @@
      },
      "writing": {
       "cue": {
-       "zh-CN": "说你要不配面包的汤。",
+       "zh-CN": "说你要这份汤，不配面包。",
        "en": "Say that you will have the soup without bread.",
        "fr": "Dites que vous prenez la soupe sans pain.",
        "es": "Di que tomas la sopa sin pan.",
@@ -5652,14 +5715,17 @@
       "en": "What price is given for the item asked about? You can write a number.",
       "fr": "Quel prix est annoncé pour l’article demandé ? Un chiffre suffit.",
       "es": "¿Qué precio se da para lo que preguntan? Puedes escribir una cifra.",
-      "de": "Welcher Preis wird für die erfragte Sache genannt? Eine Zahl genügt."
+      "de": "Wie viel kostet die Sache, nach der gefragt wird? Eine Zahl genügt."
      },
      "answers": [
       "fünf",
       "5",
       "fünf Euro",
       "5 Euro",
-      "5 €"
+      "5 €",
+      "5€",
+      "€5",
+      "€ 5"
      ],
      "grammar": {
       "stem": "Das Brot ___ zwei Euro. (kosten)",
@@ -5696,14 +5762,17 @@
       "en": "What price is given for the item asked about? You can write a number.",
       "fr": "Quel prix est annoncé pour l’article demandé ? Un chiffre suffit.",
       "es": "¿Qué precio se da para lo que preguntan? Puedes escribir una cifra.",
-      "de": "Welcher Preis wird für die erfragte Sache genannt? Eine Zahl genügt."
+      "de": "Wie viel kostet die Sache, nach der gefragt wird? Eine Zahl genügt."
      },
      "answers": [
       "drei",
       "3",
       "drei Euro",
       "3 Euro",
-      "3 €"
+      "3 €",
+      "3€",
+      "€3",
+      "€ 3"
      ],
      "grammar": {
       "stem": "Zwei Kaffee ___ fünf Euro. (kosten / kostet)",
@@ -5764,7 +5833,7 @@
      "zh-CN": "我要这份加奶酪的沙拉，谢谢。",
      "en": "I’ll take the salad with cheese, please.",
      "fr": "Je prends la salade avec du fromage, s’il vous plaît.",
-     "es": "Tomo la ensalada con queso, por favor.",
+     "es": "Tomaré la ensalada con queso, por favor.",
      "de": "Ich nehme den Salat mit Käse, bitte."
     },
     "chunks": [
@@ -5774,7 +5843,7 @@
        "zh-CN": "我要",
        "en": "I’ll take",
        "fr": "je prends",
-       "es": "tomo",
+       "es": "tomaré",
        "de": "ich wähle"
       }
      },
@@ -6106,16 +6175,18 @@
      "text": "Ich trinke gern Kaffee. Heute nehme ich aber einen Tee und die Suppe ohne Brot.",
      "audio": "audio/de/a1.de.review_cafe.check.primary.mp3",
      "question": {
-      "zh-CN": "客人今天点了哪种饮料？",
-      "en": "Which drink does the customer order today?",
-      "fr": "Quelle boisson la personne commande-t-elle aujourd’hui ?",
-      "es": "¿Qué bebida pide hoy la persona?",
+      "zh-CN": "客人今天点了哪种饮料？请用德语写。",
+      "en": "Which drink does the customer order today? Answer in German.",
+      "fr": "Quelle boisson la personne commande-t-elle aujourd’hui ? Répondez en allemand.",
+      "es": "¿Qué bebida pide hoy la persona? Responde en alemán.",
       "de": "Welches Getränk bestellt die Person heute?"
      },
      "answers": [
       "Tee",
       "einen Tee",
-      "den Tee"
+      "den Tee",
+      "ein Tee",
+      "der Tee"
      ],
      "grammar": {
       "stem": "Die Suppe ___ acht Euro. (kosten)",
@@ -6154,14 +6225,17 @@
       "en": "What price is given for the item asked about? You can write a number.",
       "fr": "Quel prix est annoncé pour l’article demandé ? Un chiffre suffit.",
       "es": "¿Qué precio se da para lo que preguntan? Puedes escribir una cifra.",
-      "de": "Welcher Preis wird für die erfragte Sache genannt? Eine Zahl genügt."
+      "de": "Wie viel kostet die Sache, nach der gefragt wird? Eine Zahl genügt."
      },
      "answers": [
       "drei",
       "3",
       "drei Euro",
       "3 Euro",
-      "3 €"
+      "3 €",
+      "3€",
+      "€3",
+      "€ 3"
      ],
      "grammar": {
       "stem": "Ein Kaffee und ein Tee ___ fünf Euro. (kostet / kosten)",
@@ -6234,7 +6308,7 @@
        "en": "I live",
        "fr": "j’habite",
        "es": "vivo",
-       "de": "ich bin zu Hause"
+       "de": "mein Zuhause ist"
       }
      },
      {
@@ -6572,7 +6646,7 @@
       "text": "Meine Schwester wohnt in der Nähe.",
       "focus": "wohnt",
       "meaning": {
-       "zh-CN": "我的姐妹住在附近。",
+       "zh-CN": "我姐姐住在附近。",
        "en": "My sister lives nearby.",
        "fr": "Ma sœur habite tout près.",
        "es": "Mi hermana vive cerca.",
@@ -6627,11 +6701,11 @@
      "text": "Meine Mutter wohnt in Graz. Das Haus ist alt und in der Nähe vom Bahnhof.",
      "audio": "audio/de/a1.de.say_where_live.check.transfer.mp3",
      "question": {
-      "zh-CN": "房子在什么附近？",
-      "en": "What is the house near?",
-      "fr": "Près de quoi se trouve la maison ?",
-      "es": "¿Cerca de qué está la casa?",
-      "de": "In der Nähe wovon ist das Haus?"
+      "zh-CN": "房子在什么附近？请用德语写。",
+      "en": "What is the house near? Answer in German.",
+      "fr": "Près de quoi se trouve la maison ? Répondez en allemand.",
+      "es": "¿Cerca de qué está la casa? Responde en alemán.",
+      "de": "Was ist in der Nähe vom Haus?"
      },
      "answers": [
       "Bahnhof",
@@ -7062,10 +7136,10 @@
      "text": "Entschuldigung, wo ist der Bahnhof? — Gehen Sie geradeaus. Der Bahnhof ist rechts.",
      "audio": "audio/de/a1.de.ask_directions.check.primary.mp3",
      "question": {
-      "zh-CN": "火车站在哪一边？",
-      "en": "On which side is the station?",
-      "fr": "De quel côté se trouve la gare ?",
-      "es": "¿A qué lado está la estación?",
+      "zh-CN": "火车站在哪一边？请用德语写。",
+      "en": "On which side is the station? Answer in German.",
+      "fr": "De quel côté se trouve la gare ? Répondez en allemand.",
+      "es": "¿A qué lado está la estación? Responde en alemán.",
       "de": "Auf welcher Seite ist der Bahnhof?"
      },
      "answers": [
@@ -7106,10 +7180,10 @@
      "text": "Wo ist die Brücke, bitte? — Gehen Sie an der Ecke links. Die Brücke ist in der Nähe.",
      "audio": "audio/de/a1.de.ask_directions.check.transfer.mp3",
      "question": {
-      "zh-CN": "在拐角处要往哪边走？",
-      "en": "Which way should you go at the corner?",
-      "fr": "De quel côté faut-il aller au coin ?",
-      "es": "¿Hacia qué lado hay que ir en la esquina?",
+      "zh-CN": "在拐角处要往哪边走？请用德语写。",
+      "en": "Which way should you go at the corner? Answer in German.",
+      "fr": "De quel côté faut-il aller au coin ? Répondez en allemand.",
+      "es": "¿Hacia qué lado hay que ir en la esquina? Responde en alemán.",
       "de": "In welche Richtung geht man an der Ecke?"
      },
      "answers": [
@@ -7123,7 +7197,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Das Haus ist an der ___, wo zwei Straßen sind. (Ec…)",
+      "stem": "Das Haus ist an der ___, wo sich zwei Straßen treffen. (Ec…)",
       "answers": [
        "Ecke"
       ]
@@ -7150,7 +7224,7 @@
    "id": "read_time",
    "position": 18,
    "title": {
-    "zh-CN": "理解钟点",
+    "zh-CN": "看时间，说时间",
     "en": "Tell the time",
     "fr": "Lire l’heure",
     "es": "Decir la hora",
@@ -7547,7 +7621,20 @@
       "8.15 Uhr",
       "acht Uhr fünfzehn",
       "20:15",
-      "Es ist Viertel nach acht"
+      "Es ist Viertel nach acht",
+      "08:15",
+      "08:15 Uhr",
+      "8 Uhr 15",
+      "8h15",
+      "8 h 15",
+      "Viertel nach 8",
+      "Es ist 8:15 Uhr",
+      "Es ist acht Uhr fünfzehn",
+      "20:15 Uhr",
+      "20.15",
+      "20.15 Uhr",
+      "20h15",
+      "20 h 15"
      ],
      "grammar": {
       "stem": "Es ist 2:30 Uhr. Es ist ___ drei.",
@@ -7582,7 +7669,7 @@
      "text": "Mein Bruder kommt um halb fünf. Jetzt ist es Viertel vor drei.",
      "audio": "audio/de/a1.de.read_time.check.transfer.mp3",
      "question": {
-      "zh-CN": "兄弟几点来？可以写数字。",
+      "zh-CN": "说话人的弟弟几点来？可以写数字。",
       "en": "At what time is the brother coming? You can write it in figures.",
       "fr": "À quelle heure vient le frère ? Vous pouvez écrire en chiffres.",
       "es": "¿A qué hora viene el hermano? Puedes escribirla en cifras.",
@@ -7598,7 +7685,24 @@
       "4:30 Uhr",
       "16:30 Uhr",
       "um 4:30 Uhr",
-      "um 16:30 Uhr"
+      "um 16:30 Uhr",
+      "halb 5",
+      "um halb 5",
+      "4.30 Uhr",
+      "16.30 Uhr",
+      "um 4:30",
+      "um 16:30",
+      "um 4.30 Uhr",
+      "um 16.30 Uhr",
+      "04:30",
+      "4 Uhr 30",
+      "4h30",
+      "4 h 30",
+      "16h30",
+      "16 h 30",
+      "vier Uhr dreißig",
+      "um vier Uhr dreißig",
+      "er kommt um halb fünf"
      ],
      "grammar": {
       "stem": "Es ist 7:45 Uhr. Es ist Viertel ___ acht.",
@@ -8035,7 +8139,17 @@
       "8 Uhr",
       "um 8 Uhr",
       "8:00",
-      "8:00 Uhr"
+      "8:00 Uhr",
+      "um 8",
+      "8.00",
+      "8.00 Uhr",
+      "um 8:00",
+      "um 8:00 Uhr",
+      "08:00",
+      "08:00 Uhr",
+      "8h",
+      "8 h",
+      "am Montag um acht Uhr"
      ],
      "grammar": {
       "stem": "___ schließt das Geschäft? — Um fünf Uhr. (Fragewort)",
@@ -8086,7 +8200,22 @@
       "14 Uhr",
       "um 14 Uhr",
       "14:00",
-      "14:00 Uhr"
+      "14:00 Uhr",
+      "um 2",
+      "2:00",
+      "2:00 Uhr",
+      "2.00",
+      "2.00 Uhr",
+      "um 2:00 Uhr",
+      "14",
+      "14.00",
+      "14.00 Uhr",
+      "um 14:00 Uhr",
+      "2h",
+      "2 h",
+      "14h",
+      "14 h",
+      "am Samstag um zwei Uhr"
      ],
      "grammar": {
       "stem": "Das Geschäft ___ um acht Uhr. (öffnen)",
@@ -8509,10 +8638,10 @@
      "text": "Entschuldigung, wo ist die Brücke? — Gehen Sie geradeaus und am Bahnhof links. Die Brücke ist in der Nähe.",
      "audio": "audio/de/a1.de.review_neighbourhood.check.primary.mp3",
      "question": {
-      "zh-CN": "到了火车站要往哪边走？",
-      "en": "Which way do you go at the station?",
-      "fr": "De quel côté va-t-on à la gare ?",
-      "es": "¿Hacia qué lado se va en la estación?",
+      "zh-CN": "到了火车站要往哪边走？请用德语写。",
+      "en": "Which way do you go at the station? Answer in German.",
+      "fr": "De quel côté va-t-on à la gare ? Répondez en allemand.",
+      "es": "¿Hacia qué lado se va en la estación? Responde en alemán.",
       "de": "In welche Richtung geht man am Bahnhof?"
      },
      "answers": [
@@ -8564,7 +8693,20 @@
       "7:30",
       "7.30",
       "7:30 Uhr",
-      "um 7:30 Uhr"
+      "um 7:30 Uhr",
+      "halb 8",
+      "um halb 8",
+      "um 7:30",
+      "7.30 Uhr",
+      "um 7.30 Uhr",
+      "07:30",
+      "07:30 Uhr",
+      "7 Uhr 30",
+      "7h30",
+      "7 h 30",
+      "sieben Uhr dreißig",
+      "um sieben Uhr dreißig",
+      "am Samstag um halb acht"
      ],
      "grammar": {
       "stem": "Entschuldigung, ___ ist das Geschäft? — An der Ecke links. (Fragewort)",
@@ -8805,7 +8947,7 @@
       "text": "Das Frühstück ist um acht Uhr.",
       "focus": "Frühstück",
       "meaning": {
-       "zh-CN": "早餐在八点。",
+       "zh-CN": "早餐八点开始。",
        "en": "Breakfast is at eight o’clock.",
        "fr": "Le petit-déjeuner est à huit heures.",
        "es": "El desayuno es a las ocho.",
@@ -9011,7 +9153,16 @@
       "8 Uhr",
       "um 8 Uhr",
       "8:00",
-      "8:00 Uhr"
+      "8:00 Uhr",
+      "um 8",
+      "8.00",
+      "8.00 Uhr",
+      "um 8:00",
+      "um 8:00 Uhr",
+      "08:00",
+      "08:00 Uhr",
+      "8h",
+      "8 h"
      ],
      "grammar": {
       "stem": "Du stehst morgens früh ___. (aufstehen)",
@@ -9045,10 +9196,10 @@
      "text": "Meine Schwester duscht morgens. Dann zieht sie sich an und trinkt einen Kaffee.",
      "audio": "audio/de/a1.de.morning_routine.check.transfer.mp3",
      "question": {
-      "zh-CN": "她淋浴之后先做什么？",
-      "en": "What does she do first after her shower?",
-      "fr": "Que fait-elle d’abord après la douche ?",
-      "es": "¿Qué hace primero después de ducharse?",
+      "zh-CN": "她淋浴之后先做什么？请用德语写。",
+      "en": "What does she do first after her shower? Answer in German.",
+      "fr": "Que fait-elle d’abord après la douche ? Répondez en allemand.",
+      "es": "¿Qué hace primero después de ducharse? Responde en alemán.",
       "de": "Was macht sie zuerst nach dem Duschen?"
      },
      "answers": [
@@ -9056,7 +9207,10 @@
       "zieht sich an",
       "sich anziehen",
       "anziehen",
-      "Sie zieht sich an und trinkt einen Kaffee"
+      "Sie zieht sich an und trinkt einen Kaffee",
+      "dann zieht sie sich an",
+      "sie zieht sich dann an",
+      "dann zieht sie sich an und trinkt einen Kaffee"
      ],
      "grammar": {
       "stem": "Ich ___ um acht Uhr auf. (aufwachen)",
@@ -9067,7 +9221,8 @@
      "vocabulary": {
       "stem": "Ich dusche, ___ ziehe ich mich an. (da…)",
       "answers": [
-       "dann"
+       "dann",
+       "danach"
       ]
      },
      "writing": {
@@ -9258,7 +9413,7 @@
       "text": "Am Freitag kommt mein Bruder.",
       "focus": "Freitag",
       "meaning": {
-       "zh-CN": "星期五我兄弟来。",
+       "zh-CN": "星期五我弟弟来。",
        "en": "My brother is coming on Friday.",
        "fr": "Vendredi, mon frère vient.",
        "es": "El viernes viene mi hermano.",
@@ -9488,10 +9643,10 @@
      "text": "Am Dienstag habe ich um acht Uhr einen Kurs. Am Mittwoch habe ich frei.",
      "audio": "audio/de/a1.de.read_schedule.check.primary.mp3",
      "question": {
-      "zh-CN": "说话的人哪天休息？",
-      "en": "On which day is the speaker free?",
-      "fr": "Quel jour la personne est-elle libre ?",
-      "es": "¿Qué día está libre la persona?",
+      "zh-CN": "说话的人哪天休息？请用德语写。",
+      "en": "On which day is the speaker free? Answer in German.",
+      "fr": "Quel jour la personne est-elle libre ? Répondez en allemand.",
+      "es": "¿Qué día está libre la persona? Responde en alemán.",
       "de": "An welchem Tag hat die Person frei?"
      },
      "answers": [
@@ -9529,10 +9684,10 @@
      "text": "Die Woche von Lena: Am Montag arbeitet sie. Am Freitag hat sie am Nachmittag einen Kurs.",
      "audio": "audio/de/a1.de.read_schedule.check.transfer.mp3",
      "question": {
-      "zh-CN": "莱娜哪天有课？",
-      "en": "On which day does Lena have a class?",
-      "fr": "Quel jour Lena a-t-elle un cours ?",
-      "es": "¿Qué día tiene Lena una clase?",
+      "zh-CN": "莱娜哪天有课？请用德语写。",
+      "en": "On which day does Lena have a class? Answer in German.",
+      "fr": "Quel jour Lena a-t-elle un cours ? Répondez en allemand.",
+      "es": "¿Qué día tiene Lena una clase? Responde en alemán.",
       "de": "An welchem Tag hat Lena einen Kurs?"
      },
      "answers": [
@@ -9953,11 +10108,11 @@
      "text": "Hast du morgen Zeit? Können wir uns um fünf Uhr im Park treffen?",
      "audio": "audio/de/a1.de.arrange_meeting.check.primary.mp3",
      "question": {
-      "zh-CN": "说话的人想在哪里见面？",
-      "en": "Where does the speaker want to meet?",
-      "fr": "Où la personne veut-elle se retrouver ?",
-      "es": "¿Dónde quiere quedar la persona?",
-      "de": "Wo möchte sich die Person treffen?"
+      "zh-CN": "说话的人想在哪里见面？请用德语写。",
+      "en": "Where does the speaker want to meet? Answer in German.",
+      "fr": "Où la personne propose-t-elle de se retrouver ? Répondez en allemand.",
+      "es": "¿Dónde quiere quedar la persona? Responde en alemán.",
+      "de": "Wo soll das Treffen sein?"
      },
      "answers": [
       "im Park",
@@ -9996,10 +10151,10 @@
      "text": "Am Freitag kann ich leider nicht. Wir können uns am Samstag um drei Uhr am Kino treffen.",
      "audio": "audio/de/a1.de.arrange_meeting.check.transfer.mp3",
      "question": {
-      "zh-CN": "他们哪天可以见面？",
-      "en": "On which day can they meet?",
-      "fr": "Quel jour peuvent-ils se retrouver ?",
-      "es": "¿Qué día pueden quedar?",
+      "zh-CN": "他们哪天可以见面？请用德语写。",
+      "en": "On which day can they meet? Answer in German.",
+      "fr": "Quel jour peuvent-ils se retrouver ? Répondez en allemand.",
+      "es": "¿Qué día pueden quedar? Responde en alemán.",
       "de": "An welchem Tag können sie sich treffen?"
      },
      "answers": [
@@ -10394,7 +10549,7 @@
       "text": "Schreib mir bitte eine Nachricht.",
       "focus": "Schreib",
       "meaning": {
-       "zh-CN": "请给我写一条留言。",
+       "zh-CN": "请给我发条消息。",
        "en": "Please write me a message.",
        "fr": "Écris-moi un message, s’il te plaît.",
        "es": "Escríbeme un mensaje, por favor.",
@@ -10409,10 +10564,10 @@
      "text": "Hallo Tom, hier ist Lena. Ich habe jetzt leider keine Zeit. Bitte ruf mich später an.",
      "audio": "audio/de/a1.de.leave_message.check.primary.mp3",
      "question": {
-      "zh-CN": "汤姆应该做什么？",
-      "en": "What should Tom do?",
-      "fr": "Que doit faire Tom ?",
-      "es": "¿Qué debe hacer Tom?",
+      "zh-CN": "汤姆应该做什么？请用德语写。",
+      "en": "What should Tom do? Answer in German.",
+      "fr": "Que doit faire Tom ? Répondez en allemand.",
+      "es": "¿Qué debe hacer Tom? Responde en alemán.",
       "de": "Was soll Tom machen?"
      },
      "answers": [
@@ -10423,7 +10578,12 @@
       "sie anrufen",
       "sie später anrufen",
       "Er soll Lena anrufen",
-      "Er soll Lena später anrufen"
+      "Er soll Lena später anrufen",
+      "Er soll sie anrufen",
+      "Er soll sie später anrufen",
+      "Tom soll Lena anrufen",
+      "Tom soll Lena später anrufen",
+      "Er soll anrufen"
      ],
      "grammar": {
       "stem": "Bitte ___ mich morgen an. (anrufen, du)",
@@ -10458,7 +10618,7 @@
      }
     },
     {
-     "text": "Guten Tag, hier ist Herr Braun. Ich habe eine Nachricht für Frau Kern: Der Kurs beginnt morgen um drei Uhr.",
+     "text": "Guten Tag, hier ist Paul Braun. Ich habe eine Nachricht für Frau Kern: Der Kurs beginnt morgen um drei Uhr.",
      "audio": "audio/de/a1.de.leave_message.check.transfer.mp3",
      "question": {
       "zh-CN": "课程明天几点开始？可以写数字。",
@@ -10478,7 +10638,22 @@
       "15 Uhr",
       "um 15 Uhr",
       "15:00",
-      "15:00 Uhr"
+      "15:00 Uhr",
+      "um 3",
+      "3:00",
+      "3:00 Uhr",
+      "3.00",
+      "3.00 Uhr",
+      "um 3:00 Uhr",
+      "15",
+      "15.00",
+      "15.00 Uhr",
+      "um 15:00 Uhr",
+      "3h",
+      "3 h",
+      "15h",
+      "15 h",
+      "morgen um drei Uhr"
      ],
      "grammar": {
       "stem": "___ mir bitte eine Nachricht. (schreiben, du)",
@@ -10634,7 +10809,7 @@
       "text": "Das Frühstück ist um acht Uhr.",
       "focus": "Frühstück",
       "meaning": {
-       "zh-CN": "早餐在八点。",
+       "zh-CN": "早餐八点开始。",
        "en": "Breakfast is at eight o’clock.",
        "fr": "Le petit-déjeuner est à huit heures.",
        "es": "El desayuno es a las ocho.",
@@ -10892,10 +11067,10 @@
      "text": "Am Mittwoch habe ich am Nachmittag einen Kurs. Können wir uns am Freitag treffen?",
      "audio": "audio/de/a1.de.review_week.check.primary.mp3",
      "question": {
-      "zh-CN": "课在哪一天？",
-      "en": "On which day is the class?",
-      "fr": "Quel jour a lieu le cours ?",
-      "es": "¿Qué día es la clase?",
+      "zh-CN": "课在哪一天？请用德语写。",
+      "en": "On which day is the class? Answer in German.",
+      "fr": "Quel jour a lieu le cours ? Répondez en allemand.",
+      "es": "¿Qué día es la clase? Responde en alemán.",
       "de": "An welchem Tag ist der Kurs?"
      },
      "answers": [
@@ -10938,10 +11113,10 @@
      "text": "Morgens stehe ich früh auf. Dann dusche ich, und um acht Uhr ist das Frühstück.",
      "audio": "audio/de/a1.de.review_week.check.transfer.mp3",
      "question": {
-      "zh-CN": "说话的人起床后接着做什么？",
-      "en": "What does the speaker do next after getting up?",
-      "fr": "Que fait la personne juste après s’être levée ?",
-      "es": "¿Qué hace la persona justo después de levantarse?",
+      "zh-CN": "说话的人起床后接着做什么？请用德语写。",
+      "en": "What does the speaker do next after getting up? Answer in German.",
+      "fr": "Que fait la personne juste après s’être levée ? Répondez en allemand.",
+      "es": "¿Qué hace la persona justo después de levantarse? Responde en alemán.",
       "de": "Was macht die Person nach dem Aufstehen?"
      },
      "answers": [
@@ -10950,7 +11125,11 @@
       "er duscht",
       "ich dusche",
       "dusche",
-      "Die Person duscht"
+      "Die Person duscht",
+      "dann dusche ich",
+      "dann duscht sie",
+      "dann duscht er",
+      "sich duschen"
      ],
      "grammar": {
       "stem": "Morgen ___ ich frei. (haben)",

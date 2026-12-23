@@ -66,9 +66,9 @@ from 表示来源，in 表示所在位置。I am in Japan 只能说明我目前�
 > Good morning! My first name is Jo. I am from Japan.
 
 - What is the first name? Give the first name only. / 这个人的名字是什么？请只写名。
-  <details><summary>Answer / 答案</summary>Jo</details>
+  <details><summary>Answer / 答案</summary>Jo / Joe</details>
 - Fill the gap / 填空: Zed ___ from Canada.
-  <details><summary>Answer / 答案</summary>is</details>
+  <details><summary>Answer / 答案</summary>is / comes</details>
 - Find the missing word / 补上缺的词: ___, Kim! I am from Canada. (Bye / Hello)
   <details><summary>Answer / 答案</summary>Hello</details>
 - Say it, then write it / 先说再写: Introduce yourself as Vic and say you come from Canada. / 介绍自己叫 Vic，来自加拿大。

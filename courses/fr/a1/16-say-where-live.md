@@ -21,12 +21,12 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 | Word | IPA | English | 中文 | Example |
 |---|---|---|---|---|
-| **la rue** (pl. rues) | /ʁy/ | a road in a town | 街道 | Ma rue est calme.<br>My street is quiet.<br>我的街道很安静。 |
-| **l’appartement** (pl. appartements) | /a.paʁ.tə.mɑ̃/ | a home within a larger building | 公寓套房 | Nous habitons dans un petit appartement.<br>We live in a small apartment.<br>我们住在一套小公寓里。 |
-| **la maison** (pl. maisons) | /mɛ.zɔ̃/ | a building where people live | 房子 | Cette maison a deux portes.<br>This house has two doors.<br>这座房子有两扇门。 |
-| **habiter** | /a.bi.te/ | to have your home somewhere | 居住 | Ma sœur habite à Lyon.<br>My sister lives in Lyon.<br>我姐姐住在里昂。 |
-| **près de** | /pʁɛ də/ | a short distance from | 靠近 | J’habite près de la gare.<br>I live near the station.<br>我住在车站附近。 |
-| **la gare** (pl. gares) | /ɡaʁ/ | a place where trains stop | 车站；火车站 | La gare est dans cette rue.<br>The station is on this street.<br>车站在这条街上。 |
+| **la rue** (pl. rues) | /ʁy/ | street | 街道 | Ma rue est calme.<br>My street is quiet.<br>我住的那条街很安静。 |
+| **l’appartement** (pl. appartements) | /a.paʁ.tə.mɑ̃/ | apartment; flat | 公寓 | Nous habitons dans un petit appartement.<br>We live in a small apartment.<br>我们住在一套小公寓里。 |
+| **la maison** (pl. maisons) | /mɛ.zɔ̃/ | house | 房子 | Cette maison a deux portes.<br>This house has two doors.<br>这座房子有两扇门。 |
+| **habiter** | /a.bi.te/ | to live (somewhere) | 居住 | Ma sœur habite à Lyon.<br>My sister lives in Lyon.<br>我姐姐住在里昂。 |
+| **près de** | /pʁɛ də/ | near | 靠近 | J’habite près de la gare.<br>I live near the station.<br>我住在车站附近。 |
+| **la gare** (pl. gares) | /ɡaʁ/ | (train) station | 车站；火车站 | La gare est dans cette rue.<br>The station is on this street.<br>车站在这条街上。 |
 
 ## Grammar / 语法
 
@@ -52,7 +52,7 @@ dans 引出房屋，près de 引出附近的地点。de 遇到 le 合成 du，�
 > Mon frère habite dans un appartement. Moi, j’habite dans une maison près de la gare.
 
 - What type of home does the speaker live in? / 说话者住在哪种房屋里？
-  <details><summary>Answer / 答案</summary>maison / une maison</details>
+  <details><summary>Answer / 答案</summary>maison / une maison / dans une maison</details>
 - Fill the gap / 填空: Elle habite près ___ la gare.
   <details><summary>Answer / 答案</summary>de</details>
 - Find the missing word / 补上缺的词: Ma maison est dans une petite ___. (r…)

@@ -1,4 +1,4 @@
-# Tell the time / 理解钟点
+# Tell the time / 看时间，说时间
 
 Spanish A1, lesson 18 of 30. Unit: Everyday needs / 日常所需.
 
@@ -63,7 +63,7 @@ To tell the time, say es la una for one o’clock and son las plus the number fo
   <details><summary>Answer / 答案</summary>las tres y cuarto / tres y cuarto / son las tres y cuarto</details>
 - Fill the gap / 填空: ___ las ocho y media. (Es o Son)
   <details><summary>Answer / 答案</summary>Son</details>
-- Find the missing word / 补上缺的词: A ___ son las doce del día. (mediodía o minuto)
+- Find the missing word / 补上缺的词: Es ___: son las doce del día. (mediodía o minuto)
   <details><summary>Answer / 答案</summary>mediodía</details>
 - Say it, then write it / 先说再写: Say that it is half past two. / 说现在两点半。
   <details><summary>Answer / 答案</summary>Son las dos y media.</details>

@@ -52,9 +52,9 @@ Introduce yourself with je m’appelle or moi, c’est. With mon prénom as the 
 
 - What is the speaker’s name? / 说话的人叫什么？
   <details><summary>Answer / 答案</summary>Solène</details>
-- Fill the gap / 填空: Je ___ Nina.
+- Fill the gap / 填空: Je ___ Nina. (s’appeler)
   <details><summary>Answer / 答案</summary>m’appelle</details>
-- Find the missing word / 补上缺的词: « ___, madame ! Je viens de Dijon. » (b…r)
+- Find the missing word / 补上缺的词: Le matin : « ___, madame ! Je viens de Dijon. » (b…r)
   <details><summary>Answer / 答案</summary>bonjour</details>
 - Say it, then write it / 先说再写: Greet a new neighbour during the day and introduce yourself as Malo. / 与新邻居初次见面，说白天的问候语，然后说自己叫 Malo。
   <details><summary>Answer / 答案</summary>Bonjour, je m’appelle Malo. / Bonjour, moi, c’est Malo. / Bonjour, mon prénom est Malo.</details>
@@ -67,7 +67,7 @@ Introduce yourself with je m’appelle or moi, c’est. With mon prénom as the 
   <details><summary>Answer / 答案</summary>Dario</details>
 - Fill the gap / 填空: Mon prénom ___ Yara.
   <details><summary>Answer / 答案</summary>est</details>
-- Find the missing word / 补上缺的词: « ___, Lina ! Tu vas bien ? » (b…r)
+- Find the missing word / 补上缺的词: « ___, Lina ! Tu vas bien ce matin ? » (b…r)
   <details><summary>Answer / 答案</summary>bonjour</details>
 - Say it, then write it / 先说再写: Say hi casually to a new teammate and introduce yourself as Tess. / 随意地和新队友打招呼，再介绍自己叫 Tess。
   <details><summary>Answer / 答案</summary>Salut, je m’appelle Tess. / Salut, moi, c’est Tess. / Salut, mon prénom est Tess.</details>

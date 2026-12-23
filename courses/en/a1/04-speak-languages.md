@@ -1,4 +1,4 @@
-# Say which languages you speak / 说会哪些语言
+# Say which languages you speak / 说说自己会哪些语言
 
 English A1, lesson 4 of 30. Unit: Getting acquainted / 认识彼此.
 
@@ -72,4 +72,4 @@ I speak 后直接放语言名称。想说“只会一点”，把 a little 放�
 - Find the missing word / 补上缺的词: I ___ French and English. (am / speak)
   <details><summary>Answer / 答案</summary>speak</details>
 - Say it, then write it / 先说再写: Say you speak Spanish and also know a little French. / 说你会说西语，还会一点法语。
-  <details><summary>Answer / 答案</summary>I speak Spanish and a little French. / I speak a little French and Spanish. / I speak Spanish and I speak a little French.</details>
+  <details><summary>Answer / 答案</summary>I speak Spanish and a little French. / I speak a little French, and I speak Spanish. / I speak Spanish and I speak a little French.</details>

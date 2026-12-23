@@ -23,7 +23,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 |---|---|---|---|---|
 | **aimer** | /e.me/ | to like; to love | 喜欢；爱 | J’aime les promenades.<br>I like walks.<br>我喜欢散步。 |
 | **préférer** | /pʁe.fe.ʁe/ | to prefer | 更喜欢 | Je préfère le thé.<br>I prefer tea.<br>我更喜欢茶。 |
-| **la musique** (pl. musiques) | /my.zik/ | music | 音乐 | Ma sœur aime la musique.<br>My sister likes music.<br>我的姐妹喜欢音乐。 |
+| **la musique** (pl. musiques) | /my.zik/ | music | 音乐 | Ma sœur aime la musique.<br>My sister likes music.<br>我姐姐喜欢音乐。 |
 | **lire** | /liʁ/ | to read | 阅读 | Après le café, je lis.<br>After coffee, I read.<br>喝完咖啡后，我读书。 |
 | **chanter** | /ʃɑ̃.te/ | to sing | 唱歌 | On chante ensemble.<br>We sing together.<br>我们一起唱歌。 |
 | **beaucoup** | /bo.ku/ | a lot; very much | 很多；很 | J’aime beaucoup lire.<br>I really like reading.<br>我很喜欢阅读。 |

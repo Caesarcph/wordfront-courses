@@ -24,10 +24,10 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **le thé** (pl. thés) | /te/ | tea | 茶 | Le thé est chaud.<br>The tea is hot.<br>茶是热的。 |
 | **le café** (pl. cafés) | /ka.fe/ | coffee | 咖啡 | Un café pour moi, merci.<br>A coffee for me, thanks.<br>我要一杯咖啡，谢谢。 |
 | **aimer** | /e.me/ | to like; to love | 喜欢；爱 | J’aime les promenades.<br>I like walks.<br>我喜欢散步。 |
-| **la soupe** (pl. soupes) | /sup/ | a dish eaten with a spoon | 汤 | La soupe est chaude.<br>The soup is hot.<br>这汤很热。 |
-| **sans** | /sɑ̃/ | with something left out | 不加；没有 | Ma soupe sans fromage, s’il vous plaît.<br>My soup without cheese, please.<br>我的汤不要奶酪。 |
-| **en espèces** | /ɑ̃.nɛs.pɛs/ | using coins or banknotes | 用现金 | Je peux payer en espèces ?<br>Can I pay in cash?<br>我可以付现金吗？ |
-| **le prix** (pl. prix) | /pʁi/ | the amount something costs | 价格 | Le prix est écrit ici.<br>The price is written here.<br>价格写在这里。 |
+| **la soupe** (pl. soupes) | /sup/ | soup | 汤 | La soupe est chaude.<br>The soup is hot.<br>这汤很热。 |
+| **sans** | /sɑ̃/ | without | 不加；没有 | Ma soupe sans fromage, s’il vous plaît.<br>My soup without cheese, please.<br>我的汤不要奶酪。 |
+| **en espèces** | /ɑ̃.nɛs.pɛs/ | in cash | 用现金 | Je peux payer en espèces ?<br>Can I pay in cash?<br>我可以付现金吗？ |
+| **le prix** (pl. prix) | /pʁi/ | price | 价格 | Le prix est écrit ici.<br>The price is written here.<br>价格写在这里。 |
 
 ## Grammar / 语法
 

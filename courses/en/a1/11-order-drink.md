@@ -26,7 +26,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **coffee** | /ˈkɔfi/ | coffee | 咖啡 | A coffee, please.<br>A coffee, please.<br>请来一杯咖啡。 |
 | **a cup** (pl. cups) | /kʌp/ | a drinking vessel or its contents | 杯子；一杯 | A cup of tea, please.<br>A cup of tea, please.<br>请来一杯茶。 |
 | **milk** | /mɪlk/ | milk | 牛奶 | Milk in my tea, please.<br>Milk in my tea, please.<br>请在我的茶里加牛奶。 |
-| **please** | /pliz/ | makes a request polite | 请 | Tea with milk, please.<br>Tea with milk, please.<br>请来一杯奶茶。 |
+| **please** | /pliz/ | makes a request polite | 请 | Tea with milk, please.<br>Tea with milk, please.<br>请来一杯加牛奶的茶。 |
 
 ## Grammar / 语法
 
@@ -67,7 +67,7 @@ a cup 和饮料之间要加 of。I like tea 说的是喜好，I’d like tea 才
 - What does the speaker want to drink? Answer in English. / 说话者自己想喝什么？请用英语写。
   <details><summary>Answer / 答案</summary>tea / some tea</details>
 - Fill the gap / 填空: I would ___ a glass of milk, please.
-  <details><summary>Answer / 答案</summary>like</details>
+  <details><summary>Answer / 答案</summary>like / love / prefer</details>
 - Find the missing word / 补上缺的词: A glass of ___ from the tap, please. (water / milk)
   <details><summary>Answer / 答案</summary>water</details>
 - Say it, then write it / 先说再写: Politely order a glass of milk. / 礼貌地点一杯牛奶。

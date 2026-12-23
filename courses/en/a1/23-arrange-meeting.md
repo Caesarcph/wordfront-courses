@@ -27,7 +27,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **where** | /wɛr/ | in or at what place | 哪里 | Where is the station?<br>Where is the station?<br>车站在哪里？ |
 | **can** | /kæn/ | to be able to do something | 能；会；可以 | I can speak French.<br>I can speak French.<br>我会说法语。 |
 | **let’s** | /lɛts/ | a way to suggest doing something together | 我们……吧（提议） | Let’s go to the café.<br>Let’s go to the café.<br>我们去咖啡馆吧。 |
-| **busy** | /ˈbɪzi/ | with a lot to do; not free | 忙 | My sister is busy today.<br>My sister is busy today.<br>我的姐妹今天很忙。 |
+| **busy** | /ˈbɪzi/ | with a lot to do; not free | 忙 | My sister is busy today.<br>My sister is busy today.<br>我姐姐今天很忙。 |
 
 ## Grammar / 语法
 

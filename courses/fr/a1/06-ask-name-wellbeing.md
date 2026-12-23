@@ -1,4 +1,4 @@
-# Ask a name and how someone is / 询问名字与近况
+# Ask someone’s name and how they are / 询问名字与近况
 
 French A1, lesson 6 of 30. Unit: Getting acquainted / 认识彼此.
 

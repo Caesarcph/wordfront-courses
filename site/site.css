@@ -191,7 +191,8 @@ th { font-size: 0.9rem; color: var(--soft); font-weight: 600; border-bottom: 2px
 .q-label { font-weight: 600; }
 .stem { font-size: 1.2rem; margin-top: 0.3rem; }
 .write .stem { font-size: 1.0625rem; }
-.q-row { display: flex; gap: 0.5rem; margin-top: 0.75rem; }
+.q-row { display: flex; align-items: flex-end; gap: 0.5rem; margin-top: 0.75rem; }
+.q-in { display: block; margin-bottom: 0.3rem; font-size: 0.875rem; }
 .q-row label { flex: 1; min-width: 0; }
 .q input, .q textarea { width: 100%; min-height: 2.75rem; padding: 0.5rem 0.75rem; font: 1.15rem/1.4 var(--serif); background: var(--wash); border: 0; border-bottom: 2px solid var(--ink); border-radius: 4px 4px 0 0; }
 .q textarea { display: block; margin-top: 0.75rem; resize: vertical; }

@@ -45,7 +45,7 @@ To give a city of origin, use kommen plus aus and the city name. Match the verb 
 
 **Watch out / 注意:** Use aus for origin. Woher asks where someone comes from; wo asks where they are.
 
-说来自哪里用 aus。Woher 问来源，wo 问所在地点。
+说来自哪里用 aus。Woher 问从哪里来，wo 问在哪里。
 
 - **Du kommst aus Graz.**
   You come from Graz. / 你来自格拉茨。
@@ -59,7 +59,7 @@ To give a city of origin, use kommen plus aus and the city name. Match the verb 
 > Hallo, ich heiße Jana. Ich komme aus Potsdam.
 
 - Which city does the speaker come from? / 说话的人来自哪座城市？
-  <details><summary>Answer / 答案</summary>Potsdam</details>
+  <details><summary>Answer / 答案</summary>Potsdam / aus Potsdam</details>
 - Fill the gap / 填空: Wir ___ aus Lübeck. (komme / kommen)
   <details><summary>Answer / 答案</summary>kommen</details>
 - Find the missing word / 补上缺的词: Mein ___ ist Edda. (Vor…)

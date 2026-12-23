@@ -41,7 +41,7 @@ Use costs for one item and cost for a plural subject. Put the price straight aft
 | the bread | costs |
 | two salads | cost |
 
-**Watch out / 注意:** Two salads takes cost: the plural subject does not take the -s form of the verb.
+**Watch out / 注意:** With a plural subject such as two salads, use cost, without -s.
 
 两份沙拉用 cost，复数主语后动词不加 -s。
 
@@ -60,7 +60,7 @@ Use costs for one item and cost for a plural subject. Put the price straight aft
   <details><summary>Answer / 答案</summary>five / 5 / five euros</details>
 - Fill the gap / 填空: The bread ___ two euros. (cost)
   <details><summary>Answer / 答案</summary>costs</details>
-- Find the missing word / 补上缺的词: I pay in ___, with coins.
+- Find the missing word / 补上缺的词: I pay in ___, with coins. (ca…)
   <details><summary>Answer / 答案</summary>cash</details>
 - Say it, then write it / 先说再写: Say that the salad costs two euros. / 说这份沙拉要两欧元。
   <details><summary>Answer / 答案</summary>The salad costs two euros. / The salad is two euros.</details>

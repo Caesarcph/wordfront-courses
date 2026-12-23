@@ -21,8 +21,8 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 | Word | IPA | English | 中文 | Example |
 |---|---|---|---|---|
-| **a street** (pl. streets) | /stɹit/ | a road in a town | 街道 | My street is quiet.<br>My street is quiet.<br>我的街道很安静。 |
-| **an apartment** (pl. apartments) | /əˈpɑɹtmənt/ | a home within a larger building | 公寓套房 | We live in a small apartment.<br>We live in a small apartment.<br>我们住在一套小公寓里。 |
+| **a street** (pl. streets) | /stɹit/ | a road in a town | 街道 | My street is quiet.<br>My street is quiet.<br>我住的那条街很安静。 |
+| **an apartment** (pl. apartments) | /əˈpɑɹtmənt/ | a home within a larger building | 公寓 | We live in a small apartment.<br>We live in a small apartment.<br>我们住在一套小公寓里。 |
 | **a house** (pl. houses) | /haʊs/ | a building where people live | 房子 | This house has two doors.<br>This house has two doors.<br>这座房子有两扇门。 |
 | **live** | /lɪv/ | to have your home somewhere | 居住 | My sister lives in Lyon.<br>My sister lives in Lyon.<br>我姐姐住在里昂。 |
 | **near** | /nɪɹ/ | a short distance from | 靠近 | I live near the station.<br>I live near the station.<br>我住在车站附近。 |
@@ -52,7 +52,7 @@ near the station 表示“车站附近”，near 后不用 of。
 > My brother lives in an apartment. I live in a house near the station.
 
 - What type of home does the speaker live in? / 说话者住在哪种房屋里？
-  <details><summary>Answer / 答案</summary>house / a house</details>
+  <details><summary>Answer / 答案</summary>house / a house / in a house</details>
 - Fill the gap / 填空: Mila lives ___ an apartment.
   <details><summary>Answer / 答案</summary>in</details>
 - Find the missing word / 补上缺的词: My apartment is on a quiet ___. (str…)

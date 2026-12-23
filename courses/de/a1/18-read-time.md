@@ -1,4 +1,4 @@
-# Tell the time / 理解钟点
+# Tell the time / 看时间，说时间
 
 German A1, lesson 18 of 30. Unit: Everyday needs / 日常所需.
 
@@ -73,7 +73,7 @@ halb drei 是两点半，不是三点半：德语说的是“到三点的一半�
 
 > Mein Bruder kommt um halb fünf. Jetzt ist es Viertel vor drei.
 
-- At what time is the brother coming? You can write it in figures. / 兄弟几点来？可以写数字。
+- At what time is the brother coming? You can write it in figures. / 说话人的弟弟几点来？可以写数字。
   <details><summary>Answer / 答案</summary>halb fünf / um halb fünf / 4:30</details>
 - Fill the gap / 填空: Es ist 7:45 Uhr. Es ist Viertel ___ acht.
   <details><summary>Answer / 答案</summary>vor</details>

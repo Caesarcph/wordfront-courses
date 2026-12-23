@@ -43,7 +43,7 @@ A greeting stands on its own. Separate the name of the person you address with a
 - **¡Hola, Iris!**
   Hello, Iris! / 你好，伊里斯！
 - **Buenas tardes, Hugo.**
-  Good afternoon, Hugo. / 下午好，雨果。
+  Good afternoon, Hugo. / 下午好，乌戈。
 
 ## Practice / 练习
 
@@ -52,7 +52,7 @@ A greeting stands on its own. Separate the name of the person you address with a
 > ¡Hola, Berta! ¡Adiós, Raúl!
 
 - Who is greeted? / 向谁问好？
-  <details><summary>Answer / 答案</summary>Berta</details>
+  <details><summary>Answer / 答案</summary>Berta / a Berta</details>
 - Fill the gap / 填空: ¡___ días, Elsa!
   <details><summary>Answer / 答案</summary>Buenos</details>
 - Find the missing word / 补上缺的词: ___ luego, Fede.
@@ -65,10 +65,10 @@ A greeting stands on its own. Separate the name of the person you address with a
 > Buenas tardes, Irma. Hasta luego, Juan.
 
 - Who is the farewell addressed to? / 向谁道别？
-  <details><summary>Answer / 答案</summary>Juan</details>
+  <details><summary>Answer / 答案</summary>Juan / de Juan</details>
 - Fill the gap / 填空: ¡___ noches, Lara!
   <details><summary>Answer / 答案</summary>Buenas</details>
-- Find the missing word / 补上缺的词: Buenas ___, Lía. (saludo de la tarde)
+- Find the missing word / 补上缺的词: Buenas ___, Lía. (a las 3 p. m.)
   <details><summary>Answer / 答案</summary>tardes</details>
 - Say it, then write it / 先说再写: Say goodbye to Dani with hasta luego. / 用 hasta luego 向 Dani 道别。
   <details><summary>Answer / 答案</summary>Hasta luego, Dani. / ¡Hasta luego, Dani!</details>

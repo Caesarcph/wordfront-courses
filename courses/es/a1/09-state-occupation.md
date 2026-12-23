@@ -9,13 +9,13 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 > **Soy médica y mi hermana es profesora.**
 >
 > I am a doctor and my sister is a teacher.
-> 我是医生，我的姐妹是老师。
+> 我是医生，我姐姐是老师。
 
 | Part | English | 中文 |
 |---|---|---|
 | Soy médica | I am a doctor | 我是女医生 |
 | y | and | 和 |
-| mi hermana | my sister | 我的姐妹 |
+| mi hermana | my sister | 我姐姐 |
 | es profesora | is a teacher | 是女教师 |
 
 ## Words / 词汇

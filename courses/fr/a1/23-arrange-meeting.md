@@ -23,11 +23,11 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 |---|---|---|---|---|
 | **le rendez-vous** (pl. rendez-vous) | /ʁɑ̃.de.vu/ | a meeting arranged for a specific time | 约会；预约 | J’ai un rendez-vous demain.<br>I have a meeting tomorrow.<br>我明天有个约会。 |
 | **demain** | /də.mɛ̃/ | tomorrow | 明天 | On se voit demain matin.<br>We meet tomorrow morning.<br>我们明早见面。 |
-| **quand** | /kɑ̃/ | when | 什么时候 | Quand on se voit ?<br>When do we meet?<br>我们什么时候见面？ |
+| **quand** | /kɑ̃/ | when | 什么时候 | Quand est-ce qu’on se voit ?<br>When do we meet?<br>我们什么时候见面？ |
 | **proposer** | /pʁɔ.po.ze/ | to suggest | 提议 | Je propose demain à midi.<br>I suggest tomorrow at noon.<br>我提议明天中午见面。 |
-| **le jour** (pl. jours) | /ʒuʁ/ | a day | 天；日子 | Quel jour on se voit ?<br>Which day do we meet?<br>我们哪天见面？ |
+| **le jour** (pl. jours) | /ʒuʁ/ | a day | 天；日子 | Quel jour est-ce qu’on se voit ?<br>Which day do we meet?<br>我们哪天见面？ |
 | **la semaine** (pl. semaines) | /sə.mɛn/ | a week | 星期；周 | Cette semaine, je travaille samedi.<br>This week, I work on Saturday.<br>这周我星期六工作。 |
-| **où** | /u/ | where | 在哪里 | Où on se voit ?<br>Where do we meet?<br>我们在哪里见面？ |
+| **où** | /u/ | where | 在哪里 | Où est-ce qu’on se voit ?<br>Where do we meet?<br>我们在哪里见面？ |
 
 ## Grammar / 语法
 
@@ -41,7 +41,7 @@ Use Quand to ask about time and On se voit with demain à midi to state the agre
 
 Quand 问时间，Où 问地点，不要混淆。
 
-- **Quand on se voit demain ?**
+- **Quand est-ce qu’on se voit demain ?**
   When do we meet tomorrow? / 我们明天什么时候见面？
 - **On se voit demain à midi.**
   We meet tomorrow at noon. / 我们明天中午见面。
@@ -50,10 +50,10 @@ Quand 问时间，Où 问地点，不要混淆。
 
 ### First round / 第一轮
 
-> — Quand on se voit ? — Demain à midi, près du café.
+> — Quand est-ce qu’on se voit ? — Demain à midi, près du café.
 
 - When do they meet? / 他们什么时候见面？
-  <details><summary>Answer / 答案</summary>demain à midi / à midi</details>
+  <details><summary>Answer / 答案</summary>demain à midi / à midi / demain midi</details>
 - Fill the gap / 填空: — ___ est-ce qu’on se voit ? — Demain à midi. (Quand / Où)
   <details><summary>Answer / 答案</summary>Quand</details>
 - Find the missing word / 补上缺的词: J’ai un ___ demain. (rendez-vous / message)
@@ -66,7 +66,7 @@ Quand 问时间，Où 问地点，不要混淆。
 > — Quand ? — Samedi matin, au café, s’il vous plaît.
 
 - Where do they meet on Saturday morning? / 他们星期六早上在哪里见面？
-  <details><summary>Answer / 答案</summary>au café / café</details>
+  <details><summary>Answer / 答案</summary>au café / café / le café</details>
 - Fill the gap / 填空: ___ est-ce qu’on se voit, samedi ou dimanche ? (Quand / Où)
   <details><summary>Answer / 答案</summary>Quand</details>
 - Find the missing word / 补上缺的词: Je propose un rendez-vous cette ___. (se…)

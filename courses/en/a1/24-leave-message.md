@@ -27,7 +27,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **back** | /bæk/ | in return; as an answer | 回（表示回复或返回） | Call me back at noon.<br>Call me back at noon.<br>中午给我回电话。 |
 | **late** | /leɪt/ | after the right time | 迟到的；晚的 | The teacher is late today.<br>The teacher is late today.<br>老师今天迟到了。 |
 | **sorry** | /ˈsɑri/ | a word you say to excuse yourself | 对不起 | Sorry, I am busy tomorrow.<br>Sorry, I am busy tomorrow.<br>对不起，我明天很忙。 |
-| **soon** | /sun/ | in a short time from now | 很快；不久 | See you soon, Kim!<br>See you soon, Kim!<br>金，很快再见！ |
+| **soon** | /sun/ | in a short time from now | 很快；不久 | See you soon, Kim!<br>See you soon, Kim!<br>金，希望很快再见到你！ |
 | **tonight** | /təˈnaɪt/ | this evening or this night | 今晚 | The café is open tonight.<br>The café is open tonight.<br>咖啡馆今晚营业。 |
 
 ## Grammar / 语法
@@ -45,7 +45,7 @@ me 放在动词后面：说 call me，不说 me call，也不说 call I。
 - **Please call me tomorrow.**
   Please call me tomorrow. / 请明天给我打电话。
 - **Please leave a message for my brother.**
-  Please leave a message for my brother. / 请给我的兄弟留言。
+  Please leave a message for my brother. / 请给我哥哥留言。
 
 ## Practice / 练习
 

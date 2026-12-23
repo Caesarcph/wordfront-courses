@@ -1,4 +1,4 @@
-# Tell the time / 理解钟点
+# Tell the time / 看时间，说时间
 
 French A1, lesson 18 of 30. Unit: Everyday needs / 日常所需.
 
@@ -21,11 +21,11 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | Word | IPA | English | 中文 | Example |
 |---|---|---|---|---|
 | **l’heure** (pl. heures) | /œʁ/ | a period of sixty minutes | 小时；点钟 | Nous avons une heure.<br>We have one hour.<br>我们有一个小时。 |
-| **la minute** (pl. minutes) | /mi.nyt/ | one sixtieth of an hour | 分钟 | Il reste cinq minutes.<br>There are five minutes left.<br>还有五分钟。 |
-| **le quart** (pl. quarts) | /kaʁ/ | one fourth, or fifteen minutes of an hour | 一刻钟；四分之一 | Il est deux heures et quart.<br>It’s a quarter past two.<br>两点一刻。 |
+| **la minute** (pl. minutes) | /mi.nyt/ | minute | 分钟 | Il reste cinq minutes.<br>There are five minutes left.<br>还有五分钟。 |
+| **le quart** (pl. quarts) | /kaʁ/ | quarter; quarter of an hour | 一刻钟；四分之一 | Il est deux heures et quart.<br>It’s a quarter past two.<br>两点一刻。 |
 | **et demie** | /e də.mi/ | one half; thirty minutes when telling time | 半；在报时中表示三十分钟 | Il est cinq heures et demie.<br>It’s half past five.<br>五点半。 |
-| **le midi** (pl. midis) | /mi.di/ | twelve o’clock in the daytime | 中午十二点 | Nous mangeons à midi.<br>We eat at noon.<br>我们中午十二点吃饭。 |
-| **le minuit** (pl. minuits) | /mi.nɥi/ | twelve o’clock at night | 午夜十二点 | Il est minuit maintenant.<br>It is midnight now.<br>现在是午夜十二点。 |
+| **le midi** (pl. midis) | /mi.di/ | noon; midday | 中午十二点 | Nous mangeons à midi.<br>We eat at noon.<br>我们中午十二点吃饭。 |
+| **le minuit** (pl. minuits) | /mi.nɥi/ | midnight | 午夜十二点 | Il est minuit maintenant.<br>It is midnight now.<br>现在是午夜十二点。 |
 
 ## Grammar / 语法
 
@@ -51,7 +51,7 @@ il est 与后面钟点的数量无关；报两点也说 il est deux heures。
 > Trois heures ? Non, il est trois heures et quart.
 
 - What is the last time given? Digits are fine. / 最后报出的时间是几点？可以用数字。
-  <details><summary>Answer / 答案</summary>3:15 / 3 h 15 / trois heures et quart</details>
+  <details><summary>Answer / 答案</summary>3:15 / 3 h 15 / 3h15</details>
 - Fill the gap / 填空: À une ___ et quart, je suis à la gare.
   <details><summary>Answer / 答案</summary>heure</details>
 - Find the missing word / 补上缺的词: Douze heures en journée, c’est ___. (mi…)
@@ -64,7 +64,7 @@ il est 与后面钟点的数量无关；报两点也说 il est deux heures。
 > Deux heures ? Non, regarde. Il est deux heures et demie.
 
 - What is the last time given? Digits are fine. / 最后报出的时间是几点？可以用数字。
-  <details><summary>Answer / 答案</summary>2:30 / 2 h 30 / deux heures et demie</details>
+  <details><summary>Answer / 答案</summary>2:30 / 2 h 30 / 2h30</details>
 - Fill the gap / 填空: Il est quatre heures et ___. (4 h 30)
   <details><summary>Answer / 答案</summary>demie</details>
 - Find the missing word / 补上缺的词: Une heure dure soixante ___. (mi…)

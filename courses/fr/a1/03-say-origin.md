@@ -51,7 +51,7 @@ Use je viens de before a city, or d’ before a vowel. Some countries take du, a
 > Bonjour, je viens de Nantes.
 
 - Which city is the speaker from? / 说话的人来自哪座城市？
-  <details><summary>Answer / 答案</summary>Nantes</details>
+  <details><summary>Answer / 答案</summary>Nantes / de Nantes</details>
 - Fill the gap / 填空: Je viens ___ Fès.
   <details><summary>Answer / 答案</summary>de</details>
 - Find the missing word / 补上缺的词: Tu ___ de Québec. (venir)
@@ -64,7 +64,7 @@ Use je viens de before a city, or d’ before a vowel. Some countries take du, a
 > Moi, je viens de Tours.
 
 - Which city is the speaker from? / 说话的人来自哪座城市？
-  <details><summary>Answer / 答案</summary>Tours</details>
+  <details><summary>Answer / 答案</summary>Tours / de Tours</details>
 - Fill the gap / 填空: Je viens ___ Maroc.
   <details><summary>Answer / 答案</summary>du</details>
 - Find the missing word / 补上缺的词: Nora ___ de Blois. (venir)

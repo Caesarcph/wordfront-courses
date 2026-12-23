@@ -1,4 +1,4 @@
-# Ask a name and how someone is / 询问名字与近况
+# Ask someone’s name and how they are / 询问名字与近况
 
 Spanish A1, lesson 6 of 30. Unit: Getting acquainted / 认识彼此.
 
@@ -60,7 +60,7 @@ To a familiar person, ask ¿Cómo te llamas? for their name and ¿Cómo estás? 
   <details><summary>Answer / 答案</summary>bien</details>
 - Fill the gap / 填空: ¿Cómo ___ hoy, Sara? (estar, tú)
   <details><summary>Answer / 答案</summary>estás</details>
-- Find the missing word / 补上缺的词: Estoy mal hoy, ___. (agradecimiento)
+- Find the missing word / 补上缺的词: ¡Muchas ___, Inés! (agradecimiento)
   <details><summary>Answer / 答案</summary>gracias</details>
 - Say it, then write it / 先说再写: Address Vera by name and ask informally how she is today. / 称呼 Vera，用 tú 问她今天好吗。
   <details><summary>Answer / 答案</summary>Vera, ¿cómo estás hoy? / ¿Cómo estás hoy, Vera?</details>

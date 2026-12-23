@@ -23,7 +23,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | Word | IPA | English | 中文 | Example |
 |---|---|---|---|---|
 | **aufstehen** | /ˈaʊ̯fˌʃteːən/ | to get up | 起床 | Ich möchte früh aufstehen.<br>I would like to get up early.<br>我想早起。 |
-| **das Frühstück** (pl. Frühstücke) | /ˈfʁyːʃtʏk/ | breakfast | 早餐 | Das Frühstück ist um acht Uhr.<br>Breakfast is at eight o’clock.<br>早餐在八点。 |
+| **das Frühstück** (pl. Frühstücke) | /ˈfʁyːʃtʏk/ | breakfast | 早餐 | Das Frühstück ist um acht Uhr.<br>Breakfast is at eight o’clock.<br>早餐八点开始。 |
 | **der Kurs** (pl. Kurse) | /kʊʁs/ | course; class | 课程 | Der Kurs beginnt um acht Uhr.<br>The class begins at eight o’clock.<br>课程八点开始。 |
 | **der Nachmittag** (pl. Nachmittage) | /ˈnaːxmɪˌtaːk/ | afternoon | 下午 | Am Nachmittag lese ich gern.<br>In the afternoon I like to read.<br>下午我喜欢看书。 |
 | **sich treffen** | /zɪç ˈtʁɛfn̩/ | to meet (up) | 见面 | Wir treffen uns um drei Uhr.<br>We are meeting at three o’clock.<br>我们三点见面。 |
@@ -60,7 +60,7 @@ In a German statement the conjugated verb is always in second position. When the
 
 > Am Mittwoch habe ich am Nachmittag einen Kurs. Können wir uns am Freitag treffen?
 
-- On which day is the class? / 课在哪一天？
+- On which day is the class? Answer in German. / 课在哪一天？请用德语写。
   <details><summary>Answer / 答案</summary>Mittwoch / am Mittwoch / am Mittwochnachmittag</details>
 - Fill the gap / 填空: Am Dienstag ___ wir um acht Uhr einen Kurs. (haben / hat)
   <details><summary>Answer / 答案</summary>haben</details>
@@ -73,7 +73,7 @@ In a German statement the conjugated verb is always in second position. When the
 
 > Morgens stehe ich früh auf. Dann dusche ich, und um acht Uhr ist das Frühstück.
 
-- What does the speaker do next after getting up? / 说话的人起床后接着做什么？
+- What does the speaker do next after getting up? Answer in German. / 说话的人起床后接着做什么？请用德语写。
   <details><summary>Answer / 答案</summary>duschen / sie duscht / er duscht</details>
 - Fill the gap / 填空: Morgen ___ ich frei. (haben)
   <details><summary>Answer / 答案</summary>habe</details>

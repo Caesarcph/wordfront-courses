@@ -53,7 +53,7 @@ Use quisiera as a polite fixed expression when ordering. Follow it with un té o
 > Un té con leche para mí, por favor.
 
 - Is the order coffee or tea? Write only the drink name in Spanish. / 点了咖啡还是茶？只写饮品的西语名称。
-  <details><summary>Answer / 答案</summary>té / un té</details>
+  <details><summary>Answer / 答案</summary>té / un té / té con leche</details>
 - Fill the gap / 填空: Quisiera ___ café con leche. (un o una)
   <details><summary>Answer / 答案</summary>un</details>
 - Find the missing word / 补上缺的词: Para mí, un té con ___. (leche o teléfono)
@@ -66,7 +66,7 @@ Use quisiera as a polite fixed expression when ordering. Follow it with un té o
 > Para mí, un café. Con leche, por favor.
 
 - Is the order coffee or tea? Write only the drink name in Spanish. / 点了咖啡还是茶？只写饮品的西语名称。
-  <details><summary>Answer / 答案</summary>café / un café</details>
+  <details><summary>Answer / 答案</summary>café / un café / café con leche</details>
 - Fill the gap / 填空: Un café ___ leche para mí. (con o de)
   <details><summary>Answer / 答案</summary>con</details>
 - Find the missing word / 补上缺的词: Un té, por ___.

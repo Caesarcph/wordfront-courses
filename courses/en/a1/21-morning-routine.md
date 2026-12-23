@@ -45,7 +45,7 @@ have 在 he、she 后面变成 has：说 She has breakfast，不说 She haves br
 - **She gets up at six.**
   She gets up at six. / 她六点起床。
 - **My brother has breakfast at eight.**
-  My brother has breakfast at eight. / 我的兄弟八点吃早餐。
+  My brother has breakfast at eight. / 我哥哥八点吃早餐。
 
 ## Practice / 练习
 
@@ -66,7 +66,7 @@ have 在 he、she 后面变成 has：说 She has breakfast，不说 She haves br
 
 > My sister gets dressed, then she has breakfast at eight.
 
-- What does the sister do before breakfast? Answer in English. / 这位姐妹在吃早餐之前做什么？请用英语回答。
+- What does the sister do before breakfast? Answer in English. / 说话者的姐姐在吃早餐之前做什么？请用英语回答。
   <details><summary>Answer / 答案</summary>she gets dressed / gets dressed / get dressed</details>
 - Fill the gap / 填空: I take a shower, ___ I get dressed. (then / early)
   <details><summary>Answer / 答案</summary>then</details>

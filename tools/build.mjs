@@ -199,7 +199,7 @@ function question(c, label, stemHtml, answers) {
   return `<form class="q" data-answers="${esc(JSON.stringify(answers))}">
   <p class="q-label" id="${id}">${ml(label)}</p>
   <p class="stem" id="${id}s">${stemHtml}</p>
-  <div class="q-row"><label><span class="vh">${ml(T.yourAnswer)}</span><input name="a" aria-describedby="${id} ${id}s" lang="${c}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></label><button type="submit">${ml(T.check)}</button></div>
+  <div class="q-row"><label><span class="q-in">${ml(T.yourAnswer)} · ${ml(COURSES[c].name)}</span><input name="a" aria-describedby="${id} ${id}s" lang="${c}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></label><button type="submit">${ml(T.check)}</button></div>
   <p class="fb" role="status"><span class="ok">${ml(T.right)}</span><span class="no">${ml(T.wrong)} ${tl(c, answers[0])}</span></p>
   <details><summary>${ml(T.showAnswer)}</summary><p>${shown(answers).map(a => tl(c, a)).join(' / ')}</p></details>
 </form>`;
@@ -305,7 +305,7 @@ function reviewPage(c) {
       <p class="q-label" id="qz"><span data-kind="listen">${ml(T.quizListen)}</span><span data-kind="gap">${ml(T.quizGap)}</span><span data-kind="fill">${ml(T.gap)}</span></p>
       <p class="tr" id="quiz-hint"></p>
       <div class="stem" id="quiz-stem">${play('', 'audio/', null, T.quizListen[L]).replace(/ data-src="[^"]*"/, '')}<span class="tl" lang="${c}"></span></div>
-      <div class="q-row"><label><span class="vh">${ml(T.yourAnswer)}</span><input name="a" aria-describedby="qz quiz-hint quiz-stem" lang="${c}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></label><button type="submit">${ml(T.check)}</button></div>
+      <div class="q-row"><label><span class="q-in">${ml(T.yourAnswer)} · ${ml(COURSES[c].name)}</span><input name="a" aria-describedby="qz quiz-hint quiz-stem" lang="${c}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></label><button type="submit">${ml(T.check)}</button></div>
       <p class="fb" role="status"><span class="ok">${ml(T.right)}</span><span class="no">${ml(T.wrong)} <span class="tl" lang="${c}" id="quiz-answer"></span></span></p>
       <p><button type="button" id="quiz-next" hidden>${ml(T.quizNext)}</button></p>
     </form>

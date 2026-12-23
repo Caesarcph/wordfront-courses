@@ -9,12 +9,12 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 > **Das ist meine Schwester Uta.**
 >
 > This is my sister Uta.
-> 这是我的姐妹乌塔。
+> 这是我的姐姐乌塔。
 
 | Part | English | 中文 |
 |---|---|---|
 | Das ist | this is | 这是 |
-| meine Schwester Uta | my sister Uta | 我的姐妹乌塔 |
+| meine Schwester Uta | my sister Uta | 我的姐姐乌塔 |
 
 ## Words / 词汇
 
@@ -24,8 +24,8 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **die Mutter** (pl. Mütter) | /ˈmʊtɐ/ | mother | 母亲 | Meine Mutter heißt Ria.<br>My mother is called Ria.<br>我母亲叫里娅。 |
 | **der Vater** (pl. Väter) | /ˈfaːtɐ/ | father | 父亲 | Mein Vater kommt aus Linz.<br>My father comes from Linz.<br>我父亲来自林茨。 |
 | **das Kind** (pl. Kinder) | /kɪnt/ | child | 孩子 | Das Kind heißt Ari.<br>The child is called Ari.<br>这个孩子叫阿里。 |
-| **der Bruder** (pl. Brüder) | /ˈbʁuːdɐ/ | brother | 兄弟 | Mein Bruder ist acht.<br>My brother is eight.<br>我兄弟八岁。 |
-| **die Schwester** (pl. Schwestern) | /ˈʃvɛstɐ/ | sister | 姐妹 | Meine Schwester spricht Englisch.<br>My sister speaks English.<br>我姐妹会说英语。 |
+| **der Bruder** (pl. Brüder) | /ˈbʁuːdɐ/ | brother | 哥哥；弟弟 | Mein Bruder ist acht.<br>My brother is eight.<br>我弟弟八岁。 |
+| **die Schwester** (pl. Schwestern) | /ˈʃvɛstɐ/ | sister | 姐姐；妹妹 | Meine Schwester spricht Englisch.<br>My sister speaks English.<br>我姐姐会说英语。 |
 
 ## Grammar / 语法
 
@@ -75,5 +75,5 @@ mein/meine 的形式取决于后面名词的语法性，和说话者本人的性
   <details><summary>Answer / 答案</summary>mein</details>
 - Find the missing word / 补上缺的词: Das ist meine ___ Klara. (Schw…)
   <details><summary>Answer / 答案</summary>Schwester</details>
-- Say it, then write it / 先说再写: Introduce your child Lou using mein Kind. / 介绍你的儿女中的一个，使用 mein Kind 和名字 Lou。
+- Say it, then write it / 先说再写: Introduce your child Lou using mein Kind. / 用 mein Kind 介绍你的孩子 Lou。
   <details><summary>Answer / 答案</summary>Das ist mein Kind Lou. / Mein Kind heißt Lou. / Das ist mein Kind. Es heißt Lou.</details>

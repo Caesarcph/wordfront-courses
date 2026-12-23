@@ -59,11 +59,11 @@ Use a form of ser followed by de and a place for someone’s origin. Use soy for
 > Hola, soy Iris. Soy de Chile. Hablo francés.
 
 - Which country is the speaker from? Answer in Spanish. / 说话的人来自哪个国家？用西班牙语作答。
-  <details><summary>Answer / 答案</summary>Chile</details>
+  <details><summary>Answer / 答案</summary>Chile / de Chile / es de Chile</details>
 - Fill the gap / 填空: Elisa es ___ México.
   <details><summary>Answer / 答案</summary>de</details>
 - Find the missing word / 补上缺的词: Hasta ___, Mila.
-  <details><summary>Answer / 答案</summary>luego</details>
+  <details><summary>Answer / 答案</summary>luego / pronto / mañana</details>
 - Say it, then write it / 先说再写: Say your name is Ciro and you are from Mexico. / 说你叫 Ciro，来自墨西哥。
   <details><summary>Answer / 答案</summary>Me llamo Ciro y soy de México. / Soy Ciro y soy de México. / Me llamo Ciro. Soy de México.</details>
 
@@ -72,7 +72,7 @@ Use a form of ser followed by de and a place for someone’s origin. Use soy for
 > Buenas tardes, soy Max. Hablo francés y un poco de inglés.
 
 - Which language does the speaker speak only a little? Answer in Spanish. / 说话者只会说一点哪种语言？用西班牙语作答。
-  <details><summary>Answer / 答案</summary>inglés</details>
+  <details><summary>Answer / 答案</summary>inglés / el inglés / un poco de inglés</details>
 - Fill the gap / 填空: Soy de Chile. Mi nombre ___ Nadia.
   <details><summary>Answer / 答案</summary>es</details>
 - Find the missing word / 补上缺的词: Me ___ Ada. Soy de aquí.

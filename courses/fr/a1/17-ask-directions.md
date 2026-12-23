@@ -21,12 +21,12 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 | Word | IPA | English | 中文 | Example |
 |---|---|---|---|---|
-| **à gauche** | /a ɡoʃ/ | toward the left side | 向左；在左边 | Le chemin part à gauche.<br>The path goes to the left.<br>小路向左延伸。 |
-| **à droite** | /a dʁwat/ | toward the right side | 向右；在右边 | Ma maison est à droite de la gare.<br>My house is to the right of the station.<br>我家在车站的右边。 |
-| **tout droit** | /tu dʁwa/ | forward without turning | 一直向前 | Allez tout droit à partir d’ici.<br>Go straight ahead from here.<br>从这里一直向前走。 |
-| **tourner** | /tuʁ.ne/ | to change direction | 转弯 | Tournez à la maison blanche.<br>Turn at the white house.<br>在白色房子那里转弯。 |
-| **le pont** (pl. ponts) | /pɔ̃/ | a structure for crossing a gap | 桥 | Nous sommes sur le pont.<br>We are on the bridge.<br>我们在桥上。 |
-| **le coin** (pl. coins) | /kwɛ̃/ | the place where two streets meet | 街角；拐角 | Il y a un café au coin de la rue.<br>There is a café on the corner.<br>街角有一家咖啡馆。 |
+| **à gauche** | /a ɡoʃ/ | left; on the left | 向左；在左边 | Le chemin part à gauche.<br>The path goes to the left.<br>小路向左延伸。 |
+| **à droite** | /a dʁwat/ | right; on the right | 向右；在右边 | Ma maison est à droite de la gare.<br>My house is to the right of the station.<br>我家在车站的右边。 |
+| **tout droit** | /tu dʁwa/ | straight ahead | 一直向前 | Allez tout droit à partir d’ici.<br>Go straight ahead from here.<br>从这里一直向前走。 |
+| **tourner** | /tuʁ.ne/ | to turn | 转弯 | Tournez à la maison blanche.<br>Turn at the white house.<br>在白色房子那里转弯。 |
+| **le pont** (pl. ponts) | /pɔ̃/ | bridge | 桥 | Nous sommes sur le pont.<br>We are on the bridge.<br>我们在桥上。 |
+| **le coin** (pl. coins) | /kwɛ̃/ | corner | 街角；拐角 | Il y a un café au coin de la rue.<br>There is a café on the corner.<br>街角有一家咖啡馆。 |
 
 ## Grammar / 语法
 
@@ -38,7 +38,7 @@ For polite directions, start with the vous imperative Tournez or Allez. Add à g
 
 **Watch out / 注意:** In this command, say Tournez without putting vous before it.
 
-礼貌的指令可以只说 Tournez，不在前面再写 vous。
+命令式直接说 Tournez，前面不要加 vous。
 
 - **Tournez à droite au pont.**
   Turn right at the bridge. / 在桥那里右转。

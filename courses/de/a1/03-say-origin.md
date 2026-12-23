@@ -14,7 +14,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | Part | English | 中文 |
 |---|---|---|
 | Ich komme | I come | 我来 |
-| aus Bremen | from Bremen | 自不来梅 |
+| aus Bremen | from Bremen | 来自不来梅 |
 
 ## Words / 词汇
 
@@ -44,7 +44,7 @@ To give a city of origin, use kommen plus aus and the city name. Match the verb 
 
 **Watch out / 注意:** Use aus for origin. Woher asks where someone comes from; wo asks where they are.
 
-说来自哪里用 aus。Woher 问来源，wo 问所在地点。
+说来自哪里用 aus。Woher 问从哪里来，wo 问在哪里。
 
 - **Du kommst aus Graz.**
   You come from Graz. / 你来自格拉茨。
@@ -58,7 +58,7 @@ To give a city of origin, use kommen plus aus and the city name. Match the verb 
 > Ich heiße Matti. Ich komme aus Halle.
 
 - Which city does the speaker come from? / 说话的人来自哪座城市？
-  <details><summary>Answer / 答案</summary>Halle</details>
+  <details><summary>Answer / 答案</summary>Halle / aus Halle</details>
 - Fill the gap / 填空: Rike ___ aus Bonn. (kommen)
   <details><summary>Answer / 答案</summary>kommt</details>
 - Find the missing word / 补上缺的词: ___ kommt Nika? Aus Jena. (Wo…)
@@ -71,7 +71,7 @@ To give a city of origin, use kommen plus aus and the city name. Match the verb 
 > Mein Name ist Enja. Ich komme aus Basel.
 
 - Which city does the speaker come from? / 说话的人来自哪座城市？
-  <details><summary>Answer / 答案</summary>Basel</details>
+  <details><summary>Answer / 答案</summary>Basel / aus Basel</details>
 - Fill the gap / 填空: Wir ___ aus Riga. (kommen / kommt)
   <details><summary>Answer / 答案</summary>kommen</details>
 - Find the missing word / 补上缺的词: Toni kommt ___ Kiel. (a…)

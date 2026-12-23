@@ -42,7 +42,7 @@ Use costs for one item and cost for a plural subject. Put the price straight aft
 | the bread | costs |
 | two salads | cost |
 
-**Watch out / 注意:** Two salads takes cost: the plural subject does not take the -s form of the verb.
+**Watch out / 注意:** With a plural subject such as two salads, use cost, without -s.
 
 两份沙拉用 cost，复数主语后动词不加 -s。
 
@@ -73,7 +73,7 @@ Use costs for one item and cost for a plural subject. Put the price straight aft
 - What price is quoted for the food in the question? You can write a number. / 所问食物的价格是多少？可以写数字。
   <details><summary>Answer / 答案</summary>two / 2 / two euros</details>
 - Fill the gap / 填空: I would ___ soup, please.
-  <details><summary>Answer / 答案</summary>like</details>
+  <details><summary>Answer / 答案</summary>like / love / prefer</details>
 - Find the missing word / 补上缺的词: Here is your tea. You can pay in ___ with coins. (ca…)
   <details><summary>Answer / 答案</summary>cash</details>
 - Say it, then write it / 先说再写: Say you like cheese but don’t like coffee. / 说你喜欢奶酪，但不喜欢咖啡。

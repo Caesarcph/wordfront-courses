@@ -58,7 +58,7 @@ mein/meine 的形式取决于后面名词的语法性，和说话者本人的性
 > Meine Mutter heißt Rita. Sie ist Köchin.
 
 - What does Rita do for a living? Answer in German. / Rita 是什么职业？请用德语写。
-  <details><summary>Answer / 答案</summary>Köchin / eine Köchin</details>
+  <details><summary>Answer / 答案</summary>Köchin / eine Köchin / Köchin von Beruf</details>
 - Fill the gap / 填空: ___ Mutter ist Lehrerin. (ich → Besitz)
   <details><summary>Answer / 答案</summary>Meine</details>
 - Find the missing word / 补上缺的词: Mein Vater ist ___ von Beruf. Er kocht. (Ko…)
@@ -76,5 +76,5 @@ mein/meine 的形式取决于后面名词的语法性，和说话者本人的性
   <details><summary>Answer / 答案</summary>Mein</details>
 - Find the missing word / 补上缺的词: Das Kind ist acht ___ alt. (Ja…)
   <details><summary>Answer / 答案</summary>Jahre</details>
-- Say it, then write it / 先说再写: Use two sentences to say that your sister is called Jara and is a teacher. / 用两句话说你的姐妹叫 Jara，她是教师。
+- Say it, then write it / 先说再写: Use two sentences to say that your sister is called Jara and is a teacher. / 用两句话说你的姐姐叫 Jara，她是教师。
   <details><summary>Answer / 答案</summary>Meine Schwester heißt Jara. Sie ist Lehrerin. / Das ist meine Schwester Jara. Sie ist Lehrerin.</details>

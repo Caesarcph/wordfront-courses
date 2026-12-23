@@ -1,4 +1,4 @@
-# Say which languages you speak / 说会哪些语言
+# Say which languages you speak / 说说自己会哪些语言
 
 Spanish A1, lesson 4 of 30. Unit: Getting acquainted / 认识彼此.
 
@@ -59,7 +59,7 @@ hablar 在第一人称单数是 hablo，第三人称单数是 habla。语言名�
 > Soy Rita. Hablo inglés y un poco de español.
 
 - Which language does the speaker speak only a little? Answer in Spanish. / 说话者只会说一点哪种语言？用西班牙语作答。
-  <details><summary>Answer / 答案</summary>español</details>
+  <details><summary>Answer / 答案</summary>español / el español / un poco de español</details>
 - Fill the gap / 填空: Yo ___ francés y español.
   <details><summary>Answer / 答案</summary>hablo</details>
 - Find the missing word / 补上缺的词: Hablo un ___ de español.
@@ -72,7 +72,7 @@ hablar 在第一人称单数是 hablo，第三人称单数是 habla。语言名�
 > Me llamo Saúl. Hablo español y un poco de inglés.
 
 - Which language does the speaker speak only a little? Answer in Spanish. / 说话者只会说一点哪种语言？用西班牙语作答。
-  <details><summary>Answer / 答案</summary>inglés</details>
+  <details><summary>Answer / 答案</summary>inglés / el inglés / un poco de inglés</details>
 - Fill the gap / 填空: Alma ___ inglés y francés.
   <details><summary>Answer / 答案</summary>habla</details>
 - Find the missing word / 补上缺的词: Hablo español ___ francés. (une los dos idiomas)

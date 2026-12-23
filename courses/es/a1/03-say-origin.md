@@ -59,7 +59,7 @@ Use a form of ser followed by de and a place for someone’s origin. Use soy for
 > Soy Vera. Soy de México. Mi ciudad es Puebla.
 
 - Which country is the speaker from? Answer in Spanish. / 说话的人来自哪个国家？用西班牙语作答。
-  <details><summary>Answer / 答案</summary>México</details>
+  <details><summary>Answer / 答案</summary>México / de México / es de México</details>
 - Fill the gap / 填空: Nora ___ de México.
   <details><summary>Answer / 答案</summary>es</details>
 - Find the missing word / 补上缺的词: Mi ___ es Chile. (país o ciudad)

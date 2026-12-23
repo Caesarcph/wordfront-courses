@@ -32,7 +32,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 Give an age with sein, a number and Jahre alt. Read phone digits one by one, including an initial zero, for example null, zwei, acht.
 
-说年龄用 sein 加数字和 Jahre alt。电话号码可以分位读，开头的零也要读出，例如 null, zwei, acht。
+说年龄用 sein 加数字和 Jahre alt。电话号码可以逐位读，开头的零也要读出，例如 null, zwei, acht。
 
 **Pattern / 句型:** `subject / 主语` + `bin / bist / ist` + `age in numbers / 年龄数字` + `Jahre alt`
 
@@ -70,7 +70,7 @@ Give an age with sein, a number and Jahre alt. Read phone digits one by one, inc
 
 > Meine Nummer beginnt mit zwei, null, acht.
 
-- What are the first three digits? / 号码前三位是什么？
+- What are the first three digits? Write figures or German words. / 号码前三位是什么？可以写数字，也可以用德语写。
   <details><summary>Answer / 答案</summary>208 / 2 0 8 / zwei null acht</details>
 - Fill the gap / 填空: Mika ___ zwei Jahre alt. (sein)
   <details><summary>Answer / 答案</summary>ist</details>

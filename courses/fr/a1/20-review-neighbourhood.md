@@ -22,14 +22,14 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 | Word | IPA | English | 中文 | Example |
 |---|---|---|---|---|
-| **près de** | /pʁɛ də/ | a short distance from | 靠近 | J’habite près de la gare.<br>I live near the station.<br>我住在车站附近。 |
-| **la gare** (pl. gares) | /ɡaʁ/ | a place where trains stop | 车站；火车站 | La gare est dans cette rue.<br>The station is on this street.<br>车站在这条街上。 |
-| **tourner** | /tuʁ.ne/ | to change direction | 转弯 | Tournez à la maison blanche.<br>Turn at the white house.<br>在白色房子那里转弯。 |
-| **le pont** (pl. ponts) | /pɔ̃/ | a structure for crossing a gap | 桥 | Nous sommes sur le pont.<br>We are on the bridge.<br>我们在桥上。 |
+| **près de** | /pʁɛ də/ | near | 靠近 | J’habite près de la gare.<br>I live near the station.<br>我住在车站附近。 |
+| **la gare** (pl. gares) | /ɡaʁ/ | (train) station | 车站；火车站 | La gare est dans cette rue.<br>The station is on this street.<br>车站在这条街上。 |
+| **tourner** | /tuʁ.ne/ | to turn | 转弯 | Tournez à la maison blanche.<br>Turn at the white house.<br>在白色房子那里转弯。 |
+| **le pont** (pl. ponts) | /pɔ̃/ | bridge | 桥 | Nous sommes sur le pont.<br>We are on the bridge.<br>我们在桥上。 |
 | **et demie** | /e də.mi/ | one half; thirty minutes when telling time | 半；在报时中表示三十分钟 | Il est cinq heures et demie.<br>It’s half past five.<br>五点半。 |
-| **le quart** (pl. quarts) | /kaʁ/ | one fourth, or fifteen minutes of an hour | 一刻钟；四分之一 | Il est deux heures et quart.<br>It’s a quarter past two.<br>两点一刻。 |
-| **ouvrir** | /u.vʁiʁ/ | to start admitting customers | 开门；开始营业 | Le café ouvre à huit heures du matin.<br>The café opens at eight in the morning.<br>咖啡馆早上八点开门。 |
-| **fermer** | /fɛʁ.me/ | to stop admitting customers | 关门；结束营业 | La gare ferme le soir.<br>The station closes in the evening.<br>车站晚上关门。 |
+| **le quart** (pl. quarts) | /kaʁ/ | quarter; quarter of an hour | 一刻钟；四分之一 | Il est deux heures et quart.<br>It’s a quarter past two.<br>两点一刻。 |
+| **ouvrir** | /u.vʁiʁ/ | to open | 开门；开始营业 | Le café ouvre à huit heures du matin.<br>The café opens at eight in the morning.<br>咖啡馆早上八点开门。 |
+| **fermer** | /fɛʁ.me/ | to close | 关门；结束营业 | La gare ferme le soir.<br>The station closes in the evening.<br>车站晚上关门。 |
 
 ## Grammar / 语法
 
@@ -41,7 +41,7 @@ For polite directions, start with the vous imperative Tournez or Allez. Add à g
 
 **Watch out / 注意:** In this command, say Tournez without putting vous before it.
 
-礼貌的指令可以只说 Tournez，不在前面再写 vous。
+命令式直接说 Tournez，前面不要加 vous。
 
 - **Tournez à droite au pont.**
   Turn right at the bridge. / 在桥那里右转。
@@ -71,7 +71,7 @@ For polite directions, start with the vous imperative Tournez or Allez. Add à g
   <details><summary>Answer / 答案</summary>6:15 / 18:15 / 18 h 15</details>
 - Fill the gap / 填空: La gare ouvre ___ sept heures du matin.
   <details><summary>Answer / 答案</summary>à</details>
-- Find the missing word / 补上缺的词: À douze heures de la nuit, il est ___. (mi…)
+- Find the missing word / 补上缺的词: À zéro heure, il est ___. (mi…)
   <details><summary>Answer / 答案</summary>minuit</details>
 - Say it, then write it / 先说再写: Say it is seven thirty. / 说现在是七点半。
   <details><summary>Answer / 答案</summary>Il est sept heures et demie. / Il est sept heures trente.</details>

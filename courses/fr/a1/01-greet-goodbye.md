@@ -9,7 +9,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 > **Bonjour, vous allez bien ?**
 >
 > Hello, how are you?
-> 您好，您好吗？
+> 您好，您最近好吗？
 
 | Part | English | 中文 |
 |---|---|---|
@@ -59,7 +59,7 @@ Use tu with one familiar person and usually vous with an adult stranger. The gre
   <details><summary>Answer / 答案</summary>bonjour</details>
 - Fill the gap / 填空: Bonjour, vous ___ bien ?
   <details><summary>Answer / 答案</summary>allez</details>
-- Find the missing word / 补上缺的词: À neuf heures : « ___, monsieur ! » (b…r)
+- Find the missing word / 补上缺的词: À neuf heures du matin : « ___, monsieur ! » (b…r)
   <details><summary>Answer / 答案</summary>bonjour</details>
 - Say it, then write it / 先说再写: Greet a shopkeeper politely during the day. Write just the greeting. / 白天走进一家店，向店员礼貌地问好，只写问候词。
   <details><summary>Answer / 答案</summary>Bonjour ! / Bonjour.</details>

@@ -54,7 +54,7 @@ from 表示来源，in 表示所在位置。I am in Japan 只能说明我目前�
 - Which country is the speaker from? / 说话者来自哪个国家？
   <details><summary>Answer / 答案</summary>Japan</details>
 - Fill the gap / 填空: Fran ___ from Japan.
-  <details><summary>Answer / 答案</summary>is</details>
+  <details><summary>Answer / 答案</summary>is / comes</details>
 - Find the missing word / 补上缺的词: I am ___ a small town in Canada. (from / and)
   <details><summary>Answer / 答案</summary>from</details>
 - Say it, then write it / 先说再写: Say that Noel comes from Canada. / 介绍 Noel 来自加拿大。
@@ -67,7 +67,7 @@ from 表示来源，in 表示所在位置。I am in Japan 只能说明我目前�
 - Which country is the speaker from? / 说话者来自哪个国家？
   <details><summary>Answer / 答案</summary>Canada</details>
 - Fill the gap / 填空: Hello! I ___ from a city in Canada.
-  <details><summary>Answer / 答案</summary>am</details>
+  <details><summary>Answer / 答案</summary>am / come</details>
 - Find the missing word / 补上缺的词: Moe is ___ Japan. (a / from)
   <details><summary>Answer / 答案</summary>from</details>
 - Say it, then write it / 先说再写: Say that Rae comes from Japan. / 介绍 Rae 来自日本。

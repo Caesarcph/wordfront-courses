@@ -9,12 +9,12 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 > **I am twenty. My brother is a driver.**
 >
 > I am twenty. My brother is a driver.
-> 我二十岁。我的兄弟是司机。
+> 我二十岁。我哥哥是司机。
 
 | Part | English | 中文 |
 |---|---|---|
 | I am twenty | I am twenty | 我二十岁 |
-| My brother | My brother | 我的兄弟 |
+| My brother | My brother | 我哥哥 |
 | is a driver | is a driver | 是司机 |
 
 ## Words / 词汇
@@ -25,9 +25,9 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **fine** | /faɪn/ | feeling well | 挺好的 | I am fine, thanks.<br>I am fine, thanks.<br>我很好，谢谢。 |
 | **twenty** | /ˈtwɛnti/ | 20 | 二十 | Kim is twenty.<br>Kim is twenty.<br>金二十岁。 |
 | **years old** | /jɪrz oʊld/ | expresses age | ……岁 | Lee is nineteen years old.<br>Lee is nineteen years old.<br>李十九岁。 |
-| **a brother** (pl. brothers) | /ˈbrʌðɚ/ | a male sibling | 兄弟 | This is my brother, Jo.<br>This is my brother, Jo.<br>这是我的兄弟乔。 |
+| **a brother** (pl. brothers) | /ˈbrʌðɚ/ | a male sibling | 哥哥；弟弟 | This is my brother, Jo.<br>This is my brother, Jo.<br>这是我哥哥乔。 |
 | **a cook** (pl. cooks) | /kʊk/ | someone who prepares food | 厨师 | My son is a cook.<br>My son is a cook.<br>我的儿子是厨师。 |
-| **a driver** (pl. drivers) | /ˈdraɪvɚ/ | someone who drives a vehicle | 司机 | My brother is a driver.<br>My brother is a driver.<br>我的兄弟是司机。 |
+| **a driver** (pl. drivers) | /ˈdraɪvɚ/ | someone who drives a vehicle | 司机 | My brother is a driver.<br>My brother is a driver.<br>我哥哥是司机。 |
 
 ## Grammar / 语法
 
@@ -63,7 +63,7 @@ For one person’s countable job title, use be plus a or an and the job. Choose 
   <details><summary>Answer / 答案</summary>is</details>
 - Find the missing word / 补上缺的词: ___ are you, Ray? I am fine, thanks. (What / How)
   <details><summary>Answer / 答案</summary>How</details>
-- Say it, then write it / 先说再写: Introduce your brother Ari and say he is a cook. / 介绍自己的兄弟 Ari，然后说他是厨师。
+- Say it, then write it / 先说再写: Introduce your brother Ari and say he is a cook. / 介绍自己的哥哥 Ari，然后说他是厨师。
   <details><summary>Answer / 答案</summary>This is my brother, Ari. Ari is a cook. / This is my brother, Ari. He is a cook. / My brother Ari is a cook.</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境

@@ -52,10 +52,10 @@ I would like 后接所点的食物。一个可数物用 a 或 an；不按个数�
 > Soup for Jo. For me, a salad without cheese, please.
 
 - What food does the customer order for themselves? / 说话者为自己点了哪种食物？
-  <details><summary>Answer / 答案</summary>salad / a salad</details>
-- Fill the gap / 填空: I’d like ___ sandwich, please.
+  <details><summary>Answer / 答案</summary>salad / a salad / salad without cheese</details>
+- Fill the gap / 填空: I’d like ___ sandwich, please. (a / an)
   <details><summary>Answer / 答案</summary>a</details>
-- Find the missing word / 补上缺的词: Bread and cheese in one item: a ___.
+- Find the missing word / 补上缺的词: Two pieces of bread with cheese between them: a ___. (sand…)
   <details><summary>Answer / 答案</summary>sandwich</details>
 - Say it, then write it / 先说再写: Politely order a salad without cheese. / 礼貌地点一份沙拉，不要奶酪。
   <details><summary>Answer / 答案</summary>I would like a salad without cheese, please. / A salad without cheese, please.</details>

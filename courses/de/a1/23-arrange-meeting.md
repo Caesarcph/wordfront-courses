@@ -60,7 +60,7 @@ ich 和 er/sie 的形式都是 kann，没有词尾：说 sie kann，不说 sie k
 
 > Hast du morgen Zeit? Können wir uns um fünf Uhr im Park treffen?
 
-- Where does the speaker want to meet? / 说话的人想在哪里见面？
+- Where does the speaker want to meet? Answer in German. / 说话的人想在哪里见面？请用德语写。
   <details><summary>Answer / 答案</summary>im Park / Park / in dem Park</details>
 - Fill the gap / 填空: ___ du morgen kommen? (können)
   <details><summary>Answer / 答案</summary>Kannst</details>
@@ -73,7 +73,7 @@ ich 和 er/sie 的形式都是 kann，没有词尾：说 sie kann，不说 sie k
 
 > Am Freitag kann ich leider nicht. Wir können uns am Samstag um drei Uhr am Kino treffen.
 
-- On which day can they meet? / 他们哪天可以见面？
+- On which day can they meet? Answer in German. / 他们哪天可以见面？请用德语写。
   <details><summary>Answer / 答案</summary>Samstag / am Samstag / am Samstag um drei Uhr</details>
 - Fill the gap / 填空: Wir ___ uns morgen im Park treffen. (können / kann)
   <details><summary>Answer / 答案</summary>können</details>

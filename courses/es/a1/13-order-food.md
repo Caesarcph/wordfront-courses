@@ -66,7 +66,7 @@ When you order one item, use un before a masculine noun and una before a feminin
 
 > Quisiera pollo con arroz. Para mi hermano, una sopa sin pan.
 
-- What is ordered for the speaker’s brother? Write only the Spanish name of the dish. / 说话人的兄弟点了什么？只写菜名的西语词。
+- What is ordered for the speaker’s brother? Write only the Spanish name of the dish. / 说话的人给哥哥点了什么？只写菜名的西语词。
   <details><summary>Answer / 答案</summary>sopa / una sopa / la sopa</details>
 - Fill the gap / 填空: Para mí, ___ pan con queso, por favor. (un o una)
   <details><summary>Answer / 答案</summary>un</details>

@@ -52,7 +52,7 @@ To say where you live, use wohnen plus in and the name of the town. The verb fol
 - **Du wohnst in Wien.**
   You live in Vienna. / 你住在维也纳。
 - **Meine Schwester wohnt in der Nähe.**
-  My sister lives nearby. / 我的姐妹住在附近。
+  My sister lives nearby. / 我姐姐住在附近。
 
 ## Practice / 练习
 
@@ -73,7 +73,7 @@ To say where you live, use wohnen plus in and the name of the town. The verb fol
 
 > Meine Mutter wohnt in Graz. Das Haus ist alt und in der Nähe vom Bahnhof.
 
-- What is the house near? / 房子在什么附近？
+- What is the house near? Answer in German. / 房子在什么附近？请用德语写。
   <details><summary>Answer / 答案</summary>Bahnhof / vom Bahnhof / der Bahnhof</details>
 - Fill the gap / 填空: Wir ___ in Bern. (wohne / wohnen)
   <details><summary>Answer / 答案</summary>wohnen</details>

@@ -72,7 +72,7 @@ Use el before a weekday for one particular day and los for every week. Weekdays 
 
 > Mi hermano tiene clase de francés los miércoles por la tarde. Los domingos no tiene clase.
 
-- Which language class does the brother have on Wednesdays? Answer in Spanish. / 兄弟每周三上什么语言课？用西语回答。
+- Which language class does the brother have on Wednesdays? Answer in Spanish. / 哥哥每周三上什么语言课？用西语回答。
   <details><summary>Answer / 答案</summary>francés / de francés / clase de francés</details>
 - Fill the gap / 填空: Los ___ no tengo clase. (domingo o domingos)
   <details><summary>Answer / 答案</summary>domingos</details>

@@ -66,7 +66,7 @@ Introduce yourself with je m’appelle or moi, c’est. With mon prénom as the 
 
 - What is the speaker’s name? / 说话的人叫什么？
   <details><summary>Answer / 答案</summary>Yanis</details>
-- Fill the gap / 填空: Je ___ Florent.
+- Fill the gap / 填空: Je ___ Florent. (s’appeler)
   <details><summary>Answer / 答案</summary>m’appelle</details>
 - Find the missing word / 补上缺的词: Mon nom de famille est Martin. Mon ___ est Hugo.
   <details><summary>Answer / 答案</summary>prénom</details>

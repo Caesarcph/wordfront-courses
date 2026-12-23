@@ -22,7 +22,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 | Word | IPA | English | 中文 | Example |
 |---|---|---|---|---|
-| **quedar** | /keˈdaɾ/ | to arrange to meet | 约好见面 | ¿Quedamos el sábado?<br>Shall we meet on Saturday?<br>我们星期六见面好吗？ |
+| **quedar** | /keˈdaɾ/ | to arrange to meet (mainly in Spain) | 约好见面（主要用于西班牙） | ¿Quedamos el sábado?<br>Shall we meet on Saturday?<br>我们星期六见面好吗？ |
 | **cuándo** | /ˈkwando/ | when | 什么时候 | ¿Cuándo tienes clase?<br>When do you have class?<br>你什么时候有课？ |
 | **mañana** | /maˈɲana/ | tomorrow | 明天 | Mañana tengo clase de inglés.<br>Tomorrow I have English class.<br>明天我有英语课。 |
 | **poder** | /poˈdeɾ/ | can; to be able to | 能；可以 | ¿Puedes el lunes?<br>Can you make Monday?<br>你星期一可以吗？ |
@@ -60,7 +60,7 @@ poder 变位时 o 变成 ue：puedo、puedes。后面的动词保持原形，不
 > ¿Cuándo quedamos? Mañana no puedo, tengo clase. ¿Puedes el jueves a las tres?
 
 - Which day does the speaker suggest for meeting? Answer in Spanish. / 说话的人提议星期几见面？用西语回答。
-  <details><summary>Answer / 答案</summary>el jueves / jueves</details>
+  <details><summary>Answer / 答案</summary>el jueves / jueves / el jueves a las tres</details>
 - Fill the gap / 填空: ¿___ quedar mañana por la tarde? (Puedes o Poder)
   <details><summary>Answer / 答案</summary>Puedes</details>
 - Find the missing word / 补上缺的词: El sábado no tengo clase: estoy ___. (libre o lunes)

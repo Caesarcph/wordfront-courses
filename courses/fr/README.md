@@ -11,9 +11,9 @@ Ninety lessons over eighteen weeks. Each week is four new lessons and one review
 | 1 | 1 | [Say hello and goodbye](a1/01-greet-goodbye.md) | 问候和道别 | Bonjour, vous allez bien ? |
 | 1 | 2 | [Introduce yourself by name](a1/02-introduce-name.md) | 介绍姓名 | Moi, je m’appelle Noé. |
 | 1 | 3 | [Say where you come from](a1/03-say-origin.md) | 说明来自哪里 | Je viens de Rabat. |
-| 1 | 4 | [Say which languages you speak](a1/04-speak-languages.md) | 说会哪些语言 | Je parle un peu français. |
+| 1 | 4 | [Say which languages you speak](a1/04-speak-languages.md) | 说说自己会哪些语言 | Je parle un peu français. |
 | 1 | 5 | [Meeting someone](a1/05-review-meeting.md) (review) | 初次相识 | Bonjour, moi, c’est Iris. |
-| 2 | 6 | [Ask a name and how someone is](a1/06-ask-name-wellbeing.md) | 询问名字与近况 | Comment tu t’appelles ? |
+| 2 | 6 | [Ask someone’s name and how they are](a1/06-ask-name-wellbeing.md) | 询问名字与近况 | Comment tu t’appelles ? |
 | 2 | 7 | [Give your age and phone number](a1/07-give-age-number.md) | 说年龄和电话号码 | J’ai vingt ans. |
 | 2 | 8 | [Introduce your family](a1/08-introduce-family.md) | 介绍家人 | Voici ma sœur et mon frère. |
 | 2 | 9 | [Say what you do](a1/09-state-occupation.md) | 介绍职业 | Je suis infirmière à Rouen. |
@@ -25,7 +25,7 @@ Ninety lessons over eighteen weeks. Each week is four new lessons and one review
 | 3 | 15 | [At a café](a1/15-review-cafe.md) (review) | 在咖啡馆 | Je voudrais un sandwich sans fromage. |
 | 4 | 16 | [Say where you live](a1/16-say-where-live.md) | 描述住处 | J’habite dans une maison près du café. |
 | 4 | 17 | [Ask for and give directions](a1/17-ask-directions.md) | 问路与指路 | Tournez à gauche au coin de la rue. |
-| 4 | 18 | [Tell the time](a1/18-read-time.md) | 理解钟点 | Il est six heures et demie. |
+| 4 | 18 | [Tell the time](a1/18-read-time.md) | 看时间，说时间 | Il est six heures et demie. |
 | 4 | 19 | [Ask when a place is open](a1/19-choose-opening.md) | 询问营业时间 | Le café ouvre à midi le samedi. |
 | 4 | 20 | [Around the neighbourhood](a1/20-review-neighbourhood.md) (review) | 在街区办事 | Le café ouvre à midi le samedi. |
 | 5 | 21 | [Describe a morning routine](a1/21-morning-routine.md) | 描述早晨的作息 | Je me lève tôt le matin. |

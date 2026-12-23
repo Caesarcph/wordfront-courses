@@ -23,7 +23,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | Word | IPA | English | 中文 | Example |
 |---|---|---|---|---|
 | **tener** | /teˈneɾ/ | to have | 有 | Tengo veinte años.<br>I am twenty years old.<br>我二十岁。 |
-| **el año** (pl. años) | /ˈaɲo/ | year | 年 | Tiene treinta años.<br>They are thirty years old.<br>这个人三十岁。 |
+| **el año** (pl. años) | /ˈaɲo/ | year | 年 | Tiene treinta años.<br>He or she is thirty years old.<br>这个人三十岁。 |
 | **el número** (pl. números) | /ˈnumeɾo/ | number | 号码；数字 | Mi número termina en cero.<br>My number ends in zero.<br>我的号码以零结尾。 |
 | **el teléfono** (pl. teléfonos) | /teˈlefono/ | telephone | 电话 | Mi número de teléfono termina en dos.<br>My phone number ends in two.<br>我的电话号码末位是二。 |
 | **veinte** | /ˈbeinte/ | twenty | 二十 | Paz tiene veinte años.<br>Paz is twenty years old.<br>帕斯二十岁。 |
@@ -64,7 +64,7 @@ Give age with tener, a number and años. Use tengo for yourself and tiene for so
 - Fill the gap / 填空: Sara ___ treinta años.
   <details><summary>Answer / 答案</summary>tiene</details>
 - Find the missing word / 补上缺的词: Mi número de ___ termina en cero.
-  <details><summary>Answer / 答案</summary>teléfono</details>
+  <details><summary>Answer / 答案</summary>teléfono / celular / móvil</details>
 - Say it, then write it / 先说再写: Say Hugo is thirty years old. / 说 Hugo 三十岁。
   <details><summary>Answer / 答案</summary>Hugo tiene treinta años. / Hugo tiene 30 años.</details>
 
@@ -73,7 +73,7 @@ Give age with tener, a number and años. Use tengo for yourself and tiene for so
 > Mi número de teléfono termina en cero. Tengo veinte años.
 
 - What is the final digit of the phone number? You may use a digit. / 电话号码末位是什么？可以写数字。
-  <details><summary>Answer / 答案</summary>cero / 0</details>
+  <details><summary>Answer / 答案</summary>cero / 0 / en cero</details>
 - Fill the gap / 填空: Yo ___ veinte años.
   <details><summary>Answer / 答案</summary>tengo</details>
 - Find the missing word / 补上缺的词: Mi teléfono termina en ___. (el número que va justo antes del uno)

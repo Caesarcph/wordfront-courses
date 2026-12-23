@@ -51,7 +51,7 @@ Good evening 用于晚上见面。晚上离开时可以说 Bye 或 See you later
 
 > Good evening, Ida! Bye, Mo!
 
-- Who is greeted? / 谁是被问候的人？
+- Who is greeted? / 说话者在向谁问好？
   <details><summary>Answer / 答案</summary>Ida</details>
 - Fill the gap / 填空: Good ___, Ari! (morning / later)
   <details><summary>Answer / 答案</summary>morning</details>

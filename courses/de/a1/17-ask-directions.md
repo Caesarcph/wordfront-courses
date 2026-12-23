@@ -58,7 +58,7 @@ To give directions politely, use the Sie imperative: the verb comes first and Si
 
 > Entschuldigung, wo ist der Bahnhof? — Gehen Sie geradeaus. Der Bahnhof ist rechts.
 
-- On which side is the station? / 火车站在哪一边？
+- On which side is the station? Answer in German. / 火车站在哪一边？请用德语写。
   <details><summary>Answer / 答案</summary>rechts / auf der rechten Seite / der Bahnhof ist rechts</details>
 - Fill the gap / 填空: ___ Sie an der Ecke links. (Gehen / Gehst)
   <details><summary>Answer / 答案</summary>Gehen</details>
@@ -71,11 +71,11 @@ To give directions politely, use the Sie imperative: the verb comes first and Si
 
 > Wo ist die Brücke, bitte? — Gehen Sie an der Ecke links. Die Brücke ist in der Nähe.
 
-- Which way should you go at the corner? / 在拐角处要往哪边走？
+- Which way should you go at the corner? Answer in German. / 在拐角处要往哪边走？请用德语写。
   <details><summary>Answer / 答案</summary>links / nach links</details>
 - Fill the gap / 填空: Gehen ___ geradeaus, bitte. (höfliche Anrede)
   <details><summary>Answer / 答案</summary>Sie</details>
-- Find the missing word / 补上缺的词: Das Haus ist an der ___, wo zwei Straßen sind. (Ec…)
+- Find the missing word / 补上缺的词: Das Haus ist an der ___, wo sich zwei Straßen treffen. (Ec…)
   <details><summary>Answer / 答案</summary>Ecke</details>
 - Say it, then write it / 先说再写: Politely tell someone to go straight ahead. / 礼貌地请对方一直往前走。
   <details><summary>Answer / 答案</summary>Gehen Sie geradeaus. / Gehen Sie bitte geradeaus. / Gehen Sie geradeaus, bitte.</details>

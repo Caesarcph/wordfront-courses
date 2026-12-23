@@ -11,9 +11,9 @@ Ninety lessons over eighteen weeks. Each week is four new lessons and one review
 | 1 | 1 | [Say hello and goodbye](a1/01-greet-goodbye.md) | 问候和道别 | Good morning, Sam! See you later. |
 | 1 | 2 | [Introduce yourself by name](a1/02-introduce-name.md) | 介绍姓名 | My first name is Nell. |
 | 1 | 3 | [Say where you come from](a1/03-say-origin.md) | 说明来自哪里 | I am from a small town in Japan. |
-| 1 | 4 | [Say which languages you speak](a1/04-speak-languages.md) | 说会哪些语言 | I speak English and a little French. |
+| 1 | 4 | [Say which languages you speak](a1/04-speak-languages.md) | 说说自己会哪些语言 | I speak English and a little French. |
 | 1 | 5 | [Meeting someone](a1/05-review-meeting.md) (review) | 初次相识 | Hello! I’m Kit. I am from Japan. |
-| 2 | 6 | [Ask a name and how someone is](a1/06-ask-name-wellbeing.md) | 询问名字与近况 | How are you, Lee? I am fine, thanks. |
+| 2 | 6 | [Ask someone’s name and how they are](a1/06-ask-name-wellbeing.md) | 询问名字与近况 | How are you, Lee? I am fine, thanks. |
 | 2 | 7 | [Give your age and phone number](a1/07-give-age-number.md) | 说年龄和电话号码 | I am twenty years old. |
 | 2 | 8 | [Introduce your family](a1/08-introduce-family.md) | 介绍家人 | This is my sister, Tess. |
 | 2 | 9 | [Say what you do](a1/09-state-occupation.md) | 介绍职业 | I am an artist. My sister is a cook. |
@@ -25,7 +25,7 @@ Ninety lessons over eighteen weeks. Each week is four new lessons and one review
 | 3 | 15 | [At a café](a1/15-review-cafe.md) (review) | 在咖啡馆 | I would like a sandwich without cheese. |
 | 4 | 16 | [Say where you live](a1/16-say-where-live.md) | 描述住处 | I live in a house near the café. |
 | 4 | 17 | [Ask for and give directions](a1/17-ask-directions.md) | 问路与指路 | Turn left at the corner. |
-| 4 | 18 | [Tell the time](a1/18-read-time.md) | 理解钟点 | It is half past six. |
+| 4 | 18 | [Tell the time](a1/18-read-time.md) | 看时间，说时间 | It is half past six. |
 | 4 | 19 | [Ask when a place is open](a1/19-choose-opening.md) | 询问营业时间 | The café opens at noon on Saturdays. |
 | 4 | 20 | [Around the neighbourhood](a1/20-review-neighbourhood.md) (review) | 在街区办事 | The café opens at noon on Saturdays. |
 | 5 | 21 | [Describe a morning routine](a1/21-morning-routine.md) | 描述早晨的作息 | I get up at seven, then I have breakfast. |

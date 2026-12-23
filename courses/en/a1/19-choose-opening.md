@@ -58,14 +58,14 @@ Use at for a time of day and on for a weekday. A plural weekday can show that th
   <details><summary>Answer / 答案</summary>at</details>
 - Find the missing word / 补上缺的词: Before noon we call this part of the day the ___. (mo…)
   <details><summary>Answer / 答案</summary>morning</details>
-- Say it, then write it / 先说再写: Say the café opens at eight on Mondays. / 说咖啡馆在星期一八点开门。
+- Say it, then write it / 先说再写: Say the café opens at eight on Mondays. / 说咖啡馆每周一八点开门。
   <details><summary>Answer / 答案</summary>The café opens at eight on Mondays. / On Mondays the cafe opens at eight.</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
 
 > The station is open every day. At the café, we open at noon on Saturdays.
 
-- Which day of the week does the café mention? / 咖啡馆说的是每周哪一天？
+- Which day of the week does the café mention? / 咖啡馆提到的是星期几？
   <details><summary>Answer / 答案</summary>Saturday / Saturdays / on Saturdays</details>
 - Fill the gap / 填空: The station opens at six ___ Saturdays.
   <details><summary>Answer / 答案</summary>on</details>

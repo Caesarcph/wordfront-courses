@@ -51,12 +51,12 @@ State a profession with sein. A profession on its own usually takes no article: 
 > Ich heiße Hilde. Ich bin Lehrerin von Beruf.
 
 - What does the speaker do for a living? Answer in German. / 说话的人是什么职业？请用德语写。
-  <details><summary>Answer / 答案</summary>Lehrerin / eine Lehrerin</details>
+  <details><summary>Answer / 答案</summary>Lehrerin / eine Lehrerin / Lehrerin von Beruf</details>
 - Fill the gap / 填空: Juri ___ Koch. (sein)
   <details><summary>Answer / 答案</summary>ist</details>
 - Find the missing word / 补上缺的词: Herr Braun unterrichtet. Er ist ___. (Leh…)
   <details><summary>Answer / 答案</summary>Lehrer</details>
-- Say it, then write it / 先说再写: Say that Tom is a teacher. / 说 Tom 的职业是男教师。
+- Say it, then write it / 先说再写: Say that Tom is a teacher. / 说 Tom 是教师。
   <details><summary>Answer / 答案</summary>Tom ist Lehrer. / Tom ist Lehrer von Beruf. / Tom ist von Beruf Lehrer.</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
@@ -64,7 +64,7 @@ State a profession with sein. A profession on its own usually takes no article: 
 > Ich bin Marko. Von Beruf bin ich Koch.
 
 - What does the speaker do for a living? Answer in German. / 说话的人是什么职业？请用德语写。
-  <details><summary>Answer / 答案</summary>Koch / ein Koch</details>
+  <details><summary>Answer / 答案</summary>Koch / ein Koch / Koch von Beruf</details>
 - Fill the gap / 填空: Ich ___ Köchin von Beruf. (sein)
   <details><summary>Answer / 答案</summary>bin</details>
 - Find the missing word / 补上缺的词: Ida kocht beruflich. Sie ist ___. (Kö…)

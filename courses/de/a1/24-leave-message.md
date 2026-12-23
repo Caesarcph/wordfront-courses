@@ -52,7 +52,7 @@ To ask a friend to do something, use the du imperative: drop du and the ending -
 - **Ruf mich bitte morgen an.**
   Please call me tomorrow. / 请明天给我打电话。
 - **Schreib mir bitte eine Nachricht.**
-  Please write me a message. / 请给我写一条留言。
+  Please write me a message. / 请给我发条消息。
 
 ## Practice / 练习
 
@@ -60,7 +60,7 @@ To ask a friend to do something, use the du imperative: drop du and the ending -
 
 > Hallo Tom, hier ist Lena. Ich habe jetzt leider keine Zeit. Bitte ruf mich später an.
 
-- What should Tom do? / 汤姆应该做什么？
+- What should Tom do? Answer in German. / 汤姆应该做什么？请用德语写。
   <details><summary>Answer / 答案</summary>Lena anrufen / anrufen / später anrufen</details>
 - Fill the gap / 填空: Bitte ___ mich morgen an. (anrufen, du)
   <details><summary>Answer / 答案</summary>ruf / rufe</details>
@@ -71,7 +71,7 @@ To ask a friend to do something, use the du imperative: drop du and the ending -
 
 ### Second round, in a new situation / 第二轮：换一个情境
 
-> Guten Tag, hier ist Herr Braun. Ich habe eine Nachricht für Frau Kern: Der Kurs beginnt morgen um drei Uhr.
+> Guten Tag, hier ist Paul Braun. Ich habe eine Nachricht für Frau Kern: Der Kurs beginnt morgen um drei Uhr.
 
 - At what time does the class begin tomorrow? You can write a number. / 课程明天几点开始？可以写数字。
   <details><summary>Answer / 答案</summary>drei / 3 / um drei</details>

@@ -9,12 +9,12 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 > **J’ai vingt ans et ma sœur est infirmière.**
 >
 > I am twenty and my sister is a nurse.
-> 我二十岁，我的姐妹是护士。
+> 我二十岁，我姐姐是护士。
 
 | Part | English | 中文 |
 |---|---|---|
 | J’ai vingt ans | I am twenty | 我二十岁 |
-| et ma sœur | and my sister | 而我的姐妹 |
+| et ma sœur | and my sister | 我姐姐 |
 | est infirmière | is a nurse | 是护士 |
 
 ## Words / 词汇
@@ -24,7 +24,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **bien** | /bjɛ̃/ | well | 好；状况好 | Ça va bien, merci.<br>I’m well, thank you.<br>我很好，谢谢。 |
 | **avoir** | /a.vwaʁ/ | to have | 有 | J’ai un téléphone.<br>I have a phone.<br>我有一部电话。 |
 | **vingt** | /vɛ̃/ | twenty | 二十 | Il a vingt ans.<br>He is twenty.<br>他二十岁。 |
-| **la sœur** (pl. sœurs) | /sœʁ/ | sister | 姐妹 | Ma sœur habite à Lille.<br>My sister lives in Lille.<br>我姐妹住在里尔。 |
+| **la sœur** (pl. sœurs) | /sœʁ/ | sister | 姐姐；妹妹 | Ma sœur habite à Lille.<br>My sister lives in Lille.<br>我姐姐住在里尔。 |
 | **une infirmière** (pl. infirmières) | /ɛ̃.fiʁ.mjɛʁ/ | female nurse | 护士（女性） | Inès est infirmière.<br>Inès is a nurse.<br>伊内丝是护士。 |
 | **travailler** | /tʁa.va.je/ | to work | 工作 | Nous travaillons à Lyon.<br>We work in Lyon.<br>我们在里昂工作。 |
 

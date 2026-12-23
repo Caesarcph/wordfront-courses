@@ -65,9 +65,9 @@ After être, an unmodified profession usually has no article: je suis boulanger.
 
 - What is the speaker’s occupation? / 说话的人从事什么职业？
   <details><summary>Answer / 答案</summary>infirmière</details>
-- Fill the gap / 填空: Nous ___ à Caen.
+- Fill the gap / 填空: Nous ___ à Caen. (travailler)
   <details><summary>Answer / 答案</summary>travaillons</details>
 - Find the missing word / 补上缺的词: « Quel ___ exerce Léon ? — Il est infirmier. » (mé…)
   <details><summary>Answer / 答案</summary>métier</details>
-- Say it, then write it / 先说再写: Say “we work in Dijon.” / 说“我们在迪戎工作”。
+- Say it, then write it / 先说再写: Say “we work in Dijon.” / 说“我们在第戎工作”。
   <details><summary>Answer / 答案</summary>Nous travaillons à Dijon.</details>

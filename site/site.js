@@ -67,17 +67,20 @@
 
   // ----- answer checking -----
   // Case, curly quotes, commas and end punctuation should not make a right answer wrong. Accents still count.
-  function plain(text) {
-    return text.normalize('NFC').toLowerCase().replace(/[’‘`´\u02bc]/g, "'").replace(/[\u2010-\u2015]/g, '-').replace(/[,;]/g, ' ').replace(/[\s\u00a0]+/g, ' ')
-      .replace(/^[\s¿¡«"']+|[\s.!?;:,»"']+$/g, '').trim();
+  // Nor should another way of writing the same thing: 8:15, 8h15 or 8.15; 5\u20ac or \u20ac5; ss for the German sharp s.
+  function plain(text, lang) {
+    var t = text.normalize('NFC').toLowerCase().replace(/[’‘`´\u02bc]/g, "'").replace(/[\u2010-\u2015]/g, '-')
+      .replace(/(^|[^\d.,:])(\d{1,2})\s*[:.h]\s*(\d{2})(?!\d)/g, '$1$2:$3').replace(/([\u20ac$\u00a3])\s*(\d+(?:[.,:]\d+)?)/g, '$2 $1').replace(/(\d)(?=[a-z\u20ac$\u00a3])/g, '$1 ')
+      .replace(/[,;]/g, ' ').replace(/[\s\u00a0]+/g, ' ').replace(/^[\s¿¡«"']+|[\s.!?;:,»"']+$/g, '').trim();
+    return lang === 'de' ? t.replace(/\u00df/g, 'ss') : t;
   }
   document.addEventListener('submit', function (event) {
     var form = event.target.closest('form.q');
     if (!form) return;
     event.preventDefault();
-    var given = plain(form.elements.a.value);
+    var given = plain(form.elements.a.value, form.elements.a.lang);
     if (!given) { form.elements.a.focus(); return; }
-    var right = JSON.parse(form.getAttribute('data-answers')).some(function (a) { return plain(a) === given; });
+    var right = JSON.parse(form.getAttribute('data-answers')).some(function (a) { return plain(a, form.elements.a.lang) === given; });
     form.classList.toggle('is-right', right);
     form.classList.add('answered');
   });

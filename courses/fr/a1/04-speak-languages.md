@@ -1,4 +1,4 @@
-# Say which languages you speak / 说会哪些语言
+# Say which languages you speak / 说说自己会哪些语言
 
 French A1, lesson 4 of 30. Unit: Getting acquainted / 认识彼此.
 
@@ -24,7 +24,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **parler** | /paʁ.le/ | to speak | 说；讲 | Je parle avec Ana.<br>I speak with Ana.<br>我和安娜说话。 |
 | **le français** | /fʁɑ̃.sɛ/ | French (language) | 法语 | Tu parles français ?<br>Do you speak French?<br>你说法语吗？ |
 | **l’anglais** | /ɑ̃.ɡlɛ/ | English (language) | 英语 | Mina parle anglais.<br>Mina speaks English.<br>米娜说英语。 |
-| **la langue** (pl. langues) | /lɑ̃ɡ/ | language | 语言 | Je parle deux langues.<br>I speak two languages.<br>我说两种语言。 |
+| **la langue** (pl. langues) | /lɑ̃ɡ/ | language | 语言 | Je parle deux langues.<br>I speak two languages.<br>我会说两种语言。 |
 | **un peu** | /œ̃ pø/ | a little | 一点；一些 | Je parle un peu anglais.<br>I speak a little English.<br>我会说一点英语。 |
 | **et** | /e/ | and | 和 | Toi et moi, on parle français.<br>You and I speak French.<br>你和我都会说法语。 |
 
@@ -58,7 +58,7 @@ tu parles 的 s 在这里不发音，书写时要保留。
 > Je viens de Lille et je parle anglais.
 
 - Which language does the speaker speak? / 说话的人会说哪种语言？
-  <details><summary>Answer / 答案</summary>anglais</details>
+  <details><summary>Answer / 答案</summary>anglais / l’anglais</details>
 - Fill the gap / 填空: Tu ___ français avec Emma.
   <details><summary>Answer / 答案</summary>parles</details>
 - Find the missing word / 补上缺的词: Je ___ français avec Lise. (parler)
@@ -71,7 +71,7 @@ tu parles 的 s 在这里不发音，书写时要保留。
 > Je viens de Rabat et je parle français.
 
 - Which language does the speaker speak? / 说话的人会说哪种语言？
-  <details><summary>Answer / 答案</summary>français</details>
+  <details><summary>Answer / 答案</summary>français / le français</details>
 - Fill the gap / 填空: Elle ___ anglais avec Hugo.
   <details><summary>Answer / 答案</summary>parle</details>
 - Find the missing word / 补上缺的词: Tu ___ anglais avec Léo. (parler)

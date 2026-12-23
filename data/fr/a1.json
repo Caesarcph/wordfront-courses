@@ -50,7 +50,7 @@
      }
     ],
     "meaning": {
-     "zh-CN": "您好，您好吗？",
+     "zh-CN": "您好，您最近好吗？",
      "en": "Hello, how are you?",
      "fr": "Bonjour, vous allez bien ?",
      "es": "Hola, ¿cómo está?",
@@ -324,7 +324,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "À neuf heures : « ___, monsieur ! » (b…r)",
+      "stem": "À neuf heures du matin : « ___, monsieur ! » (b…r)",
       "answers": [
        "bonjour"
       ]
@@ -729,7 +729,7 @@
       "Yanis"
      ],
      "grammar": {
-      "stem": "Je ___ Florent.",
+      "stem": "Je ___ Florent. (s’appeler)",
       "answers": [
        "m’appelle"
       ]
@@ -1049,7 +1049,8 @@
       "de": "Aus welcher Stadt kommt die Person?"
      },
      "answers": [
-      "Nantes"
+      "Nantes",
+      "de Nantes"
      ],
      "grammar": {
       "stem": "Je viens ___ Fès.",
@@ -1087,7 +1088,8 @@
       "de": "Aus welcher Stadt kommt die Person?"
      },
      "answers": [
-      "Tours"
+      "Tours",
+      "de Tours"
      ],
      "grammar": {
       "stem": "Je viens ___ Maroc.",
@@ -1120,7 +1122,7 @@
    "id": "speak_languages",
    "position": 4,
    "title": {
-    "zh-CN": "说会哪些语言",
+    "zh-CN": "说说自己会哪些语言",
     "en": "Say which languages you speak",
     "fr": "Dire quelles langues on parle",
     "es": "Decir qué idiomas hablas",
@@ -1286,7 +1288,7 @@
       "text": "Je parle deux langues.",
       "focus": "langues",
       "meaning": {
-       "zh-CN": "我说两种语言。",
+       "zh-CN": "我会说两种语言。",
        "en": "I speak two languages.",
        "fr": "Je parle deux langues.",
        "es": "Hablo dos idiomas.",
@@ -1448,7 +1450,8 @@
       "de": "Welche Sprache spricht die Person?"
      },
      "answers": [
-      "anglais"
+      "anglais",
+      "l’anglais"
      ],
      "grammar": {
       "stem": "Tu ___ français avec Emma.",
@@ -1487,7 +1490,8 @@
       "de": "Welche Sprache spricht die Person?"
      },
      "answers": [
-      "français"
+      "français",
+      "le français"
      ],
      "grammar": {
       "stem": "Elle ___ anglais avec Hugo.",
@@ -1812,13 +1816,13 @@
       "Solène"
      ],
      "grammar": {
-      "stem": "Je ___ Nina.",
+      "stem": "Je ___ Nina. (s’appeler)",
       "answers": [
        "m’appelle"
       ]
      },
      "vocabulary": {
-      "stem": "« ___, madame ! Je viens de Dijon. » (b…r)",
+      "stem": "Le matin : « ___, madame ! Je viens de Dijon. » (b…r)",
       "answers": [
        "bonjour"
       ]
@@ -1858,7 +1862,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "« ___, Lina ! Tu vas bien ? » (b…r)",
+      "stem": "« ___, Lina ! Tu vas bien ce matin ? » (b…r)",
       "answers": [
        "bonjour"
       ]
@@ -1885,7 +1889,7 @@
    "position": 6,
    "title": {
     "zh-CN": "询问名字与近况",
-    "en": "Ask a name and how someone is",
+    "en": "Ask someone’s name and how they are",
     "fr": "Demander le nom et prendre des nouvelles",
     "es": "Preguntar el nombre y cómo está alguien",
     "de": "Nach Namen und Befinden fragen"
@@ -2629,7 +2633,14 @@
      "answers": [
       "20",
       "vingt",
-      "vingt ans"
+      "vingt ans",
+      "20 ans",
+      "j’ai vingt ans",
+      "j’ai 20 ans",
+      "elle a vingt ans",
+      "elle a 20 ans",
+      "il a vingt ans",
+      "il a 20 ans"
      ],
      "grammar": {
       "stem": "Tu ___ vingt ans.",
@@ -2670,7 +2681,12 @@
      "answers": [
       "60",
       "soixante",
-      "soixante ans"
+      "soixante ans",
+      "60 ans",
+      "j’ai soixante ans",
+      "j’ai 60 ans",
+      "elle a soixante ans",
+      "elle a 60 ans"
      ],
      "grammar": {
       "stem": "Ma sœur ___ vingt ans.",
@@ -2686,7 +2702,7 @@
      },
      "writing": {
       "cue": {
-       "zh-CN": "告诉朋友，你的姐妹二十岁。",
+       "zh-CN": "告诉朋友，你姐姐二十岁。",
        "en": "Tell a friend that your sister is twenty years old.",
        "fr": "Donnez l’âge de votre sœur, qui a 20 ans.",
        "es": "Dile a un amigo que tu hermana tiene veinte años.",
@@ -2739,7 +2755,7 @@
      {
       "text": "ma sœur",
       "meaning": {
-       "zh-CN": "我的姐妹",
+       "zh-CN": "我姐姐",
        "en": "my sister",
        "fr": "la sœur qui est la mienne",
        "es": "mi hermana",
@@ -2749,7 +2765,7 @@
      {
       "text": "et mon frère",
       "meaning": {
-       "zh-CN": "和我的兄弟",
+       "zh-CN": "和我弟弟",
        "en": "and my brother",
        "fr": "ainsi que mon frère",
        "es": "y mi hermano",
@@ -2758,7 +2774,7 @@
      }
     ],
     "meaning": {
-     "zh-CN": "这是我的姐妹和兄弟。",
+     "zh-CN": "这是我姐姐和我弟弟。",
      "en": "Here are my sister and my brother.",
      "fr": "Voici ma sœur et mon frère.",
      "es": "Aquí están mi hermana y mi hermano.",
@@ -2776,7 +2792,7 @@
      "gender": "masculine",
      "ipa": "/fʁɛʁ/",
      "gloss": {
-      "zh-CN": "兄弟",
+      "zh-CN": "哥哥；弟弟",
       "en": "brother",
       "fr": "garçon ou homme ayant un parent en commun avec soi",
       "es": "hermano",
@@ -2786,7 +2802,7 @@
       "text": "Mon frère s’appelle Tom.",
       "focus": "frère",
       "meaning": {
-       "zh-CN": "我兄弟叫汤姆。",
+       "zh-CN": "我弟弟叫汤姆。",
        "en": "My brother’s name is Tom.",
        "fr": "Mon frère s’appelle Tom.",
        "es": "Mi hermano se llama Tom.",
@@ -2804,7 +2820,7 @@
      "gender": "feminine",
      "ipa": "/sœʁ/",
      "gloss": {
-      "zh-CN": "姐妹",
+      "zh-CN": "姐姐；妹妹",
       "en": "sister",
       "fr": "fille ou femme ayant un parent en commun avec soi",
       "es": "hermana",
@@ -2814,7 +2830,7 @@
       "text": "Ma sœur habite à Lille.",
       "focus": "sœur",
       "meaning": {
-       "zh-CN": "我姐妹住在里尔。",
+       "zh-CN": "我姐姐住在里尔。",
        "en": "My sister lives in Lille.",
        "fr": "Ma sœur habite à Lille.",
        "es": "Mi hermana vive en Lille.",
@@ -2967,7 +2983,7 @@
       "text": "Ma sœur a deux frères.",
       "focus": "Ma",
       "meaning": {
-       "zh-CN": "我的姐妹有两个兄弟。",
+       "zh-CN": "我妹妹有两个哥哥。",
        "en": "My sister has two brothers.",
        "fr": "Ma sœur a deux frères.",
        "es": "Mi hermana tiene dos hermanos.",
@@ -3402,7 +3418,7 @@
       "infirmière"
      ],
      "grammar": {
-      "stem": "Nous ___ à Caen.",
+      "stem": "Nous ___ à Caen. (travailler)",
       "answers": [
        "travaillons"
       ]
@@ -3415,7 +3431,7 @@
      },
      "writing": {
       "cue": {
-       "zh-CN": "说“我们在迪戎工作”。",
+       "zh-CN": "说“我们在第戎工作”。",
        "en": "Say “we work in Dijon.”",
        "fr": "Dites où vous travaillez avec votre équipe : à Dijon. Employez nous.",
        "es": "Di «trabajamos en Dijon» usando nous.",
@@ -3467,7 +3483,7 @@
      {
       "text": "et ma sœur",
       "meaning": {
-       "zh-CN": "而我的姐妹",
+       "zh-CN": "我姐姐",
        "en": "and my sister",
        "fr": "ma sœur, elle,",
        "es": "y mi hermana",
@@ -3486,7 +3502,7 @@
      }
     ],
     "meaning": {
-     "zh-CN": "我二十岁，我的姐妹是护士。",
+     "zh-CN": "我二十岁，我姐姐是护士。",
      "en": "I am twenty and my sister is a nurse.",
      "fr": "J’ai vingt ans et ma sœur est infirmière.",
      "es": "Tengo veinte años y mi hermana es enfermera.",
@@ -3588,7 +3604,7 @@
      "gender": "feminine",
      "ipa": "/sœʁ/",
      "gloss": {
-      "zh-CN": "姐妹",
+      "zh-CN": "姐姐；妹妹",
       "en": "sister",
       "fr": "fille ou femme ayant un parent en commun avec soi",
       "es": "hermana",
@@ -3598,7 +3614,7 @@
       "text": "Ma sœur habite à Lille.",
       "focus": "sœur",
       "meaning": {
-       "zh-CN": "我姐妹住在里尔。",
+       "zh-CN": "我姐姐住在里尔。",
        "en": "My sister lives in Lille.",
        "fr": "Ma sœur habite à Lille.",
        "es": "Mi hermana vive en Lille.",
@@ -3775,7 +3791,14 @@
      "answers": [
       "60",
       "soixante",
-      "soixante ans"
+      "soixante ans",
+      "60 ans",
+      "j’ai soixante ans",
+      "j’ai 60 ans",
+      "elle a soixante ans",
+      "elle a 60 ans",
+      "il a soixante ans",
+      "il a 60 ans"
      ],
      "grammar": {
       "stem": "J’___ vingt ans et je suis étudiante.",
@@ -3817,7 +3840,12 @@
      "answers": [
       "20",
       "vingt",
-      "vingt ans"
+      "vingt ans",
+      "20 ans",
+      "j’ai vingt ans",
+      "j’ai 20 ans",
+      "elle a vingt ans",
+      "elle a 20 ans"
      ],
      "grammar": {
       "stem": "Ma sœur ___ soixante ans.",
@@ -4360,7 +4388,7 @@
       "text": "Ma sœur aime la musique.",
       "focus": "musique",
       "meaning": {
-       "zh-CN": "我的姐妹喜欢音乐。",
+       "zh-CN": "我姐姐喜欢音乐。",
        "en": "My sister likes music.",
        "fr": "Ma sœur aime la musique.",
        "es": "A mi hermana le gusta la música.",
@@ -4691,7 +4719,7 @@
      "ipa": "/sup/",
      "gloss": {
       "zh-CN": "汤",
-      "en": "a dish eaten with a spoon",
+      "en": "soup",
       "fr": "préparation liquide à manger",
       "es": "sopa",
       "de": "Suppe"
@@ -4719,7 +4747,7 @@
      "ipa": "/pɛ̃/",
      "gloss": {
       "zh-CN": "面包",
-      "en": "baked food made with flour",
+      "en": "bread",
       "fr": "aliment fait de farine et cuit au four",
       "es": "pan",
       "de": "Brot"
@@ -4747,7 +4775,7 @@
      "ipa": "/sa.lad/",
      "gloss": {
       "zh-CN": "沙拉",
-      "en": "a dish often made with raw vegetables",
+      "en": "salad",
       "fr": "plat souvent préparé avec des légumes crus",
       "es": "ensalada",
       "de": "Salat"
@@ -4775,7 +4803,7 @@
      "ipa": "/sɑ̃.dwitʃ/",
      "gloss": {
       "zh-CN": "三明治",
-      "en": "bread with a filling",
+      "en": "sandwich",
       "fr": "pain garni",
       "es": "bocadillo; sándwich",
       "de": "belegtes Brot; Sandwich"
@@ -4803,7 +4831,7 @@
      "ipa": "/fʁɔ.maʒ/",
      "gloss": {
       "zh-CN": "奶酪",
-      "en": "a food made from milk",
+      "en": "cheese",
       "fr": "aliment fabriqué à partir de lait",
       "es": "queso",
       "de": "Käse"
@@ -4831,7 +4859,7 @@
      "ipa": "/sɑ̃/",
      "gloss": {
       "zh-CN": "不加；没有",
-      "en": "with something left out",
+      "en": "without",
       "fr": "en l’absence de",
       "es": "sin",
       "de": "ohne"
@@ -4917,7 +4945,9 @@
      },
      "answers": [
       "salade",
-      "une salade"
+      "une salade",
+      "salade sans fromage",
+      "une salade sans fromage"
      ],
      "grammar": {
       "stem": "Je voudrais ___ soupe. (une quantité, pas une portion)",
@@ -5064,7 +5094,7 @@
      "ipa": "/pʁi/",
      "gloss": {
       "zh-CN": "价格",
-      "en": "the amount something costs",
+      "en": "price",
       "fr": "somme à payer pour un article",
       "es": "precio",
       "de": "Preis"
@@ -5092,7 +5122,7 @@
      "ipa": "/ø.ʁo/",
      "gloss": {
       "zh-CN": "欧元",
-      "en": "a unit of currency",
+      "en": "euro",
       "fr": "unité monétaire",
       "es": "euro",
       "de": "Euro"
@@ -5120,7 +5150,7 @@
      "ipa": "/ku.te/",
      "gloss": {
       "zh-CN": "售价为",
-      "en": "to have a particular price",
+      "en": "to cost",
       "fr": "avoir pour prix",
       "es": "costar",
       "de": "kosten"
@@ -5143,12 +5173,12 @@
      "headword": "combien",
      "article": null,
      "plural": null,
-     "partOfSpeech": "phrase",
+     "partOfSpeech": "adverb",
      "gender": null,
      "ipa": "/kɔ̃.bjɛ̃/",
      "gloss": {
       "zh-CN": "多少钱；多少",
-      "en": "asks about an amount",
+      "en": "how much; how many",
       "fr": "sert à demander une quantité ou un prix",
       "es": "cuánto",
       "de": "wie viel"
@@ -5176,7 +5206,7 @@
      "ipa": "/ɑ̃.nɛs.pɛs/",
      "gloss": {
       "zh-CN": "用现金",
-      "en": "using coins or banknotes",
+      "en": "in cash",
       "fr": "avec des pièces ou des billets",
       "es": "en efectivo",
       "de": "in bar"
@@ -5204,7 +5234,7 @@
      "ipa": "/mɔ.nɛ/",
      "gloss": {
       "zh-CN": "找给顾客的零钱",
-      "en": "money returned after payment",
+      "en": "change (money given back)",
       "fr": "argent rendu après le paiement",
       "es": "cambio",
       "de": "Wechselgeld"
@@ -5319,13 +5349,15 @@
       "en": "What price is quoted for the food in the question? You can write a number.",
       "fr": "Quel prix est annoncé pour l’aliment demandé ? Un chiffre suffit.",
       "es": "¿Qué precio se da para el alimento por el que preguntan? Puedes escribir una cifra.",
-      "de": "Welcher Preis wird für die erfragte Speise genannt? Eine Zahl genügt."
+      "de": "Was kostet die Speise, nach der gefragt wird? Eine Zahl genügt."
      },
      "answers": [
       "cinq",
       "5",
       "cinq euros",
-      "5 euros"
+      "5 euros",
+      "5 €",
+      "5€"
      ],
      "grammar": {
       "stem": "Le pain ___ deux euros. (coûter)",
@@ -5334,7 +5366,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Je paie en ___, avec des pièces.",
+      "stem": "Je paie en ___, avec des pièces. (es…)",
       "answers": [
        "espèces"
       ]
@@ -5361,13 +5393,15 @@
       "en": "What price is quoted for the food in the question? You can write a number.",
       "fr": "Quel prix est annoncé pour l’aliment demandé ? Un chiffre suffit.",
       "es": "¿Qué precio se da para el alimento por el que preguntan? Puedes escribir una cifra.",
-      "de": "Welcher Preis wird für die erfragte Speise genannt? Eine Zahl genügt."
+      "de": "Was kostet die Speise, nach der gefragt wird? Eine Zahl genügt."
      },
      "answers": [
       "sept",
       "7",
       "sept euros",
-      "7 euros"
+      "7 euros",
+      "7 €",
+      "7€"
      ],
      "grammar": {
       "stem": "Deux soupes ___ six euros. (coûter)",
@@ -5558,7 +5592,7 @@
      "ipa": "/sup/",
      "gloss": {
       "zh-CN": "汤",
-      "en": "a dish eaten with a spoon",
+      "en": "soup",
       "fr": "préparation liquide à manger",
       "es": "sopa",
       "de": "Suppe"
@@ -5586,7 +5620,7 @@
      "ipa": "/sɑ̃/",
      "gloss": {
       "zh-CN": "不加；没有",
-      "en": "with something left out",
+      "en": "without",
       "fr": "en l’absence de",
       "es": "sin",
       "de": "ohne"
@@ -5614,7 +5648,7 @@
      "ipa": "/ɑ̃.nɛs.pɛs/",
      "gloss": {
       "zh-CN": "用现金",
-      "en": "using coins or banknotes",
+      "en": "in cash",
       "fr": "avec des pièces ou des billets",
       "es": "en efectivo",
       "de": "in bar"
@@ -5642,7 +5676,7 @@
      "ipa": "/pʁi/",
      "gloss": {
       "zh-CN": "价格",
-      "en": "the amount something costs",
+      "en": "price",
       "fr": "somme à payer pour un article",
       "es": "precio",
       "de": "Preis"
@@ -5798,13 +5832,15 @@
       "en": "What price is quoted for the food in the question? You can write a number.",
       "fr": "Quel prix est annoncé pour l’aliment demandé ? Un chiffre suffit.",
       "es": "¿Qué precio se da para el alimento por el que preguntan? Puedes escribir una cifra.",
-      "de": "Welcher Preis wird für die erfragte Speise genannt? Eine Zahl genügt."
+      "de": "Was kostet die Speise, nach der gefragt wird? Eine Zahl genügt."
      },
      "answers": [
       "deux",
       "2",
       "deux euros",
-      "2 euros"
+      "2 euros",
+      "2 €",
+      "2€"
      ],
      "grammar": {
       "stem": "Je ___ un café, s’il vous plaît. (vouloir, demande polie)",
@@ -5911,7 +5947,7 @@
      "ipa": "/ʁy/",
      "gloss": {
       "zh-CN": "街道",
-      "en": "a road in a town",
+      "en": "street",
       "fr": "voie dans une ville",
       "es": "calle",
       "de": "Straße"
@@ -5920,7 +5956,7 @@
       "text": "Ma rue est calme.",
       "focus": "rue",
       "meaning": {
-       "zh-CN": "我的街道很安静。",
+       "zh-CN": "我住的那条街很安静。",
        "en": "My street is quiet.",
        "fr": "Ma rue est calme.",
        "es": "Mi calle es tranquila.",
@@ -5938,8 +5974,8 @@
      "gender": "masculine",
      "ipa": "/a.paʁ.tə.mɑ̃/",
      "gloss": {
-      "zh-CN": "公寓套房",
-      "en": "a home within a larger building",
+      "zh-CN": "公寓",
+      "en": "apartment; flat",
       "fr": "logement dans un immeuble",
       "es": "piso; apartamento",
       "de": "Wohnung"
@@ -5967,7 +6003,7 @@
      "ipa": "/mɛ.zɔ̃/",
      "gloss": {
       "zh-CN": "房子",
-      "en": "a building where people live",
+      "en": "house",
       "fr": "bâtiment où l’on habite",
       "es": "casa",
       "de": "Haus"
@@ -5995,7 +6031,7 @@
      "ipa": "/a.bi.te/",
      "gloss": {
       "zh-CN": "居住",
-      "en": "to have your home somewhere",
+      "en": "to live (somewhere)",
       "fr": "avoir son logement quelque part",
       "es": "vivir; residir",
       "de": "wohnen"
@@ -6023,7 +6059,7 @@
      "ipa": "/pʁɛ də/",
      "gloss": {
       "zh-CN": "靠近",
-      "en": "a short distance from",
+      "en": "near",
       "fr": "à une petite distance de",
       "es": "cerca de",
       "de": "in der Nähe von"
@@ -6051,7 +6087,7 @@
      "ipa": "/ɡaʁ/",
      "gloss": {
       "zh-CN": "车站；火车站",
-      "en": "a place where trains stop",
+      "en": "(train) station",
       "fr": "lieu où s’arrêtent les trains",
       "es": "estación",
       "de": "Bahnhof"
@@ -6141,11 +6177,12 @@
       "en": "What type of home does the speaker live in?",
       "fr": "Dans quel type de logement la personne habite-t-elle ?",
       "es": "¿En qué tipo de vivienda vive la persona?",
-      "de": "In welcher Art von Wohnung wohnt die sprechende Person?"
+      "de": "Wohnt die sprechende Person in einem Haus oder in einer Wohnung?"
      },
      "answers": [
       "maison",
-      "une maison"
+      "une maison",
+      "dans une maison"
      ],
      "grammar": {
       "stem": "Elle habite près ___ la gare.",
@@ -6292,7 +6329,7 @@
      "ipa": "/a ɡoʃ/",
      "gloss": {
       "zh-CN": "向左；在左边",
-      "en": "toward the left side",
+      "en": "left; on the left",
       "fr": "du côté gauche",
       "es": "a la izquierda",
       "de": "nach links; links"
@@ -6320,7 +6357,7 @@
      "ipa": "/a dʁwat/",
      "gloss": {
       "zh-CN": "向右；在右边",
-      "en": "toward the right side",
+      "en": "right; on the right",
       "fr": "du côté droit",
       "es": "a la derecha",
       "de": "nach rechts; rechts"
@@ -6348,7 +6385,7 @@
      "ipa": "/tu dʁwa/",
      "gloss": {
       "zh-CN": "一直向前",
-      "en": "forward without turning",
+      "en": "straight ahead",
       "fr": "sans tourner",
       "es": "todo recto",
       "de": "geradeaus"
@@ -6376,7 +6413,7 @@
      "ipa": "/tuʁ.ne/",
      "gloss": {
       "zh-CN": "转弯",
-      "en": "to change direction",
+      "en": "to turn",
       "fr": "changer de direction",
       "es": "girar",
       "de": "abbiegen"
@@ -6404,7 +6441,7 @@
      "ipa": "/pɔ̃/",
      "gloss": {
       "zh-CN": "桥",
-      "en": "a structure for crossing a gap",
+      "en": "bridge",
       "fr": "construction qui permet de franchir un obstacle",
       "es": "puente",
       "de": "Brücke"
@@ -6432,7 +6469,7 @@
      "ipa": "/kwɛ̃/",
      "gloss": {
       "zh-CN": "街角；拐角",
-      "en": "the place where two streets meet",
+      "en": "corner",
       "fr": "endroit où deux rues se rejoignent",
       "es": "esquina",
       "de": "Straßenecke"
@@ -6472,7 +6509,7 @@
      "de": "Beginne eine höfliche Weganweisung mit dem vous-Imperativ Tournez oder Allez. Ergänze à gauche, à droite oder tout droit."
     },
     "caution": {
-     "zh-CN": "礼貌的指令可以只说 Tournez，不在前面再写 vous。",
+     "zh-CN": "命令式直接说 Tournez，前面不要加 vous。",
      "en": "In this command, say Tournez without putting vous before it.",
      "fr": "À l’impératif, écrivez Tournez sans vous devant le verbe.",
      "es": "En el imperativo Tournez no antepongas vous.",
@@ -6538,7 +6575,7 @@
        "zh-CN": "请对方在车站左转。",
        "en": "Tell someone to turn left at the station.",
        "fr": "Indiquez poliment de tourner à gauche à la gare.",
-       "es": "Indique que hay que girar a la izquierda en la estación.",
+       "es": "Dile a alguien que gire a la izquierda en la estación.",
        "de": "Bitte jemanden, am Bahnhof links abzubiegen."
       },
       "examples": [
@@ -6579,7 +6616,7 @@
        "zh-CN": "请对方在咖啡馆右转。",
        "en": "Tell someone to turn right at the café.",
        "fr": "Indiquez poliment de tourner à droite au café.",
-       "es": "Indique que hay que girar a la derecha en la cafetería.",
+       "es": "Dile a alguien que gire a la derecha en la cafetería.",
        "de": "Bitte jemanden, beim Café rechts abzubiegen."
       },
       "examples": [
@@ -6594,7 +6631,7 @@
    "id": "read_time",
    "position": 18,
    "title": {
-    "zh-CN": "理解钟点",
+    "zh-CN": "看时间，说时间",
     "en": "Tell the time",
     "fr": "Lire l’heure",
     "es": "Decir la hora",
@@ -6660,7 +6697,7 @@
       "en": "a period of sixty minutes",
       "fr": "période de soixante minutes",
       "es": "hora",
-      "de": "Stunde"
+      "de": "Stunde; Uhr (bei der Uhrzeit)"
      },
      "example": {
       "text": "Nous avons une heure.",
@@ -6685,7 +6722,7 @@
      "ipa": "/mi.nyt/",
      "gloss": {
       "zh-CN": "分钟",
-      "en": "one sixtieth of an hour",
+      "en": "minute",
       "fr": "soixantième partie d’une heure",
       "es": "minuto",
       "de": "Minute"
@@ -6713,7 +6750,7 @@
      "ipa": "/kaʁ/",
      "gloss": {
       "zh-CN": "一刻钟；四分之一",
-      "en": "one fourth, or fifteen minutes of an hour",
+      "en": "quarter; quarter of an hour",
       "fr": "une des quatre parts égales ; quinze minutes pour l’heure",
       "es": "cuarto; cuarto de hora",
       "de": "Viertel; Viertelstunde"
@@ -6744,7 +6781,7 @@
       "en": "one half; thirty minutes when telling time",
       "fr": "demi-heure dans l’expression de l’heure",
       "es": "media hora al dar la hora",
-      "de": "Hälfte; beim Uhrlesen eine halbe Stunde"
+      "de": "und eine halbe Stunde (nach der genannten Stunde)"
      },
      "example": {
       "text": "Il est cinq heures et demie.",
@@ -6769,7 +6806,7 @@
      "ipa": "/mi.di/",
      "gloss": {
       "zh-CN": "中午十二点",
-      "en": "twelve o’clock in the daytime",
+      "en": "noon; midday",
       "fr": "douze heures en journée",
       "es": "mediodía",
       "de": "Mittag"
@@ -6797,7 +6834,7 @@
      "ipa": "/mi.nɥi/",
      "gloss": {
       "zh-CN": "午夜十二点",
-      "en": "twelve o’clock at night",
+      "en": "midnight",
       "fr": "douze heures pendant la nuit",
       "es": "medianoche",
       "de": "Mitternacht"
@@ -6885,8 +6922,14 @@
      "answers": [
       "3:15",
       "3 h 15",
+      "3h15",
+      "03:15",
       "trois heures et quart",
-      "trois heures quinze"
+      "trois heures quinze",
+      "3 heures et quart",
+      "3 heures 15",
+      "il est trois heures et quart",
+      "il est trois heures quinze"
      ],
      "grammar": {
       "stem": "À une ___ et quart, je suis à la gare.",
@@ -6927,8 +6970,14 @@
      "answers": [
       "2:30",
       "2 h 30",
+      "2h30",
+      "02:30",
       "deux heures et demie",
-      "deux heures trente"
+      "deux heures trente",
+      "2 heures et demie",
+      "2 heures 30",
+      "il est deux heures et demie",
+      "il est deux heures trente"
      ],
      "grammar": {
       "stem": "Il est quatre heures et ___. (4 h 30)",
@@ -7045,7 +7094,7 @@
      "ipa": "/u.vʁiʁ/",
      "gloss": {
       "zh-CN": "开门；开始营业",
-      "en": "to start admitting customers",
+      "en": "to open",
       "fr": "commencer à accueillir les clients",
       "es": "abrir",
       "de": "öffnen"
@@ -7073,7 +7122,7 @@
      "ipa": "/fɛʁ.me/",
      "gloss": {
       "zh-CN": "关门；结束营业",
-      "en": "to stop admitting customers",
+      "en": "to close",
       "fr": "cesser d’accueillir les clients",
       "es": "cerrar",
       "de": "schließen"
@@ -7085,7 +7134,7 @@
        "zh-CN": "车站晚上关门。",
        "en": "The station closes in the evening.",
        "fr": "La gare ferme le soir.",
-       "es": "La estación cierra por la tarde.",
+       "es": "La estación cierra por la noche.",
        "de": "Der Bahnhof schließt am Abend."
       }
      },
@@ -7101,7 +7150,7 @@
      "ipa": "/ma.tɛ̃/",
      "gloss": {
       "zh-CN": "早晨",
-      "en": "the early part of the day",
+      "en": "morning",
       "fr": "première partie de la journée",
       "es": "mañana",
       "de": "Morgen"
@@ -7129,7 +7178,7 @@
      "ipa": "/swaʁ/",
      "gloss": {
       "zh-CN": "晚上",
-      "en": "the later part of the day",
+      "en": "evening",
       "fr": "fin de la journée",
       "es": "tarde; noche",
       "de": "Abend"
@@ -7141,7 +7190,7 @@
        "zh-CN": "我们晚上看书。",
        "en": "We read in the evening.",
        "fr": "Nous lisons le soir.",
-       "es": "Leemos por la tarde.",
+       "es": "Leemos por la noche.",
        "de": "Wir lesen am Abend."
       }
      },
@@ -7157,7 +7206,7 @@
      "ipa": "/lœ̃.di/",
      "gloss": {
       "zh-CN": "星期一",
-      "en": "the day before Tuesday",
+      "en": "Monday",
       "fr": "jour qui précède mardi",
       "es": "lunes",
       "de": "Montag"
@@ -7185,7 +7234,7 @@
      "ipa": "/sam.di/",
      "gloss": {
       "zh-CN": "星期六",
-      "en": "the day after Friday",
+      "en": "Saturday",
       "fr": "jour qui suit vendredi",
       "es": "sábado",
       "de": "Samstag"
@@ -7289,7 +7338,29 @@
       "17:30",
       "17 h 30",
       "cinq heures et demie",
-      "cinq heures et demie du soir"
+      "cinq heures et demie du soir",
+      "5 h 30",
+      "5h30",
+      "17h30",
+      "05:30",
+      "cinq heures trente",
+      "dix-sept heures trente",
+      "à cinq heures et demie",
+      "à cinq heures et demie du soir",
+      "à cinq heures trente",
+      "à dix-sept heures trente",
+      "à 5:30",
+      "à 5 h 30",
+      "à 5h30",
+      "à 17:30",
+      "à 17 h 30",
+      "à 17h30",
+      "5 heures et demie",
+      "à 5 heures et demie",
+      "5 heures 30",
+      "à 5 heures 30",
+      "17 heures 30",
+      "à 17 heures 30"
      ],
      "grammar": {
       "stem": "La gare ferme ___ midi.",
@@ -7305,7 +7376,7 @@
      },
      "writing": {
       "cue": {
-       "zh-CN": "说咖啡馆在星期一八点开门。",
+       "zh-CN": "说咖啡馆每周一八点开门。",
        "en": "Say the café opens at eight on Mondays.",
        "fr": "Indiquez que le café ouvre à huit heures le lundi.",
        "es": "Di que la cafetería abre a las ocho los lunes.",
@@ -7321,7 +7392,7 @@
      "text": "La gare est ouverte tous les jours. Au café, nous ouvrons à midi le samedi.",
      "audio": "audio/fr/a1.fr.choose_opening.check.transfer.mp3",
      "question": {
-      "zh-CN": "咖啡馆说的是每周哪一天？",
+      "zh-CN": "咖啡馆提到的是星期几？",
       "en": "Which day of the week does the café mention?",
       "fr": "Quel jour de la semaine le café indique-t-il ?",
       "es": "¿Qué día de la semana menciona la cafetería?",
@@ -7445,7 +7516,7 @@
      "ipa": "/pʁɛ də/",
      "gloss": {
       "zh-CN": "靠近",
-      "en": "a short distance from",
+      "en": "near",
       "fr": "à une petite distance de",
       "es": "cerca de",
       "de": "in der Nähe von"
@@ -7473,7 +7544,7 @@
      "ipa": "/ɡaʁ/",
      "gloss": {
       "zh-CN": "车站；火车站",
-      "en": "a place where trains stop",
+      "en": "(train) station",
       "fr": "lieu où s’arrêtent les trains",
       "es": "estación",
       "de": "Bahnhof"
@@ -7501,7 +7572,7 @@
      "ipa": "/tuʁ.ne/",
      "gloss": {
       "zh-CN": "转弯",
-      "en": "to change direction",
+      "en": "to turn",
       "fr": "changer de direction",
       "es": "girar",
       "de": "abbiegen"
@@ -7529,7 +7600,7 @@
      "ipa": "/pɔ̃/",
      "gloss": {
       "zh-CN": "桥",
-      "en": "a structure for crossing a gap",
+      "en": "bridge",
       "fr": "construction qui permet de franchir un obstacle",
       "es": "puente",
       "de": "Brücke"
@@ -7560,7 +7631,7 @@
       "en": "one half; thirty minutes when telling time",
       "fr": "demi-heure dans l’expression de l’heure",
       "es": "media hora al dar la hora",
-      "de": "Hälfte; beim Uhrlesen eine halbe Stunde"
+      "de": "und eine halbe Stunde (nach der genannten Stunde)"
      },
      "example": {
       "text": "Il est cinq heures et demie.",
@@ -7585,7 +7656,7 @@
      "ipa": "/kaʁ/",
      "gloss": {
       "zh-CN": "一刻钟；四分之一",
-      "en": "one fourth, or fifteen minutes of an hour",
+      "en": "quarter; quarter of an hour",
       "fr": "une des quatre parts égales ; quinze minutes pour l’heure",
       "es": "cuarto; cuarto de hora",
       "de": "Viertel; Viertelstunde"
@@ -7613,7 +7684,7 @@
      "ipa": "/u.vʁiʁ/",
      "gloss": {
       "zh-CN": "开门；开始营业",
-      "en": "to start admitting customers",
+      "en": "to open",
       "fr": "commencer à accueillir les clients",
       "es": "abrir",
       "de": "öffnen"
@@ -7641,7 +7712,7 @@
      "ipa": "/fɛʁ.me/",
      "gloss": {
       "zh-CN": "关门；结束营业",
-      "en": "to stop admitting customers",
+      "en": "to close",
       "fr": "cesser d’accueillir les clients",
       "es": "cerrar",
       "de": "schließen"
@@ -7653,7 +7724,7 @@
        "zh-CN": "车站晚上关门。",
        "en": "The station closes in the evening.",
        "fr": "La gare ferme le soir.",
-       "es": "La estación cierra por la tarde.",
+       "es": "La estación cierra por la noche.",
        "de": "Der Bahnhof schließt am Abend."
       }
      },
@@ -7681,7 +7752,7 @@
      "de": "Beginne eine höfliche Weganweisung mit dem vous-Imperativ Tournez oder Allez. Ergänze à gauche, à droite oder tout droit."
     },
     "caution": {
-     "zh-CN": "礼貌的指令可以只说 Tournez，不在前面再写 vous。",
+     "zh-CN": "命令式直接说 Tournez，前面不要加 vous。",
      "en": "In this command, say Tournez without putting vous before it.",
      "fr": "À l’impératif, écrivez Tournez sans vous devant le verbe.",
      "es": "En el imperativo Tournez no antepongas vous.",
@@ -7771,7 +7842,29 @@
       "18:15",
       "18 h 15",
       "six heures et quart",
-      "six heures et quart du soir"
+      "six heures et quart du soir",
+      "6 h 15",
+      "6h15",
+      "18h15",
+      "06:15",
+      "six heures quinze",
+      "dix-huit heures quinze",
+      "à six heures et quart",
+      "à six heures et quart du soir",
+      "à six heures quinze",
+      "à dix-huit heures quinze",
+      "à 6:15",
+      "à 6 h 15",
+      "à 6h15",
+      "à 18:15",
+      "à 18 h 15",
+      "à 18h15",
+      "6 heures et quart",
+      "à 6 heures et quart",
+      "6 heures 15",
+      "à 6 heures 15",
+      "18 heures 15",
+      "à 18 heures 15"
      ],
      "grammar": {
       "stem": "La gare ouvre ___ sept heures du matin.",
@@ -7780,7 +7873,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "À douze heures de la nuit, il est ___. (mi…)",
+      "stem": "À zéro heure, il est ___. (mi…)",
       "answers": [
        "minuit"
       ]
@@ -8029,7 +8122,7 @@
       "meaning": {
        "zh-CN": "我吃早餐。",
        "en": "I have breakfast.",
-       "es": "Tomo mi desayuno.",
+       "es": "Tomo el desayuno.",
        "de": "Ich frühstücke.",
        "fr": "Je prends mon petit-déjeuner."
       }
@@ -8082,7 +8175,7 @@
      "en": "Reflexive verbs take me, te, se before the verb: je me lève, tu te lèves, il se lève.",
      "fr": "Les verbes réfléchis prennent me, te, se avant le verbe : je me lève, tu te lèves, il se lève.",
      "es": "Los verbos reflexivos llevan me, te, se antes del verbo: je me lève, tu te lèves, il se lève.",
-     "de": "Reflexive Verben nehmen me, te, se vor dem Verb: je me lève, tu te lèves, il se lève."
+     "de": "Bei reflexiven Verben steht me, te oder se vor dem Verb: je me lève, tu te lèves, il se lève."
     },
     "caution": {
      "zh-CN": "不要说 je lève 表示起床，要说 je me lève。",
@@ -8172,7 +8265,7 @@
      "text": "Ensuite, elle prend une douche et elle s’habille.",
      "audio": "audio/fr/a1.fr.morning_routine.check.transfer.mp3",
      "question": {
-      "zh-CN": "她然后做什么？",
+      "zh-CN": "她接着做什么？",
       "en": "What does she do then?",
       "fr": "Que fait-elle ensuite ?",
       "es": "¿Qué hace ella después?",
@@ -8187,13 +8280,19 @@
       "prendre une douche",
       "s’habiller",
       "prend une douche",
-      "s’habille"
+      "s’habille",
+      "prendre une douche et s’habiller",
+      "prend une douche et s’habille",
+      "elle se douche",
+      "elle se douche et elle s’habille",
+      "elle se douche et s’habille"
      ],
      "grammar": {
       "stem": "Je me lève, ___ je prends mon petit-déjeuner. (un mot qui indique la suite)",
       "answers": [
        "ensuite",
-       "puis"
+       "puis",
+       "après"
       ]
      },
      "vocabulary": {
@@ -8207,7 +8306,7 @@
        "zh-CN": "说她淋浴，然后穿衣服。",
        "en": "Say she takes a shower, then gets dressed.",
        "fr": "Dites qu’elle prend une douche, ensuite elle s’habille.",
-       "es": "Di que ella se ducha, luego se viste.",
+       "es": "Di que ella se ducha y luego se viste.",
        "de": "Sage, dass sie duscht und sich danach anzieht."
       },
       "examples": [
@@ -8243,7 +8342,7 @@
    "sentence": {
     "text": "Le cours est mardi à neuf heures.",
     "meaning": {
-     "zh-CN": "课程在星期二九点。",
+     "zh-CN": "这节课在星期二九点。",
      "en": "The class is on Tuesday at nine o’clock.",
      "es": "La clase es el martes a las nueve.",
      "de": "Der Kurs ist am Dienstag um neun Uhr.",
@@ -8253,7 +8352,7 @@
      {
       "text": "Le cours est",
       "meaning": {
-       "zh-CN": "课程是",
+       "zh-CN": "这节课在",
        "en": "The class is",
        "fr": "Le cours est",
        "es": "La clase es",
@@ -8303,7 +8402,7 @@
       "text": "Le cours est mardi.",
       "focus": "mardi",
       "meaning": {
-       "zh-CN": "课程在星期二。",
+       "zh-CN": "这节课在星期二。",
        "en": "The class is on Tuesday.",
        "es": "La clase es el martes.",
        "de": "Der Kurs ist am Dienstag.",
@@ -8331,7 +8430,7 @@
       "text": "Mon cours est mercredi.",
       "focus": "mercredi",
       "meaning": {
-       "zh-CN": "我的课程在星期三。",
+       "zh-CN": "我的课在星期三。",
        "en": "My class is on Wednesday.",
        "es": "Mi clase es el miércoles.",
        "de": "Mein Kurs ist am Mittwoch.",
@@ -8359,7 +8458,7 @@
       "text": "Le cours est jeudi matin.",
       "focus": "jeudi",
       "meaning": {
-       "zh-CN": "课程在星期四上午。",
+       "zh-CN": "这节课在星期四上午。",
        "en": "The class is on Thursday morning.",
        "es": "La clase es el jueves por la mañana.",
        "de": "Der Kurs ist am Donnerstagmorgen.",
@@ -8387,7 +8486,7 @@
       "text": "Le cours est vendredi.",
       "focus": "vendredi",
       "meaning": {
-       "zh-CN": "课程在星期五。",
+       "zh-CN": "这节课在星期五。",
        "en": "The class is on Friday.",
        "es": "La clase es el viernes.",
        "de": "Der Kurs ist am Freitag.",
@@ -8443,7 +8542,7 @@
       "text": "Le cours commence à neuf heures.",
       "focus": "cours",
       "meaning": {
-       "zh-CN": "课程九点开始。",
+       "zh-CN": "课九点开始。",
        "en": "The class starts at nine o’clock.",
        "es": "La clase empieza a las nueve.",
        "de": "Der Kurs beginnt um neun Uhr.",
@@ -8463,7 +8562,7 @@
      "gloss": {
       "zh-CN": "下午",
       "en": "the afternoon",
-      "fr": "partie du jour après le midi",
+      "fr": "partie de la journée qui suit midi",
       "es": "tarde",
       "de": "Nachmittag"
      },
@@ -8471,7 +8570,7 @@
       "text": "Le cours est mercredi après-midi.",
       "focus": "après-midi",
       "meaning": {
-       "zh-CN": "课程在星期三下午。",
+       "zh-CN": "这节课在星期三下午。",
        "en": "The class is on Wednesday afternoon.",
        "es": "La clase es el miércoles por la tarde.",
        "de": "Der Kurs ist am Mittwochnachmittag.",
@@ -8519,7 +8618,7 @@
       "text": "Le cours est jeudi à dix heures.",
       "focus": "jeudi à dix heures",
       "meaning": {
-       "zh-CN": "课程在星期四十点。",
+       "zh-CN": "这节课在星期四的十点。",
        "en": "The class is on Thursday at ten o’clock.",
        "es": "La clase es el jueves a las diez.",
        "de": "Der Kurs ist am Donnerstag um zehn Uhr.",
@@ -8531,7 +8630,7 @@
       "text": "Mon cours est vendredi après-midi.",
       "focus": "vendredi après-midi",
       "meaning": {
-       "zh-CN": "我的课程在星期五下午。",
+       "zh-CN": "我的课在星期五下午。",
        "en": "My class is on Friday afternoon.",
        "es": "Mi clase es el viernes por la tarde.",
        "de": "Mein Kurs ist am Freitagnachmittag.",
@@ -8578,6 +8677,7 @@
        "de": "Sage, dass dein Englischkurs am Freitag um neun Uhr ist."
       },
       "examples": [
+       "Mon cours d’anglais est vendredi à neuf heures.",
        "Le cours d’anglais est vendredi à neuf heures."
       ]
      }
@@ -8586,7 +8686,7 @@
      "text": "Mon horaire : mercredi après-midi, cours à deux heures. Vendredi matin, pas de cours.",
      "audio": "audio/fr/a1.fr.read_schedule.check.transfer.mp3",
      "question": {
-      "zh-CN": "星期三的课程几点开始？",
+      "zh-CN": "星期三的课几点开始？",
       "en": "At what time is the Wednesday class?",
       "fr": "À quelle heure est le cours du mercredi ?",
       "es": "¿A qué hora es la clase del miércoles?",
@@ -8605,7 +8705,15 @@
       "à 14:00",
       "deux heures de l’après-midi",
       "à deux heures de l’après-midi",
-      "2 h de l’après-midi"
+      "2 h de l’après-midi",
+      "2 h",
+      "2h",
+      "2 heures",
+      "2:00",
+      "à 2 h",
+      "à 2h",
+      "à 2 heures",
+      "à 2:00"
      ],
      "grammar": {
       "stem": "Le cours est mercredi ___ deux heures.",
@@ -8625,7 +8733,7 @@
        "en": "Say your schedule: class on Thursday morning at ten o’clock.",
        "fr": "Dites votre horaire : cours jeudi matin à dix heures.",
        "es": "Di tu horario: clase el jueves por la mañana a las diez.",
-       "de": "Sage deinen Stundenplan: Kurs am Donnerstagmorgen um zehn Uhr."
+       "de": "Nenne deinen Stundenplan: Kurs am Donnerstagmorgen um zehn Uhr."
       },
       "examples": [
        "Mon horaire : jeudi matin, cours à dix heures."
@@ -8773,14 +8881,14 @@
       "de": "wann"
      },
      "example": {
-      "text": "Quand on se voit ?",
+      "text": "Quand est-ce qu’on se voit ?",
       "focus": "Quand",
       "meaning": {
        "zh-CN": "我们什么时候见面？",
        "en": "When do we meet?",
        "es": "¿Cuándo nos vemos?",
        "de": "Wann sehen wir uns?",
-       "fr": "Quand on se voit ?"
+       "fr": "Quand est-ce qu’on se voit ?"
       }
      },
      "audio": "audio/fr/a1.fr.arrange_meeting.word.when.mp3"
@@ -8829,14 +8937,14 @@
       "de": "Tag"
      },
      "example": {
-      "text": "Quel jour on se voit ?",
+      "text": "Quel jour est-ce qu’on se voit ?",
       "focus": "jour",
       "meaning": {
        "zh-CN": "我们哪天见面？",
        "en": "Which day do we meet?",
        "es": "¿Qué día nos vemos?",
        "de": "An welchem Tag sehen wir uns?",
-       "fr": "Quel jour on se voit ?"
+       "fr": "Quel jour est-ce qu’on se voit ?"
       }
      },
      "audio": "audio/fr/a1.fr.arrange_meeting.word.day.mp3"
@@ -8885,14 +8993,14 @@
       "de": "wo"
      },
      "example": {
-      "text": "Où on se voit ?",
+      "text": "Où est-ce qu’on se voit ?",
       "focus": "Où",
       "meaning": {
        "zh-CN": "我们在哪里见面？",
        "en": "Where do we meet?",
        "es": "¿Dónde nos vemos?",
        "de": "Wo sehen wir uns?",
-       "fr": "Où on se voit ?"
+       "fr": "Où est-ce qu’on se voit ?"
       }
      },
      "audio": "audio/fr/a1.fr.arrange_meeting.word.where.mp3"
@@ -8914,7 +9022,7 @@
      "zh-CN": "用 Quand 提问时间，用 On se voit 加 demain à midi 表示约定的时间。",
      "en": "Use Quand to ask about time and On se voit with demain à midi to state the agreed time.",
      "fr": "Quand sert à demander le moment et On se voit avec demain à midi indique le moment choisi.",
-     "es": "Usa Quand para preguntar la hora y On se voit con demain à midi para decir la hora acordada.",
+     "es": "Usa Quand para preguntar cuándo y On se voit con demain à midi para decir el momento acordado.",
      "de": "Quand fragt nach der Zeit und On se voit mit demain à midi nennt die vereinbarte Zeit."
     },
     "caution": {
@@ -8926,14 +9034,14 @@
     },
     "examples": [
      {
-      "text": "Quand on se voit demain ?",
+      "text": "Quand est-ce qu’on se voit demain ?",
       "focus": "Quand",
       "meaning": {
        "zh-CN": "我们明天什么时候见面？",
        "en": "When do we meet tomorrow?",
        "es": "¿Cuándo nos vemos mañana?",
        "de": "Wann sehen wir uns morgen?",
-       "fr": "Quand on se voit demain ?"
+       "fr": "Quand est-ce qu’on se voit demain ?"
       },
       "audio": "audio/fr/a1.fr.arrange_meeting.grammar.1.mp3"
      },
@@ -8954,7 +9062,7 @@
    },
    "practice": [
     {
-     "text": "— Quand on se voit ? — Demain à midi, près du café.",
+     "text": "— Quand est-ce qu’on se voit ? — Demain à midi, près du café.",
      "audio": "audio/fr/a1.fr.arrange_meeting.check.primary.mp3",
      "question": {
       "zh-CN": "他们什么时候见面？",
@@ -8965,7 +9073,9 @@
      },
      "answers": [
       "demain à midi",
-      "à midi"
+      "à midi",
+      "demain midi",
+      "midi"
      ],
      "grammar": {
       "stem": "— ___ est-ce qu’on se voit ? — Demain à midi. (Quand / Où)",
@@ -8984,7 +9094,7 @@
        "zh-CN": "提议明天中午见面。",
        "en": "Suggest meeting tomorrow at noon.",
        "fr": "Proposez un rendez-vous demain à midi.",
-       "es": "Propón veros mañana al mediodía.",
+       "es": "Propón quedar mañana al mediodía.",
        "de": "Schlage ein Treffen morgen Mittag vor."
       },
       "examples": [
@@ -8999,13 +9109,14 @@
      "question": {
       "zh-CN": "他们星期六早上在哪里见面？",
       "en": "Where do they meet on Saturday morning?",
-      "fr": "Où se voient-ils le samedi matin ?",
+      "fr": "Où se voient-ils samedi matin ?",
       "es": "¿Dónde se ven el sábado por la mañana?",
       "de": "Wo sehen sie sich am Samstagmorgen?"
      },
      "answers": [
       "au café",
-      "café"
+      "café",
+      "le café"
      ],
      "grammar": {
       "stem": "___ est-ce qu’on se voit, samedi ou dimanche ? (Quand / Où)",
@@ -9062,7 +9173,7 @@
     "text": "Je laisse un message pour Noé.",
     "meaning": {
      "zh-CN": "我给诺埃留个口信。",
-     "en": "I leave a message for Noé.",
+     "en": "I’m leaving a message for Noé.",
      "es": "Dejo un mensaje para Noé.",
      "de": "Ich hinterlasse eine Nachricht für Noé.",
      "fr": "Je laisse un message pour Noé."
@@ -9072,7 +9183,7 @@
       "text": "Je laisse",
       "meaning": {
        "zh-CN": "我留",
-       "en": "I leave",
+       "en": "I’m leaving",
        "fr": "Je laisse",
        "es": "dejo",
        "de": "ich hinterlasse"
@@ -9113,7 +9224,7 @@
      "gloss": {
       "zh-CN": "留下；留言",
       "en": "to leave something for someone",
-      "fr": "mettre quelque chose pour quelqu’un",
+      "fr": "déposer quelque chose pour quelqu’un",
       "es": "dejar",
       "de": "hinterlassen"
      },
@@ -9122,7 +9233,7 @@
       "focus": "laisse",
       "meaning": {
        "zh-CN": "我给诺埃留个口信。",
-       "en": "I leave a message for Noé.",
+       "en": "I’m leaving a message for Noé.",
        "es": "Dejo un mensaje para Noé.",
        "de": "Ich hinterlasse eine Nachricht für Noé.",
        "fr": "Je laisse un message pour Noé."
@@ -9141,7 +9252,7 @@
      "gloss": {
       "zh-CN": "口信；留言",
       "en": "a short note or spoken words for someone",
-      "fr": "petites paroles pour quelqu’un",
+      "fr": "court texte ou quelques mots laissés à quelqu’un",
       "es": "mensaje",
       "de": "Nachricht"
      },
@@ -9150,7 +9261,7 @@
       "focus": "message",
       "meaning": {
        "zh-CN": "我给我姐姐留个口信。",
-       "en": "I leave a message for my sister.",
+       "en": "I’m leaving a message for my sister.",
        "es": "Dejo un mensaje para mi hermana.",
        "de": "Ich hinterlasse eine Nachricht für meine Schwester.",
        "fr": "Je laisse un message pour ma sœur."
@@ -9193,7 +9304,7 @@
      "plural": null,
      "partOfSpeech": "verb",
      "gender": null,
-     "ipa": "/ʁa.pə.le/",
+     "ipa": "/ʁa.ple/",
      "gloss": {
       "zh-CN": "回电话；再打电话",
       "en": "to call someone again later",
@@ -9225,7 +9336,7 @@
      "gloss": {
       "zh-CN": "回答；接听",
       "en": "to answer or reply",
-      "fr": "dire une réponse",
+      "fr": "donner une réponse",
       "es": "responder",
       "de": "antworten"
      },
@@ -9331,7 +9442,7 @@
       "text": "Je laisse un message pour ma sœur.",
       "meaning": {
        "zh-CN": "我给我姐姐留个口信。",
-       "en": "I leave a message for my sister.",
+       "en": "I’m leaving a message for my sister.",
        "es": "Dejo un mensaje para mi hermana.",
        "de": "Ich hinterlasse eine Nachricht für meine Schwester.",
        "fr": "Je laisse un message pour ma sœur."
@@ -9343,7 +9454,7 @@
       "text": "Elle laisse un message pour le professeur.",
       "meaning": {
        "zh-CN": "她给老师留个口信。",
-       "en": "She leaves a message for the teacher.",
+       "en": "She’s leaving a message for the teacher.",
        "es": "Ella deja un mensaje para el profesor.",
        "de": "Sie hinterlässt eine Nachricht für den Lehrer.",
        "fr": "Elle laisse un message pour le professeur."
@@ -9371,7 +9482,8 @@
      "grammar": {
       "stem": "Je laisse un message ___ Noé.",
       "answers": [
-       "pour"
+       "pour",
+       "à"
       ]
      },
      "vocabulary": {
@@ -9383,7 +9495,7 @@
      "writing": {
       "cue": {
        "zh-CN": "说你给姐姐留个口信。",
-       "en": "Say you leave a message for your sister.",
+       "en": "Say you are leaving a message for your sister.",
        "fr": "Dites que vous laissez un message pour votre sœur.",
        "es": "Di que dejas un mensaje para tu hermana.",
        "de": "Sage, dass du eine Nachricht für deine Schwester hinterlässt."
@@ -9394,14 +9506,14 @@
      }
     },
     {
-     "text": "— Allô, je suis occupé. — Rappelez-moi demain, s’il vous plaît.",
+     "text": "Allô ? Je suis occupé. Rappelez-moi demain, s’il vous plaît.",
      "audio": "audio/fr/a1.fr.leave_message.check.transfer.mp3",
      "question": {
       "zh-CN": "说话者现在怎么样？",
       "en": "How is the speaker now?",
       "fr": "Comment est la personne maintenant ?",
       "es": "¿Cómo está la persona ahora?",
-      "de": "Wie ist die Person jetzt?"
+      "de": "Warum kann die Person jetzt nicht sprechen? Nenne das französische Adjektiv."
      },
      "answers": [
       "occupé",
@@ -9414,7 +9526,8 @@
      "grammar": {
       "stem": "Je laisse un message ___ ma sœur.",
       "answers": [
-       "pour"
+       "pour",
+       "à"
       ]
      },
      "vocabulary": {
@@ -9468,7 +9581,7 @@
      {
       "text": "Le cours est",
       "meaning": {
-       "zh-CN": "课程是",
+       "zh-CN": "这节课在",
        "en": "the class is",
        "fr": "le cours a lieu",
        "es": "la clase es",
@@ -9480,14 +9593,14 @@
       "meaning": {
        "zh-CN": "明天下午",
        "en": "tomorrow afternoon",
-       "fr": "le lendemain dans l’après-midi",
+       "fr": "le jour après aujourd’hui, dans l’après-midi",
        "es": "mañana por la tarde",
        "de": "morgen Nachmittag"
       }
      }
     ],
     "meaning": {
-     "zh-CN": "课程在明天下午。",
+     "zh-CN": "这节课在明天下午。",
      "en": "The class is tomorrow afternoon.",
      "es": "La clase es mañana por la tarde.",
      "de": "Der Kurs ist morgen Nachmittag.",
@@ -9545,7 +9658,7 @@
       "meaning": {
        "zh-CN": "我吃早餐。",
        "en": "I have breakfast.",
-       "es": "Tomo mi desayuno.",
+       "es": "Tomo el desayuno.",
        "de": "Ich frühstücke.",
        "fr": "Je prends mon petit-déjeuner."
       }
@@ -9571,7 +9684,7 @@
       "text": "Le cours commence à neuf heures.",
       "focus": "cours",
       "meaning": {
-       "zh-CN": "课程九点开始。",
+       "zh-CN": "课九点开始。",
        "en": "The class starts at nine o’clock.",
        "es": "La clase empieza a las nueve.",
        "de": "Der Kurs beginnt um neun Uhr.",
@@ -9591,7 +9704,7 @@
      "gloss": {
       "zh-CN": "下午",
       "en": "the afternoon",
-      "fr": "partie du jour après le midi",
+      "fr": "partie de la journée qui suit midi",
       "es": "tarde",
       "de": "Nachmittag"
      },
@@ -9599,7 +9712,7 @@
       "text": "Le cours est mercredi après-midi.",
       "focus": "après-midi",
       "meaning": {
-       "zh-CN": "课程在星期三下午。",
+       "zh-CN": "这节课在星期三下午。",
        "en": "The class is on Wednesday afternoon.",
        "es": "La clase es el miércoles por la tarde.",
        "de": "Der Kurs ist am Mittwochnachmittag.",
@@ -9675,7 +9788,7 @@
      "gloss": {
       "zh-CN": "口信；留言",
       "en": "a short note or spoken words for someone",
-      "fr": "petites paroles pour quelqu’un",
+      "fr": "court texte ou quelques mots laissés à quelqu’un",
       "es": "mensaje",
       "de": "Nachricht"
      },
@@ -9684,7 +9797,7 @@
       "focus": "message",
       "meaning": {
        "zh-CN": "我给我姐姐留个口信。",
-       "en": "I leave a message for my sister.",
+       "en": "I’m leaving a message for my sister.",
        "es": "Dejo un mensaje para mi hermana.",
        "de": "Ich hinterlasse eine Nachricht für meine Schwester.",
        "fr": "Je laisse un message pour ma sœur."
@@ -9731,7 +9844,7 @@
       "text": "Le cours est jeudi à dix heures.",
       "focus": "jeudi à dix heures",
       "meaning": {
-       "zh-CN": "课程在星期四十点。",
+       "zh-CN": "这节课在星期四的十点。",
        "en": "The class is on Thursday at ten o’clock.",
        "es": "La clase es el jueves a las diez.",
        "de": "Der Kurs ist am Donnerstag um zehn Uhr.",
@@ -9743,7 +9856,7 @@
       "text": "Mon cours est vendredi après-midi.",
       "focus": "vendredi après-midi",
       "meaning": {
-       "zh-CN": "我的课程在星期五下午。",
+       "zh-CN": "我的课在星期五下午。",
        "en": "My class is on Friday afternoon.",
        "es": "Mi clase es el viernes por la tarde.",
        "de": "Mein Kurs ist am Freitagnachmittag.",
@@ -9759,7 +9872,7 @@
      "text": "— Le cours est mercredi après-midi. — On se voit demain ?",
      "audio": "audio/fr/a1.fr.review_week.check.primary.mp3",
      "question": {
-      "zh-CN": "课程在星期几的哪个时段？",
+      "zh-CN": "这节课在星期几？是上午、下午还是晚上？",
       "en": "What day and part of the day is the class scheduled for?",
       "fr": "Quel jour et à quel moment de la journée le cours a-t-il lieu ?",
       "es": "¿Qué día y en qué momento del día es la clase?",
@@ -9776,14 +9889,14 @@
       ]
      },
      "vocabulary": {
-      "stem": "« Je laisse un ___ pour Noé. » (m…)",
+      "stem": "« Je laisse un ___ pour Noé. » (me…)",
       "answers": [
        "message"
       ]
      },
      "writing": {
       "cue": {
-       "zh-CN": "用一句话说课程在明天下午。",
+       "zh-CN": "用一句话说课在明天下午。",
        "en": "Say in one sentence that the class is tomorrow afternoon.",
        "fr": "En une phrase, dites que le cours est demain après-midi.",
        "es": "Di en una frase que la clase es mañana por la tarde.",
@@ -9814,16 +9927,32 @@
       "prend son petit-déjeuner",
       "je prends le petit-déjeuner",
       "petit déjeuner",
-      "le petit déjeuner"
+      "le petit déjeuner",
+      "je prends mon petit-déjeuner",
+      "il prend le petit-déjeuner",
+      "il prend son petit-déjeuner",
+      "je prends le petit déjeuner",
+      "je prends mon petit déjeuner",
+      "elle prend le petit déjeuner",
+      "elle prend son petit déjeuner",
+      "il prend le petit déjeuner",
+      "prend le petit déjeuner",
+      "prendre le petit déjeuner",
+      "mon petit-déjeuner",
+      "son petit-déjeuner",
+      "prendre son petit-déjeuner",
+      "il prend son petit déjeuner",
+      "prend son petit déjeuner",
+      "prendre son petit déjeuner"
      ],
      "grammar": {
-      "stem": "Je me ___ tôt le matin.",
+      "stem": "Je me ___ tôt le matin. (se lever)",
       "answers": [
        "lève"
       ]
      },
      "vocabulary": {
-      "stem": "« Le ___ est demain à midi. » (c…)",
+      "stem": "« Le ___ est demain à midi. » (cou…)",
       "answers": [
        "cours"
       ]

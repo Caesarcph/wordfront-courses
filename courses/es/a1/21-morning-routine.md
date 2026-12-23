@@ -51,7 +51,7 @@ despertarse 和 vestirse 变位时词干会变化：me despierto、me visto。
 - **Te levantas a las ocho.**
   You get up at eight. / 你八点起床。
 - **Mi hermano se ducha por la mañana.**
-  My brother showers in the morning. / 我的兄弟早上洗澡。
+  My brother showers in the morning. / 我哥哥早上洗澡。
 
 ## Practice / 练习
 

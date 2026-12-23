@@ -9,11 +9,11 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 > **Mi hermana tiene veinte años. Es estudiante.**
 >
 > My sister is twenty years old. She is a student.
-> 我的姐妹二十岁，是学生。
+> 我妹妹二十岁，是学生。
 
 | Part | English | 中文 |
 |---|---|---|
-| Mi hermana | my sister | 我的姐妹 |
+| Mi hermana | my sister | 我妹妹 |
 | tiene veinte años | is twenty years old | 二十岁 |
 | Es estudiante | she is a student | 她是学生 |
 
@@ -25,7 +25,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **bien** | /bjen/ | well | 好；不错 | Estoy bien, gracias.<br>I am well, thanks.<br>我很好，谢谢。 |
 | **tener** | /teˈneɾ/ | to have | 有 | Tengo veinte años.<br>I am twenty years old.<br>我二十岁。 |
 | **veinte** | /ˈbeinte/ | twenty | 二十 | Paz tiene veinte años.<br>Paz is twenty years old.<br>帕斯二十岁。 |
-| **la hermana** (pl. hermanas) | /eɾˈmana/ | sister | 姐妹 | Mi hermana se llama Noa.<br>My sister is called Noa.<br>我姐妹的名字是诺亚。 |
+| **la hermana** (pl. hermanas) | /eɾˈmana/ | sister | 姐姐；妹妹 | Mi hermana se llama Noa.<br>My sister is called Noa.<br>我姐姐叫诺亚。 |
 | **la médica** (pl. médicas) | /ˈmedika/ | doctor (woman) | 女医生 | Rosa es médica.<br>Rosa is a doctor.<br>罗莎是医生。 |
 | **el estudiante** (pl. estudiantes) | /estuˈdjante/ | student (el or la estudiante) | 学生（el 或 la estudiante） | Inés es estudiante.<br>Inés is a student.<br>伊内斯是学生。 |
 
@@ -76,5 +76,5 @@ Give age with tener, a number and años. Use tengo for yourself and tiene for so
   <details><summary>Answer / 答案</summary>es</details>
 - Find the missing word / 补上缺的词: Mi hermana es ___. (profesor o profesora)
   <details><summary>Answer / 答案</summary>profesora</details>
-- Say it, then write it / 先说再写: Say your brother is thirty years old. / 说你的兄弟三十岁。
+- Say it, then write it / 先说再写: Say your brother is thirty years old. / 说你哥哥三十岁。
   <details><summary>Answer / 答案</summary>Mi hermano tiene treinta años. / Mi hermano tiene 30 años.</details>

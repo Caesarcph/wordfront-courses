@@ -52,7 +52,7 @@ Start directions with the base verb. After Turn left or Turn right, at introduce
 > Go straight ahead to the bridge. At the station, turn right.
 
 - Which way should you turn at the station? / 在车站应该往哪边转？
-  <details><summary>Answer / 答案</summary>right / to the right</details>
+  <details><summary>Answer / 答案</summary>right / to the right / turn right</details>
 - Fill the gap / 填空: ___ left at the café. (Turns / Turn)
   <details><summary>Answer / 答案</summary>Turn</details>
 - Find the missing word / 补上缺的词: We cross the river on a ___. (br…)

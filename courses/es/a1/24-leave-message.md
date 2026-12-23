@@ -72,7 +72,7 @@ Regular -ar verbs end in -o for yo, -as for tú and -a for él or ella. The pres
 
 > Mensaje para Eva: Hugo llega mañana a las ocho de la noche. Te llama después.
 
-- At what time does Hugo arrive tomorrow? Write the time in Spanish; digits are fine too. / 雨果明天几点到？用西语写出钟点，也可以写数字。
+- At what time does Hugo arrive tomorrow? Write the time in Spanish; digits are fine too. / 乌戈明天几点到？用西语写出钟点，也可以写数字。
   <details><summary>Answer / 答案</summary>a las ocho / las ocho / ocho</details>
 - Fill the gap / 填空: Yo ___ un mensaje para Rita. (dejo o deja)
   <details><summary>Answer / 答案</summary>dejo</details>

@@ -9,20 +9,20 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 > **Voici ma sœur et mon frère.**
 >
 > Here are my sister and my brother.
-> 这是我的姐妹和兄弟。
+> 这是我姐姐和我弟弟。
 
 | Part | English | 中文 |
 |---|---|---|
 | Voici | here are | 这是 |
-| ma sœur | my sister | 我的姐妹 |
-| et mon frère | and my brother | 和我的兄弟 |
+| ma sœur | my sister | 我姐姐 |
+| et mon frère | and my brother | 和我弟弟 |
 
 ## Words / 词汇
 
 | Word | IPA | English | 中文 | Example |
 |---|---|---|---|---|
-| **le frère** (pl. frères) | /fʁɛʁ/ | brother | 兄弟 | Mon frère s’appelle Tom.<br>My brother’s name is Tom.<br>我兄弟叫汤姆。 |
-| **la sœur** (pl. sœurs) | /sœʁ/ | sister | 姐妹 | Ma sœur habite à Lille.<br>My sister lives in Lille.<br>我姐妹住在里尔。 |
+| **le frère** (pl. frères) | /fʁɛʁ/ | brother | 哥哥；弟弟 | Mon frère s’appelle Tom.<br>My brother’s name is Tom.<br>我弟弟叫汤姆。 |
+| **la sœur** (pl. sœurs) | /sœʁ/ | sister | 姐姐；妹妹 | Ma sœur habite à Lille.<br>My sister lives in Lille.<br>我姐姐住在里尔。 |
 | **la mère** (pl. mères) | /mɛʁ/ | mother | 母亲 | Ma mère parle anglais.<br>My mother speaks English.<br>我妈妈说英语。 |
 | **le père** (pl. pères) | /pɛʁ/ | father | 父亲 | Mon père vient de Brest.<br>My father comes from Brest.<br>我爸爸来自布雷斯特。 |
 | **un ami** (pl. amis) | /a.mi/ | male friend | 男性朋友 | Voici mon ami Félix.<br>This is my friend Félix.<br>这是我的朋友费利克斯。 |
@@ -41,7 +41,7 @@ Match the possessive to the following noun: mon for masculine singular, usually 
 说 mon amie，尽管 amie 是阴性；这样两个元音不会相撞。
 
 - **Ma sœur a deux frères.**
-  My sister has two brothers. / 我的姐妹有两个兄弟。
+  My sister has two brothers. / 我妹妹有两个哥哥。
 - **Voici mes parents.**
   Here are my parents. / 这是我的父母。
 

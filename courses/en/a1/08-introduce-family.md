@@ -9,12 +9,12 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 > **This is my sister, Tess.**
 >
 > This is my sister, Tess.
-> 这是我的姐妹苔丝。
+> 这是我姐姐苔丝。
 
 | Part | English | 中文 |
 |---|---|---|
 | This is | This is | 这是 |
-| my sister | my sister | 我的姐妹 |
+| my sister | my sister | 我姐姐 |
 | Tess | Tess | 苔丝 |
 
 ## Words / 词汇
@@ -22,9 +22,9 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | Word | IPA | English | 中文 | Example |
 |---|---|---|---|---|
 | **a family** (pl. families) | /ˈfæməli/ | a family | 家庭 | This is my family.<br>This is my family.<br>这是我的家人。 |
-| **a sister** (pl. sisters) | /ˈsɪstɚ/ | a female sibling | 姐妹 | My sister is Tess.<br>My sister is Tess.<br>我的姐妹叫苔丝。 |
-| **a brother** (pl. brothers) | /ˈbrʌðɚ/ | a male sibling | 兄弟 | This is my brother, Jo.<br>This is my brother, Jo.<br>这是我的兄弟乔。 |
-| **a parent** (pl. parents) | /ˈpɛrənt/ | a mother or father | 父亲或母亲 | My parent is here.<br>My parent is here.<br>我父母中的一位来了。 |
+| **a sister** (pl. sisters) | /ˈsɪstɚ/ | a female sibling | 姐姐；妹妹 | My sister is Tess.<br>My sister is Tess.<br>我姐姐叫苔丝。 |
+| **a brother** (pl. brothers) | /ˈbrʌðɚ/ | a male sibling | 哥哥；弟弟 | This is my brother, Jo.<br>This is my brother, Jo.<br>这是我哥哥乔。 |
+| **a parent** (pl. parents) | /ˈpɛrənt/ | a mother or father | 父亲或母亲 | My parents are here.<br>My parents are here.<br>我父母来了。 |
 | **a son** (pl. sons) | /sʌn/ | a male child in a family | 儿子 | My son is Ben.<br>My son is Ben.<br>我儿子叫本。 |
 | **a daughter** (pl. daughters) | /ˈdɔtɚ/ | a female child in a family | 女儿 | This is my daughter, May.<br>This is my daughter, May.<br>这是我的女儿梅。 |
 
@@ -57,14 +57,14 @@ my 已经说明是谁的亲人，前面不再加 a 或 the。
   <details><summary>Answer / 答案</summary>is</details>
 - Find the missing word / 补上缺的词: This is my ___: my brother and my sister. (family / city)
   <details><summary>Answer / 答案</summary>family</details>
-- Say it, then write it / 先说再写: Introduce Val as your sister. / 把你的姐妹 Val 介绍给朋友。
+- Say it, then write it / 先说再写: Introduce Val as your sister. / 把你姐姐 Val 介绍给朋友。
   <details><summary>Answer / 答案</summary>This is my sister, Val. / Val is my sister. / My sister is Val.</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
 
 > This is my sister, Bea. This is my brother, Tim.
 
-- What is the brother’s name? / 兄弟叫什么？
+- What is the brother’s name? / 哥哥叫什么？
   <details><summary>Answer / 答案</summary>Tim</details>
 - Fill the gap / 填空: I am Roy. This is ___ daughter, Pia.
   <details><summary>Answer / 答案</summary>my</details>

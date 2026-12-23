@@ -51,11 +51,11 @@ For a polite greeting, follow Guten Morgen, Guten Tag or Guten Abend with Frau o
 > Guten Abend, Herr Horn!
 
 - Who is being greeted? Give the name. / 问候语里称呼的是谁？请写姓名。
-  <details><summary>Answer / 答案</summary>Horn / Herr Horn</details>
+  <details><summary>Answer / 答案</summary>Horn / Herr Horn / Mr Horn</details>
 - Fill the gap / 填空: 19:00 — Guten ___, Frau Mann!
   <details><summary>Answer / 答案</summary>Abend</details>
 - Find the missing word / 补上缺的词: Zum Abschied: ___, Olli! (tsch…)
-  <details><summary>Answer / 答案</summary>tschüss</details>
+  <details><summary>Answer / 答案</summary>tschüss / tschüs / tschau</details>
 - Say it, then write it / 先说再写: Greet Ms Dorn with Guten Abend. / 傍晚用 Guten Abend 问候 Dorn 女士。
   <details><summary>Answer / 答案</summary>Guten Abend, Frau Dorn!</details>
 
@@ -64,7 +64,7 @@ For a polite greeting, follow Guten Morgen, Guten Tag or Guten Abend with Frau o
 > Guten Morgen, Frau Stark!
 
 - Who is being greeted? Give the name. / 问候语里称呼的是谁？请写姓名。
-  <details><summary>Answer / 答案</summary>Stark / Frau Stark</details>
+  <details><summary>Answer / 答案</summary>Stark / Frau Stark / Ms Stark</details>
 - Fill the gap / 填空: Auf ___, Herr Jost! (Abschied)
   <details><summary>Answer / 答案</summary>Wiedersehen</details>
 - Find the missing word / 补上缺的词: 07:30 — Guten ___, Frau Kühn! (M…)

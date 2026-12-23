@@ -55,11 +55,11 @@ Start directions with the base verb. After Turn left or Turn right, at introduce
 > At the bridge turn left. At the station turn right. The café is on the corner.
 
 - Which way should you turn at the station? / 在车站应该往哪边转？
-  <details><summary>Answer / 答案</summary>right / to the right</details>
+  <details><summary>Answer / 答案</summary>right / to the right / turn right</details>
 - Fill the gap / 填空: On this street, ___ right at the house. (turns / turn)
   <details><summary>Answer / 答案</summary>turn</details>
 - Find the missing word / 补上缺的词: I live ___ the station, a minute away. (ne…)
-  <details><summary>Answer / 答案</summary>near</details>
+  <details><summary>Answer / 答案</summary>near / next to</details>
 - Say it, then write it / 先说再写: Say you live in an apartment near the bridge. / 说你住在桥附近的一套公寓里。
   <details><summary>Answer / 答案</summary>I live in an apartment near the bridge.</details>
 

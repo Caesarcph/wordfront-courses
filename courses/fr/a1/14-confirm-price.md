@@ -21,12 +21,12 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 | Word | IPA | English | 中文 | Example |
 |---|---|---|---|---|
-| **le prix** (pl. prix) | /pʁi/ | the amount something costs | 价格 | Le prix est écrit ici.<br>The price is written here.<br>价格写在这里。 |
-| **l’euro** (pl. euros) | /ø.ʁo/ | a unit of currency | 欧元 | J’ai quatre euros.<br>I have four euros.<br>我有四欧元。 |
-| **coûter** | /ku.te/ | to have a particular price | 售价为 | La salade coûte six euros.<br>The salad costs six euros.<br>沙拉要六欧元。 |
-| **combien** | /kɔ̃.bjɛ̃/ | asks about an amount | 多少钱；多少 | Le pain coûte combien ?<br>How much is the bread?<br>面包多少钱？ |
-| **en espèces** | /ɑ̃.nɛs.pɛs/ | using coins or banknotes | 用现金 | Je peux payer en espèces ?<br>Can I pay in cash?<br>我可以付现金吗？ |
-| **la monnaie** (pl. monnaies) | /mɔ.nɛ/ | money returned after payment | 找给顾客的零钱 | Voici votre monnaie.<br>Here is your change.<br>这是找您的零钱。 |
+| **le prix** (pl. prix) | /pʁi/ | price | 价格 | Le prix est écrit ici.<br>The price is written here.<br>价格写在这里。 |
+| **l’euro** (pl. euros) | /ø.ʁo/ | euro | 欧元 | J’ai quatre euros.<br>I have four euros.<br>我有四欧元。 |
+| **coûter** | /ku.te/ | to cost | 售价为 | La salade coûte six euros.<br>The salad costs six euros.<br>沙拉要六欧元。 |
+| **combien** | /kɔ̃.bjɛ̃/ | how much; how many | 多少钱；多少 | Le pain coûte combien ?<br>How much is the bread?<br>面包多少钱？ |
+| **en espèces** | /ɑ̃.nɛs.pɛs/ | in cash | 用现金 | Je peux payer en espèces ?<br>Can I pay in cash?<br>我可以付现金吗？ |
+| **la monnaie** (pl. monnaies) | /mɔ.nɛ/ | change (money given back) | 找给顾客的零钱 | Voici votre monnaie.<br>Here is your change.<br>这是找您的零钱。 |
 
 ## Grammar / 语法
 
@@ -60,7 +60,7 @@ coûte 与 coûtent 的读音一样，写时要看主语是单数还是复数。
   <details><summary>Answer / 答案</summary>cinq / 5 / cinq euros</details>
 - Fill the gap / 填空: Le pain ___ deux euros. (coûter)
   <details><summary>Answer / 答案</summary>coûte</details>
-- Find the missing word / 补上缺的词: Je paie en ___, avec des pièces.
+- Find the missing word / 补上缺的词: Je paie en ___, avec des pièces. (es…)
   <details><summary>Answer / 答案</summary>espèces</details>
 - Say it, then write it / 先说再写: Say that the salad costs two euros. / 说这份沙拉要两欧元。
   <details><summary>Answer / 答案</summary>La salade coûte deux euros. / La salade est à deux euros.</details>

@@ -21,12 +21,12 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 | Word | IPA | English | 中文 | Example |
 |---|---|---|---|---|
-| **la soupe** (pl. soupes) | /sup/ | a dish eaten with a spoon | 汤 | La soupe est chaude.<br>The soup is hot.<br>这汤很热。 |
-| **le pain** (pl. pains) | /pɛ̃/ | baked food made with flour | 面包 | Il reste du pain ?<br>Is there any bread left?<br>还有面包吗？ |
-| **la salade** (pl. salades) | /sa.lad/ | a dish often made with raw vegetables | 沙拉 | Une petite salade, s’il vous plaît.<br>A small salad, please.<br>请给我一小份沙拉。 |
-| **le sandwich** (pl. sandwichs) | /sɑ̃.dwitʃ/ | bread with a filling | 三明治 | Deux sandwichs, s’il vous plaît.<br>Two sandwiches, please.<br>要两个三明治，谢谢。 |
-| **le fromage** (pl. fromages) | /fʁɔ.maʒ/ | a food made from milk | 奶酪 | Il y a du fromage dans le sandwich.<br>There is cheese in the sandwich.<br>三明治里有奶酪。 |
-| **sans** | /sɑ̃/ | with something left out | 不加；没有 | Ma soupe sans fromage, s’il vous plaît.<br>My soup without cheese, please.<br>我的汤不要奶酪。 |
+| **la soupe** (pl. soupes) | /sup/ | soup | 汤 | La soupe est chaude.<br>The soup is hot.<br>这汤很热。 |
+| **le pain** (pl. pains) | /pɛ̃/ | bread | 面包 | Il reste du pain ?<br>Is there any bread left?<br>还有面包吗？ |
+| **la salade** (pl. salades) | /sa.lad/ | salad | 沙拉 | Une petite salade, s’il vous plaît.<br>A small salad, please.<br>请给我一小份沙拉。 |
+| **le sandwich** (pl. sandwichs) | /sɑ̃.dwitʃ/ | sandwich | 三明治 | Deux sandwichs, s’il vous plaît.<br>Two sandwiches, please.<br>要两个三明治，谢谢。 |
+| **le fromage** (pl. fromages) | /fʁɔ.maʒ/ | cheese | 奶酪 | Il y a du fromage dans le sandwich.<br>There is cheese in the sandwich.<br>三明治里有奶酪。 |
+| **sans** | /sɑ̃/ | without | 不加；没有 | Ma soupe sans fromage, s’il vous plaît.<br>My soup without cheese, please.<br>我的汤不要奶酪。 |
 
 ## Grammar / 语法
 
@@ -52,7 +52,7 @@ pain 是阳性，说 du pain；soupe 是阴性，说 de la soupe。
 > De la soupe pour Jo. Pour moi, une salade sans fromage, s’il vous plaît.
 
 - What food does the customer order for themselves? / 说话者为自己点了哪种食物？
-  <details><summary>Answer / 答案</summary>salade / une salade</details>
+  <details><summary>Answer / 答案</summary>salade / une salade / salade sans fromage</details>
 - Fill the gap / 填空: Je voudrais ___ soupe. (une quantité, pas une portion)
   <details><summary>Answer / 答案</summary>de la</details>
 - Find the missing word / 补上缺的词: Entre deux tranches de pain, du ___ (fro…).

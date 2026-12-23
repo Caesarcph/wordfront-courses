@@ -65,10 +65,10 @@ Reflexive verbs take me, te, se before the verb: je me lève, tu te lèves, il s
 
 > Ensuite, elle prend une douche et elle s’habille.
 
-- What does she do then? / 她然后做什么？
+- What does she do then? / 她接着做什么？
   <details><summary>Answer / 答案</summary>elle prend une douche / une douche / elle s’habille</details>
 - Fill the gap / 填空: Je me lève, ___ je prends mon petit-déjeuner. (un mot qui indique la suite)
-  <details><summary>Answer / 答案</summary>ensuite / puis</details>
+  <details><summary>Answer / 答案</summary>ensuite / puis / après</details>
 - Find the missing word / 补上缺的词: Le matin, je prends une ___. (dou…)
   <details><summary>Answer / 答案</summary>douche</details>
 - Say it, then write it / 先说再写: Say she takes a shower, then gets dressed. / 说她淋浴，然后穿衣服。

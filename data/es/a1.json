@@ -221,7 +221,7 @@
       "zh-CN": "回头见",
       "en": "see you later",
       "fr": "à plus tard",
-      "es": "despedida para otra ocasión",
+      "es": "palabras para despedirse hasta la próxima vez",
       "de": "bis später"
      },
      "example": {
@@ -286,7 +286,7 @@
      {
       "text": "Buenas tardes, Hugo.",
       "meaning": {
-       "zh-CN": "下午好，雨果。",
+       "zh-CN": "下午好，乌戈。",
        "en": "Good afternoon, Hugo.",
        "fr": "Bonjour, Hugo !",
        "es": "Buenas tardes, Hugo.",
@@ -310,7 +310,8 @@
       "de": "Wer wird begrüßt?"
      },
      "answers": [
-      "Berta"
+      "Berta",
+      "a Berta"
      ],
      "grammar": {
       "stem": "¡___ días, Elsa!",
@@ -349,7 +350,8 @@
       "de": "Von wem verabschiedet man sich?"
      },
      "answers": [
-      "Juan"
+      "Juan",
+      "de Juan"
      ],
      "grammar": {
       "stem": "¡___ noches, Lara!",
@@ -358,7 +360,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Buenas ___, Lía. (saludo de la tarde)",
+      "stem": "Buenas ___, Lía. (a las 3 p. m.)",
       "answers": [
        "tardes"
       ]
@@ -478,7 +480,7 @@
       "zh-CN": "名字",
       "en": "given name",
       "fr": "prénom",
-      "es": "nombre de pila",
+      "es": "palabra que va antes del apellido y sirve para llamar a una persona",
       "de": "Vorname"
      },
      "example": {
@@ -710,7 +712,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Mi ___ es Alba. (nombre de pila)",
+      "stem": "Mi ___ es Alba. (no es el apellido)",
       "answers": [
        "nombre"
       ]
@@ -1121,7 +1123,9 @@
       "de": "Aus welchem Land kommt die sprechende Person? Antworte auf Spanisch."
      },
      "answers": [
-      "México"
+      "México",
+      "de México",
+      "es de México"
      ],
      "grammar": {
       "stem": "Nora ___ de México.",
@@ -1193,7 +1197,7 @@
    "id": "speak_languages",
    "position": 4,
    "title": {
-    "zh-CN": "说会哪些语言",
+    "zh-CN": "说说自己会哪些语言",
     "en": "Say which languages you speak",
     "fr": "Dire quelles langues on parle",
     "es": "Decir qué idiomas hablas",
@@ -1538,7 +1542,9 @@
       "de": "Welche Sprache spricht die Person nur ein wenig? Antworte auf Spanisch."
      },
      "answers": [
-      "español"
+      "español",
+      "el español",
+      "un poco de español"
      ],
      "grammar": {
       "stem": "Yo ___ francés y español.",
@@ -1576,7 +1582,9 @@
       "de": "Welche Sprache spricht die Person nur ein wenig? Antworte auf Spanisch."
      },
      "answers": [
-      "inglés"
+      "inglés",
+      "el inglés",
+      "un poco de inglés"
      ],
      "grammar": {
       "stem": "Alma ___ inglés y francés.",
@@ -1723,7 +1731,7 @@
       "zh-CN": "回头见",
       "en": "see you later",
       "fr": "à plus tard",
-      "es": "despedida para otra ocasión",
+      "es": "palabras para despedirse hasta la próxima vez",
       "de": "bis später"
      },
      "example": {
@@ -1973,7 +1981,9 @@
       "de": "Aus welchem Land kommt die sprechende Person? Antworte auf Spanisch."
      },
      "answers": [
-      "Chile"
+      "Chile",
+      "de Chile",
+      "es de Chile"
      ],
      "grammar": {
       "stem": "Elisa es ___ México.",
@@ -1984,7 +1994,10 @@
      "vocabulary": {
       "stem": "Hasta ___, Mila.",
       "answers": [
-       "luego"
+       "luego",
+       "pronto",
+       "mañana",
+       "la vista"
       ]
      },
      "writing": {
@@ -2013,7 +2026,9 @@
       "de": "Welche Sprache spricht die Person nur ein wenig? Antworte auf Spanisch."
      },
      "answers": [
-      "inglés"
+      "inglés",
+      "el inglés",
+      "un poco de inglés"
      ],
      "grammar": {
       "stem": "Soy de Chile. Mi nombre ___ Nadia.",
@@ -2048,7 +2063,7 @@
    "position": 6,
    "title": {
     "zh-CN": "询问名字与近况",
-    "en": "Ask a name and how someone is",
+    "en": "Ask someone’s name and how they are",
     "fr": "Demander le nom et prendre des nouvelles",
     "es": "Preguntar el nombre y cómo está alguien",
     "de": "Nach Namen und Befinden fragen"
@@ -2376,7 +2391,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Estoy mal hoy, ___. (agradecimiento)",
+      "stem": "¡Muchas ___, Inés! (agradecimiento)",
       "answers": [
        "gracias"
       ]
@@ -2561,7 +2576,7 @@
       "text": "Tiene treinta años.",
       "meaning": {
        "zh-CN": "这个人三十岁。",
-       "en": "They are thirty years old.",
+       "en": "He or she is thirty years old.",
        "fr": "Cette personne a trente ans.",
        "es": "Tiene treinta años.",
        "de": "Diese Person ist dreißig Jahre alt."
@@ -2835,7 +2850,11 @@
       "treinta",
       "30",
       "treinta años",
-      "30 años"
+      "30 años",
+      "tiene treinta años",
+      "tiene 30 años",
+      "tengo treinta años",
+      "tengo 30 años"
      ],
      "grammar": {
       "stem": "Sara ___ treinta años.",
@@ -2846,7 +2865,11 @@
      "vocabulary": {
       "stem": "Mi número de ___ termina en cero.",
       "answers": [
-       "teléfono"
+       "teléfono",
+       "celular",
+       "móvil",
+       "teléfono celular",
+       "teléfono móvil"
       ]
      },
      "writing": {
@@ -2875,7 +2898,11 @@
      },
      "answers": [
       "cero",
-      "0"
+      "0",
+      "en cero",
+      "en 0",
+      "el cero",
+      "el 0"
      ],
      "grammar": {
       "stem": "Yo ___ veinte años.",
@@ -2932,7 +2959,7 @@
    "sentence": {
     "text": "Esta es mi madre y este es mi hermano.",
     "meaning": {
-     "zh-CN": "这位是我母亲，这位是我的兄弟。",
+     "zh-CN": "这位是我母亲，这位是我哥哥。",
      "en": "This is my mother and this is my brother.",
      "fr": "Voici ma mère et voici mon frère.",
      "es": "Esta es mi madre y este es mi hermano.",
@@ -2982,7 +3009,7 @@
      {
       "text": "mi hermano",
       "meaning": {
-       "zh-CN": "我的兄弟",
+       "zh-CN": "我哥哥",
        "en": "my brother",
        "fr": "mon frère",
        "es": "mi hermano",
@@ -3030,7 +3057,7 @@
      "gender": "feminine",
      "ipa": "/eɾˈmana/",
      "gloss": {
-      "zh-CN": "姐妹",
+      "zh-CN": "姐姐；妹妹",
       "en": "sister",
       "fr": "sœur",
       "es": "hija de uno de tus padres",
@@ -3039,7 +3066,7 @@
      "example": {
       "text": "Mi hermana se llama Noa.",
       "meaning": {
-       "zh-CN": "我姐妹的名字是诺亚。",
+       "zh-CN": "我姐姐叫诺亚。",
        "en": "My sister is called Noa.",
        "fr": "Ma sœur s’appelle Noa.",
        "es": "Mi hermana se llama Noa.",
@@ -3058,7 +3085,7 @@
      "gender": "masculine",
      "ipa": "/eɾˈmano/",
      "gloss": {
-      "zh-CN": "兄弟",
+      "zh-CN": "哥哥；弟弟",
       "en": "brother",
       "fr": "frère",
       "es": "hijo de uno de tus padres",
@@ -3067,7 +3094,7 @@
      "example": {
       "text": "Mi hermano es Leo.",
       "meaning": {
-       "zh-CN": "莱奥是我的兄弟。",
+       "zh-CN": "莱奥是我哥哥。",
        "en": "My brother is Leo.",
        "fr": "Mon frère est Leo.",
        "es": "Mi hermano es Leo.",
@@ -3151,7 +3178,7 @@
      "example": {
       "text": "Este es mi hermano.",
       "meaning": {
-       "zh-CN": "这位是我的兄弟。",
+       "zh-CN": "这位是我哥哥。",
        "en": "This is my brother.",
        "fr": "Voici mon frère.",
        "es": "Este es mi hermano.",
@@ -3193,7 +3220,7 @@
      {
       "text": "Esta es mi hermana Inés.",
       "meaning": {
-       "zh-CN": "这位是我的姐妹伊内斯。",
+       "zh-CN": "这位是我姐姐伊内斯。",
        "en": "This is my sister Inés.",
        "fr": "Voici ma sœur Inés.",
        "es": "Esta es mi hermana Inés.",
@@ -3226,11 +3253,14 @@
       "en": "How is the person introduced related to the speaker? Give the Spanish family word.",
       "fr": "Quel est le lien de parenté entre les deux personnes ? Donnez le mot espagnol.",
       "es": "¿Qué parentesco tienen? Escribe solo el término de parentesco.",
-      "de": "In welcher verwandtschaftlichen Beziehung stehen sie? Nenne das spanische Verwandtschaftswort."
+      "de": "In welcher verwandtschaftlichen Beziehung steht die vorgestellte Person zur sprechenden Person? Nenne das spanische Verwandtschaftswort."
      },
      "answers": [
       "madre",
-      "mi madre"
+      "mi madre",
+      "su madre",
+      "la madre",
+      "es su madre"
      ],
      "grammar": {
       "stem": "___ es mi padre Nico. (este o esta)",
@@ -3246,7 +3276,7 @@
      },
      "writing": {
       "cue": {
-       "zh-CN": "介绍姐妹 Lara，以“这位是”开头。",
+       "zh-CN": "介绍你的姐姐 Lara，以“这位是”开头。",
        "en": "Introduce your sister Lara, beginning “This is…”.",
        "fr": "Présentez votre sœur Lara en commençant par « Voici… ».",
        "es": "Presenta a tu hermana Lara con esta es.",
@@ -3266,11 +3296,14 @@
       "en": "How is the person introduced related to the speaker? Give the Spanish family word.",
       "fr": "Quel est le lien de parenté entre les deux personnes ? Donnez le mot espagnol.",
       "es": "¿Qué parentesco tienen? Escribe solo el término de parentesco.",
-      "de": "In welcher verwandtschaftlichen Beziehung stehen sie? Nenne das spanische Verwandtschaftswort."
+      "de": "In welcher verwandtschaftlichen Beziehung steht die vorgestellte Person zur sprechenden Person? Nenne das spanische Verwandtschaftswort."
      },
      "answers": [
       "hermano",
-      "mi hermano"
+      "mi hermano",
+      "su hermano",
+      "el hermano",
+      "es su hermano"
      ],
      "grammar": {
       "stem": "___ es mi madre Paz. (este o esta)",
@@ -3326,7 +3359,7 @@
    "sentence": {
     "text": "Soy médica y mi hermana es profesora.",
     "meaning": {
-     "zh-CN": "我是医生，我的姐妹是老师。",
+     "zh-CN": "我是医生，我姐姐是老师。",
      "en": "I am a doctor and my sister is a teacher.",
      "fr": "Je suis médecin et ma sœur est enseignante.",
      "es": "Soy médica y mi hermana es profesora.",
@@ -3356,7 +3389,7 @@
      {
       "text": "mi hermana",
       "meaning": {
-       "zh-CN": "我的姐妹",
+       "zh-CN": "我姐姐",
        "en": "my sister",
        "fr": "ma sœur",
        "es": "mi hermana",
@@ -3500,7 +3533,7 @@
      "gloss": {
       "zh-CN": "学生（el 或 la estudiante）",
       "en": "student (el or la estudiante)",
-      "fr": "élève (el ou la estudiante)",
+      "fr": "étudiant, étudiante (el ou la estudiante)",
       "es": "persona que estudia; el o la estudiante",
       "de": "Studierende oder Studierender (el oder la estudiante)"
      },
@@ -3589,7 +3622,7 @@
       "meaning": {
        "zh-CN": "我是学生。",
        "en": "I am a student.",
-       "fr": "Je suis élève.",
+       "fr": "Je suis étudiant(e).",
        "es": "Soy estudiante.",
        "de": "Ich studiere."
       },
@@ -3704,7 +3737,7 @@
    "sentence": {
     "text": "Mi hermana tiene veinte años. Es estudiante.",
     "meaning": {
-     "zh-CN": "我的姐妹二十岁，是学生。",
+     "zh-CN": "我妹妹二十岁，是学生。",
      "en": "My sister is twenty years old. She is a student.",
      "fr": "Ma sœur a vingt ans. Elle est étudiante.",
      "es": "Mi hermana tiene veinte años. Es estudiante.",
@@ -3714,7 +3747,7 @@
      {
       "text": "Mi hermana",
       "meaning": {
-       "zh-CN": "我的姐妹",
+       "zh-CN": "我妹妹",
        "en": "my sister",
        "fr": "ma sœur",
        "es": "Mi hermana",
@@ -3866,7 +3899,7 @@
      "gender": "feminine",
      "ipa": "/eɾˈmana/",
      "gloss": {
-      "zh-CN": "姐妹",
+      "zh-CN": "姐姐；妹妹",
       "en": "sister",
       "fr": "sœur",
       "es": "hija de uno de tus padres",
@@ -3875,7 +3908,7 @@
      "example": {
       "text": "Mi hermana se llama Noa.",
       "meaning": {
-       "zh-CN": "我姐妹的名字是诺亚。",
+       "zh-CN": "我姐姐叫诺亚。",
        "en": "My sister is called Noa.",
        "fr": "Ma sœur s’appelle Noa.",
        "es": "Mi hermana se llama Noa.",
@@ -3924,7 +3957,7 @@
      "gloss": {
       "zh-CN": "学生（el 或 la estudiante）",
       "en": "student (el or la estudiante)",
-      "fr": "élève (el ou la estudiante)",
+      "fr": "étudiant, étudiante (el ou la estudiante)",
       "es": "persona que estudia; el o la estudiante",
       "de": "Studierende oder Studierender (el oder la estudiante)"
      },
@@ -4038,7 +4071,11 @@
       "veinte",
       "20",
       "veinte años",
-      "20 años"
+      "20 años",
+      "tiene veinte años",
+      "tiene 20 años",
+      "tengo veinte años",
+      "tengo 20 años"
      ],
      "grammar": {
       "stem": "Mi hermana ___ treinta años.",
@@ -4093,7 +4130,7 @@
      },
      "writing": {
       "cue": {
-       "zh-CN": "说你的兄弟三十岁。",
+       "zh-CN": "说你哥哥三十岁。",
        "en": "Say your brother is thirty years old.",
        "fr": "Dites que votre frère a trente ans.",
        "es": "Indica la edad de tu hermano: treinta años.",
@@ -4196,7 +4233,7 @@
       "zh-CN": "咖啡",
       "en": "coffee",
       "fr": "café",
-      "es": "bebida de café",
+      "es": "bebida oscura hecha con granos tostados",
       "de": "Kaffee"
      },
      "example": {
@@ -4224,7 +4261,7 @@
       "zh-CN": "茶",
       "en": "tea",
       "fr": "thé",
-      "es": "infusión de té",
+      "es": "bebida caliente hecha con hojas secas",
       "de": "Tee"
      },
      "example": {
@@ -4252,7 +4289,7 @@
       "zh-CN": "牛奶",
       "en": "milk",
       "fr": "lait",
-      "es": "leche para beber",
+      "es": "líquido blanco que dan las vacas y que se bebe",
       "de": "Milch"
      },
      "example": {
@@ -4280,7 +4317,7 @@
       "zh-CN": "加；和……一起",
       "en": "with",
       "fr": "avec",
-      "es": "en compañía de; añadido a",
+      "es": "indica compañía o algo que se añade",
       "de": "mit"
      },
      "example": {
@@ -4421,7 +4458,9 @@
      },
      "answers": [
       "té",
-      "un té"
+      "un té",
+      "té con leche",
+      "un té con leche"
      ],
      "grammar": {
       "stem": "Quisiera ___ café con leche. (un o una)",
@@ -4461,7 +4500,9 @@
      },
      "answers": [
       "café",
-      "un café"
+      "un café",
+      "café con leche",
+      "un café con leche"
      ],
      "grammar": {
       "stem": "Un café ___ leche para mí. (con o de)",
@@ -5288,7 +5329,7 @@
      "text": "Quisiera pollo con arroz. Para mi hermano, una sopa sin pan.",
      "audio": "audio/es/a1.es.order_food.check.transfer.mp3",
      "question": {
-      "zh-CN": "说话人的兄弟点了什么？只写菜名的西语词。",
+      "zh-CN": "说话的人给哥哥点了什么？只写菜名的西语词。",
       "en": "What is ordered for the speaker’s brother? Write only the Spanish name of the dish.",
       "fr": "Quel plat est commandé pour le frère ? Donnez seulement le nom espagnol du plat.",
       "es": "¿Qué plato se pide para el hermano? Escribe solo el nombre del plato.",
@@ -5733,7 +5774,10 @@
       "veinte pesos",
       "veinte",
       "20",
-      "20 pesos"
+      "20 pesos",
+      "cuesta veinte pesos",
+      "cuesta 20 pesos",
+      "$20"
      ],
      "grammar": {
       "stem": "Dos sopas ___ treinta pesos. (cuesta o cuestan)",
@@ -5774,7 +5818,10 @@
       "treinta pesos",
       "treinta",
       "30",
-      "30 pesos"
+      "30 pesos",
+      "son treinta pesos",
+      "son 30 pesos",
+      "$30"
      ],
      "grammar": {
       "stem": "¿Cuánto ___ el pan? (cuesta o cuestan)",
@@ -5893,7 +5940,7 @@
       "zh-CN": "咖啡",
       "en": "coffee",
       "fr": "café",
-      "es": "bebida de café",
+      "es": "bebida oscura hecha con granos tostados",
       "de": "Kaffee"
      },
      "example": {
@@ -5921,7 +5968,7 @@
       "zh-CN": "茶",
       "en": "tea",
       "fr": "thé",
-      "es": "infusión de té",
+      "es": "bebida caliente hecha con hojas secas",
       "de": "Tee"
      },
      "example": {
@@ -6221,7 +6268,10 @@
       "diez pesos",
       "diez",
       "10",
-      "10 pesos"
+      "10 pesos",
+      "cuesta diez pesos",
+      "cuesta 10 pesos",
+      "$10"
      ],
      "grammar": {
       "stem": "La ensalada ___ veinte pesos. (cuesta o cuestan)",
@@ -6590,7 +6640,7 @@
      {
       "text": "Mi hermana vive en Chile.",
       "meaning": {
-       "zh-CN": "我的姐妹住在智利。",
+       "zh-CN": "我姐姐住在智利。",
        "en": "My sister lives in Chile.",
        "fr": "Ma sœur habite au Chili.",
        "es": "Mi hermana vive en Chile.",
@@ -6684,7 +6734,7 @@
      },
      "writing": {
       "cue": {
-       "zh-CN": "说你的姐妹住在车站附近。",
+       "zh-CN": "说你姐姐住在车站附近。",
        "en": "Say that your sister lives near the station.",
        "fr": "Dites que votre sœur habite près de la gare.",
        "es": "Indica dónde vive tu hermana: cerca de la estación.",
@@ -7058,7 +7108,8 @@
      "answers": [
       "a la derecha",
       "derecha",
-      "la derecha"
+      "la derecha",
+      "hacia la derecha"
      ],
      "grammar": {
       "stem": "___ a la izquierda en la esquina. (Gire o Vive)",
@@ -7131,7 +7182,7 @@
    "id": "read_time",
    "position": 18,
    "title": {
-    "zh-CN": "理解钟点",
+    "zh-CN": "看时间，说时间",
     "en": "Tell the time",
     "fr": "Lire l’heure",
     "es": "Decir la hora",
@@ -7520,7 +7571,15 @@
       "tres y cuarto",
       "son las tres y cuarto",
       "3:15",
-      "3.15"
+      "3.15",
+      "las tres y quince",
+      "tres y quince",
+      "son las tres y quince",
+      "las 3:15",
+      "son las 3:15",
+      "las 3 y cuarto",
+      "3 y cuarto",
+      "son las 3 y cuarto"
      ],
      "grammar": {
       "stem": "___ las ocho y media. (Es o Son)",
@@ -7529,7 +7588,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "A ___ son las doce del día. (mediodía o minuto)",
+      "stem": "Es ___: son las doce del día. (mediodía o minuto)",
       "answers": [
        "mediodía"
       ]
@@ -7562,7 +7621,15 @@
       "una y media",
       "es la una y media",
       "1:30",
-      "1.30"
+      "1.30",
+      "la una y treinta",
+      "una y treinta",
+      "es la una y treinta",
+      "la 1:30",
+      "es la 1:30",
+      "la 1 y media",
+      "1 y media",
+      "es la 1 y media"
      ],
      "grammar": {
       "stem": "___ la una y cuarto. (Es o Son)",
@@ -7989,7 +8056,14 @@
       "22 h",
       "a las 22",
       "a las veintidós",
-      "las veintidós"
+      "las veintidós",
+      "10:00",
+      "a las 10:00",
+      "las 10:00",
+      "22",
+      "las 22",
+      "10 de la noche",
+      "las 10 de la noche"
      ],
      "grammar": {
       "stem": "El café ___ a las ocho y media. (abre o abrir)",
@@ -8040,7 +8114,13 @@
       "a las 12:00",
       "las 12:00",
       "a las doce del día",
-      "las doce del día"
+      "las doce del día",
+      "las doce",
+      "doce",
+      "las 12",
+      "a las 12 del día",
+      "a las doce del mediodía",
+      "12 del mediodía"
      ],
      "grammar": {
       "stem": "La estación ___ a medianoche. (cierra o cerrar)",
@@ -8489,7 +8569,13 @@
       "las 20:15",
       "las 8:15",
       "a las ocho y cuarto de la noche",
-      "las ocho y cuarto de la noche"
+      "las ocho y cuarto de la noche",
+      "a las ocho y quince",
+      "las ocho y quince",
+      "ocho y quince",
+      "a las 8 y cuarto",
+      "las 8 y cuarto",
+      "8 y cuarto"
      ],
      "grammar": {
       "stem": "___ todo recto hasta la esquina. (Siga o Son)",
@@ -8883,7 +8969,7 @@
      {
       "text": "Mi hermano se ducha por la mañana.",
       "meaning": {
-       "zh-CN": "我的兄弟早上洗澡。",
+       "zh-CN": "我哥哥早上洗澡。",
        "en": "My brother showers in the morning.",
        "fr": "Mon frère se douche le matin.",
        "es": "Mi hermano se ducha por la mañana.",
@@ -8917,7 +9003,12 @@
       "a las 8:00",
       "a las 08:00",
       "las 8:00",
-      "a las ocho de la mañana"
+      "a las ocho de la mañana",
+      "las 08:00",
+      "a las 8 de la mañana",
+      "las ocho de la mañana",
+      "ocho de la mañana",
+      "8 de la mañana"
      ],
      "grammar": {
       "stem": "Tú ___ levantas temprano. (me, te o se)",
@@ -8958,7 +9049,10 @@
      "answers": [
       "se viste",
       "vestirse",
-      "después se viste"
+      "después se viste",
+      "ella se viste",
+      "se viste y desayuna",
+      "después se viste y desayuna"
      ],
      "grammar": {
       "stem": "Mi padre ___ ducha por la mañana. (me, te o se)",
@@ -9423,7 +9517,7 @@
      "text": "Mi hermano tiene clase de francés los miércoles por la tarde. Los domingos no tiene clase.",
      "audio": "audio/es/a1.es.read_schedule.check.transfer.mp3",
      "question": {
-      "zh-CN": "兄弟每周三上什么语言课？用西语回答。",
+      "zh-CN": "哥哥每周三上什么语言课？用西语回答。",
       "en": "Which language class does the brother have on Wednesdays? Answer in Spanish.",
       "fr": "Quel cours de langue le frère a-t-il le mercredi ? Répondez en espagnol.",
       "es": "¿De qué idioma tiene clase el hermano los miércoles?",
@@ -9549,11 +9643,11 @@
      "gender": null,
      "ipa": "/keˈdaɾ/",
      "gloss": {
-      "zh-CN": "约好见面",
-      "en": "to arrange to meet",
-      "fr": "se donner rendez-vous",
-      "es": "acordar verse con alguien",
-      "de": "sich verabreden"
+      "zh-CN": "约好见面（主要用于西班牙）",
+      "en": "to arrange to meet (mainly in Spain)",
+      "fr": "se donner rendez-vous (surtout en Espagne)",
+      "es": "acordar verse con alguien (sobre todo en España)",
+      "de": "sich verabreden (vor allem in Spanien)"
      },
      "example": {
       "text": "¿Quedamos el sábado?",
@@ -9801,7 +9895,7 @@
       "meaning": {
        "zh-CN": "你星期五能见面吗？",
        "en": "Can you meet on Friday?",
-       "fr": "Tu peux me voir vendredi ?",
+       "fr": "Tu peux me retrouver vendredi ?",
        "es": "¿Puedes quedar el viernes?",
        "de": "Kannst du dich am Freitag mit mir treffen?"
       },
@@ -9835,7 +9929,9 @@
      },
      "answers": [
       "el jueves",
-      "jueves"
+      "jueves",
+      "el jueves a las tres",
+      "jueves a las tres"
      ],
      "grammar": {
       "stem": "¿___ quedar mañana por la tarde? (Puedes o Poder)",
@@ -9894,7 +9990,7 @@
       "cue": {
        "zh-CN": "说你今天不能见面。",
        "en": "Say that you cannot meet today.",
-       "fr": "Dites que vous ne pouvez pas vous voir aujourd’hui.",
+       "fr": "Dites à un ami que vous ne pouvez pas le voir aujourd’hui.",
        "es": "Rechaza un encuentro para hoy con poder y quedar.",
        "de": "Sage, dass du dich heute nicht treffen kannst."
       },
@@ -10307,7 +10403,7 @@
      "text": "Mensaje para Eva: Hugo llega mañana a las ocho de la noche. Te llama después.",
      "audio": "audio/es/a1.es.leave_message.check.transfer.mp3",
      "question": {
-      "zh-CN": "雨果明天几点到？用西语写出钟点，也可以写数字。",
+      "zh-CN": "乌戈明天几点到？用西语写出钟点，也可以写数字。",
       "en": "At what time does Hugo arrive tomorrow? Write the time in Spanish; digits are fine too.",
       "fr": "À quelle heure Hugo arrive-t-il demain ? Écrivez l’heure en espagnol ; les chiffres sont acceptés.",
       "es": "¿A qué hora llega Hugo mañana? Escribe la hora; puedes usar cifras.",
@@ -10328,7 +10424,15 @@
       "a las 20:00",
       "las 20:00",
       "a las veinte",
-      "las veinte"
+      "las veinte",
+      "8:00",
+      "a las 8:00",
+      "las 8:00",
+      "8 de la noche",
+      "las 8 de la noche",
+      "20",
+      "a las 20",
+      "las 20"
      ],
      "grammar": {
       "stem": "Yo ___ un mensaje para Rita. (dejo o deja)",
@@ -10556,11 +10660,11 @@
      "gender": null,
      "ipa": "/keˈdaɾ/",
      "gloss": {
-      "zh-CN": "约好见面",
-      "en": "to arrange to meet",
-      "fr": "se donner rendez-vous",
-      "es": "acordar verse con alguien",
-      "de": "sich verabreden"
+      "zh-CN": "约好见面（主要用于西班牙）",
+      "en": "to arrange to meet (mainly in Spain)",
+      "fr": "se donner rendez-vous (surtout en Espagne)",
+      "es": "acordar verse con alguien (sobre todo en España)",
+      "de": "sich verabreden (vor allem in Spanien)"
      },
      "example": {
       "text": "¿Quedamos el sábado?",
@@ -10705,7 +10809,7 @@
      {
       "text": "Mi hermano se ducha por la mañana.",
       "meaning": {
-       "zh-CN": "我的兄弟早上洗澡。",
+       "zh-CN": "我哥哥早上洗澡。",
        "en": "My brother showers in the morning.",
        "fr": "Mon frère se douche le matin.",
        "es": "Mi hermano se ducha por la mañana.",

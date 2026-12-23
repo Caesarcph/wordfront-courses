@@ -58,7 +58,7 @@ To give directions politely, use the Sie imperative: the verb comes first and Si
 
 > Entschuldigung, wo ist die Brücke? — Gehen Sie geradeaus und am Bahnhof links. Die Brücke ist in der Nähe.
 
-- Which way do you go at the station? / 到了火车站要往哪边走？
+- Which way do you go at the station? Answer in German. / 到了火车站要往哪边走？请用德语写。
   <details><summary>Answer / 答案</summary>links / nach links</details>
 - Fill the gap / 填空: ___ Sie an der Brücke rechts. (Gehst / Gehen)
   <details><summary>Answer / 答案</summary>Gehen</details>

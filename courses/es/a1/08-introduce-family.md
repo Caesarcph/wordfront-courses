@@ -9,7 +9,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 > **Esta es mi madre y este es mi hermano.**
 >
 > This is my mother and this is my brother.
-> 这位是我母亲，这位是我的兄弟。
+> 这位是我母亲，这位是我哥哥。
 
 | Part | English | 中文 |
 |---|---|---|
@@ -17,18 +17,18 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | mi madre | my mother | 我的母亲 |
 | y | and | 和 |
 | este es | this is (a man) | 这位是（男性） |
-| mi hermano | my brother | 我的兄弟 |
+| mi hermano | my brother | 我哥哥 |
 
 ## Words / 词汇
 
 | Word | IPA | English | 中文 | Example |
 |---|---|---|---|---|
 | **la familia** (pl. familias) | /faˈmilja/ | family | 家庭 | Esta es mi familia.<br>This is my family.<br>这是我的家人。 |
-| **la hermana** (pl. hermanas) | /eɾˈmana/ | sister | 姐妹 | Mi hermana se llama Noa.<br>My sister is called Noa.<br>我姐妹的名字是诺亚。 |
-| **el hermano** (pl. hermanos) | /eɾˈmano/ | brother | 兄弟 | Mi hermano es Leo.<br>My brother is Leo.<br>莱奥是我的兄弟。 |
+| **la hermana** (pl. hermanas) | /eɾˈmana/ | sister | 姐姐；妹妹 | Mi hermana se llama Noa.<br>My sister is called Noa.<br>我姐姐叫诺亚。 |
+| **el hermano** (pl. hermanos) | /eɾˈmano/ | brother | 哥哥；弟弟 | Mi hermano es Leo.<br>My brother is Leo.<br>莱奥是我哥哥。 |
 | **la madre** (pl. madres) | /ˈmadɾe/ | mother | 母亲 | Mi madre se llama Vera.<br>My mother is called Vera.<br>我的母亲名叫韦拉。 |
 | **el padre** (pl. padres) | /ˈpadɾe/ | father | 父亲 | Mi padre se llama Tomás.<br>My father is called Tomás.<br>我的父亲叫托马斯。 |
-| **este** | /ˈeste/ | this one (masculine); feminine esta | 这位（阳性）；阴性 esta | Este es mi hermano.<br>This is my brother.<br>这位是我的兄弟。 |
+| **este** | /ˈeste/ | this one (masculine); feminine esta | 这位（阳性）；阴性 esta | Este es mi hermano.<br>This is my brother.<br>这位是我哥哥。 |
 
 ## Grammar / 语法
 
@@ -43,7 +43,7 @@ Introduce a male relative with este es mi and a female relative with esta es mi.
 esta（这位）不带重音；está 是 estar 的动词形式。
 
 - **Esta es mi hermana Inés.**
-  This is my sister Inés. / 这位是我的姐妹伊内斯。
+  This is my sister Inés. / 这位是我姐姐伊内斯。
 - **Este es mi padre Luis.**
   This is my father Luis. / 这位是我父亲路易斯。
 
@@ -54,12 +54,12 @@ esta（这位）不带重音；está 是 estar 的动词形式。
 > Esta es Rita. Es mi madre.
 
 - How is the person introduced related to the speaker? Give the Spanish family word. / 被介绍的人与说话者是什么亲属关系？只写西语亲属称谓。
-  <details><summary>Answer / 答案</summary>madre / mi madre</details>
+  <details><summary>Answer / 答案</summary>madre / mi madre / su madre</details>
 - Fill the gap / 填空: ___ es mi padre Nico. (este o esta)
   <details><summary>Answer / 答案</summary>Este</details>
 - Find the missing word / 补上缺的词: Este es mi ___ Carlos. (padre o madre)
   <details><summary>Answer / 答案</summary>padre</details>
-- Say it, then write it / 先说再写: Introduce your sister Lara, beginning “This is…”. / 介绍姐妹 Lara，以“这位是”开头。
+- Say it, then write it / 先说再写: Introduce your sister Lara, beginning “This is…”. / 介绍你的姐姐 Lara，以“这位是”开头。
   <details><summary>Answer / 答案</summary>Esta es mi hermana Lara. / Esta es Lara, mi hermana.</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
@@ -67,7 +67,7 @@ esta（这位）不带重音；está 是 estar 的动词形式。
 > Este es Teo. Es mi hermano.
 
 - How is the person introduced related to the speaker? Give the Spanish family word. / 被介绍的人与说话者是什么亲属关系？只写西语亲属称谓。
-  <details><summary>Answer / 答案</summary>hermano / mi hermano</details>
+  <details><summary>Answer / 答案</summary>hermano / mi hermano / su hermano</details>
 - Fill the gap / 填空: ___ es mi madre Paz. (este o esta)
   <details><summary>Answer / 答案</summary>Esta</details>
 - Find the missing word / 补上缺的词: Esta es mi ___. (hermano o hermana)
