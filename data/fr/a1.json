@@ -9035,6 +9035,7 @@
     "examples": [
      {
       "text": "Quand est-ce qu’on se voit demain ?",
+      "was": "Quand on se voit demain ?",
       "focus": "Quand",
       "meaning": {
        "zh-CN": "我们明天什么时候见面？",

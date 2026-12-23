@@ -70,7 +70,7 @@
   // Nor should another way of writing the same thing: 8:15, 8h15 or 8.15; 5\u20ac or \u20ac5; ss for the German sharp s.
   function plain(text, lang) {
     var t = text.normalize('NFC').toLowerCase().replace(/[’‘`´\u02bc]/g, "'").replace(/[\u2010-\u2015]/g, '-')
-      .replace(/(^|[^\d.,:])(\d{1,2})\s*[:.h]\s*(\d{2})(?!\d)/g, '$1$2:$3').replace(/([\u20ac$\u00a3])\s*(\d+(?:[.,:]\d+)?)/g, '$2 $1').replace(/(\d)(?=[a-z\u20ac$\u00a3])/g, '$1 ')
+      .replace(/(\d)\s*[:.h]\s*(\d{2})(?!\d)/g, '$1 $2').replace(/([\u20ac$\u00a3])\s*(\d+(?:[.,:]\d+)?)/g, '$2 $1').replace(/(\d)(?=[a-z\u20ac$\u00a3])/g, '$1 ')
       .replace(/[,;]/g, ' ').replace(/[\s\u00a0]+/g, ' ').replace(/^[\s¿¡«"']+|[\s.!?;:,»"']+$/g, '').trim();
     return lang === 'de' ? t.replace(/\u00df/g, 'ss') : t;
   }

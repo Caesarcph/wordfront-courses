@@ -47,7 +47,7 @@ In a be question the verb comes before the subject. How are you? asks how someon
 直接问候时说 How are you?，主语 you 放在 are 后。
 
 - **Are you tired?**
-  Are you tired? / 你还好吗？
+  Are you tired? / 你累吗？
 - **What is your first name?**
   What is your first name? / 你叫什么名字？
 

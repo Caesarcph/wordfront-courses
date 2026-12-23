@@ -2243,13 +2243,14 @@
      {
       "text": "Are you tired?",
       "meaning": {
-       "zh-CN": "你还好吗？",
+       "zh-CN": "你累吗？",
        "en": "Are you tired?",
-       "fr": "Est-ce que tu vas bien ?",
-       "es": "¿Estás bien?",
+       "fr": "Est-ce que tu es fatigué ?",
+       "es": "¿Estás cansado?",
        "de": "Bist du müde?"
       },
       "focus": "Are you",
+      "was": "Are you fine?",
       "audio": "audio/en/a1.en.ask_name_wellbeing.grammar.1.mp3"
      },
      {
