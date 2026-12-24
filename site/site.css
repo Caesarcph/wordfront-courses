@@ -272,4 +272,7 @@ summary:hover { color: var(--ink); }
 html:not(.js) .finish, html:not(.js) .quiz, html:not(.js) .q-row, html:not(.js) .q textarea, html:not(.js) .today { display: none; }
 .not-saved { margin-bottom: 0.9rem; color: var(--bad); }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .cover { transition: none; } .cover:hover, .cover:focus-within { transform: none; } }
-@media print { .top, .foot, .glance, .play, .q-row, .q textarea, .finish, .prevnext, .skip { display: none !important; } body { font-size: 11pt; } .lesson-wrap { display: block; } }
+@media print { .top, .foot, .glance, .play, .q-row, .q textarea, .finish, .fight, .prevnext, .skip { display: none !important; } body { font-size: 11pt; } .lesson-wrap { display: block; } }
+/* the way from a lesson into the game */
+.fight { margin-top: 2.5rem; padding: 1.25rem 0 0; border-top: 1px solid var(--rule, currentColor); }
+.fight p { margin-top: 0.75rem; max-width: 60ch; }

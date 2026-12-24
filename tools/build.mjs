@@ -41,6 +41,8 @@ const ml = (o, fill) => esc(fill ? o[L].replace('%n', fill) : o[L]);
 // `r` leads to the home page in this language; recordings, styles and downloads are shared, one level above it.
 const shared = r => (DIR[L] ? '../' : '') + r;
 const gameUrl = () => `${config.gameUrl}${{en: '/', 'zh-CN': '/zh'}[L] ?? `/${L}`}?utm_source=courses`;
+// Straight into the game with this course, and this level, already chosen. The player can still change both there.
+const gameFor = (c, v) => `${config.gameUrl}/apps/web/expedition?${new URLSearchParams({lang: L, course: c, ...(v ? {level: v} : {}), utm_source: 'courses'})}`;
 // French sets a space before ? ! : ; and inside guillemets. Keep it from breaking across lines.
 const typo = (c, t) => c === 'fr' ? t.replace(/ ([?!:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0') : t;
 const tl = (c, t) => `<span class="tl" lang="${c}">${esc(typo(c, t))}</span>`;
@@ -189,7 +191,7 @@ ${weeks.map(w => `<div class="week"><p class="week-n">${ml(T.week, String(++week
   <p role="status" id="backup-said"><span data-said="done" hidden>${ml(T.backupDone)}</span><span data-said="bad" hidden>${ml(T.backupBad)}</span></p></details>
 </section>
 ${levels}
-<section class="onward"><h2>${ml(T.onwardTitle)}</h2><p>${ml(T.onwardBody)}</p><p><a class="primary" href="${esc(gameUrl())}">${ml(T.playGame)}</a></p></section>`;
+<section class="onward"><h2>${ml(T.onwardTitle)}</h2><p>${ml(T.onwardBody)}</p><p><a class="primary" href="${esc(gameFor(c))}">${ml(T.playGame)}</a></p></section>`;
   return shell({...META.course(COURSES[c].name)[L], r: '../', at: `${c}/index.html`, course: c, page: 'course', main});
 }
 
@@ -271,6 +273,7 @@ ${rounds}
   <p class="not-saved" id="not-saved" hidden>${ml(T.notSaved)}</p>
   <p><button type="button" id="mark" class="primary">${ml(T.markDone)}</button> <a class="primary" id="take-quiz" href="../review.html?lesson=${v}/${l.id}">${ml(T.quizLesson)}</a> <button type="button" id="undo" class="quiet">${ml(T.undo)}</button></p>
 </section>
+<section class="fight"><h2>${ml(T.fightTitle)}</h2><p>${ml(T.fightBody)}</p><p><a class="primary" href="${esc(gameFor(c, v))}">${ml(T.fightGo, v.toUpperCase())}</a></p></section>
 <nav class="prevnext" aria-label="${ml(T.lessonsNav)}">${link(prev, T.prev, 'prev')}${link(next, T.next, 'next')}</nav>
 </article>
 <aside class="glance" aria-label="${ml(T.thisLevel)}">
