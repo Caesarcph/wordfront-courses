@@ -42,6 +42,8 @@ const ml = (o, fill) => esc(fill ? o[L].replace('%n', fill) : o[L]);
 const shared = r => (DIR[L] ? '../' : '') + r;
 const gameUrl = () => `${config.gameUrl}${{en: '/', 'zh-CN': '/zh'}[L] ?? `/${L}`}?utm_source=courses`;
 // Straight into the game with this course, and this level, already chosen. The player can still change both there.
+// The level test lives on the site itself, one page for each pair of languages.
+const testFor = c => `${config.gameUrl}/test${{en: '', 'zh-CN': '-zh', fr: '-fr', es: '-es', de: '-de'}[L]}-${{fr: 'french', en: 'english', es: 'spanish', de: 'german'}[c]}`;
 const gameFor = (c, v) => `${config.gameUrl}/apps/web/expedition?${new URLSearchParams({lang: L, course: c, ...(v ? {level: v} : {}), utm_source: 'courses'})}`;
 // French sets a space before ? ! : ; and inside guillemets. Keep it from breaking across lines.
 const typo = (c, t) => c === 'fr' ? t.replace(/ ([?!:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0') : t;
@@ -176,7 +178,7 @@ ${weeks.map(w => `<div class="week"><p class="week-n">${ml(T.week, String(++week
   <h1 lang="${c}">${COURSES[c].endonym}</h1>
   <p class="facts"><span>${ml(COURSES[c].name)}</span><span>${ml(T.lessons90)}</span><span>${ml(COURSES[c].variety)}</span></p>
   <p class="jump">${LEVELS.map(v => `<a href="#${v}">${v.toUpperCase()}</a>`).join('')}<a href="${shared('../')}downloads/anki/wordfront-${c}-${L}.tsv" class="anki">${ml(T.anki)}</a></p>
-  <p class="lists"><a href="grammar.html">${ml(T.grammarList)}</a></p>
+  <p class="lists"><a href="grammar.html">${ml(T.grammarList)}</a>${c === L ? '' : ` <a href="${esc(testFor(c))}">${ml(T.levelTest)}</a>`}</p>
 </section>
 <section class="today" id="today">
   <h2>${ml(T.today)}</h2>

@@ -61,6 +61,7 @@ export const T = {
   lessonN: s('Lesson %n', '第 %n 课', 'Leçon %n', 'Lección %n', 'Lektion %n'),
   review: s('Review', '复习', 'Révision', 'Repaso', 'Wiederholung'),
   reviewNote: s('This lesson brings back words and grammar from the four before it, in new sentences.', '这一课把前四课的词和语法放进新句子里再练一遍。', 'Cette leçon reprend les mots et la grammaire des quatre précédentes dans de nouvelles phrases.', 'Esta lección retoma las palabras y la gramática de las cuatro anteriores en frases nuevas.', 'Diese Lektion greift Wörter und Grammatik der vier vorherigen in neuen Sätzen auf.'),
+  levelTest: s('Not sure where to start? Find your level in five minutes', '不知道从哪一级开始？花五分钟测一测', 'Vous ne savez pas par où commencer ? Trouvez votre niveau en cinq minutes', '¿No sabes por dónde empezar? Descubre tu nivel en cinco minutos', 'Du weißt nicht, wo du anfangen sollst? Finde deine Stufe in fünf Minuten'),
   today: s('Today', '今天', 'Aujourd’hui', 'Hoy', 'Heute'),
   todayNew: s('Next new lesson', '下一节新课', 'Prochaine leçon', 'Siguiente lección nueva', 'Nächste neue Lektion'),
   todayDue: s('Come back to', '该复习', 'À revoir', 'Para repasar', 'Zum Wiederholen'),
