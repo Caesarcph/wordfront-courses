@@ -43,7 +43,8 @@ const shared = r => (DIR[L] ? '../' : '') + r;
 const gameUrl = () => `${config.gameUrl}${{en: '/', 'zh-CN': '/zh'}[L] ?? `/${L}`}?utm_source=courses`;
 // Straight into the game with this course, and this level, already chosen. The player can still change both there.
 // The level test lives on the site itself, one page for each pair of languages.
-const testFor = c => `${config.gameUrl}/test${{en: '', 'zh-CN': '-zh', fr: '-fr', es: '-es', de: '-de'}[L]}-${{fr: 'french', en: 'english', es: 'spanish', de: 'german'}[c]}`;
+const SUFFIX = {en: '', 'zh-CN': '-zh', fr: '-fr', es: '-es', de: '-de'};
+const testFor = c => `${config.gameUrl}/test${SUFFIX[L]}-${{fr: 'french', en: 'english', es: 'spanish', de: 'german'}[c]}`;
 const gameFor = (c, v) => `${config.gameUrl}/apps/web/expedition?${new URLSearchParams({lang: L, course: c, ...(v ? {level: v} : {}), utm_source: 'courses'})}`;
 // French sets a space before ? ! : ; and inside guillemets. Keep it from breaking across lines.
 const typo = (c, t) => c === 'fr' ? t.replace(/ ([?!:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0') : t;
@@ -60,6 +61,19 @@ const play = (r, src, c, text) => src ? `<button class="play" type="button" aria
 const shown = answers => answers.slice(0, 3);
 const headword = w => (w.article ? w.article + (/[’']$/.test(w.article) ? '' : ' ') : '') + w.headword;
 
+// What a page is, for a search engine: data, never run. The packager of the game reads it as JSON and refuses anything else.
+const maker = {'@type': 'Organization', name: 'Wordfront', url: config.gameUrl + '/'};
+const ownUrl = at => `${config.siteUrl}/${DIR[L]}${tidy(at)}`;
+function told({title, description, course, level, page, at}) {
+  const name = title.split(' | ')[0], basics = {'@context': 'https://schema.org', name, description, url: ownUrl(at), inLanguage: L, isAccessibleForFree: true, provider: maker};
+  const trail = (...steps) => ({'@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: steps.map(([text, to], i) => ({'@type': 'ListItem', position: i + 1, name: text, item: ownUrl(to)}))});
+  const plain = c => COURSES[c].name[L], home = [T.bar[1][L], 'index.html'];
+  if (page === 'course') return [{...basics, '@type': 'Course', about: {'@type': 'Language', name: plain(course), alternateName: course}, educationalLevel: 'A1, A2, B1', offers: {'@type': 'Offer', category: 'Free', price: 0, priceCurrency: 'USD'}}, trail(home, [plain(course), at])];
+  if (page === 'home') return [{'@context': 'https://schema.org', '@type': 'ItemList', name, itemListElement: Object.keys(COURSES).filter(c => c !== L).map((c, i) => ({'@type': 'ListItem', position: i + 1, name: plain(c), url: ownUrl(`${c}/index.html`)}))}];
+  if (page === 'lesson') return [{...basics, '@type': 'LearningResource', learningResourceType: 'Lesson', educationalLevel: level.toUpperCase(), teaches: name, isPartOf: {'@type': 'Course', name: plain(course), url: ownUrl(`${course}/index.html`)}, license: config.repoUrl + '/blob/main/LICENSE.md'}, trail(home, [plain(course), `${course}/index.html`], [name, at])];
+  if (page === 'words' || page === 'grammar') return [{...basics, '@type': 'LearningResource', learningResourceType: page === 'words' ? 'Vocabulary list' : 'Reference'}, trail(home, [plain(course), `${course}/index.html`], [name, at])];
+  return [];
+}
 function shell({title, description, r, course, level, main, page, at, listed = true, report}) {
   // `at` is the page's address inside a language; the page for a missing address has none.
   const s = shared(r), here = at ?? '';
@@ -89,6 +103,7 @@ ${head}
 <link rel="icon" href="${s}assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${s}assets/site.css">
 <script>document.documentElement.className='js'</script>
+${at === undefined || !listed ? '' : told({title, description, course, level, page, at}).map(data => `<script type="application/ld+json">${JSON.stringify(data).replaceAll('<', '\\u003c')}</script>`).join('\n')}
 </head>
 <body data-page="${page}"${course ? ` data-course="${course}"` : ''}${level ? ` data-level="${level}"` : ''}>
 <a class="skip" href="#main">${ml(T.skip)}</a>
@@ -96,9 +111,11 @@ ${head}
 <header class="top">
   <a class="brand" href="${r}index.html">${ml(T.site)}</a>
   <nav aria-label="${ml(T.siteNav)}">
-    <a href="${r}index.html#courses">${ml(T.courses)}</a>
-    <a href="${r}method.html">${ml(T.method)}</a>
-    <a href="${esc(gameUrl())}">${ml(T.game)}</a>
+    <a href="${esc(course ? gameFor(course, level) : gameUrl())}">${ml(T.bar[0])}</a>
+    <a href="${r}index.html" aria-current="true">${ml(T.bar[1])}</a>
+    <a href="${esc(course && course !== L ? testFor(course) : config.gameUrl + '/test' + SUFFIX[L])}">${ml(T.bar[2])}</a>
+    <a href="${config.gameUrl}/daily${SUFFIX[L]}">${ml(T.bar[3])}</a>
+    <a href="${config.gameUrl}/apps/web/legal/pricing?lang=${L}">${ml(T.bar[4])}</a>
   </nav>
   <details class="ui-pick"><summary>${ml(T.explainIn)} <b>${UI_NAMES[L]}</b></summary><nav class="langs" aria-label="${ml(T.explainIn)}">${languages}</nav></details>
 </header>
@@ -107,7 +124,7 @@ ${main}
 </main>
 <footer class="foot">
   <p>${ml(T.licence)} ${ml(T.voiceNote)}</p>
-  <p><a href="${esc(config.repoUrl)}/issues/new${report ?? ''}">${ml(T.report)}</a> <a href="${esc(config.repoUrl)}">${ml(T.source)}</a> <a href="${esc(config.gameUrl)}/apps/web/legal/privacy?lang=${L}">${ml(T.privacy)}</a> <a href="${esc(gameUrl())}">${ml(T.playGame)}</a></p>
+  <p><a href="${r}method.html">${ml(T.method)}</a> <a href="${esc(config.repoUrl)}/issues/new${report ?? ''}">${ml(T.report)}</a> <a href="${esc(config.repoUrl)}">${ml(T.source)}</a> <a href="${esc(config.gameUrl)}/apps/web/legal/privacy?lang=${L}">${ml(T.privacy)}</a> <a href="${esc(gameUrl())}">${ml(T.playGame)}</a></p>
 </footer>
 <script src="${s}assets/site.js" defer></script>
 </body>

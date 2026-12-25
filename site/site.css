@@ -41,6 +41,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .top nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
 .top nav a { text-decoration: none; padding: 0.6rem 0; }
 .top nav a:hover { text-decoration: underline; }
+.top > nav a[aria-current] { font-weight: 700; box-shadow: inset 0 -2px currentColor; }
+@media (max-width: 40rem) { .top > nav { gap: 0 0.95rem; order: 3; width: 100%; flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; scrollbar-width: none; } .top > nav:has(a:focus-visible) { flex-wrap: wrap; } }
 .ui-pick { position: relative; font-size: 0.9rem; color: var(--soft); }
 .ui-pick summary { min-height: 2.75rem; padding: 0 0.8rem; display: flex; align-items: center; gap: 0.4rem; border: 1px solid var(--soft); border-radius: 4px; cursor: pointer; list-style: none; }
 .ui-pick summary::-webkit-details-marker { display: none; }

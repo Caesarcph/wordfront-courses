@@ -121,6 +121,8 @@ export const T = {
   backupBad: s('This is not a progress file from this site.', '这不是本站的进度文件。', 'Ce fichier ne contient pas une progression de ce site.', 'Este no es un archivo de progreso de este sitio.', 'Das ist keine Fortschrittsdatei dieser Seite.'),
   wordList: s('%n word list', '%n 词汇表', 'Vocabulaire %n', 'Vocabulario %n', 'Wortschatz %n'),
   grammarList: s('All grammar points', '全部语法点', 'Tous les points de grammaire', 'Todos los puntos de gramática', 'Alle Grammatikthemen'),
+  // The bar of wordfront.ca, in its order (wordfront-web, tools/site-bar.js); change both together.
+  bar: [s('Play', '开始玩', 'Jouer', 'Jugar', 'Spielen'), s('Free lessons', '免费课程', 'Leçons gratuites', 'Lecciones gratis', 'Kostenlose Lektionen'), s('Level test', '水平测试', 'Test de niveau', 'Prueba de nivel', 'Einstufungstest'), s('Daily letter', '每日一信', 'Lettre du jour', 'Carta del día', 'Brief des Tages'), s('Prices', '价格', 'Tarifs', 'Precios', 'Preise')],
   siteNav: s('Site', '本站', 'Site', 'Sitio', 'Website'),
   lessonsNav: s('Previous and next lesson', '上一课和下一课', 'Leçon précédente et suivante', 'Lección anterior y siguiente', 'Vorherige und nächste Lektion'),
   offer: s('This page is also available in English.', '这一页有中文版。', 'Cette page existe aussi en français.', 'Esta página también está en español.', 'Diese Seite gibt es auch auf Deutsch.'),
