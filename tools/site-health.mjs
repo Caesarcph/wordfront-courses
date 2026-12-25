@@ -23,6 +23,7 @@ async function check(name, address, {expect = 200, contains, type, ...options} =
 }
 
 for (const path of ['/', '/zh', '/fr', '/es', '/de']) await check('home ' + path, SITE + path, {contains: 'id="quest"'});
+for (const path of ['/daily', '/daily-zh', '/daily-fr', '/daily-es', '/daily-de']) await check('letter ' + path, SITE + path, {contains: 'id="letter"'});
 await check('courses', SITE + '/learn/', {contains: 'class="shelf"'});
 await check('a lesson', SITE + '/learn/from-zh/fr/a1/01-greet-goodbye', {contains: 'data-lesson="fr/a1/greet_goodbye"'});
 await check('a recording', SITE + '/assets/runtime/audio/speech/fr/a1.fr.greet_goodbye.sentence.mp3', {type: 'audio'});
