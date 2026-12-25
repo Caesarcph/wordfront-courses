@@ -9,13 +9,13 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 > **Nächstes Jahr ziehe ich nach Bonn um und werde dort studieren.**
 >
 > Next year I’m moving to Bonn and I’ll study there.
-> 明年我搬到波恩，将在那里上大学。
+> 明年我要搬到波恩，在那里上大学。
 
 | Part | English | 中文 |
 |---|---|---|
 | Nächstes Jahr | next year | 明年 |
-| ziehe ich nach Bonn um | I’m moving to Bonn | 我搬到波恩 |
-| und werde dort studieren | and I’ll study there | 并将在那里上大学 |
+| ziehe ich nach Bonn um | I’m moving to Bonn | 我要搬到波恩 |
+| und werde dort studieren | and I’ll study there | 在那里上大学 |
 
 ## Words / 词汇
 

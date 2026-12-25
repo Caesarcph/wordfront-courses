@@ -5940,7 +5940,7 @@
     "meaning": {
      "zh-CN": "不好意思，我不能来吃晚饭了。我得工作。",
      "fr": "Désolé, je ne peux pas venir dîner. Je dois travailler.",
-     "es": "Lo siento, no puedo venir a cenar. Tengo que trabajar.",
+     "es": "Lo siento, no puedo ir a cenar. Tengo que trabajar.",
      "de": "Tut mir leid, ich kann nicht zum Abendessen kommen. Ich muss arbeiten.",
      "en": "Sorry, I can’t come to dinner. I have to work."
     },
@@ -5961,7 +5961,7 @@
        "zh-CN": "我不能来",
        "en": "I can’t come",
        "fr": "je ne peux pas venir",
-       "es": "no puedo venir",
+       "es": "no puedo ir",
        "de": "ich kann nicht kommen"
       }
      },

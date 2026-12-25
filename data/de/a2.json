@@ -12085,7 +12085,7 @@
    "sentence": {
     "text": "Nächstes Jahr ziehe ich nach Bonn um und werde dort studieren.",
     "meaning": {
-     "zh-CN": "明年我搬到波恩，将在那里上大学。",
+     "zh-CN": "明年我要搬到波恩，在那里上大学。",
      "en": "Next year I’m moving to Bonn and I’ll study there.",
      "fr": "L’année prochaine, je déménage à Bonn et j’y ferai mes études.",
      "es": "El año que viene me mudo a Bonn y estudiaré allí.",
@@ -12105,7 +12105,7 @@
      {
       "text": "ziehe ich nach Bonn um",
       "meaning": {
-       "zh-CN": "我搬到波恩",
+       "zh-CN": "我要搬到波恩",
        "en": "I’m moving to Bonn",
        "fr": "je déménage à Bonn",
        "es": "me mudo a Bonn",
@@ -12115,7 +12115,7 @@
      {
       "text": "und werde dort studieren",
       "meaning": {
-       "zh-CN": "并将在那里上大学",
+       "zh-CN": "在那里上大学",
        "en": "and I’ll study there",
        "fr": "et j’y ferai mes études",
        "es": "y estudiaré allí",

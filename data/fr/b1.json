@@ -2655,7 +2655,7 @@
     "meaning": {
      "zh-CN": "以前我开车出行，现在不开了。",
      "en": "I used to take the car, but now I don’t take it any more.",
-     "es": "Antes cogía el coche, pero ahora ya no lo cojo.",
+     "es": "Antes usaba el coche, pero ahora ya no lo uso.",
      "de": "Früher nahm ich das Auto, aber jetzt nehme ich es nicht mehr.",
      "fr": "Avant, je prenais la voiture ; maintenant, je ne la prends plus."
     },
@@ -2676,7 +2676,7 @@
        "zh-CN": "我常开车出行",
        "en": "I used to take the car",
        "fr": "je prenais la voiture",
-       "es": "cogía el coche",
+       "es": "usaba el coche",
        "de": "nahm ich das Auto"
       }
      },
@@ -2696,7 +2696,7 @@
        "zh-CN": "我不开车出行了",
        "en": "I don’t take it any more",
        "fr": "je ne la prends plus",
-       "es": "ya no lo cojo",
+       "es": "ya no lo uso",
        "de": "nehme ich es nicht mehr"
       }
      }

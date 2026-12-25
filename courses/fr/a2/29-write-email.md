@@ -8,7 +8,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 > **Chère Léa, je t’écris pour te donner de mes nouvelles. Bises !**
 >
-> Dear Léa, I’m writing to let you know how I’m doing. Love!
+> Dear Léa, I’m writing to let you know how I’m doing. Hugs!
 > 亲爱的莱娅，我写信是想告诉你我的近况。亲亲！
 
 | Part | English | 中文 |
@@ -16,7 +16,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | Chère Léa, | Dear Léa, | 亲爱的莱娅， |
 | je t’écris | I’m writing to you | 我给你写信 |
 | pour te donner de mes nouvelles. | to let you know how I’m doing. | 是想告诉你我的近况。 |
-| Bises ! | Love! | 亲亲！ |
+| Bises ! | Hugs! | 亲亲！ |
 
 ## Words / 词汇
 
@@ -44,7 +44,7 @@ Cher 或 Chère 要与收件人的性别一致，而不是写信人的性别。�
 - **Cher Paul, je t’écris pour te proposer un dîner. À bientôt !**
   Dear Paul, I’m writing to suggest we have dinner together. See you soon! / 亲爱的保罗，我写信是想约你一起吃晚饭。回头见！
 - **Chère Emma, je t’écris pour t’envoyer les photos du voyage. Bises !**
-  Dear Emma, I’m writing to send you the photos from the trip. Love! / 亲爱的埃玛，我写信是想把旅行照片发给你。亲亲！
+  Dear Emma, I’m writing to send you the photos from the trip. Hugs! / 亲爱的埃玛，我写信是想把旅行照片发给你。亲亲！
 
 ## Practice / 练习
 
