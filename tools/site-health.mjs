@@ -23,6 +23,7 @@ async function check(name, address, {expect = 200, contains, type, ...options} =
 }
 
 for (const path of ['/', '/zh', '/fr', '/es', '/de']) await check('home ' + path, SITE + path, {contains: 'id="quest"'});
+for (const path of ['/duel', '/duel-zh', '/duel-fr', '/duel-es', '/duel-de']) await check('duel ' + path, SITE + path, {contains: 'id="duel"'});
 for (const path of ['/daily', '/daily-zh', '/daily-fr', '/daily-es', '/daily-de']) await check('letter ' + path, SITE + path, {contains: 'id="letter"'});
 for (const path of ['/test', '/test-zh', '/test-french', '/test-zh-french', '/test-fr-english', '/test-es-german', '/test-de-spanish']) await check('level test ' + path, SITE + path, {contains: 'post-page test-page'});
 for (const path of ['/play-french', '/play-spanish', '/play-german', '/play-zh-french', '/play-zh-english', '/play-zh-spanish', '/play-zh-german']) await check('page of the game ' + path, SITE + path, {contains: 'class="play-page"'});
