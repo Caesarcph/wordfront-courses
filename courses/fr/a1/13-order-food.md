@@ -55,7 +55,7 @@ pain 是阳性，说 du pain；soupe 是阴性，说 de la soupe。
   <details><summary>Answer / 答案</summary>salade / une salade / salade sans fromage</details>
 - Fill the gap / 填空: Je voudrais ___ soupe. (une quantité, pas une portion)
   <details><summary>Answer / 答案</summary>de la</details>
-- Find the missing word / 补上缺的词: Entre deux tranches de pain, du ___ (fro…).
+- Find the missing word / 补上缺的词: Entre deux tranches de pain, du ___. (fro…)
   <details><summary>Answer / 答案</summary>fromage</details>
 - Say it, then write it / 先说再写: Politely order a salad without cheese. / 礼貌地点一份沙拉，不要奶酪。
   <details><summary>Answer / 答案</summary>Je voudrais une salade sans fromage, s’il vous plaît. / Une salade sans fromage, s’il vous plaît.</details>
