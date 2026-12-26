@@ -53,7 +53,7 @@ never 本身就表示否定，不要再加 don’t 或 doesn’t。说 I never d
 > I usually drink tea with breakfast. My brother always drinks coffee. We never have breakfast at a café.
 
 - What does the speaker usually drink with breakfast? / 说话者吃早饭时通常喝什么？
-  <details><summary>Answer / 答案</summary>tea</details>
+  <details><summary>Answer / 答案</summary>tea / the speaker drinks tea / the speaker usually drinks tea</details>
 - Fill the gap / 填空: My sister ___ early. (always / get up)
   <details><summary>Answer / 答案</summary>always gets up</details>
 - Find the missing word / 补上缺的词: I ___ drink coffee. (0% of the time: always / never)

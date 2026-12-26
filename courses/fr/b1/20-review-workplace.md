@@ -14,7 +14,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | Part | English | 中文 |
 |---|---|---|
 | Et si on | How about we | 要不我们 |
-| faisait réparer le four | had the oven repaired | 找人把烤箱修好 |
+| faisait réparer le four | have the oven repaired | 找人把烤箱修好 |
 | avant la formation | before the training course | 在培训之前 |
 
 ## Words / 词汇
@@ -38,9 +38,9 @@ Use on pourrait followed by an infinitive to make a gentle suggestion: “We cou
 
 **Pattern / 句型:** `Et si on` + `verb in the imperfect / 动词的未完成过去时形式` + `?`
 
-**Watch out / 注意:** Notice the different verb forms: say On pourrait changer la date. but Et si on changeait la date ? Don’t use the conditional after si in this suggestion pattern.
+**Watch out / 注意:** Compare “On pourrait changer la date” with “Et si on changeait la date ?” Notice the different verb forms. Don’t use the conditional after si in this suggestion pattern.
 
-注意两种句式中的动词形式不同：说 On pourrait changer la date.，但要说 Et si on changeait la date ?。在后一种句式中，si 后不用条件式。
+比较“On pourrait changer la date.”和“Et si on changeait la date ?”这两种说法，注意动词形式的区别。后一种句式中，si 后不用条件式。
 
 - **On pourrait avancer la réunion de jeudi à mercredi.**
   We could move the meeting forward from Thursday to Wednesday. / 我们可以把会议从星期四提前到星期三。
@@ -56,7 +56,7 @@ Use on pourrait followed by an infinitive to make a gentle suggestion: “We cou
 — D’abord, on mélange la farine et l’eau. Ensuite, la pâte est pétrie à la main.
 
 - What day do they suggest postponing the training course to? / 他们提议把培训推迟到星期几？
-  <details><summary>Answer / 答案</summary>jeudi / à jeudi</details>
+  <details><summary>Answer / 答案</summary>jeudi / à jeudi / pour jeudi</details>
 - Fill the gap / 填空: Et si on ___ la formation à la semaine prochaine ? (reporter)
   <details><summary>Answer / 答案</summary>reportait</details>
 - Find the missing word / 补上缺的词: On mélange la farine et l’eau, puis on pétrit la ___ à la main. (p…)
@@ -72,7 +72,7 @@ Use on pourrait followed by an infinitive to make a gentle suggestion: “We cou
 — Avec plaisir.
 
 - Who checks the file? / 谁负责检查材料？
-  <details><summary>Answer / 答案</summary>Paul / par Paul</details>
+  <details><summary>Answer / 答案</summary>Paul / par Paul / c’est Paul</details>
 - Fill the gap / 填空: On ___ demander un devis au plombier. (pouvoir au conditionnel présent)
   <details><summary>Answer / 答案</summary>pourrait</details>
 - Find the missing word / 补上缺的词: Pour connaître le prix avant de faire réparer le chauffage, on demande un ___ au plombier. (d…)

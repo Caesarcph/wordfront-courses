@@ -55,7 +55,7 @@ Use the relative pronouns qui, que or où to add information about a noun. Use q
 > Léa lisait un roman sur le quai quand elle a entendu un bruit. Son téléphone était tombé de son sac. Elle a retrouvé son téléphone sous un banc. Elle était soulagée de le retrouver.
 
 - What was Léa reading when she heard a noise? / 莱娅听到响声时正在读什么？
-  <details><summary>Answer / 答案</summary>un roman / roman</details>
+  <details><summary>Answer / 答案</summary>un roman / roman / le roman</details>
 - Fill the gap / 填空: Voici le roman ___ Léa lisait sur le quai.
   <details><summary>Answer / 答案</summary>que</details>
 - Find the missing word / 补上缺的词: Léa lisait sur le quai quand elle a entendu un ___ étrange. (b…)
@@ -68,7 +68,7 @@ Use the relative pronouns qui, que or où to add information about a noun. Use q
 > Ce film raconte l’histoire de deux sœurs qui voyagent en train. Elles ont raté leur correspondance à Lyon. Dans la dernière scène, elles arrivent enfin à Marseille. Elles sont soulagées de retrouver leur père sur le quai.
 
 - In which city did the sisters miss their connection? / 姐妹俩在哪座城市错过了换乘的火车？
-  <details><summary>Answer / 答案</summary>Lyon / à Lyon</details>
+  <details><summary>Answer / 答案</summary>Lyon / à Lyon / elles ont raté leur correspondance à Lyon</details>
 - Fill the gap / 填空: Le film raconte l’histoire de deux sœurs ___ voyagent en train.
   <details><summary>Answer / 答案</summary>qui</details>
 - Find the missing word / 补上缺的词: Leur premier train est arrivé en retard et elles ont raté leur ___ à Lyon. (c…)

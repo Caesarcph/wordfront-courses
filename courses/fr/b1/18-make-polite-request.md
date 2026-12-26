@@ -40,7 +40,7 @@ In formal situations, the present conditional makes a request more polite. To as
 
 **Watch out / 注意:** After J’aimerais savoir si, don’t invert the subject and verb or add est-ce que. Say J’aimerais savoir si vous avez une chambre disponible, not J’aimerais savoir si avez-vous une chambre disponible.
 
-在 J’aimerais savoir si 后面，不要把主语和动词倒装，也不要加 est-ce que。要说 J’aimerais savoir si vous avez une chambre disponible.，不能说 J’aimerais savoir si avez-vous une chambre disponible.。
+在 J’aimerais savoir si 后面，不要把主语和动词倒装，也不要加 est-ce que。要说“J’aimerais savoir si vous avez une chambre disponible”，不能说“J’aimerais savoir si avez-vous une chambre disponible”。
 
 - **Pourriez-vous m’aider à remplir ce formulaire, s’il vous plaît ?**
   Could you help me fill in this form, please? / 请问您能帮我填写这张表格吗？
@@ -55,7 +55,7 @@ In formal situations, the present conditional makes a request more polite. To as
 — Bien sûr. Je vous l’envoie cet après-midi.
 
 - When will the registration form be sent? / 对方会在什么时候发送报名表？
-  <details><summary>Answer / 答案</summary>cet après-midi</details>
+  <details><summary>Answer / 答案</summary>cet après-midi / dans l’après-midi / aujourd’hui dans l’après-midi</details>
 - Fill the gap / 填空: ___-vous vérifier mon dossier, s’il vous plaît ? (pouvoir au conditionnel présent)
   <details><summary>Answer / 答案</summary>Pourriez / pourriez</details>
 - Find the missing word / 补上缺的词: Pour demander une inscription, il faut remplir un ___ d’inscription. (f…)
@@ -75,6 +75,6 @@ In formal situations, the present conditional makes a request more polite. To as
 - Fill the gap / 填空: J’___ savoir si vous avez une chambre disponible ce soir. (aimer au conditionnel présent)
   <details><summary>Answer / 答案</summary>aimerais</details>
 - Find the missing word / 补上缺的词: Pourriez-vous ___ si le prix est correct ? (v…)
-  <details><summary>Answer / 答案</summary>vérifier</details>
+  <details><summary>Answer / 答案</summary>vérifier / voir</details>
 - Say it, then write it / 先说再写: Politely ask the hotel staff whether they have a room available for Saturday night. / 礼貌地向酒店工作人员询问星期六晚上是否有空房。
   <details><summary>Answer / 答案</summary>J’aimerais savoir si vous avez une chambre disponible pour samedi soir. / J’aimerais savoir s’il y a une chambre disponible pour samedi soir. / Pourriez-vous me dire si vous avez une chambre disponible pour samedi soir ?</details>

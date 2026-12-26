@@ -40,7 +40,7 @@ To give instructions, use the base form of the verb, like cut, add or put. You u
 
 **Watch out / 注意:** Do not put to before the verb in an instruction. Say First, cut the bread, not First, to cut the bread.
 
-祈使句中的动词前不加 to。要说 First, cut the bread.，不要说 First, to cut the bread.。
+祈使句中的动词前不加 to。要说“First, cut the bread.”，不要说“First, to cut the bread.”
 
 - **First, cut the tomatoes. Then put them in the salad.**
   First, cut the tomatoes. Then put them in the salad. / 首先，把西红柿切开。然后把它们放进沙拉里。
@@ -54,7 +54,7 @@ To give instructions, use the base form of the verb, like cut, add or put. You u
 > First, cut the bread. Then put the tomatoes on it. Finally, add the cheese.
 
 - What do you add last? / 最后要加入什么？
-  <details><summary>Answer / 答案</summary>the cheese / cheese</details>
+  <details><summary>Answer / 答案</summary>the cheese / cheese / add the cheese</details>
 - Fill the gap / 填空: First, ___ the tomatoes in half. (cut / to cut)
   <details><summary>Answer / 答案</summary>cut</details>
 - Find the missing word / 补上缺的词: For this salad, cut one red ___ in half. (t…)

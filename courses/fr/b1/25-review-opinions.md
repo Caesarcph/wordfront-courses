@@ -27,7 +27,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **la peinture** (pl. peintures) | /pɛ̃.tyʁ/ | the activity of creating pictures with paint | 绘画 | J’ai commencé à faire de la peinture l’année dernière.<br>I started painting last year.<br>我去年开始学画画。 |
 | **l’atelier** (pl. ateliers) | /a.tə.lje/ | a room where an artist works | 工作室；画室 | Si j’avais un atelier, je ferais de la peinture tous les jours.<br>If I had a studio, I would paint every day.<br>如果我有一间画室，我就会每天画画。 |
 | **réfléchir** | /ʁe.fle.ʃiʁ/ | to think something over | 思考；仔细考虑 | Je préfère réfléchir un peu avant de répondre.<br>I’d rather think it over a bit before answering.<br>我想先考虑一下再回答。 |
-| **à ta place** | /a ta plas/ | if I were you | 换作是你；如果我是你 | À ta place, je lui laisserais un message.<br>If I were you, I’d leave him a message.<br>如果我是你，我会给他留个言。 |
+| **à ta place** | /a ta plas/ | if I were you | 如果我是你；站在你的立场上 | À ta place, je lui laisserais un message.<br>If I were you, I’d leave him a message.<br>如果我是你，我会给他留个言。 |
 
 ## Grammar / 语法
 
@@ -76,7 +76,7 @@ Use si with the imperfect to imagine a situation different from reality, then us
 
 - What does Nina advise Paul to ask about? / 妮娜建议保罗询问什么？
   <details><summary>Answer / 答案</summary>les horaires / horaires / les horaires de l’atelier</details>
-- Fill the gap / 填空: Je ne pense pas que cet atelier ___ gratuit. (être)
+- Fill the gap / 填空: Je ne pense pas que cet atelier ___ gratuit. (être au subjonctif présent)
   <details><summary>Answer / 答案</summary>soit</details>
 - Find the missing word / 补上缺的词: L’atelier de peinture est ___ : il ne coûte rien. (gr…)
   <details><summary>Answer / 答案</summary>gratuit</details>

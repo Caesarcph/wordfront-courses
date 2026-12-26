@@ -108,7 +108,7 @@ Anna Berger
 - Fill the gap / 填空: Ich schreibe ___, weil ich eine Frage zu Ihrem Kurs habe. (Sie, Dativ)
   <details><summary>Answer / 答案</summary>Ihnen</details>
 - Find the missing word / 补上缺的词: Könnten Sie mir bitte weitere ___ zu Ihrem Kurs schicken? (Infor…)
-  <details><summary>Answer / 答案</summary>Informationen</details>
+  <details><summary>Answer / 答案</summary>Informationen / Informationsmaterialien</details>
 - Say it, then write it / 先说再写: Write a short formal email to a language school. Explain that you want to learn German and ask how much the course costs. Include a salutation, a closing and your name. / 给一所语言学校写一封简短的正式邮件。说明你想学德语，并询问课程的价格。请写上称呼、结束语和姓名。
   <details><summary>Answer / 答案</summary>Sehr geehrte Damen und Herren,
 
@@ -132,7 +132,7 @@ Mit freundlichen Grüßen
 Max Winter
 
 - What day would Max Winter like to move his appointment to? / 马克斯·温特想把预约改到星期几？
-  <details><summary>Answer / 答案</summary>Freitag / auf Freitag</details>
+  <details><summary>Answer / 答案</summary>Freitag / auf Freitag / für Freitag</details>
 - Fill the gap / 填空: Sehr ___ Damen und Herren, ich schreibe Ihnen, weil ich meinen Termin verschieben möchte. (geehrt)
   <details><summary>Answer / 答案</summary>geehrte</details>
 - Find the missing word / 补上缺的词: Bitte schreiben Sie die Nummer Ihrer Rechnung in den ___ Ihrer E-Mail. (Betr…)

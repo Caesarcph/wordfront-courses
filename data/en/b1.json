@@ -112,7 +112,7 @@
      "ipa": "/hɪr/",
      "gloss": {
       "zh-CN": "听见",
-      "en": "to get a sound through your ears",
+      "en": "to notice a sound with your ears",
       "fr": "entendre",
       "es": "oír",
       "de": "hören"
@@ -396,7 +396,14 @@
       "wallet",
       "my wallet",
       "the wallet",
-      "a wallet"
+      "a wallet",
+      "the speaker’s wallet",
+      "the narrator’s wallet",
+      "their wallet",
+      "she picked up my wallet",
+      "she picked up a wallet",
+      "she picked up the wallet",
+      "she picked up my wallet and gave it to me"
      ],
      "grammar": {
       "stem": "I ___ walking to the station when a woman shouted my name. (was / were)",
@@ -437,7 +444,12 @@
      "answers": [
       "horse",
       "a horse",
-      "the horse"
+      "the horse",
+      "they saw a horse",
+      "we saw a horse",
+      "a horse on our street",
+      "they saw a horse in the street",
+      "we saw a horse on our street"
      ],
      "grammar": {
       "stem": "We were having dinner when we suddenly ___ a loud noise outside. (heard / hearing)",
@@ -642,7 +654,7 @@
      "gender": null,
      "ipa": "/sɚˈpraɪzd/",
      "gloss": {
-      "zh-CN": "惊讶的；意外的",
+      "zh-CN": "感到惊讶的；感到意外的",
       "en": "feeling that something happened that you did not expect",
       "fr": "surpris",
       "es": "sorprendido",
@@ -891,7 +903,16 @@
      "answers": [
       "worried",
       "felt worried",
-      "I felt worried"
+      "I felt worried",
+      "they felt worried",
+      "he felt worried",
+      "she felt worried",
+      "the speaker felt worried",
+      "I was worried",
+      "they were worried",
+      "the speaker was worried",
+      "concerned",
+      "anxious"
      ],
      "grammar": {
       "stem": "I felt ___ because my sister didn’t answer her phone. (worried / worrying)",
@@ -932,7 +953,12 @@
      "answers": [
       "my best friend",
       "best friend",
-      "the speaker’s best friend"
+      "the speaker’s best friend",
+      "their best friend",
+      "his best friend",
+      "her best friend",
+      "they were surprised to see their best friend",
+      "the speaker was surprised to see their best friend"
      ],
      "grammar": {
       "stem": "The news about the party was ___ to everyone. (surprised / surprising)",
@@ -1045,7 +1071,7 @@
      "ipa": "/ˈdʒɝni/",
      "gloss": {
       "zh-CN": "旅程",
-      "en": "the time you spend traveling from one place to another",
+      "en": "a trip from one place to another",
       "fr": "trajet",
       "es": "viaje",
       "de": "Reise"
@@ -1345,7 +1371,14 @@
       "60 minutes",
       "for 60 minutes",
       "sixty minutes",
-      "for sixty minutes"
+      "for sixty minutes",
+      "we waited an hour for the next train",
+      "they waited an hour",
+      "they waited for an hour",
+      "they waited an hour for the next train",
+      "they waited one hour",
+      "they waited 1 hour",
+      "1 hr"
      ],
      "grammar": {
       "stem": "Our train ___ already left when we reached the station. (past perfect of leave)",
@@ -1361,7 +1394,7 @@
      },
      "writing": {
       "cue": {
-       "zh-CN": "说你们到达公交车站时，公交车已经开走了。",
+       "zh-CN": "请用过去完成时和 already 表达这句话：“我和朋友到达公交车站时，公交车已经开走了。”",
        "en": "Say that the bus left before you and your friend reached the bus stop. Use the past perfect and already.",
        "fr": "Dites que le bus était déjà parti quand votre ami et vous êtes arrivés à l’arrêt. Utilisez le plus-que-parfait anglais et l’adverbe qui signifie « déjà ».",
        "es": "Di que el autobús ya había salido cuando tu amigo y tú llegasteis a la parada. Usa el pasado perfecto y el adverbio que significa «ya».",
@@ -1386,7 +1419,16 @@
      "answers": [
       "the station",
       "to the station",
-      "station"
+      "station",
+      "to the bus station",
+      "the bus station",
+      "bus station",
+      "he had taken it to the station",
+      "the driver had taken it to the station",
+      "the driver had taken the jacket to the station",
+      "the driver had already taken my jacket to the station",
+      "he had taken the jacket to the station",
+      "they had taken the jacket to the station"
      ],
      "grammar": {
       "stem": "The driver had already ___ my jacket to the station when I called. (take)",
@@ -1420,7 +1462,7 @@
    "id": "summarize_story",
    "position": 4,
    "title": {
-    "zh-CN": "讲一部电影或一本书",
+    "zh-CN": "概述一部电影或一本书的情节",
     "en": "Tell the story of a film or book",
     "fr": "Résumer un film ou un livre",
     "es": "Resumir una película o un libro",
@@ -1545,7 +1587,7 @@
       "text": "My favorite character is a shy artist who lives on a boat.",
       "focus": "character",
       "meaning": {
-       "zh-CN": "我最喜欢的角色是一位住在船上的害羞的艺术家。",
+       "zh-CN": "我最喜欢的角色是个住在船上、性格腼腆的艺术家。",
        "fr": "Mon personnage préféré est un artiste timide qui vit sur un bateau.",
        "es": "Mi personaje favorito es un artista tímido que vive en un barco.",
        "de": "Meine Lieblingsfigur ist ein schüchterner Künstler, der auf einem Boot lebt.",
@@ -1837,7 +1879,10 @@
      },
      "answers": [
       "Canada",
-      "in Canada"
+      "in Canada",
+      "she lives in Canada",
+      "her sister lives in Canada",
+      "the nurse’s sister lives in Canada"
      ],
      "grammar": {
       "stem": "The movie is about a nurse ___ discovers a family secret. (who / which)",
@@ -1877,7 +1922,16 @@
      },
      "answers": [
       "a cooking school",
-      "cooking school"
+      "cooking school",
+      "cooking",
+      "a culinary school",
+      "culinary school",
+      "a cookery school",
+      "cookery school",
+      "he opens a cooking school",
+      "he opens a cooking school there",
+      "the cook opens a cooking school",
+      "in the end he opens a cooking school there"
      ],
      "grammar": {
       "stem": "The cook goes back to the town ___ he was born. (where / which)",
@@ -1994,7 +2048,7 @@
      "ipa": "/hɪr/",
      "gloss": {
       "zh-CN": "听见",
-      "en": "to get a sound through your ears",
+      "en": "to notice a sound with your ears",
       "fr": "entendre",
       "es": "oír",
       "de": "hören"
@@ -2332,7 +2386,15 @@
      },
      "answers": [
       "a book",
-      "book"
+      "book",
+      "the book",
+      "reading a book",
+      "I was reading a book",
+      "I was reading a book on the train",
+      "they were reading a book",
+      "the speaker was reading a book",
+      "he was reading a book",
+      "she was reading a book"
      ],
      "grammar": {
       "stem": "I ___ reading a book when the train stopped. (was / were)",
@@ -2373,7 +2435,13 @@
      "answers": [
       "his daughter",
       "the driver’s daughter",
-      "the bus driver’s daughter"
+      "the bus driver’s daughter",
+      "daughter",
+      "the daughter",
+      "his daughter shouted",
+      "the driver’s daughter shouted",
+      "the bus driver’s daughter shouted",
+      "it was his daughter"
      ],
      "grammar": {
       "stem": "The driver was ___ the suitcase when he heard his daughter shout. (opening / opened)",
@@ -2783,7 +2851,14 @@
      "answers": [
       "near the park",
       "the park",
-      "park"
+      "park",
+      "by the park",
+      "close to the park",
+      "near a park",
+      "a café near the park",
+      "a cafe near the park",
+      "my dream is to open my own café near the park",
+      "my dream is to open my own cafe near the park"
      ],
      "grammar": {
       "stem": "I would ___ to open my own café. (like / likes)",
@@ -2823,7 +2898,11 @@
      },
      "answers": [
       "July",
-      "in July"
+      "in July",
+      "I hope to go in July",
+      "they hope to go in July",
+      "the speaker hopes to go in July",
+      "the speaker hopes to go to Japan in July"
      ],
      "grammar": {
       "stem": "I hope ___ climb a mountain with my brother. (to / for)",
@@ -2982,7 +3061,7 @@
       "text": "My sister no longer works at the hospital.",
       "focus": "no longer",
       "meaning": {
-       "zh-CN": "我姐姐不再在那家医院工作了。",
+       "zh-CN": "我姐姐已经不在那家医院工作了。",
        "fr": "Ma sœur ne travaille plus à l’hôpital.",
        "es": "Mi hermana ya no trabaja en el hospital.",
        "de": "Meine Schwester arbeitet nicht mehr im Krankenhaus.",
@@ -3122,7 +3201,7 @@
       "text": "My morning routine is different now because I start work later.",
       "focus": "routine",
       "meaning": {
-       "zh-CN": "我现在早上的日常安排不一样了，因为我上班的时间晚了。",
+       "zh-CN": "我现在上班时间推迟了，早上的安排也跟着变了。",
        "fr": "Ma routine du matin est différente maintenant parce que je commence à travailler plus tard.",
        "es": "Mi rutina de la mañana es diferente ahora porque empiezo a trabajar más tarde.",
        "de": "Mein Morgenablauf ist jetzt anders, weil ich später mit der Arbeit anfange.",
@@ -3185,7 +3264,7 @@
       "es": "sujeto",
       "de": "Subjekt"
      },
-     "not … anymore / no longer"
+     "don’t/doesn’t … anymore / no longer …"
     ],
     "rule": {
      "zh-CN": "用 used to 加动词原形表示过去经常做的事或过去的状态，而现在已经不同了。要表示“不再”，可以用否定句，在句末加 anymore。也可以用 no longer，它通常放在主要动词之前、be 动词之后。",
@@ -3284,7 +3363,12 @@
      "answers": [
       "the park",
       "park",
-      "to the park"
+      "to the park",
+      "I walk to the park",
+      "after breakfast I walk to the park",
+      "they walk to the park",
+      "the speaker walks to the park",
+      "walk to the park"
      ],
      "grammar": {
       "stem": "I ___ to take the train to work, but now I work from home. (use / used)",
@@ -3329,7 +3413,17 @@
       "a big supermarket",
       "big supermarket",
       "a supermarket",
-      "supermarket"
+      "supermarket",
+      "the supermarket",
+      "the big supermarket",
+      "a large supermarket",
+      "large supermarket",
+      "there’s a big supermarket",
+      "there is a big supermarket",
+      "there’s a big supermarket on the corner",
+      "now there’s a big supermarket on the corner",
+      "there is a big supermarket on the corner",
+      "now there is a big supermarket on the corner"
      ],
      "grammar": {
       "stem": "Our neighborhood is ___ longer quiet. (no / not)",
@@ -3665,11 +3759,11 @@
      }
     ],
     "rule": {
-     "zh-CN": "转述别人说的话时，用 said，后面的 that 可以省略。转述能用“是”或“否”回答的问题时，用 asked if。根据说话人和听话人调整代词，通常还要把时态往过去移一步：am 或 is 变成 was，are 变成 were，can 变成 could。",
-     "en": "Use said to report what someone said, with or without that. Use asked if to report a yes or no question. Change the pronouns to fit the people you’re talking about, and usually move the verb one step back: am or is becomes was, are becomes were, and can becomes could.",
-     "fr": "Pour rapporter ce que quelqu’un a dit, utilisez said, avec ou sans that. Pour rapporter une question à laquelle on peut répondre par oui ou par non, utilisez asked if. Adaptez les pronoms aux personnes dont vous parlez et décalez généralement le verbe d’un temps vers le passé : am ou is devient was, are devient were et can devient could.",
-     "es": "Usa said, con o sin that, para contar lo que alguien dijo. Usa asked if para contar lo que alguien preguntó cuando la respuesta podía ser sí o no. Adapta los pronombres a las personas de las que hablas y, por lo general, lleva el verbo un tiempo hacia el pasado: am o is pasa a was, are pasa a were y can pasa a could.",
-     "de": "Mit said gibst du wieder, was jemand gesagt hat, mit oder ohne that. Mit asked if gibst du eine Frage wieder, die man mit Ja oder Nein beantworten kann. Passe die Pronomen an die Personen an, von denen du sprichst, und setze das Verb meist eine Zeitstufe zurück: Aus am oder is wird was, aus are wird were und aus can wird could."
+     "zh-CN": "转述别人说的话时，用 said，后面的 that 可以省略。转述能用“是”或“否”回答的问题时，用 asked if。根据说话人和听话人调整代词，通常还要把时态往过去移一步：am、is、are 根据转述后的主语变成 was 或 were，can 变成 could。",
+     "en": "Use said to report what someone said, with or without that. Use asked if to report a yes or no question. Change the pronouns to fit the people you’re talking about, and usually move the verb one step back: am, is and are become was or were to agree with the new subject, and can becomes could.",
+     "fr": "Pour rapporter ce que quelqu’un a dit, utilisez said, avec ou sans that. Pour rapporter une question à laquelle on peut répondre par oui ou par non, utilisez asked if. Adaptez les pronoms aux personnes dont vous parlez et décalez généralement le verbe d’un temps vers le passé : am, is et are deviennent was ou were selon le nouveau sujet, et can devient could.",
+     "es": "Usa said, con o sin that, para contar lo que alguien dijo. Usa asked if para contar lo que alguien preguntó cuando la respuesta podía ser sí o no. Adapta los pronombres a las personas de las que hablas y, por lo general, lleva el verbo un tiempo hacia el pasado: am, is y are pasan a was o were según el nuevo sujeto, y can pasa a could.",
+     "de": "Mit said gibst du wieder, was jemand gesagt hat, mit oder ohne that. Mit asked if gibst du eine Frage wieder, die man mit Ja oder Nein beantworten kann. Passe die Pronomen an die Personen an, von denen du sprichst, und setze das Verb meist eine Zeitstufe zurück: Aus am, is und are wird je nach neuem Subjekt was oder were, aus can wird could."
     },
     "table": {
      "columns": [
@@ -3754,7 +3848,13 @@
      },
      "answers": [
       "Thursday",
-      "on Thursday"
+      "on Thursday",
+      "Thursday instead",
+      "on Thursday instead",
+      "come on Thursday",
+      "come on Thursday instead",
+      "if I could come on Thursday instead",
+      "she asked if I could come on Thursday instead"
      ],
      "grammar": {
       "stem": "The nurse said the doctor ___ busy on Tuesday. (be, past simple)",
@@ -3803,7 +3903,15 @@
       "at the cafe near the bridge",
       "the cafe",
       "at the cafe",
-      "cafe"
+      "cafe",
+      "café near the bridge",
+      "cafe near the bridge",
+      "a café near the bridge",
+      "a cafe near the bridge",
+      "at a café near the bridge",
+      "at a cafe near the bridge",
+      "meet him at the café near the bridge",
+      "meet him at the cafe near the bridge"
      ],
      "grammar": {
       "stem": "Leo asked ___ I could meet him at the café. (if / that)",
@@ -4211,7 +4319,12 @@
      },
      "answers": [
       "Monday",
-      "on Monday"
+      "on Monday",
+      "I start on Monday",
+      "she starts on Monday",
+      "Mia starts on Monday",
+      "she starts work on Monday",
+      "Mia starts work on Monday"
      ],
      "grammar": {
       "stem": "___ wonderful! (What / How)",
@@ -4251,7 +4364,13 @@
       "de": "Welches Land wollten Sam und seine Familie besuchen?"
      },
      "answers": [
-      "Japan"
+      "Japan",
+      "to Japan",
+      "visit Japan",
+      "they planned to visit Japan",
+      "they planned to go to Japan",
+      "they were going to Japan",
+      "a trip to Japan"
      ],
      "grammar": {
       "stem": "___ a shame! (What / How)",
@@ -4461,7 +4580,7 @@
       "text": "My sister no longer works at the hospital.",
       "focus": "no longer",
       "meaning": {
-       "zh-CN": "我姐姐不再在那家医院工作了。",
+       "zh-CN": "我姐姐已经不在那家医院工作了。",
        "fr": "Ma sœur ne travaille plus à l’hôpital.",
        "es": "Mi hermana ya no trabaja en el hospital.",
        "de": "Meine Schwester arbeitet nicht mehr im Krankenhaus.",
@@ -4609,11 +4728,11 @@
      }
     ],
     "rule": {
-     "zh-CN": "转述别人说的话时，用 said，后面的 that 可以省略。转述能用“是”或“否”回答的问题时，用 asked if。根据说话人和听话人调整代词，通常还要把时态往过去移一步：am 或 is 变成 was，are 变成 were，can 变成 could。",
-     "en": "Use said to report what someone said, with or without that. Use asked if to report a yes or no question. Change the pronouns to fit the people you’re talking about, and usually move the verb one step back: am or is becomes was, are becomes were, and can becomes could.",
-     "fr": "Pour rapporter ce que quelqu’un a dit, utilisez said, avec ou sans that. Pour rapporter une question à laquelle on peut répondre par oui ou par non, utilisez asked if. Adaptez les pronoms aux personnes dont vous parlez et décalez généralement le verbe d’un temps vers le passé : am ou is devient was, are devient were et can devient could.",
-     "es": "Usa said, con o sin that, para contar lo que alguien dijo. Usa asked if para contar lo que alguien preguntó cuando la respuesta podía ser sí o no. Adapta los pronombres a las personas de las que hablas y, por lo general, lleva el verbo un tiempo hacia el pasado: am o is pasa a was, are pasa a were y can pasa a could.",
-     "de": "Mit said gibst du wieder, was jemand gesagt hat, mit oder ohne that. Mit asked if gibst du eine Frage wieder, die man mit Ja oder Nein beantworten kann. Passe die Pronomen an die Personen an, von denen du sprichst, und setze das Verb meist eine Zeitstufe zurück: Aus am oder is wird was, aus are wird were und aus can wird could."
+     "zh-CN": "转述别人说的话时，用 said，后面的 that 可以省略。转述能用“是”或“否”回答的问题时，用 asked if。根据说话人和听话人调整代词，通常还要把时态往过去移一步：am、is、are 根据转述后的主语变成 was 或 were，can 变成 could。",
+     "en": "Use said to report what someone said, with or without that. Use asked if to report a yes or no question. Change the pronouns to fit the people you’re talking about, and usually move the verb one step back: am, is and are become was or were to agree with the new subject, and can becomes could.",
+     "fr": "Pour rapporter ce que quelqu’un a dit, utilisez said, avec ou sans that. Pour rapporter une question à laquelle on peut répondre par oui ou par non, utilisez asked if. Adaptez les pronoms aux personnes dont vous parlez et décalez généralement le verbe d’un temps vers le passé : am, is et are deviennent was ou were selon le nouveau sujet, et can devient could.",
+     "es": "Usa said, con o sin that, para contar lo que alguien dijo. Usa asked if para contar lo que alguien preguntó cuando la respuesta podía ser sí o no. Adapta los pronombres a las personas de las que hablas y, por lo general, lleva el verbo un tiempo hacia el pasado: am, is y are pasan a was o were según el nuevo sujeto, y can pasa a could.",
+     "de": "Mit said gibst du wieder, was jemand gesagt hat, mit oder ohne that. Mit asked if gibst du eine Frage wieder, die man mit Ja oder Nein beantworten kann. Passe die Pronomen an die Personen an, von denen du sprichst, und setze das Verb meist eine Zeitstufe zurück: Aus am, is und are wird je nach neuem Subjekt was oder were, aus can wird could."
     },
     "table": {
      "columns": [
@@ -4701,7 +4820,15 @@
       "train",
       "the train",
       "on the train",
-      "by taking the train"
+      "by taking the train",
+      "he used to commute by train",
+      "Ben used to commute to work by train",
+      "he used to commute to work by train",
+      "he took the train",
+      "he used to take the train",
+      "he went to work by train",
+      "he used to go to work by train",
+      "he commuted by train"
      ],
      "grammar": {
       "stem": "Ben said he ___ a new job near his house. (had / have)",
@@ -4748,7 +4875,12 @@
       "autumn",
       "the autumn",
       "in autumn",
-      "in the autumn"
+      "in the autumn",
+      "he hopes to come in the fall",
+      "Leo hopes to come in the fall",
+      "he hopes to visit in the fall",
+      "he hopes to come in autumn",
+      "he hopes to visit in autumn"
      ],
      "grammar": {
       "stem": "Leo asked ___ I could cancel his hotel reservation. (if / that)",
@@ -5193,10 +5325,15 @@
      },
      "answers": [
       "Saturday",
-      "on Saturday"
+      "on Saturday",
+      "I bought this lamp here on Saturday",
+      "I bought it on Saturday",
+      "they bought it on Saturday",
+      "the customer bought the lamp on Saturday",
+      "they bought the lamp on Saturday"
      ],
      "grammar": {
-      "stem": "This lamp is faulty. I can’t ___. (turn on / it)",
+      "stem": "This lamp is faulty. I can’t ___. (use “turn on” with “it”)",
       "answers": [
        "turn it on"
       ]
@@ -5233,10 +5370,16 @@
      },
      "answers": [
       "chairs",
-      "the chairs"
+      "the chairs",
+      "the uncomfortable chairs",
+      "uncomfortable chairs",
+      "the chairs in the room",
+      "the chairs in the hotel room",
+      "replace the chairs",
+      "the guest asked the hotel to replace the chairs"
      ],
      "grammar": {
-      "stem": "The woman at the front desk left a message. Could you ___? (call back / her)",
+      "stem": "The woman at the front desk left a message. Could you ___? (use “call back” with “her”)",
       "answers": [
        "call her back"
       ]
@@ -5644,7 +5787,17 @@
      },
      "answers": [
       "bus",
-      "a bus"
+      "a bus",
+      "the bus",
+      "by bus",
+      "take a bus",
+      "take the bus",
+      "a bus to my hotel",
+      "they’ll take a bus",
+      "they will take a bus",
+      "they will take the bus",
+      "I’ll take a bus to my hotel",
+      "I will take a bus to my hotel"
      ],
      "grammar": {
       "stem": "If my flight ___ late, I’ll miss the last train. (arrive)",
@@ -5683,12 +5836,20 @@
       "de": "Wann bringt die Fluggesellschaft den Koffer zum Hotel, wenn er heute ankommt?"
      },
      "answers": [
-      "tonight"
+      "tonight",
+      "this evening",
+      "later tonight",
+      "they’ll deliver it tonight",
+      "they will deliver it tonight",
+      "they’ll deliver it to my hotel tonight",
+      "they will deliver it to my hotel tonight",
+      "the airline will deliver it tonight"
      ],
      "grammar": {
       "stem": "If your luggage arrives today, we ___ it to your hotel tonight. (deliver; use will)",
       "answers": [
-       "will deliver"
+       "will deliver",
+       "’ll deliver"
       ]
      },
      "vocabulary": {
@@ -6124,7 +6285,15 @@
       "de": "In welcher Sprache möchte die Person den Kunden helfen?"
      },
      "answers": [
-      "French"
+      "French",
+      "in French",
+      "my French",
+      "their French",
+      "use my French",
+      "the French language",
+      "they want to use French",
+      "the person wants to use French",
+      "I can use my French to help customers"
      ],
      "grammar": {
       "stem": "I’m good at ___ problems with reservations. (solve)",
@@ -6156,7 +6325,7 @@
      "text": "Mia: Why would you like to work at our bakery?\nBen: I love making bread, and I’d like to join your team. I’m used to getting up early, so I’ll be able to start work at five in the morning.",
      "audio": "audio/en/b1.en.job_interview.check.transfer.mp3",
      "question": {
-      "zh-CN": "本早上几点能开始工作？",
+      "zh-CN": "本说他早上几点就能开始工作？",
       "en": "What time will Ben be able to start work in the morning?",
       "fr": "À quelle heure Ben pourra-t-il commencer à travailler le matin ?",
       "es": "¿A qué hora podrá Ben empezar a trabajar por la mañana?",
@@ -6180,7 +6349,23 @@
       "at 5 am",
       "at 5 a.m.",
       "at 5:00 am",
-      "at 5:00 a.m."
+      "at 5:00 a.m.",
+      "five o’clock",
+      "at five o’clock",
+      "5 o’clock",
+      "at 5 o’clock",
+      "5 in the morning",
+      "at 5 in the morning",
+      "five o’clock in the morning",
+      "at five o’clock in the morning",
+      "he can start at five",
+      "he can start work at five",
+      "he can start work at five in the morning",
+      "I’ll be able to start work at five in the morning",
+      "I will be able to start work at five in the morning",
+      "he’ll be able to start work at five",
+      "he will be able to start work at five",
+      "Ben will be able to start work at five"
      ],
      "grammar": {
       "stem": "I’m used to ___ up early. (get)",
@@ -6499,7 +6684,7 @@
     ],
     "rule": {
      "zh-CN": "用 should 或 ought to 提出建议，两者意思相近。用 had better 提出更强烈的建议，表示不听从可能会有不好的后果。口语中常把 had 缩写为 ’d，例如 you’d better。",
-     "en": "Use should or ought to to give advice; they mean about the same thing. Use had better for stronger advice when something bad might happen if you don’t follow it. In speech, we often shorten had to ’d, as in you’d better.",
+     "en": "You can give advice with should or ought to. They mean about the same thing. Use had better for stronger advice when something bad might happen if you don’t follow it. In speech, we often shorten had to ’d, as in you’d better.",
      "fr": "Utilisez should ou ought to pour donner un conseil : les deux expressions ont à peu près le même sens. Utilisez had better pour donner un conseil plus ferme quand on risque d’avoir un problème si on ne le suit pas. À l’oral, on abrège souvent had en ’d, comme dans you’d better.",
      "es": "Usa should u ought to para dar consejos; significan casi lo mismo. Usa had better para dar un consejo más firme cuando puede pasar algo malo si no se sigue. Al hablar, solemos abreviar had como ’d, por ejemplo en you’d better.",
      "de": "Mit should oder ought to gibst du einen Rat. Beide bedeuten ungefähr dasselbe, während had better einen dringenderen Rat ausdrückt, wenn sonst etwas schiefgehen könnte. Beim Sprechen wird had oft zu ’d verkürzt, wie in you’d better."
@@ -6582,7 +6767,13 @@
       "de": "Wann soll man laut dem Arzt das Medikament einnehmen?"
      },
      "answers": [
-      "after dinner"
+      "after dinner",
+      "after supper",
+      "after the evening meal",
+      "take it after dinner",
+      "you should take it after dinner",
+      "I should take it after dinner",
+      "the patient should take it after dinner"
      ],
      "grammar": {
       "stem": "You ought ___ call the doctor if you get a fever.",
@@ -6624,7 +6815,17 @@
       "take the bus",
       "the bus",
       "bus",
-      "by bus"
+      "by bus",
+      "taking the bus",
+      "take a bus",
+      "taking a bus",
+      "on the bus",
+      "go by bus",
+      "going by bus",
+      "take the bus tomorrow",
+      "you’d better take the bus tomorrow",
+      "you had better take the bus tomorrow",
+      "she suggests taking the bus"
      ],
      "grammar": {
       "stem": "You’d better ___ the bus tomorrow. (take / to take / taking)",
@@ -7070,7 +7271,13 @@
       "a refund",
       "refund",
       "her money back",
-      "the money back"
+      "the money back",
+      "money back",
+      "for a refund",
+      "she asked for a refund",
+      "she asked for her money back",
+      "the customer asked for a refund",
+      "she wanted a refund"
      ],
      "grammar": {
       "stem": "If a customer ___ for a refund, I’ll ask for the receipt. (asks / will ask)",
@@ -7111,7 +7318,11 @@
      },
      "answers": [
       "Thursday",
-      "on Thursday"
+      "on Thursday",
+      "they’ll call the airline on Thursday",
+      "they will call the airline on Thursday",
+      "I’ll call the airline on Thursday",
+      "the speaker will call the airline on Thursday"
      ],
      "grammar": {
       "stem": "If my ankle still ___ on Thursday, I’ll rebook my flight. (hurts / will hurt)",
@@ -7271,7 +7482,7 @@
       "text": "How much will it cost to repair the shower?",
       "focus": "repair",
       "meaning": {
-       "zh-CN": "修理淋浴要多少钱？",
+       "zh-CN": "修淋浴设备要多少钱？",
        "fr": "Combien coûtera la réparation de la douche ?",
        "es": "¿Cuánto costará reparar la ducha?",
        "de": "Wie viel wird es kosten, die Dusche zu reparieren?",
@@ -7524,7 +7735,7 @@
      {
       "text": "Could I have the shower repaired tomorrow morning?",
       "meaning": {
-       "zh-CN": "我可以请人明天上午来修淋浴吗？",
+       "zh-CN": "可以请人明天上午来修淋浴设备吗？",
        "fr": "Est-ce que je pourrais faire réparer la douche demain matin ?",
        "es": "¿Podrían venir a repararme la ducha mañana por la mañana?",
        "de": "Könnte ich die Dusche morgen früh reparieren lassen?",
@@ -7560,7 +7771,12 @@
      },
      "answers": [
       "Thursday",
-      "on Thursday"
+      "on Thursday",
+      "they’re having it repaired on Thursday",
+      "they are having it repaired on Thursday",
+      "they’re having the water heater repaired on Thursday",
+      "we’re having the water heater repaired on Thursday",
+      "we are having the water heater repaired on Thursday"
      ],
      "grammar": {
       "stem": "We’re having the water heater ___ on Thursday. (repair)",
@@ -7602,7 +7818,14 @@
       "$60",
       "60 dollars",
       "sixty dollars",
-      "60"
+      "60",
+      "sixty",
+      "it would cost $60",
+      "it would cost 60 dollars",
+      "it would cost sixty dollars",
+      "a new faucet would cost $60",
+      "a new faucet would cost sixty dollars",
+      "she said a new faucet would cost $60"
      ],
      "grammar": {
       "stem": "I had the kitchen faucet ___ yesterday. (replace)",
@@ -7971,7 +8194,13 @@
      "answers": [
       "library",
       "the library",
-      "in the library"
+      "in the library",
+      "at the library",
+      "meet in the library",
+      "in the library instead",
+      "we could meet in the library instead",
+      "she suggests meeting in the library",
+      "the team could meet in the library"
      ],
      "grammar": {
       "stem": "We could ___ the meeting until tomorrow. (postpone / to postpone)",
@@ -8015,7 +8244,26 @@
       "at Anna’s apartment",
       "Anna’s apartment",
       "at her apartment",
-      "her apartment"
+      "her apartment",
+      "in her apartment",
+      "in Anna’s apartment",
+      "in my apartment",
+      "at her place",
+      "at Anna’s place",
+      "at my place",
+      "at her flat",
+      "at Anna’s flat",
+      "her flat",
+      "Anna’s flat",
+      "at my flat",
+      "her place",
+      "Anna’s place",
+      "at my apartment on Saturday",
+      "my flat",
+      "my place",
+      "in my flat",
+      "in her flat",
+      "in Anna’s flat"
      ],
      "grammar": {
       "stem": "How about ___ our friends to dinner? (invite)",
@@ -8395,7 +8643,13 @@
      "answers": [
       "Thursday",
       "on Thursday",
-      "The deadline is Thursday."
+      "The deadline is Thursday.",
+      "the deadline is on Thursday",
+      "it’s Thursday",
+      "it is Thursday",
+      "it’s on Thursday",
+      "it is on Thursday",
+      "by Thursday"
      ],
      "grammar": {
       "stem": "Would you mind ___ me the form by email? (send)",
@@ -8436,7 +8690,13 @@
      },
      "answers": [
       "Saturday",
-      "on Saturday"
+      "on Saturday",
+      "change rooms on Saturday",
+      "you’ll have to change rooms on Saturday",
+      "you will have to change rooms on Saturday",
+      "the guest will have to change rooms on Saturday",
+      "they’ll have to change rooms on Saturday",
+      "they have to change rooms on Saturday"
      ],
      "grammar": {
       "stem": "I was ___ if you could extend my stay by one night. (wonder)",
@@ -8471,7 +8731,7 @@
    "id": "explain_process",
    "position": 19,
    "title": {
-    "zh-CN": "解释怎么做或怎么运作",
+    "zh-CN": "说明操作步骤或工作原理",
     "en": "Explain how something works",
     "fr": "Expliquer comment ça marche",
     "es": "Explicar cómo funciona algo",
@@ -8872,7 +9132,17 @@
       "twenty minutes",
       "for twenty minutes",
       "20 minutes",
-      "for 20 minutes"
+      "for 20 minutes",
+      "20 min",
+      "20 mins",
+      "for 20 min",
+      "for 20 mins",
+      "it is baked for twenty minutes",
+      "it’s baked for twenty minutes",
+      "it is baked for 20 minutes",
+      "the dough is baked for twenty minutes",
+      "the dough is baked for 20 minutes",
+      "then it is baked for twenty minutes"
      ],
      "grammar": {
       "stem": "At our bakery, the flour ___ with water every morning. (mix, present passive)",
@@ -8912,7 +9182,18 @@
      },
      "answers": [
       "at my sister’s house",
-      "my sister’s house"
+      "my sister’s house",
+      "at the speaker’s sister’s house",
+      "the speaker’s sister’s house",
+      "at their sister’s house",
+      "at his sister’s house",
+      "at her sister’s house",
+      "at my sister’s",
+      "at my sister’s place",
+      "in my sister’s house",
+      "the sandwiches were made at my sister’s house",
+      "they were made at my sister’s house",
+      "they were made at their sister’s house"
      ],
      "grammar": {
       "stem": "The sandwiches ___ in two bags before the picnic yesterday. (pack, past passive)",
@@ -9028,7 +9309,7 @@
       "text": "How much will it cost to repair the shower?",
       "focus": "repair",
       "meaning": {
-       "zh-CN": "修理淋浴要多少钱？",
+       "zh-CN": "修淋浴设备要多少钱？",
        "fr": "Combien coûtera la réparation de la douche ?",
        "es": "¿Cuánto costará reparar la ducha?",
        "de": "Wie viel wird es kosten, die Dusche zu reparieren?",
@@ -9332,7 +9613,12 @@
      },
      "answers": [
       "Tuesday",
-      "on Tuesday"
+      "on Tuesday",
+      "we’re having the oven repaired on Tuesday",
+      "we are having the oven repaired on Tuesday",
+      "they’re having the oven repaired on Tuesday",
+      "they are having the oven repaired on Tuesday",
+      "they’re having it repaired on Tuesday"
      ],
      "grammar": {
       "stem": "Would you mind ___ the team about the plan? (telling / tell)",
@@ -9373,7 +9659,12 @@
      },
      "answers": [
       "Mia",
-      "to Mia"
+      "to Mia",
+      "it was sent to Mia",
+      "the estimate was sent to Mia",
+      "the plumber’s estimate was sent to Mia",
+      "the plumber’s estimate was sent to Mia this morning",
+      "the estimate was sent to Mia this morning"
      ],
      "grammar": {
       "stem": "Could you ___ Mia to sign the form today? (ask / asking)",
@@ -9589,7 +9880,7 @@
       "text": "The evening class is convenient for me because I work until five.",
       "focus": "convenient",
       "meaning": {
-       "zh-CN": "晚上的课对我来说很方便，因为我上班要到五点。",
+       "zh-CN": "我得工作到五点，所以上晚课对我来说很方便。",
        "fr": "Le cours du soir m’arrange parce que je travaille jusqu’à cinq heures.",
        "es": "La clase de la tarde me viene bien porque trabajo hasta las cinco.",
        "de": "Der Abendkurs passt mir gut, weil ich bis fünf Uhr arbeite.",
@@ -9777,7 +10068,34 @@
       "at 10 p.m.",
       "until 10 p.m.",
       "ten o’clock",
-      "at ten o’clock"
+      "at ten o’clock",
+      "at 10",
+      "at 10:00",
+      "at 22:00",
+      "until 10:00",
+      "until 22:00",
+      "until ten o’clock",
+      "10:00 pm",
+      "at 10:00 pm",
+      "until 10:00 pm",
+      "ten in the evening",
+      "at ten in the evening",
+      "it should close at ten",
+      "it should close at 10",
+      "the library should stay open until ten",
+      "in my opinion the library should stay open until ten",
+      "ten pm",
+      "at ten pm",
+      "until ten pm",
+      "10:00 p.m.",
+      "at 10:00 p.m.",
+      "until 10:00 p.m.",
+      "10 o’clock",
+      "at 10 o’clock",
+      "until 10 o’clock",
+      "it should close at 10 pm",
+      "the library should close at ten",
+      "the library should close at 10"
      ],
      "grammar": {
       "stem": "___ my opinion, the library should stay open until ten. (In / On)",
@@ -9817,10 +10135,16 @@
      },
      "answers": [
       "park",
-      "the park"
+      "the park",
+      "through the park",
+      "riding through the park",
+      "the park is a better option",
+      "it seems to me that the park is a better option",
+      "the park is better",
+      "going through the park"
      ],
      "grammar": {
-      "stem": "It ___ to me that the park is a better option. (seem)",
+      "stem": "It ___ to me that the park is a better option. (seem, present simple)",
       "answers": [
        "seems"
       ]
@@ -10106,7 +10430,7 @@
      "gender": null,
      "ipa": "/əˈfɔrdəbəl/",
      "gloss": {
-      "zh-CN": "价格负担得起的",
+      "zh-CN": "负担得起的",
       "en": "not too expensive for you to pay for",
       "fr": "abordable",
       "es": "asequible",
@@ -10233,7 +10557,13 @@
       "water",
       "the water bill",
       "water bill",
-      "the cost of water"
+      "the cost of water",
+      "it includes water",
+      "the rent includes water",
+      "water is included",
+      "water is included in the rent",
+      "water costs",
+      "water charges"
      ],
      "grammar": {
       "stem": "On the one hand, the apartment is quiet. On the ___ hand, it’s expensive. (one / other)",
@@ -10273,7 +10603,16 @@
      },
      "answers": [
       "work",
-      "work every Saturday"
+      "work every Saturday",
+      "to work",
+      "go to work",
+      "work on Saturdays",
+      "I have to work every Saturday",
+      "they have to work",
+      "they have to work every Saturday",
+      "the speaker has to work every Saturday",
+      "she has to work",
+      "he has to work"
      ],
      "grammar": {
       "stem": "___ the office is near my house, the job isn’t convenient for me. (Although / However)",
@@ -10702,7 +11041,17 @@
      "answers": [
       "my sister",
       "with my sister",
-      "sister"
+      "sister",
+      "his sister",
+      "her sister",
+      "their sister",
+      "the speaker’s sister",
+      "with his sister",
+      "with her sister",
+      "with their sister",
+      "with the speaker’s sister",
+      "I’d spend the morning with my sister",
+      "I would spend the morning with my sister"
      ],
      "grammar": {
       "stem": "If I ___ an extra day off, I would visit my parents. (have)",
@@ -10741,7 +11090,12 @@
       "de": "Was würden sie anbauen, wenn sie in ein Haus mit Garten ziehen würden?"
      },
      "answers": [
-      "tomatoes"
+      "tomatoes",
+      "grow tomatoes",
+      "they would grow tomatoes",
+      "they’d grow tomatoes",
+      "we’d grow tomatoes",
+      "we would grow tomatoes"
      ],
      "grammar": {
       "stem": "If we moved to a house with a garden, we ___ grow vegetables. (will / would)",
@@ -11109,12 +11463,20 @@
       "de": "Wann wird Mia ihren Bruder anrufen?"
      },
      "answers": [
-      "tonight"
+      "tonight",
+      "this evening",
+      "later tonight",
+      "I’ll call him tonight",
+      "I will call him tonight",
+      "she’ll call him tonight",
+      "she will call him tonight",
+      "Mia will call her brother tonight"
      ],
      "grammar": {
       "stem": "You should ___ to your brother for shouting. (apologize / to apologize)",
       "answers": [
-       "apologize"
+       "apologize",
+       "apologise"
       ]
      },
      "vocabulary": {
@@ -11151,7 +11513,19 @@
       "three days",
       "three",
       "3 days",
-      "3"
+      "3",
+      "for three days",
+      "for 3 days",
+      "I’ll ask for three days",
+      "I will ask for three days",
+      "Ben will ask for three days",
+      "he’ll ask for three days",
+      "he will ask for three days",
+      "he will ask for 3 days",
+      "I’ll ask for 3 days",
+      "I will ask for 3 days",
+      "he’ll ask for 3 days",
+      "Ben will ask for 3 days"
      ],
      "grammar": {
       "stem": "If I ___ you, I would ask for a few days to think it over. (am / were)",
@@ -11342,7 +11716,7 @@
      "gender": null,
      "ipa": "/əˈfɔrdəbəl/",
      "gloss": {
-      "zh-CN": "价格负担得起的",
+      "zh-CN": "负担得起的",
       "en": "not too expensive for you to pay for",
       "fr": "abordable",
       "es": "asequible",
@@ -11570,7 +11944,14 @@
       "de": "Was würde Mia anbauen, wenn sie einen Garten hätte? Antworte auf Englisch."
      },
      "answers": [
-      "tomatoes"
+      "tomatoes",
+      "grow tomatoes",
+      "she’d grow tomatoes",
+      "she would grow tomatoes",
+      "Mia would grow tomatoes",
+      "I’d grow tomatoes",
+      "I would grow tomatoes",
+      "if I had a garden I’d grow tomatoes"
      ],
      "grammar": {
       "stem": "If I ___ you, I’d take the apartment. (were / am)",
@@ -11613,7 +11994,31 @@
       "twenty euros",
       "twenty euros a week",
       "20 euros",
-      "20 euros a week"
+      "20 euros a week",
+      "20",
+      "twenty",
+      "€20",
+      "€20 a week",
+      "€20 per week",
+      "20 euros per week",
+      "twenty euros per week",
+      "20 euros each week",
+      "twenty euros each week",
+      "I’d save twenty euros a week",
+      "he’d save twenty euros a week",
+      "he would save twenty euros a week",
+      "Leo would save twenty euros a week",
+      "20 a week",
+      "twenty a week",
+      "€20 each week",
+      "he would save €20 a week",
+      "he’d save €20 a week",
+      "Leo would save €20 a week",
+      "I’d save €20 a week",
+      "he would save 20 euros a week",
+      "he’d save 20 euros a week",
+      "Leo would save 20 euros a week",
+      "I’d save 20 euros a week"
      ],
      "grammar": {
       "stem": "If I ___ my bike to work, I’d save twenty euros a week. (rode / ride)",
@@ -11926,7 +12331,7 @@
     ],
     "rule": {
      "zh-CN": "用 It is important to 说明某件事很重要，用 We need to 说明我们有必要做某件事。We must 和 We have to 都表示我们必须做某件事。强调自己认为必须做的事时，常用 must；说明规定或实际情况要求我们做什么时，常用 have to。",
-     "en": "Use It is important to to say that an action matters and We need to to say that an action is necessary. We must and We have to both express a strong need to do something. We often use must to stress what we believe is necessary and have to when a rule or situation makes something necessary.",
+     "en": "“It is important to” shows that an action matters. “We need to” shows that an action is necessary. We must and We have to both express a strong need to do something. We often use must to stress what we believe is necessary and have to when a rule or situation makes something necessary.",
      "fr": "Utilisez It is important to pour dire qu’une action est importante et We need to pour dire qu’elle est nécessaire. We must et We have to expriment tous les deux une forte nécessité. On emploie souvent must pour insister sur ce qu’on estime nécessaire et have to quand une règle ou une situation impose une action.",
      "es": "Usa It is important to para decir que una acción es importante y We need to para decir que es necesaria. Tanto We must como We have to expresan una necesidad fuerte. A menudo usamos must para destacar lo que creemos necesario y have to cuando una norma o una situación nos obliga a hacer algo.",
      "de": "Mit It is important to sagst du, dass eine Handlung wichtig ist, und mit We need to, dass sie notwendig ist. We must und We have to drücken beide eine starke Notwendigkeit aus. Mit must betonst du oft, was du selbst für notwendig hältst, und mit have to sagst du häufig, was eine Vorschrift oder die Situation erfordert."
@@ -12016,7 +12421,15 @@
       "cups",
       "our own cups",
       "own cups",
-      "their own cups"
+      "their own cups",
+      "their cups",
+      "our cups",
+      "your own cups",
+      "bring our own cups",
+      "bring their own cups",
+      "people need to bring their own cups",
+      "we need to bring our own cups",
+      "I think we need to bring our own cups"
      ],
      "grammar": {
       "stem": "We must ___ plastic waste in the park. (reduce / to reduce)",
@@ -12056,7 +12469,13 @@
      },
      "answers": [
       "a bus stop",
-      "bus stop"
+      "bus stop",
+      "a new bus stop",
+      "a bus stop near the school",
+      "add a bus stop",
+      "adding a bus stop",
+      "the city could add a bus stop",
+      "the city could add a bus stop near the school"
      ],
      "grammar": {
       "stem": "It is important ___ protect the environment. (to / for)",
@@ -12465,7 +12884,7 @@
      "text": "According to the local newspaper, the bridge will close on Monday for repairs. Apparently, the work will take two weeks. People say the buses will take a different street.",
      "audio": "audio/en/b1.en.discuss_news.check.primary.mp3",
      "question": {
-      "zh-CN": "哪家媒体报道了这座桥将于周一封闭的消息？",
+      "zh-CN": "这座桥将于周一封闭的消息来自哪里？",
       "en": "What is the source of the news that the bridge will close on Monday?",
       "fr": "Quelle est la source de l’information selon laquelle le pont fermera lundi ?",
       "es": "¿Cuál es la fuente de la noticia de que el puente se cerrará el lunes?",
@@ -12475,7 +12894,15 @@
       "the local newspaper",
       "local newspaper",
       "the newspaper",
-      "newspaper"
+      "newspaper",
+      "the local paper",
+      "local paper",
+      "a local newspaper",
+      "a newspaper",
+      "the paper",
+      "according to the local newspaper",
+      "from the local newspaper",
+      "the source is the local newspaper"
      ],
      "grammar": {
       "stem": "According ___ the local newspaper, the bridge will close on Monday.",
@@ -12517,7 +12944,14 @@
       "Sundays",
       "on Sundays",
       "Sunday",
-      "on Sunday"
+      "on Sunday",
+      "every Sunday",
+      "each Sunday",
+      "tickets will be free on Sundays",
+      "museum tickets will be free on Sundays",
+      "they’ll be free on Sundays",
+      "they will be free on Sundays",
+      "on Sundays starting next month"
      ],
      "grammar": {
       "stem": "People ___ that the museum will stay open until eight. (say / says)",
@@ -12828,7 +13262,7 @@
    ],
    "grammar": {
     "pattern": [
-     "First of all",
+     "First of all,",
      {
       "zh-CN": "第一个理由",
       "en": "first reason",
@@ -12836,7 +13270,7 @@
       "es": "primera razón",
       "de": "erster Grund"
      },
-     "Moreover",
+     "Moreover,",
      {
       "zh-CN": "另一个理由",
       "en": "another reason",
@@ -12947,7 +13381,13 @@
      },
      "answers": [
       "rent",
-      "the rent"
+      "the rent",
+      "the rent is lower",
+      "rent is lower",
+      "moreover the rent is lower",
+      "the rent is cheaper",
+      "office rent",
+      "the office rent"
      ],
      "grammar": {
       "stem": "The rent is lower, ___ we can save money every month. (so / moreover)",
@@ -12988,7 +13428,13 @@
      "answers": [
       "the beach",
       "beach",
-      "near the beach"
+      "near the beach",
+      "close to the beach",
+      "the station is near the beach",
+      "the train station is near the beach",
+      "it’s near the beach",
+      "it is near the beach",
+      "moreover the station is near the beach"
      ],
      "grammar": {
       "stem": "The train is faster. ___, the station is near the beach. (Moreover / Therefore)",
@@ -13347,11 +13793,11 @@
      }
     ],
     "rule": {
-     "zh-CN": "写正式信件或邮件时，如果不知道收件人的姓名，可以用 Dear Sir or Madam, 开头。用 I am writing to 加动词原形说明写信目的，然后提出请求或说明原因。如果希望对方回复，可以在署名前写 I look forward to hearing from you.，再用 Sincerely, 加上自己的姓名。",
-     "en": "In a formal letter or email, you can start with Dear Sir or Madam, if you do not know the reader’s name. Use I am writing to plus the base form of a verb to state your purpose, then make your request or give your reason. If you would like a reply, you can end with I look forward to hearing from you. and then add Sincerely, and your name.",
-     "fr": "Dans une lettre ou un courriel formel, vous pouvez commencer par Dear Sir or Madam, si vous ne connaissez pas le nom de la personne à qui vous écrivez. Employez I am writing to suivi de la base verbale pour indiquer le but de votre message, puis formulez votre demande ou expliquez votre raison. Si vous souhaitez une réponse, vous pouvez terminer par I look forward to hearing from you. puis ajouter Sincerely, et votre nom.",
-     "es": "En una carta o un correo formal, puedes empezar con Dear Sir or Madam, si no conoces el nombre de la persona a la que escribes. Usa I am writing to seguido de un verbo en su forma base para indicar el propósito del mensaje y luego haz tu petición o explica el motivo. Si deseas recibir una respuesta, puedes terminar con I look forward to hearing from you. y añadir Sincerely, y tu nombre.",
-     "de": "Wenn du den Namen der Person nicht kennst, kannst du einen formellen Brief oder eine formelle E-Mail mit Dear Sir or Madam, beginnen. Mit I am writing to und der Grundform eines Verbs sagst du, wozu du schreibst, und formulierst dann deine Bitte oder nennst deinen Grund. Wenn du eine Antwort möchtest, kannst du mit I look forward to hearing from you. schließen und anschließend Sincerely, und deinen Namen hinzufügen."
+     "zh-CN": "写正式信件或邮件时，如果不知道收件人的姓名，可以用“Dear Sir or Madam,”开头。用“I am writing to”加动词原形说明写信目的，然后提出请求或说明原因。如果希望对方回复，可以写“I look forward to hearing from you.”，最后写上“Sincerely,”，再另起一行署名。",
+     "en": "In a formal letter or email, you can start with “Dear Sir or Madam,” if you do not know the reader’s name. Use “I am writing to” plus the base form of a verb to state your purpose, then make your request or give your reason. If you would like a reply, you can end with “I look forward to hearing from you.” Add “Sincerely,” and put your name on the next line.",
+     "fr": "Dans une lettre ou un courriel formel, vous pouvez commencer par « Dear Sir or Madam, » si vous ne connaissez pas le nom de la personne à qui vous écrivez. Employez « I am writing to » suivi de la base verbale pour indiquer le but de votre message, puis formulez votre demande ou expliquez votre raison. Si vous souhaitez une réponse, vous pouvez terminer par « I look forward to hearing from you. » Ajoutez « Sincerely, » puis votre nom à la ligne.",
+     "es": "En una carta o un correo formal, puedes empezar con «Dear Sir or Madam,» si no conoces el nombre de la persona a la que escribes. Usa «I am writing to» seguido de un verbo en su forma base para indicar el propósito del mensaje y luego haz tu petición o explica el motivo. Si deseas recibir una respuesta, puedes terminar con «I look forward to hearing from you.» y luego escribir «Sincerely,» seguido de tu nombre en la línea siguiente.",
+     "de": "Wenn du den Namen der Person nicht kennst, kannst du einen formellen Brief oder eine formelle E-Mail mit „Dear Sir or Madam,“ beginnen. Mit „I am writing to“ und der Grundform eines Verbs sagst du, wozu du schreibst, und formulierst dann deine Bitte oder nennst deinen Grund. Wenn du eine Antwort möchtest, kannst du mit „I look forward to hearing from you.“ schließen. Schreibe anschließend „Sincerely,“ und setze deinen Namen in die nächste Zeile."
     },
     "table": {
      "columns": [
@@ -13432,7 +13878,7 @@
      "text": "Dear Sir or Madam,\n\nI am writing to request information about your summer English course. Could you tell me if the course fee includes the books?\n\nI look forward to hearing from you.\n\nSincerely,\nMaria Lopez",
      "audio": "audio/en/b1.en.write_formal_letter.check.primary.mp3",
      "question": {
-      "zh-CN": "写信人问课程费用是否包括什么？",
+      "zh-CN": "写信人想知道学费里是否包含某样东西。她指的是什么？",
       "en": "The writer asks if the course fee includes something. What is it?",
       "fr": "La personne qui écrit demande si les frais de cours comprennent quelque chose. Quoi ?",
       "es": "La persona que escribe pregunta si la tarifa del curso incluye algo. ¿Qué?",
@@ -13440,7 +13886,20 @@
      },
      "answers": [
       "the books",
-      "books"
+      "books",
+      "the cost of the books",
+      "the cost of books",
+      "book costs",
+      "textbooks",
+      "the textbooks",
+      "the course books",
+      "course books",
+      "if the course fee includes the books",
+      "she asks if the course fee includes the books",
+      "the price of the books",
+      "the price of books",
+      "coursebooks",
+      "the coursebooks"
      ],
      "grammar": {
       "stem": "I look forward to ___ from you. (hear)",
@@ -13480,7 +13939,14 @@
      },
      "answers": [
       "Thursday",
-      "on Thursday"
+      "on Thursday",
+      "Thursday instead",
+      "on Thursday instead",
+      "meet on Thursday",
+      "meet on Thursday instead",
+      "the writer suggests Thursday",
+      "he suggests Thursday",
+      "he suggests meeting on Thursday"
      ],
      "grammar": {
       "stem": "I am writing to ___ for a new interview date. (ask / asking)",
@@ -13921,7 +14387,12 @@
      "answers": [
       "in the park",
       "the park",
-      "park"
+      "park",
+      "at the park",
+      "they leave them in the park",
+      "people often leave plastic cups in the park",
+      "they often leave plastic cups in the park",
+      "they often leave them in the park"
      ],
      "grammar": {
       "stem": "According ___ the local newspaper, people often leave plastic cups in the park. (to / at)",
@@ -13967,7 +14438,25 @@
       "the new bus schedule",
       "new bus schedule",
       "the bus schedule",
-      "bus schedule"
+      "bus schedule",
+      "the new timetable",
+      "new timetable",
+      "the timetable",
+      "timetable",
+      "the new bus timetable",
+      "new bus timetable",
+      "the bus timetable",
+      "bus timetable",
+      "a new schedule",
+      "a new bus schedule",
+      "he asks for the new schedule",
+      "the schedule for the new bus line",
+      "the new schedule for the bus line",
+      "the schedule for the new bus route",
+      "could you send me the new schedule",
+      "could you send me the new timetable",
+      "send him the new schedule",
+      "send me the new schedule"
      ],
      "grammar": {
       "stem": "___ an article in the local newspaper, the city will add a bus line. (According to / Apparently)",

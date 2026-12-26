@@ -1,4 +1,4 @@
-# Report something lost / 说丢了东西
+# Report something lost / 说明自己丢了什么
 
 French A2, lesson 17 of 30. Unit: Getting around / 出行与办事.
 
@@ -45,9 +45,9 @@ Form the passé composé of these four verbs with the present tense of avoir and
 | laisser | j’ai laissé | mes clés |
 | prendre | j’ai pris | mon sac |
 
-**Watch out / 注意:** Remember that the past participle of prendre is pris: write j’ai pris mon sac. For more than one item, use mes: j’ai perdu mes clés.
+**Watch out / 注意:** Remember that the past participle of prendre is pris: write j’ai pris mon sac. For more than one item, use mes: j’ai perdu mes clés. Before a feminine singular noun beginning with a vowel or a silent h, use mon, as in mon adresse.
 
-注意 prendre 的过去分词是 pris：写 j’ai pris mon sac。表示多件物品时用 mes：写 j’ai perdu mes clés。
+prendre 的过去分词是 pris，例如 j’ai pris mon sac。名词用复数时，表示“我的”要用 mes，例如 j’ai perdu mes clés。在以元音或哑音 h 开头的阴性单数名词前，要用 mon，例如 mon adresse。
 
 - **J’ai oublié ma veste au bureau hier soir.**
   I left my jacket at the office last night. / 昨晚我把外套忘在办公室了。

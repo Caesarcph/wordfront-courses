@@ -50,7 +50,7 @@ Use deberías followed by an infinitive to give advice to someone you address as
 注意两种句型中动词的形式不同：deberías 后用动词原形 hablar，而 yo, en tu lugar 后用第一人称条件式 hablaría，不用第二人称形式 hablarías。
 
 - **Deberías escuchar a tu amigo. Yo, en tu lugar, hablaría con él después.**
-  You should listen to your friend. If I were you, I’d talk to him afterwards. / 你应该先听听你朋友怎么说。换作是我，我会之后再和他谈谈。
+  You should listen to your friend. If I were you, I’d talk to him afterwards. / 你应该听听朋友怎么说。换作是我，我会听完再跟他谈。
 - **Deberías pedir disculpas. Yo, en tu lugar, le escribiría un mensaje.**
   You should apologize. If I were you, I’d write them a message. / 你应该道歉。换作是我，我会给对方写条消息。
 
@@ -63,7 +63,7 @@ Use deberías followed by an infinitive to give advice to someone you address as
 —Tienes razón. Gracias por el consejo.
 
 - When does the other person suggest calling the brother? Answer in Spanish. / 对方建议什么时候给哥哥打电话？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>esta tarde</details>
+  <details><summary>Answer / 答案</summary>esta tarde / hoy por la tarde / hoy en la tarde</details>
 - Fill the gap / 填空: Deberías ___ con tu hermano con calma. (hablar o hablarías)
   <details><summary>Answer / 答案</summary>hablar</details>
 - Find the missing word / 补上缺的词: Gracias por el ___. Voy a hacer lo que me dices. (consejo o retraso)
@@ -78,7 +78,7 @@ Use deberías followed by an infinitive to give advice to someone you address as
 —Es una buena idea. Mañana voy a hablar con la directora.
 
 - What does the other person suggest asking for? Answer in Spanish. / 对方建议提出什么请求？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>un cambio de horario / cambio de horario</details>
+  <details><summary>Answer / 答案</summary>un cambio de horario / cambio de horario / un cambio de horario de trabajo</details>
 - Fill the gap / 填空: Yo, en tu lugar, ___ un cambio de horario. (pediría o pedirías)
   <details><summary>Answer / 答案</summary>pediría</details>
 - Find the missing word / 补上缺的词: —Necesitas descansar más. —Tienes ___. Trabajo demasiado. (razón o paciencia)

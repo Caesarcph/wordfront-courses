@@ -27,14 +27,14 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **ehrlich** | /ˈeːɐ̯lɪç/ | honest | 诚实的；坦诚的 | Du solltest ehrlich sagen, was dich stört.<br>You should be honest about what’s bothering you.<br>你应该坦诚地说出什么让你感到困扰。 |
 | **sich entschuldigen** | /zɪç ɛntˈʃʊldɪɡn̩/ | to apologize | 道歉 | Ich möchte mich bei meiner Schwester entschuldigen.<br>I’d like to apologize to my sister.<br>我想向我姐姐道歉。 |
 | **nachdenken** | /ˈnaːxˌdɛŋkn̩/ | to think something over | 思考；仔细考虑 | Danke für den Tipp, ich denke darüber nach.<br>Thanks for the tip. I’ll think it over.<br>谢谢你的建议，我会考虑一下。 |
-| **an deiner Stelle** | /an ˈdaɪ̯nɐ ˈʃtɛlə/ | in your place; if I were you | 换作是你；如果我是你 | An deiner Stelle würde ich noch bis morgen warten.<br>If I were you, I’d wait until tomorrow.<br>如果我是你，我会再等到明天。 |
+| **an deiner Stelle** | /an ˈdaɪ̯nɐ ˈʃtɛlə/ | in your place; if I were you | 站在你的立场上；如果我是你 | An deiner Stelle würde ich noch bis morgen warten.<br>If I were you, I’d wait until tomorrow.<br>如果我是你，我会再等到明天。 |
 | **Du hast recht** | /duː hast ʁɛçt/ | You’re right | 你说得对 | Du hast recht, ich sollte mit ihm sprechen.<br>You’re right, I should talk to him.<br>你说得对，我应该和他谈谈。 |
 
 ## Grammar / 语法
 
 Use du solltest with an infinitive to give advice to someone you address informally. For a softer suggestion, use an deiner Stelle würde ich to say what you would do in their situation. In both patterns, the infinitive goes at the end without zu.
 
-给熟人提建议时，可以用 du solltest 加动词原形。用 an deiner Stelle würde ich 表示换作是你，你会怎么做，语气更委婉。这两种表达中的动词原形都放在句末，不加 zu。
+给熟人提建议时，可以用 du solltest 加动词原形。想说得委婉些，可以用 an deiner Stelle würde ich，意思是“如果我是你，我会……”。这两种说法中的动词原形都放在句末，不加 zu。
 
 **Pattern / 句型:** `Du solltest / An deiner Stelle würde ich` + `other sentence elements / 其他句子成分` + `infinitive / 动词原形`
 
@@ -63,7 +63,7 @@ Ben: Du solltest dich bei ihr entschuldigen. An deiner Stelle würde ich sie heu
 Mia: Du hast recht. Ich rufe sie nach dem Essen an.
 
 - When does Mia plan to call her sister? / 米娅打算什么时候给她姐姐打电话？
-  <details><summary>Answer / 答案</summary>nach dem Essen / Nach dem Essen</details>
+  <details><summary>Answer / 答案</summary>nach dem Essen / heute Abend nach dem Essen / nach dem Abendessen</details>
 - Fill the gap / 填空: Du ___ dich bei deiner Schwester entschuldigen. (sollen, Konjunktiv II)
   <details><summary>Answer / 答案</summary>solltest</details>
 - Find the missing word / 补上缺的词: Danke für deinen ___! (Ratsch…)
@@ -77,11 +77,11 @@ Mia: Du hast recht. Ich rufe sie nach dem Essen an.
 Lea: An deiner Stelle würde ich fragen, ob du manchmal zu Hause arbeiten kannst.
 Paul: Das ist eine gute Idee. Danke für den Ratschlag! Ich frage morgen nach.
 
-- Where does Lea suggest Paul ask to work sometimes? / 莉娅建议保罗问问能不能偶尔在哪里工作？
-  <details><summary>Answer / 答案</summary>zu Hause / Zu Hause / zuhause</details>
+- Where does Lea suggest Paul could work from time to time? / 按莉娅的建议，保罗有时可以在哪儿工作？
+  <details><summary>Answer / 答案</summary>zu Hause / zuhause / von zu Hause aus</details>
 - Fill the gap / 填空: An deiner Stelle ___ ich erst darüber nachdenken. (werden, Konjunktiv II)
   <details><summary>Answer / 答案</summary>würde</details>
 - Find the missing word / 补上缺的词: Du solltest ___ sagen, dass der Arbeitsweg zu lang ist. (ehrl…)
   <details><summary>Answer / 答案</summary>ehrlich</details>
-- Say it, then write it / 先说再写: A friend isn’t sure whether to accept a job. Tell him that if you were in his place, you’d think it over first. / 一位朋友不知道是否该接受一份工作。告诉他，换作是你，你会先考虑一下。
+- Say it, then write it / 先说再写: A friend isn’t sure whether to accept a job. Tell him that if you were in his place, you’d think it over first. / 一位朋友拿不准是否该接受一份工作。告诉他，如果你处在他的位置上，你会先考虑一下。
   <details><summary>Answer / 答案</summary>An deiner Stelle würde ich erst darüber nachdenken. / An deiner Stelle würde ich zuerst darüber nachdenken. / Ich würde an deiner Stelle erst darüber nachdenken.</details>

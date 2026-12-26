@@ -27,7 +27,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **aussi** | /o.si/ | as; to the same degree | 同样；一样 | Ma sœur est aussi sérieuse que mon frère.<br>My sister is as serious as my brother.<br>我姐姐和我哥哥一样认真。 |
 | **meilleur** | /mɛ.jœʁ/ | better in quality or taste | 更好的；更好吃的 | La soupe de ma mère est meilleure que cette soupe.<br>My mother’s soup is better than this soup.<br>我妈妈做的汤比这碗汤好喝。 |
 | **cher** | /ʃɛʁ/ | expensive; costing a lot of money | 贵的；价格高的 | Cette maison est moins chère que notre appartement.<br>This house is less expensive than our apartment.<br>这栋房子比我们的公寓便宜。 |
-| **calme** | /kalm/ | quiet; with little noise | 安静的；宁静的 | Le quartier du parc est plus calme que le quartier de la gare.<br>The neighborhood around the park is quieter than the neighborhood around the station.<br>公园附近的街区比火车站附近的街区安静。 |
+| **calme** | /kalm/ | quiet; with little noise | 安静的；宁静的 | Le quartier du parc est plus calme que le quartier de la gare.<br>The neighbourhood around the park is quieter than the neighbourhood around the station.<br>公园附近的街区比火车站附近的街区安静。 |
 | **confortable** | /kɔ̃.fɔʁ.tabl/ | comfortable; pleasant to use or live in | 舒适的 | Notre appartement est aussi confortable que cette maison.<br>Our apartment is as comfortable as this house.<br>我们的公寓和这栋房子一样舒适。 |
 
 ## Grammar / 语法
@@ -61,7 +61,7 @@ Put plus (more), moins (less) or aussi (as) before the adjective, then use que t
 > La maison est plus grande que l’appartement, mais l’appartement est moins cher. Je préfère l’appartement.
 
 - Which home is bigger? / 哪套住房更大？
-  <details><summary>Answer / 答案</summary>la maison / La maison / maison</details>
+  <details><summary>Answer / 答案</summary>la maison / maison / la maison est plus grande</details>
 - Fill the gap / 填空: Cet appartement est moins cher ___ la maison.
   <details><summary>Answer / 答案</summary>que</details>
 - Find the missing word / 补上缺的词: Ce téléphone coûte beaucoup d’argent. Il est ___. (c…)
@@ -74,7 +74,7 @@ Put plus (more), moins (less) or aussi (as) before the adjective, then use que t
 > Au café, la soupe est aussi chère que la salade. Je trouve la soupe meilleure que la salade.
 
 - Which dish does the speaker think tastes better? / 说话者觉得哪道菜更好吃？
-  <details><summary>Answer / 答案</summary>la soupe / soupe</details>
+  <details><summary>Answer / 答案</summary>la soupe / soupe / elle préfère la soupe</details>
 - Fill the gap / 填空: La soupe est ___ que la salade. (bon au comparatif)
   <details><summary>Answer / 答案</summary>meilleure</details>
 - Find the missing word / 补上缺的词: J’aime ce pantalon : il est très ___. (on se sent bien dedans)

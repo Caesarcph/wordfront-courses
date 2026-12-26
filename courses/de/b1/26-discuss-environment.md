@@ -62,7 +62,7 @@ Tom: Man sollte mehr Mülleimer an den Eingängen aufstellen.
 Lena: Gute Idee! Aber auch am See fehlen Mülleimer.
 
 - Where does Tom suggest putting more bins? / 汤姆建议在哪些地方增设垃圾桶？
-  <details><summary>Answer / 答案</summary>an den Eingängen / An den Eingängen / den Eingängen</details>
+  <details><summary>Answer / 答案</summary>an den Eingängen / den Eingängen / Eingänge</details>
 - Fill the gap / 填空: Man ___ mehr Mülleimer im Park aufstellen. (sollen, Konjunktiv II)
   <details><summary>Answer / 答案</summary>sollte</details>
 - Find the missing word / 补上缺的词: Am Eingang zum Park fehlt ein ___. (Müllei…)
@@ -75,10 +75,10 @@ Lena: Gute Idee! Aber auch am See fehlen Mülleimer.
 > Bei uns im Büro gibt es jetzt eine neue Idee. Wir wollen beim Mittagessen weniger Müll machen. Deshalb bringt jeder sein Essen von zu Hause mit. Unsere Kollegin Mia findet es besonders wichtig, Verpackungen zu vermeiden.
 
 - What does Mia think it is particularly important to avoid? / 米娅认为避免使用什么尤其重要？
-  <details><summary>Answer / 答案</summary>Verpackungen / Verpackungen zu vermeiden</details>
+  <details><summary>Answer / 答案</summary>Verpackungen / Verpackungen zu vermeiden / die Verpackungen</details>
 - Fill the gap / 填空: Es ist wichtig, die Umwelt ___ schützen.
   <details><summary>Answer / 答案</summary>zu</details>
 - Find the missing word / 补上缺的词: Wir kaufen die Tomaten ohne ___. (Verpacku…)
-  <details><summary>Answer / 答案</summary>Verpackung</details>
+  <details><summary>Answer / 答案</summary>Verpackung / Verpackungen</details>
 - Say it, then write it / 先说再写: Say that it is important to sort waste at the office. / 说在办公室给垃圾分类很重要。
   <details><summary>Answer / 答案</summary>Es ist wichtig, im Büro den Müll zu trennen. / Im Büro ist es wichtig, den Müll zu trennen. / Es ist wichtig, den Müll im Büro zu trennen.</details>

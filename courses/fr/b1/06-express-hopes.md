@@ -67,7 +67,7 @@ Use j’aimerais and je voudrais, the present conditional forms of aimer and vou
 > Depuis mon enfance, j’aime raconter des histoires. Mon objectif, c’est de finir mon premier roman cet été. J’espère le montrer à ma sœur en septembre parce qu’elle me donne toujours de bonnes idées.
 
 - When does the speaker aim to finish their first novel? / 说话的人打算什么时候写完第一本小说？
-  <details><summary>Answer / 答案</summary>cet été</details>
+  <details><summary>Answer / 答案</summary>cet été / pendant l’été / durant l’été</details>
 - Fill the gap / 填空: J’___ finir mon premier roman cet été. (espérer au présent de l’indicatif)
   <details><summary>Answer / 答案</summary>espère</details>
 - Find the missing word / 补上缺的词: Mon ___ cette année, c’est de réussir mon examen de français. (o…)

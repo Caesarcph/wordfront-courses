@@ -55,7 +55,7 @@ Use be with an adjective to describe someone’s appearance or character. For ha
 > My sister Mia is tall and friendly. She has long brown hair. My brother Ben is a little shy. He has curly hair.
 
 - What kind of hair does Ben have? / 本的头发是什么样的？
-  <details><summary>Answer / 答案</summary>curly hair / curly</details>
+  <details><summary>Answer / 答案</summary>curly hair / curly / Ben has curly hair</details>
 - Fill the gap / 填空: My sister ___ got brown eyes.
   <details><summary>Answer / 答案</summary>has</details>
 - Find the missing word / 补上缺的词: Mia has long brown ___. (raih)
@@ -68,7 +68,7 @@ Use be with an adjective to describe someone’s appearance or character. For ha
 > I have two friends in my English class. Leo is friendly and has curly hair. Nina is shy and has brown eyes.
 
 - Who has brown eyes? / 谁有一双棕色的眼睛？
-  <details><summary>Answer / 答案</summary>Nina</details>
+  <details><summary>Answer / 答案</summary>Nina / Nina has brown eyes / Nina does</details>
 - Fill the gap / 填空: My two friends ___ very friendly. (be)
   <details><summary>Answer / 答案</summary>are</details>
 - Find the missing word / 补上缺的词: Nina has brown ___. (seye)

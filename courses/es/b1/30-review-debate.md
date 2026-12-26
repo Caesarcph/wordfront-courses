@@ -85,7 +85,7 @@ Ana López</details>
 > Según la radio, hay mucho tráfico cerca de la escuela. Creo que deberíamos ir a pie. En primer lugar, vivimos cerca. Además, así ayudamos a reducir la contaminación. Por lo tanto, mañana iremos a pie.
 
 - According to the radio, where is there a lot of traffic? / 据广播报道，哪里车流量很大？
-  <details><summary>Answer / 答案</summary>cerca de la escuela / cerca de la escuela.</details>
+  <details><summary>Answer / 答案</summary>cerca de la escuela / cerca del colegio / cerca de la escuela hay mucho tráfico</details>
 - Fill the gap / 填空: Vivimos cerca de la escuela. Por lo ___, podemos ir a pie. (tanto o eso)
   <details><summary>Answer / 答案</summary>tanto</details>
 - Find the missing word / 补上缺的词: Según la ___, mañana empieza una huelga de autobuses. (radio o periódico)

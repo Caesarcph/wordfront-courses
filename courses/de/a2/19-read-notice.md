@@ -61,10 +61,10 @@ man 泛指人们：man muss 表示必须做某事，man darf nicht 表示不准�
 > Am Eingang zum Schwimmbad steht ein Schild: Am Montag ist das Schwimmbad geschlossen. Am Dienstag öffnen wir um acht Uhr.
 
 - On which day is the swimming pool closed? / 游泳馆星期几不开放？
-  <details><summary>Answer / 答案</summary>Montag / am Montag / Am Montag</details>
+  <details><summary>Answer / 答案</summary>Montag / am Montag / der Montag</details>
 - Fill the gap / 填空: Man ___ den Eingang links benutzen. (müssen)
   <details><summary>Answer / 答案</summary>muss</details>
-- Find the missing word / 补上缺的词: Am Eingang steht ein ___. (Sch…)
+- Find the missing word / 补上缺的词: Am Eingang steht ein ___ mit der Aufschrift „Rauchen verboten“. (Sch…)
   <details><summary>Answer / 答案</summary>Schild</details>
 - Say it, then write it / 先说再写: Write a short notice for the swimming pool politely asking people not to smoke. / 为游泳馆写一条简短的告示，礼貌地请大家不要吸烟。
   <details><summary>Answer / 答案</summary>Bitte nicht rauchen! / Bitte hier nicht rauchen! / Bitte rauchen Sie hier nicht!</details>
@@ -74,7 +74,7 @@ man 泛指人们：man muss 表示必须做某事，man darf nicht 表示不准�
 > Ein Schild am Hotel: Parken vor dem Eingang verboten! Bitte parken Sie in der Straße links neben dem Hotel.
 
 - Where is parking prohibited? / 哪里禁止停车？
-  <details><summary>Answer / 答案</summary>vor dem Eingang / Vor dem Eingang / vor dem Eingang zum Hotel</details>
+  <details><summary>Answer / 答案</summary>vor dem Eingang / vor dem Eingang zum Hotel / vor dem Hoteleingang</details>
 - Fill the gap / 填空: Man ___ vor dem Eingang nicht parken. (dürfen)
   <details><summary>Answer / 答案</summary>darf</details>
 - Find the missing word / 补上缺的词: Hier darf man nicht rauchen. Rauchen ist hier ___. (ver…)

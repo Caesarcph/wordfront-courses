@@ -88,7 +88,7 @@ Un abrazo,
 Clara
 
 - What day of the week is Clara going to send the photos? / 克拉拉打算星期几发送照片？
-  <details><summary>Answer / 答案</summary>el viernes / viernes</details>
+  <details><summary>Answer / 答案</summary>el viernes / viernes / va a enviar las fotos el viernes</details>
 - Fill the gap / 填空: Gracias ___ esperar y perdona por el retraso.
   <details><summary>Answer / 答案</summary>por</details>
 - Find the missing word / 补上缺的词: Llegué veinte minutos después de la hora de la cita. Perdona por el ___. (retraso o ruido)

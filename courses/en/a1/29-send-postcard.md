@@ -22,8 +22,8 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | Word | IPA | English | 中文 | Example |
 |---|---|---|---|---|
 | **a postcard** (pl. postcards) | /ˈpoʊstkɑrd/ | a card with a picture that you send by mail | 明信片 | This postcard is from Japan.<br>This postcard is from Japan.<br>这张明信片来自日本。 |
-| **send** | /sɛnd/ | to make something go to another person or place | 寄；发送 | I send a message to my sister.<br>I send a message to my sister.<br>我给我的姐妹发一条消息。 |
-| **a trip** (pl. trips) | /trɪp/ | a visit to another place and back | 旅行 | The trip to Canada was good.<br>The trip to Canada was good.<br>加拿大之行很不错。 |
+| **send** | /sɛnd/ | to make something go to another person or place | 寄；发送 | I send a message to my sister.<br>I send a message to my sister.<br>我给我姐姐发一条消息。 |
+| **a trip** (pl. trips) | /trɪp/ | a journey to another place and back | 旅行 | The trip to Canada was good.<br>The trip to Canada was good.<br>加拿大之行很不错。 |
 | **a beach** (pl. beaches) | /bitʃ/ | the land of sand or stones next to the sea | 海滩 | We walk on the beach in the morning.<br>We walk on the beach in the morning.<br>我们早上在海滩上散步。 |
 | **weather** | /ˈwɛðɚ/ | how hot, cold, wet or dry it is outside | 天气 | The weather is good today.<br>The weather is good today.<br>今天天气很好。 |
 | **sunny** | /ˈsʌni/ | with a lot of light from the sun | 晴朗的 | It is sunny in the afternoon.<br>It is sunny in the afternoon.<br>下午天气晴朗。 |

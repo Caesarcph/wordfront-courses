@@ -59,7 +59,7 @@ Use me gustaría or querría followed by an infinitive to say what you’d like 
 > Mi sueño es ser profesora. Me gustaría enseñar inglés porque me gusta trabajar con la gente. Espero terminar mis estudios el año que viene.
 
 - Which language would the speaker like to teach? Answer in Spanish. / 说话的人想教哪门语言？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>inglés / el inglés</details>
+  <details><summary>Answer / 答案</summary>inglés / el inglés / enseñar inglés</details>
 - Fill the gap / 填空: Me gustaría ___ inglés en una escuela. (enseñar o enseño)
   <details><summary>Answer / 答案</summary>enseñar</details>
 - Find the missing word / 补上缺的词: Mi ___ es ser profesora. (sueño o susto)

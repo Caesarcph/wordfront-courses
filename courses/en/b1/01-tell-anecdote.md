@@ -22,7 +22,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | Word | IPA | English | 中文 | Example |
 |---|---|---|---|---|
 | **suddenly** | /ˈsʌdənli/ | quickly and when you don’t expect it | 突然 | It suddenly started to rain.<br>It suddenly started to rain.<br>突然下起雨来。 |
-| **hear** | /hɪr/ | to get a sound through your ears | 听见 | I heard music outside my apartment.<br>I heard music outside my apartment.<br>我听见公寓外面有音乐声。 |
+| **hear** | /hɪr/ | to notice a sound with your ears | 听见 | I heard music outside my apartment.<br>I heard music outside my apartment.<br>我听见公寓外面有音乐声。 |
 | **a noise** (pl. noises) | /nɔɪz/ | a sound, often one you don’t expect or like | 声响；响声 | We heard a noise near the entrance.<br>We heard a noise near the entrance.<br>我们听见入口附近有响声。 |
 | **loud** | /laʊd/ | making a lot of sound | 声音大的；响亮的 | The music was so loud that I couldn’t hear my friend.<br>The music was so loud that I couldn’t hear my friend.<br>音乐声太大了，我听不见朋友说话。 |
 | **shout** | /ʃaʊt/ | to say something in a very loud voice | 大声喊 | A woman shouted my name from the bus stop.<br>A woman shouted my name from the bus stop.<br>一名女子在公交车站大声喊我的名字。 |

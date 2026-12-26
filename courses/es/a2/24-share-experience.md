@@ -74,7 +74,7 @@ nunca 放在助动词前时，不要再加 no：Nunca he viajado en avión。
 > —¿Has probado alguna vez la paella? —Sí, he comido paella en casa de Ana. Mi hermana nunca la ha probado.
 
 - Where has the person answering eaten paella? Answer in Spanish. / 回答问题的人在哪里吃过西班牙烩饭？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>en casa de Ana / casa de Ana</details>
+  <details><summary>Answer / 答案</summary>en casa de Ana / casa de Ana / en la casa de Ana</details>
 - Fill the gap / 填空: Mi hermana nunca ha ___ la paella. (probar o probado)
   <details><summary>Answer / 答案</summary>probado</details>
 - Find the missing word / 补上缺的词: ¿Has probado alguna vez la ___? (paella o mochila)

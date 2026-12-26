@@ -63,7 +63,7 @@ Use können to say whether you can come, wollen to make a suggestion and müssen
 > Am Samstag fahre ich zu einer Party in Bonn. Vom Bahnhof fahre ich mit der U-Bahn. Am Markt muss ich umsteigen.
 
 - Where do you have to change on the way to the party? / 去参加聚会的路上，要在哪里换乘？
-  <details><summary>Answer / 答案</summary>am Markt / Am Markt / Markt</details>
+  <details><summary>Answer / 答案</summary>am Markt / Markt / der Markt</details>
 - Fill the gap / 填空: Ich ___ am Bahnhof in die U-Bahn umsteigen. (müssen)
   <details><summary>Answer / 答案</summary>muss</details>
 - Find the missing word / 补上缺的词: Ich hätte gern eine ___ nach Bonn, hin und zurück. (Fahrk…)

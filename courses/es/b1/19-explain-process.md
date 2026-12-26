@@ -1,4 +1,4 @@
-# Explain how something works / 解释怎么做或怎么运作
+# Explain how something works / 说明操作步骤或工作原理
 
 Spanish B1, lesson 19 of 30. Unit: Sorting things out / 解决问题.
 
@@ -51,7 +51,7 @@ To explain a process without saying who performs each action, use se with a thir
 se 不变，但动词要变。即使复数名词放在动词后面，也要用复数形式：说 se venden cuadernos，不说 se vende cuadernos。
 
 - **En esta empresa se fabrica el papel para los cuadernos.**
-  The paper for the notebooks is made at this company. / 这家公司生产制作笔记本用的纸。
+  The paper for the notebooks is made at this company. / 这家公司生产笔记本用纸。
 - **Al final se pegan las fotos en las tapas de los cuadernos.**
   Finally, the photos are glued onto the notebook covers. / 最后把照片贴在笔记本的封面上。
 

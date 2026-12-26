@@ -73,7 +73,7 @@ To point out a particular item, use dieser (masculine), diese (feminine) or dies
 > Ich möchte ein Hemd für meinen Bruder kaufen. Dieses Hemd ist schön, aber zu teuer. – Das Hemd in Blau kostet nur zwanzig Euro. – Gut, ich nehme das Hemd in Blau.
 
 - What colour is the shirt the customer buys? / 顾客买的衬衫是什么颜色的？
-  <details><summary>Answer / 答案</summary>Blau / blau / in Blau</details>
+  <details><summary>Answer / 答案</summary>Blau / in Blau / das Hemd in Blau</details>
 - Fill the gap / 填空: Dieses Hemd ist mir ___ klein. Haben Sie es eine Nummer größer? (z…)
   <details><summary>Answer / 答案</summary>zu</details>
 - Find the missing word / 补上缺的词: Das Hemd ist nicht zu groß und nicht zu klein. Es ___ mir gut. (pa…)

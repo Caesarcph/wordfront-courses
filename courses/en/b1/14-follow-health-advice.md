@@ -31,7 +31,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 ## Grammar / 语法
 
-Use should or ought to to give advice; they mean about the same thing. Use had better for stronger advice when something bad might happen if you don’t follow it. In speech, we often shorten had to ’d, as in you’d better.
+You can give advice with should or ought to. They mean about the same thing. Use had better for stronger advice when something bad might happen if you don’t follow it. In speech, we often shorten had to ’d, as in you’d better.
 
 用 should 或 ought to 提出建议，两者意思相近。用 had better 提出更强烈的建议，表示不听从可能会有不好的后果。口语中常把 had 缩写为 ’d，例如 you’d better。
 
@@ -60,7 +60,7 @@ Use should or ought to to give advice; they mean about the same thing. Use had b
 Doctor: You should take it after dinner. You ought to call me if you get a fever.
 
 - When does the doctor say to take the medicine? / 医生建议什么时候吃药？
-  <details><summary>Answer / 答案</summary>after dinner</details>
+  <details><summary>Answer / 答案</summary>after dinner / after supper / after the evening meal</details>
 - Fill the gap / 填空: You ought ___ call the doctor if you get a fever.
   <details><summary>Answer / 答案</summary>to</details>
 - Find the missing word / 补上缺的词: I’ve had a ___ since Monday. (g, h, c, u, o)

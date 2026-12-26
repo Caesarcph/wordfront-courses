@@ -53,11 +53,11 @@ Use d’abord to introduce your first reason and ensuite to introduce the next o
 > D’abord, beaucoup de personnes travaillent le samedi. Ensuite, les étudiants ont besoin d’un lieu calme pour préparer leurs examens. C’est pourquoi je propose d’ouvrir la bibliothèque le dimanche.
 
 - What day does the speaker suggest opening the library? / 说话人建议图书馆星期几开放？
-  <details><summary>Answer / 答案</summary>le dimanche / dimanche</details>
+  <details><summary>Answer / 答案</summary>le dimanche / dimanche / tous les dimanches</details>
 - Fill the gap / 填空: La bibliothèque ferme trop tôt. C’est ___ je propose de changer les horaires.
   <details><summary>Answer / 答案</summary>pourquoi</details>
 - Find the missing word / 补上缺的词: Le calme est un bon ___ pour étudier à la bibliothèque. (a…)
-  <details><summary>Answer / 答案</summary>argument</details>
+  <details><summary>Answer / 答案</summary>argument / atout</details>
 - Say it, then write it / 先说再写: First say that the library is quiet, then add that it’s free to enter. Conclude that this is why you prefer to study there. / 先说图书馆很安静，再补充说图书馆免费开放。最后说明，因此你更喜欢去那里学习。
   <details><summary>Answer / 答案</summary>D’abord, la bibliothèque est calme. De plus, l’entrée est gratuite. C’est pourquoi je préfère y étudier. / D’abord, la bibliothèque est calme. Ensuite, l’entrée est gratuite. Je préfère donc y étudier.</details>
 
@@ -66,7 +66,7 @@ Use d’abord to introduce your first reason and ensuite to introduce the next o
 > D’abord, deux personnes seront absentes lundi. De plus, nous avons besoin de temps pour préparer le dossier. Je propose donc de reporter la réunion à jeudi.
 
 - Which day does the speaker suggest postponing the meeting to? / 说话人建议把会议推迟到星期几？
-  <details><summary>Answer / 答案</summary>à jeudi / jeudi</details>
+  <details><summary>Answer / 答案</summary>à jeudi / jeudi / pour jeudi</details>
 - Fill the gap / 填空: Le dossier n’est pas complet. De ___, deux personnes seront absentes lundi. (p…)
   <details><summary>Answer / 答案</summary>plus</details>
 - Find the missing word / 补上缺的词: Après ces deux arguments, voici ma ___ : il faut reporter la réunion. (c…)

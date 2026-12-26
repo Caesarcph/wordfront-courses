@@ -82,7 +82,7 @@ Use querría or quisiera to say politely what you'd like. Use para followed by a
   <details><summary>Answer / 答案</summary>sábado / el sábado / al sábado</details>
 - Fill the gap / 填空: ¿Podría ___ mi reserva, por favor? (confirmar o confirmo)
   <details><summary>Answer / 答案</summary>confirmar</details>
-- Find the missing word / 补上缺的词: Tengo una ___ en este hotel para el viernes. (reserva o cama)
+- Find the missing word / 补上缺的词: He llamado al hotel para cambiar la fecha de mi ___. (reserva o cama)
   <details><summary>Answer / 答案</summary>reserva</details>
 - Say it, then write it / 先说再写: Politely ask the hotel staff to confirm your booking. / 礼貌地请酒店工作人员确认你的预订。
   <details><summary>Answer / 答案</summary>¿Podría confirmar mi reserva, por favor? / ¿Podría confirmar mi reserva?</details>

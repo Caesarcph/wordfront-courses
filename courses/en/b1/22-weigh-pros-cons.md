@@ -28,7 +28,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **although** | /ɔlˈðoʊ/ | used to show that two facts are true even if they seem to go against each other | 虽然；尽管 | Although the hotel is cheap, the rooms are comfortable.<br>Although the hotel is cheap, the rooms are comfortable.<br>虽然这家酒店价格便宜，但房间很舒适。 |
 | **rent** (pl. rent) | /rɛnt/ | money you pay regularly to live in someone else’s house or apartment | 房租 | The rent includes water.<br>The rent includes water.<br>房租包含水费。 |
 | **space** (pl. space) | /speɪs/ | room for people or things | 空间 | There’s more space for the children to play in the new house.<br>There’s more space for the children to play in the new house.<br>新房子里有更多空间供孩子们玩耍。 |
-| **affordable** | /əˈfɔrdəbəl/ | not too expensive for you to pay for | 价格负担得起的 | Apartments in this neighborhood are still affordable.<br>Apartments in this neighborhood are still affordable.<br>这个街区的公寓价格仍在人们能负担的范围内。 |
+| **affordable** | /əˈfɔrdəbəl/ | not too expensive for you to pay for | 负担得起的 | Apartments in this neighborhood are still affordable.<br>Apartments in this neighborhood are still affordable.<br>这个街区的公寓价格仍在人们能负担的范围内。 |
 
 ## Grammar / 语法
 
@@ -73,7 +73,7 @@ Use On the one hand, … On the other hand, … to give an advantage and a disad
 > Although the new job is interesting, there’s one big disadvantage. I have to work every Saturday. However, the office is near my house, so I can walk to work.
 
 - What does the speaker have to do every Saturday? / 说话者每周六都得做什么？
-  <details><summary>Answer / 答案</summary>work / work every Saturday</details>
+  <details><summary>Answer / 答案</summary>work / work every Saturday / to work</details>
 - Fill the gap / 填空: ___ the office is near my house, the job isn’t convenient for me. (Although / However)
   <details><summary>Answer / 答案</summary>Although</details>
 - Find the missing word / 补上缺的词: One ___ of the job is the long commute. (s, a, d, i, v, a, g, n, d, e, t, a)

@@ -91,7 +91,7 @@ Viele Grüße
 Lena
 
 - Which city does Lena live in now? / 莱娜现在住在哪座城市？
-  <details><summary>Answer / 答案</summary>Dresden / in Dresden</details>
+  <details><summary>Answer / 答案</summary>Dresden / in Dresden / Lena wohnt in Dresden</details>
 - Fill the gap / 填空: Lieber Paul, wie geht es ___? (du, Dativ)
   <details><summary>Answer / 答案</summary>dir</details>
 - Find the missing word / 补上缺的词: Danke für deine schnelle ___. (Ant…)

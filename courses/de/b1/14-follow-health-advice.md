@@ -61,9 +61,9 @@ Use sollen to report an instruction and sollten to give gentle advice, as in Sie
 > Patientin: Seit Montag huste ich oft. Nachts kann ich deshalb schlecht schlafen. Was soll ich machen?
 Arzt: Sie sollten sich ausruhen und viel trinken. Wenn es Ihnen am Freitag nicht besser geht, müssen Sie mich anrufen.
 
-- On which day must the patient call the doctor if she isn’t feeling better? / 如果到了哪一天病人还没有好转，她就必须给医生打电话？
-  <details><summary>Answer / 答案</summary>am Freitag / Freitag</details>
-- Fill the gap / 填空: Sie ___ sich heute ausruhen. (sollen, Konjunktiv II)
+- On which day must the patient call the doctor if she isn’t feeling better? / 如果病情没有好转，病人必须在星期几给医生打电话？
+  <details><summary>Answer / 答案</summary>am Freitag / Freitag / der Freitag</details>
+- Fill the gap / 填空: Sie ___ sich heute ausruhen. (sollen, Konjunktiv II, höfliche Anrede)
   <details><summary>Answer / 答案</summary>sollten</details>
 - Find the missing word / 补上缺的词: Seit gestern muss ich nachts oft ___. (hus…)
   <details><summary>Answer / 答案</summary>husten</details>
@@ -77,7 +77,7 @@ Arzt: Sie sollten sich ausruhen und viel trinken. Wenn es Ihnen am Freitag nicht
 – Sie müssen sie abends nach dem Essen nehmen. Die Tablette kann Sie müde machen. Danach dürfen Sie nicht Auto fahren.
 
 - What must you not do after taking the tablet? / 服用药片后不可以做什么？
-  <details><summary>Answer / 答案</summary>Auto fahren / nicht Auto fahren</details>
+  <details><summary>Answer / 答案</summary>Auto fahren / nicht Auto fahren / Autofahren</details>
 - Fill the gap / 填空: Nach der Tablette ___ Sie nicht Auto fahren. (Modalverb der Erlaubnis)
   <details><summary>Answer / 答案</summary>dürfen</details>
 - Find the missing word / 补上缺的词: Soll ich die ___ mit Wasser nehmen? (Tab…)

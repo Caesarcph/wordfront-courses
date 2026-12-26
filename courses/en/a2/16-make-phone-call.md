@@ -59,7 +59,7 @@ Use an object pronoun for a person or thing you already know about. Use him for 
 > Hello, could I speak to Anna, please? — Sorry, she’s busy. Can I take a message? — Yes, please. This is Ben. Could you ask her to call me back after dinner?
 
 - When would Ben like Anna to call him back? / 本希望安娜什么时候给他回电话？
-  <details><summary>Answer / 答案</summary>after dinner / After dinner</details>
+  <details><summary>Answer / 答案</summary>after dinner / after supper / call me back after dinner</details>
 - Fill the gap / 填空: Anna is busy. I’ll call ___ back after dinner. (she)
   <details><summary>Answer / 答案</summary>her</details>
 - Find the missing word / 补上缺的词: Could you ___ your last name, please? — Yes, it’s B-R-O-W-N.
@@ -72,10 +72,10 @@ Use an object pronoun for a person or thing you already know about. Use him for 
 > Good morning. Could I speak to Dr. Green? — Sorry, he’s not available. Would you like to leave a message? — No, thanks. I’ll call him back tomorrow morning.
 
 - When is the caller going to call Dr. Green back? / 打电话的人打算什么时候再给格林医生打电话？
-  <details><summary>Answer / 答案</summary>tomorrow morning / Tomorrow morning</details>
+  <details><summary>Answer / 答案</summary>tomorrow morning / I’ll call him back tomorrow morning / I will call him back tomorrow morning</details>
 - Fill the gap / 填空: Dr. Green is at the hospital. Could I speak to ___? (he)
   <details><summary>Answer / 答案</summary>him</details>
 - Find the missing word / 补上缺的词: Could you ___ on for a minute, please? I’ll ask Dr. Green.
-  <details><summary>Answer / 答案</summary>hold</details>
+  <details><summary>Answer / 答案</summary>hold / hang / stay</details>
 - Say it, then write it / 先说再写: Dr. Green isn’t available. Say you’ll call him back tomorrow morning. Use a pronoun for Dr. Green. / 格林医生现在没空。说你明天上午会再给他打电话。用代词指代格林医生。
   <details><summary>Answer / 答案</summary>I’ll call him back tomorrow morning. / I will call him back tomorrow morning. / I’m going to call him back tomorrow morning.</details>

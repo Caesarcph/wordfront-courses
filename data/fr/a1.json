@@ -10165,7 +10165,7 @@
       "en": "to visit a place",
       "fr": "aller voir un lieu",
       "es": "visitar",
-      "de": "besuchen"
+      "de": "besichtigen; besuchen"
      },
      "example": {
       "text": "Hier, nous avons visité la gare.",
@@ -10174,7 +10174,7 @@
        "zh-CN": "昨天，我们参观了车站。",
        "en": "Yesterday, we visited the station.",
        "es": "Ayer, visitamos la estación.",
-       "de": "Gestern haben wir den Bahnhof besucht.",
+       "de": "Gestern haben wir den Bahnhof besichtigt.",
        "fr": "Hier, nous avons visité la gare."
       }
      },
@@ -10258,7 +10258,7 @@
     "rule": {
      "zh-CN": "用 avoir 的现在时加过去分词表示已完成动作。-er 动词的过去分词以 -é 结尾，如 regardé、mangé、acheté。",
      "en": "Use the present of avoir plus the past participle for a completed action. -er verbs end in -é in the past participle, like regardé, mangé, acheté.",
-     "fr": "Utilisez le présent de avoir plus le participe passé pour une action finie. Les verbes en -er finissent en -é au participe passé, comme regardé, mangé, acheté.",
+     "fr": "Utilisez le présent d’avoir plus le participe passé pour une action finie. Les verbes en -er finissent en -é au participe passé, comme regardé, mangé, acheté.",
      "es": "Usa el presente de avoir más el participio pasado para una acción terminada. Los verbos en -er terminan en -é en participio, como regardé, mangé, acheté.",
      "de": "Verwende das Präsens von avoir plus Partizip Perfekt für eine abgeschlossene Handlung. -er-Verben enden im Partizip auf -é, wie regardé, mangé, acheté."
     },
@@ -10310,7 +10310,11 @@
      },
      "answers": [
       "un film",
-      "film"
+      "film",
+      "elle a regardé un film",
+      "il a regardé un film",
+      "j’ai regardé un film",
+      "hier j’ai regardé un film"
      ],
      "grammar": {
       "stem": "Hier, j’ai ___ un film. (regarder)",
@@ -10326,8 +10330,8 @@
      },
      "writing": {
       "cue": {
-       "zh-CN": "说你昨天吃了一碗汤。",
-       "en": "Say you ate a soup yesterday.",
+       "zh-CN": "说你昨天喝了一碗汤。",
+       "en": "Say you had soup yesterday.",
        "fr": "Dites que vous avez mangé une soupe hier.",
        "es": "Di que comiste una sopa ayer.",
        "de": "Sage, dass du gestern eine Suppe gegessen hast."
@@ -10349,7 +10353,10 @@
      },
      "answers": [
       "un sandwich",
-      "sandwich"
+      "sandwich",
+      "elle a acheté un sandwich",
+      "hier elle a acheté un sandwich",
+      "elle a acheté un sandwich hier"
      ],
      "grammar": {
       "stem": "Hier, elle a ___ la gare. (visiter)",
@@ -10369,7 +10376,7 @@
        "en": "Say you visited the station yesterday.",
        "fr": "Dites que vous avez visité la gare hier.",
        "es": "Di que visitaste la estación ayer.",
-       "de": "Sage, dass du gestern den Bahnhof besucht hast."
+       "de": "Sage, dass du gestern den Bahnhof besichtigt hast."
       },
       "examples": [
        "Hier, j’ai visité la gare."
@@ -10540,7 +10547,7 @@
       "meaning": {
        "zh-CN": "我在公园里散步。",
        "en": "I take a walk in the park.",
-       "es": "Doy un paseo en el parque.",
+       "es": "Doy un paseo por el parque.",
        "de": "Ich mache einen Spaziergang im Park.",
        "fr": "Je fais une promenade au parc."
       }
@@ -10674,7 +10681,7 @@
     "rule": {
      "zh-CN": "aller 的现在时加动词原形表示近将来打算，如 je vais rester。",
      "en": "The present tense of aller plus an infinitive expresses a near-future plan, as in je vais rester.",
-     "fr": "Le présent de aller suivi d’un infinitif exprime un projet proche, comme dans je vais rester.",
+     "fr": "Le présent d’aller suivi d’un infinitif exprime un projet proche, comme dans je vais rester.",
      "es": "El presente de aller más un infinitivo expresa un plan cercano, como en je vais rester.",
      "de": "Das Präsens von aller plus Infinitiv drückt einen nahen Plan aus, wie in je vais rester."
     },
@@ -10720,13 +10727,21 @@
      "question": {
       "zh-CN": "这个人星期日去哪里？",
       "en": "Where does the person go on Sunday?",
-      "fr": "Où va la personne le dimanche ?",
+      "fr": "Où va la personne dimanche ?",
       "es": "¿Adónde va la persona el domingo?",
       "de": "Wohin geht die Person am Sonntag?"
      },
      "answers": [
       "au parc",
-      "parc"
+      "parc",
+      "elle va au parc",
+      "il va au parc",
+      "elle va aller au parc",
+      "il va aller au parc",
+      "je vais aller au parc",
+      "aller au parc",
+      "dimanche je vais aller au parc",
+      "je vais au parc"
      ],
      "grammar": {
       "stem": "Ce week-end, je vais ___ reposer.",
@@ -10759,13 +10774,18 @@
      "question": {
       "zh-CN": "哥哥星期六去哪里？",
       "en": "Where does the brother go on Saturday?",
-      "fr": "Où va le frère le samedi ?",
+      "fr": "Où va le frère samedi ?",
       "es": "¿Adónde va el hermano el sábado?",
       "de": "Wohin geht der Bruder am Samstag?"
      },
      "answers": [
       "au marché",
-      "marché"
+      "marché",
+      "il va au marché",
+      "son frère va au marché",
+      "mon frère va au marché",
+      "mon frère va au marché samedi",
+      "le frère va au marché"
      ],
      "grammar": {
       "stem": "Elle va ___ reposer dimanche.",
@@ -10956,7 +10976,7 @@
      "gloss": {
       "zh-CN": "有趣的；有意思的",
       "en": "interesting",
-      "fr": "qui donne envie d’écouter",
+      "fr": "qui donne envie d’en savoir plus",
       "es": "interesante",
       "de": "interessant"
      },
@@ -11084,11 +11104,11 @@
      "de": "Verwende Je trouve + Nomen + Adjektiv für eine einfache Meinung. Das Adjektiv richtet sich nach dem Nomen: intéressant maskulin, intéressante feminin."
     },
     "caution": {
-     "zh-CN": "形容词放在名词后面，并注意性：une histoire intéressante，不能写 une histoire intéressant。",
-     "en": "Put the adjective after the noun and match its gender: une histoire intéressante, not une histoire intéressant.",
-     "fr": "Mettez l’adjectif après le nom et accordez-le : une histoire intéressante, pas une histoire intéressant.",
-     "es": "Pon el adjetivo después del sustantivo y hazlo concordar: une histoire intéressante, no une histoire intéressant.",
-     "de": "Stelle das Adjektiv hinter das Nomen und passe es an: une histoire intéressante, nicht une histoire intéressant."
+     "zh-CN": "在 je trouve 句型中，形容词放在名词后面，并与名词的性保持一致：要说 je trouve cette histoire intéressante，不能说 je trouve cette histoire intéressant。",
+     "en": "After je trouve, put the adjective after the noun and match its gender: je trouve cette histoire intéressante, not je trouve cette histoire intéressant.",
+     "fr": "Avec je trouve, mettez l’adjectif après le nom et accordez-le : je trouve cette histoire intéressante, pas je trouve cette histoire intéressant.",
+     "es": "Con je trouve, pon el adjetivo después del sustantivo y hazlo concordar: je trouve cette histoire intéressante, no je trouve cette histoire intéressant.",
+     "de": "Stelle bei je trouve das Adjektiv hinter das Nomen und passe es an: je trouve cette histoire intéressante, nicht je trouve cette histoire intéressant."
     },
     "examples": [
      {
@@ -11132,7 +11152,11 @@
      "answers": [
       "ce livre",
       "le livre",
-      "livre"
+      "livre",
+      "elle trouve ce livre intéressant",
+      "il trouve ce livre intéressant",
+      "je trouve ce livre intéressant",
+      "un livre"
      ],
      "grammar": {
       "stem": "Je trouve ce livre ___. (intéressant / intéressante)",
@@ -11165,14 +11189,17 @@
      "question": {
       "zh-CN": "说话者觉得什么很难？",
       "en": "What does the speaker find difficult?",
-      "fr": "Que trouve la personne difficile ?",
+      "fr": "Qu’est-ce que la personne trouve difficile ?",
       "es": "¿Qué encuentra difícil la persona?",
       "de": "Was findet die sprechende Person schwierig?"
      },
      "answers": [
       "ce travail",
       "le travail",
-      "travail"
+      "travail",
+      "elle trouve ce travail difficile",
+      "il trouve ce travail difficile",
+      "je trouve ce travail difficile"
      ],
      "grammar": {
       "stem": "Je trouve ce travail ___. (difficile / difficiles)",
@@ -11325,19 +11352,19 @@
      "gloss": {
       "zh-CN": "太阳；阳光",
       "en": "the sun; sunshine",
-      "fr": "lumière du jour dans le ciel",
+      "fr": "astre qui nous donne la lumière et la chaleur",
       "es": "sol",
       "de": "Sonne"
      },
      "example": {
-      "text": "Le soleil est beau aujourd’hui.",
+      "text": "Il y a du soleil aujourd’hui.",
       "focus": "soleil",
       "meaning": {
-       "zh-CN": "今天阳光很好。",
-       "en": "The sun is beautiful today.",
-       "es": "El sol está bonito hoy.",
-       "de": "Die Sonne ist heute schön.",
-       "fr": "Le soleil est beau aujourd’hui."
+       "zh-CN": "今天有太阳。",
+       "en": "It is sunny today.",
+       "es": "Hoy hace sol.",
+       "de": "Heute scheint die Sonne.",
+       "fr": "Il y a du soleil aujourd’hui."
       }
      },
      "audio": "audio/fr/a1.fr.send_postcard.word.sun.mp3"
@@ -11358,14 +11385,14 @@
       "de": "Strand"
      },
      "example": {
-      "text": "La plage est près de la mer.",
+      "text": "La plage est près de la gare.",
       "focus": "plage",
       "meaning": {
-       "zh-CN": "海滩在海边附近。",
-       "en": "The beach is near the sea.",
-       "es": "La playa está cerca del mar.",
-       "de": "Der Strand ist in der Nähe des Meeres.",
-       "fr": "La plage est près de la mer."
+       "zh-CN": "海滩在车站附近。",
+       "en": "The beach is near the station.",
+       "es": "La playa está cerca de la estación.",
+       "de": "Der Strand ist in der Nähe des Bahnhofs.",
+       "fr": "La plage est près de la gare."
       }
      },
      "audio": "audio/fr/a1.fr.send_postcard.word.beach.mp3"
@@ -11381,7 +11408,7 @@
      "gloss": {
       "zh-CN": "大海",
       "en": "the sea",
-      "fr": "grande eau salée",
+      "fr": "grande étendue d’eau salée",
       "es": "mar",
       "de": "Meer"
      },
@@ -11497,9 +11524,9 @@
       "text": "Nous envoyons une carte postale de la plage.",
       "focus": "envoyons",
       "meaning": {
-       "zh-CN": "我们从海滩寄一张明信片。",
-       "en": "We are sending a postcard from the beach.",
-       "es": "Enviamos una tarjeta postal desde la playa.",
+       "zh-CN": "我们寄一张印着海滩的明信片。",
+       "en": "We are sending a postcard of the beach.",
+       "es": "Enviamos una tarjeta postal de la playa.",
        "de": "Wir schicken eine Postkarte vom Strand.",
        "fr": "Nous envoyons une carte postale de la plage."
       },
@@ -11510,7 +11537,7 @@
    },
    "practice": [
     {
-     "text": "Salut Noé, je suis en voyage. Le soleil est beau et la plage est près de la mer.",
+     "text": "Salut Noé, je suis en voyage. Il y a du soleil et la plage est près de la gare.",
      "audio": "audio/fr/a1.fr.send_postcard.check.primary.mp3",
      "question": {
       "zh-CN": "原文用哪两个词表示“在旅行中”？",
@@ -11523,13 +11550,13 @@
       "en voyage"
      ],
      "grammar": {
-      "stem": "Je t’___ une carte postale.",
+      "stem": "Je t’___ une carte postale. (envoyer, au présent)",
       "answers": [
        "envoie"
       ]
      },
      "vocabulary": {
-      "stem": "La plage est près de la ___. (m…)",
+      "stem": "La plage est au bord de la ___. (m…)",
       "answers": [
        "mer"
       ]
@@ -11543,7 +11570,6 @@
        "de": "Sage, dass du eine Postkarte an einen Freund schickst."
       },
       "examples": [
-       "Je t’envoie une carte postale.",
        "J’envoie une carte postale à un ami."
       ]
      }
@@ -11552,11 +11578,11 @@
      "text": "Hier, j’ai regardé la mer. Aujourd’hui, j’envoie une carte postale à ma sœur.",
      "audio": "audio/fr/a1.fr.send_postcard.check.transfer.mp3",
      "question": {
-      "zh-CN": "我给谁寄明信片？",
-      "en": "To whom am I sending a postcard?",
-      "fr": "À qui j’envoie une carte postale ?",
-      "es": "¿A quién envío una tarjeta postal?",
-      "de": "An wen schicke ich eine Postkarte?"
+      "zh-CN": "说话者给谁寄明信片？",
+      "en": "To whom is the speaker sending a postcard?",
+      "fr": "À qui la personne envoie-t-elle une carte postale ?",
+      "es": "¿A quién le envía la persona una tarjeta postal?",
+      "de": "An wen schickt die sprechende Person eine Postkarte?"
      },
      "answers": [
       "à ma sœur",
@@ -11566,10 +11592,18 @@
       "à sa sœur",
       "sa sœur",
       "à sa soeur",
-      "sa soeur"
+      "sa soeur",
+      "j’envoie une carte postale à ma sœur",
+      "j’envoie une carte postale à ma soeur",
+      "elle envoie une carte postale à sa sœur",
+      "elle envoie une carte postale à sa soeur",
+      "il envoie une carte postale à sa sœur",
+      "il envoie une carte postale à sa soeur",
+      "aujourd’hui j’envoie une carte postale à ma sœur",
+      "aujourd’hui j’envoie une carte postale à ma soeur"
      ],
      "grammar": {
-      "stem": "Nous ___ une carte postale.",
+      "stem": "Nous ___ une carte postale. (envoyer, au présent)",
       "answers": [
        "envoyons"
       ]
@@ -11589,8 +11623,7 @@
        "de": "Sage, dass du heute eine Postkarte an deinen Bruder schickst."
       },
       "examples": [
-       "Aujourd’hui, j’envoie une carte postale à mon frère.",
-       "J’envoie une carte postale à mon frère."
+       "Aujourd’hui, j’envoie une carte postale à mon frère."
       ]
      }
     }
@@ -11620,7 +11653,8 @@
    "canDo": null,
    "focus": null,
    "sentence": {
-    "text": "Hier, j’ai visité la plage.",
+    "text": "Hier, j’ai visité Nice.",
+    "was": "Hier, j’ai visité la plage.",
     "chunks": [
      {
       "text": "Hier,",
@@ -11635,7 +11669,7 @@
      {
       "text": "j’ai visité",
       "meaning": {
-       "zh-CN": "我参观了",
+       "zh-CN": "我游览了",
        "en": "I visited",
        "fr": "je suis allé voir",
        "es": "visité",
@@ -11643,22 +11677,22 @@
       }
      },
      {
-      "text": "la plage",
+      "text": "Nice",
       "meaning": {
-       "zh-CN": "海滩",
-       "en": "the beach",
-       "fr": "le bord de la mer",
-       "es": "la playa",
-       "de": "der Strand"
+       "zh-CN": "尼斯",
+       "en": "Nice (the city)",
+       "fr": "une ville au bord de la mer",
+       "es": "Niza",
+       "de": "Nizza"
       }
      }
     ],
     "meaning": {
-     "zh-CN": "昨天，我参观了海滩。",
-     "en": "Yesterday, I visited the beach.",
-     "es": "Ayer visité la playa.",
-     "de": "Gestern habe ich den Strand besucht.",
-     "fr": "Hier, j’ai visité la plage."
+     "zh-CN": "昨天，我游览了尼斯。",
+     "en": "Yesterday, I visited Nice.",
+     "es": "Ayer visité Niza.",
+     "de": "Gestern habe ich Nizza besucht.",
+     "fr": "Hier, j’ai visité Nice."
     },
     "audio": "audio/fr/a1.fr.review_trip.sentence.mp3"
    },
@@ -11704,7 +11738,7 @@
       "en": "to visit a place",
       "fr": "aller voir un lieu",
       "es": "visitar",
-      "de": "besuchen"
+      "de": "besichtigen; besuchen"
      },
      "example": {
       "text": "Hier, nous avons visité la gare.",
@@ -11713,7 +11747,7 @@
        "zh-CN": "昨天，我们参观了车站。",
        "en": "Yesterday, we visited the station.",
        "es": "Ayer, visitamos la estación.",
-       "de": "Gestern haben wir den Bahnhof besucht.",
+       "de": "Gestern haben wir den Bahnhof besichtigt.",
        "fr": "Hier, nous avons visité la gare."
       }
      },
@@ -11814,7 +11848,7 @@
      "gloss": {
       "zh-CN": "有趣的；有意思的",
       "en": "interesting",
-      "fr": "qui donne envie d’écouter",
+      "fr": "qui donne envie d’en savoir plus",
       "es": "interesante",
       "de": "interessant"
      },
@@ -11875,14 +11909,14 @@
       "de": "Strand"
      },
      "example": {
-      "text": "La plage est près de la mer.",
+      "text": "La plage est près de la gare.",
       "focus": "plage",
       "meaning": {
-       "zh-CN": "海滩在海边附近。",
-       "en": "The beach is near the sea.",
-       "es": "La playa está cerca del mar.",
-       "de": "Der Strand ist in der Nähe des Meeres.",
-       "fr": "La plage est près de la mer."
+       "zh-CN": "海滩在车站附近。",
+       "en": "The beach is near the station.",
+       "es": "La playa está cerca de la estación.",
+       "de": "Der Strand ist in der Nähe des Bahnhofs.",
+       "fr": "La plage est près de la gare."
       }
      },
      "audio": "audio/fr/a1.fr.send_postcard.word.beach.mp3"
@@ -11909,7 +11943,7 @@
     "rule": {
      "zh-CN": "用 avoir 的现在时加过去分词表示已完成动作。-er 动词的过去分词以 -é 结尾，如 regardé、mangé、acheté。",
      "en": "Use the present of avoir plus the past participle for a completed action. -er verbs end in -é in the past participle, like regardé, mangé, acheté.",
-     "fr": "Utilisez le présent de avoir plus le participe passé pour une action finie. Les verbes en -er finissent en -é au participe passé, comme regardé, mangé, acheté.",
+     "fr": "Utilisez le présent d’avoir plus le participe passé pour une action finie. Les verbes en -er finissent en -é au participe passé, comme regardé, mangé, acheté.",
      "es": "Usa el presente de avoir más el participio pasado para una acción terminada. Los verbos en -er terminan en -é en participio, como regardé, mangé, acheté.",
      "de": "Verwende das Präsens von avoir plus Partizip Perfekt für eine abgeschlossene Handlung. -er-Verben enden im Partizip auf -é, wie regardé, mangé, acheté."
     },
@@ -11950,47 +11984,54 @@
    },
    "practice": [
     {
-     "text": "Hier, j’ai visité la plage. Le voyage est intéressant.",
+     "text": "Hier, j’ai visité Nice. Le voyage est intéressant.",
      "audio": "audio/fr/a1.fr.review_trip.check.primary.mp3",
      "question": {
       "zh-CN": "说话的人昨天去了哪里？",
       "en": "Where did the speaker go yesterday?",
       "fr": "Où est allée la personne hier ?",
       "es": "¿Adónde fue la persona ayer?",
-      "de": "Wohin ist die Person gestern gegangen?"
+      "de": "Wohin ist die Person gestern gefahren?"
      },
      "answers": [
-      "à la plage",
-      "la plage",
-      "plage"
+      "à Nice",
+      "Nice",
+      "elle a visité Nice",
+      "il a visité Nice",
+      "j’ai visité Nice",
+      "elle est allée à Nice",
+      "il est allé à Nice",
+      "je suis allé à Nice",
+      "je suis allée à Nice",
+      "hier j’ai visité Nice"
      ],
      "grammar": {
-      "stem": "Hier, j’ai ___ la plage. (visiter)",
+      "stem": "Hier, j’ai ___ Nice. (visiter)",
       "answers": [
        "visité"
       ]
      },
      "vocabulary": {
-      "stem": "« Je t’___ une carte postale. » (e…)",
+      "stem": "« Je t’___ une carte postale. » (envoyer, au présent)",
       "answers": [
        "envoie"
       ]
      },
      "writing": {
       "cue": {
-       "zh-CN": "用一句话说你昨天参观了海滩。",
-       "en": "Say in one sentence that you visited the beach yesterday.",
-       "fr": "En une phrase, dites que vous avez visité la plage hier.",
-       "es": "Di en una oración que ayer visitaste la playa.",
-       "de": "Sage in einem Satz, dass du gestern den Strand besucht hast."
+       "zh-CN": "用一句话说你昨天游览了尼斯。",
+       "en": "Say in one sentence that you visited Nice yesterday.",
+       "fr": "En une phrase, dites que vous avez visité Nice hier.",
+       "es": "Di en una oración que ayer visitaste Niza.",
+       "de": "Sage in einem Satz, dass du gestern Nizza besucht hast."
       },
       "examples": [
-       "Hier, j’ai visité la plage."
+       "Hier, j’ai visité Nice."
       ]
      }
     },
     {
-     "text": "Ce week-end, je vais rester au parc. Je trouve le marché intéressant.",
+     "text": "Ce week-end, je vais rester à la maison. Je trouve ce livre intéressant.",
      "audio": "audio/fr/a1.fr.review_trip.check.transfer.mp3",
      "question": {
       "zh-CN": "周末说话人打算做什么？请写出动作和地点。",
@@ -12000,34 +12041,39 @@
       "de": "Was hat die Person am Wochenende vor? Nenne die Tätigkeit und den Ort."
      },
      "answers": [
-      "rester au parc",
-      "elle va rester au parc",
-      "je vais rester au parc",
-      "il va rester au parc",
-      "rester au parc ce week-end"
+      "rester à la maison",
+      "elle va rester à la maison",
+      "je vais rester à la maison",
+      "il va rester à la maison",
+      "rester à la maison ce week-end",
+      "ce week-end je vais rester à la maison",
+      "rester chez elle",
+      "rester chez lui",
+      "elle va rester chez elle",
+      "il va rester chez lui"
      ],
      "grammar": {
-      "stem": "Ce week-end, je vais ___ au parc. (rester / reste)",
+      "stem": "Ce week-end, je vais ___ à la maison. (rester / reste)",
       "answers": [
        "rester"
       ]
      },
      "vocabulary": {
-      "stem": "« Hier, j’ai ___ un film. » (r…)",
+      "stem": "« Hier, j’ai ___ un film. » (regarder)",
       "answers": [
        "regardé"
       ]
      },
      "writing": {
       "cue": {
-       "zh-CN": "用一句话说你这个周末要待在公园。",
-       "en": "Say in one sentence that you will stay in the park this weekend.",
-       "fr": "En une phrase, dites que vous allez rester au parc ce week-end.",
-       "es": "Di en una oración que este fin de semana vas a quedarte en el parque.",
-       "de": "Sage in einem Satz, dass du dieses Wochenende im Park bleiben wirst."
+       "zh-CN": "用一句话说你这个周末要待在家里。",
+       "en": "Say in one sentence that you will stay at home this weekend.",
+       "fr": "En une phrase, dites que vous allez rester à la maison ce week-end.",
+       "es": "Di en una oración que este fin de semana vas a quedarte en casa.",
+       "de": "Sage in einem Satz, dass du dieses Wochenende zu Hause bleiben wirst."
       },
       "examples": [
-       "Ce week-end, je vais rester au parc."
+       "Ce week-end, je vais rester à la maison."
       ]
      }
     }

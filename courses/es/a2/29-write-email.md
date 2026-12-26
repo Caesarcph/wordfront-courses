@@ -86,7 +86,7 @@ Un abrazo,
 Pablo
 
 - In which city did Pablo find a job? Answer in Spanish. / 巴勃罗在哪个城市找到了工作？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>Madrid / en Madrid</details>
+  <details><summary>Answer / 答案</summary>Madrid / en Madrid / en una oficina de Madrid</details>
 - Fill the gap / 填空: Te escribo para ___ una buena noticia. (contarte o te cuento)
   <details><summary>Answer / 答案</summary>contarte</details>
 - Find the missing word / 补上缺的词: ¿Puedes ___ a mi correo esta semana? (responder o enviar)
@@ -105,7 +105,7 @@ Un abrazo,
 Clara
 
 - When does Clara ask Diego to write to her? Answer in Spanish. / 克拉拉请迭戈什么时候给她写信？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>mañana</details>
+  <details><summary>Answer / 答案</summary>mañana / que le escriba mañana / quiere que le escriba mañana</details>
 - Fill the gap / 填空: ___ Diego:
 Te escribo para enviarte las fotos. (Querido o Querida)
   <details><summary>Answer / 答案</summary>Querido</details>

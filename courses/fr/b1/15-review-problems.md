@@ -67,7 +67,7 @@ To say what you’ll do if something happens, use si with the present tense for 
 > Paul doit prendre l’avion vendredi pour un entretien d’embauche, mais il tousse depuis trois jours. Le médecin lui donne une ordonnance et lui dit : « Il faut que vous preniez ce médicament le soir. Si vous avez de la fièvre, évitez de voyager. »
 
 - What time of day does the doctor tell Paul to take his medicine? / 医生让保罗在一天中的什么时候服药？
-  <details><summary>Answer / 答案</summary>le soir / soir</details>
+  <details><summary>Answer / 答案</summary>le soir / soir / dans la soirée</details>
 - Fill the gap / 填空: Il faut que vous ___ ce médicament le soir. (prendre)
   <details><summary>Answer / 答案</summary>preniez</details>
 - Find the missing word / 补上缺的词: Le médecin écrit le nom du médicament sur une ___ que Paul présente à la pharmacie. (o…)

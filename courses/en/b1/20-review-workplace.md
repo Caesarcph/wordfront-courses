@@ -21,7 +21,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 | Word | IPA | English | 中文 | Example |
 |---|---|---|---|---|
-| **repair** | /rɪˈpɛr/ | make something that is broken work again | 修理 | How much will it cost to repair the shower?<br>How much will it cost to repair the shower?<br>修理淋浴要多少钱？ |
+| **repair** | /rɪˈpɛr/ | make something that is broken work again | 修理 | How much will it cost to repair the shower?<br>How much will it cost to repair the shower?<br>修淋浴设备要多少钱？ |
 | **an estimate** (pl. estimates) | /ˈɛstəmət/ | an idea of how much a job will probably cost | 费用估算，估价 | Could you give me an estimate before you start the work?<br>Could you give me an estimate before you start the work?<br>您能在开工前给我估个价吗？ |
 | **a meeting** (pl. meetings) | /ˈmitɪŋ/ | a time when people come together to talk about something | 会议 | We have a team meeting every Monday morning.<br>We have a team meeting every Monday morning.<br>我们每周一上午都开团队会议。 |
 | **postpone** | /poʊstˈpoʊn/ | to arrange for something to happen later than planned | 推迟 | Why don’t we postpone the trip until next month?<br>Why don’t we postpone the trip until next month?<br>我们把旅行推迟到下个月怎么样？ |
@@ -60,7 +60,7 @@ Would you mind 后面不用带 to 的不定式。要说“Would you mind sending
 > We’re having the oven repaired on Tuesday. We could bake the bread at our other bakery that day. The bread is usually packed there, too. Would you mind calling the team to tell them about the plan?
 
 - What day are they having the oven repaired? Answer in English. / 他们要在星期几请人修烤箱？请用英语回答。
-  <details><summary>Answer / 答案</summary>Tuesday / on Tuesday</details>
+  <details><summary>Answer / 答案</summary>Tuesday / on Tuesday / we’re having the oven repaired on Tuesday</details>
 - Fill the gap / 填空: Would you mind ___ the team about the plan? (telling / tell)
   <details><summary>Answer / 答案</summary>telling</details>
 - Find the missing word / 补上缺的词: We need a hot oven to ___ the bread. (bake / sign)
@@ -73,7 +73,7 @@ Would you mind 后面不用带 to 的不定式。要说“Would you mind sending
 > A pipe is leaking in the office. We’re having it repaired tomorrow. Why don’t we postpone the meeting until Friday? The plumber’s estimate was sent to Mia this morning. Could you ask her to sign the form today?
 
 - Who was the plumber’s estimate sent to this morning? Answer in English. / 今天早上，水管工的报价单发给了谁？请用英语回答。
-  <details><summary>Answer / 答案</summary>Mia / to Mia</details>
+  <details><summary>Answer / 答案</summary>Mia / to Mia / it was sent to Mia</details>
 - Fill the gap / 填空: Could you ___ Mia to sign the form today? (ask / asking)
   <details><summary>Answer / 答案</summary>ask</details>
 - Find the missing word / 补上缺的词: We can’t meet tomorrow. Why don’t we ___ the meeting until Friday? (postpone / repair)

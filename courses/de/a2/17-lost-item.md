@@ -1,4 +1,4 @@
-# Report something lost / 说丢了东西
+# Report something lost / 说明自己丢了什么
 
 German A2, lesson 17 of 30. Unit: Getting around / 出行与办事.
 
@@ -33,9 +33,9 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 ## Grammar / 语法
 
-To say what you lost or forgot, use the perfect tense: put the correct form of haben in second position in a statement and verloren, vergessen or liegen lassen at the end. You can give the time and place in between. Use a possessive determiner to show whose item it is; its ending depends on the noun's gender and number: meinen Schlüssel, meine Tasche, mein Handy, meine Schlüssel.
+To say what you lost or forgot, use the perfect tense: put the correct form of haben in second position in a statement and verloren, vergessen or liegen lassen at the end. You can give the time and place in between. Use a possessive determiner to show whose item it is; in the accusative here, its ending depends on the noun's gender and number: meinen Schlüssel, meine Tasche, mein Handy, meine Schlüssel.
 
-用现在完成时说明丢了什么或忘带了什么：haben 的变位形式放在陈述句的第二位，verloren、vergessen 或 liegen lassen 放在句末。时间和地点可以放在两者之间。用物主限定词表示东西是谁的，词尾取决于名词的性和数：meinen Schlüssel、meine Tasche、mein Handy、meine Schlüssel。
+用现在完成时说明丢了什么或忘带了什么。陈述句中，haben 的变位形式放在第二位，verloren、vergessen 或 liegen lassen 放在句末。时间和地点可以放在两者之间。物主限定词表示东西是谁的。这里的名词都作第四格宾语，物主限定词的词尾要根据名词的性和数来定，如 meinen Schlüssel、meine Tasche、mein Handy、meine Schlüssel。
 
 **Pattern / 句型:** `subject / 主语` + `habe / hast / hat / haben` + `time and place / 时间和地点` + `possessive determiner + noun (accusative) / 物主限定词 + 名词（第四格）` + `verloren / vergessen / liegen lassen`
 
@@ -63,7 +63,7 @@ liegen lassen 的现在完成时通常说 Ich habe meine Tasche liegen lassen，
 
 - Where did the speaker lose their bag? / 说话的人把包丢在哪里了？
   <details><summary>Answer / 答案</summary>im Bus / in dem Bus / Bus</details>
-- Fill the gap / 填空: Ich habe gestern ___ Schlüssel verloren. (mein)
+- Fill the gap / 填空: Ich habe gestern ___ Schlüssel verloren. (mein, Singular)
   <details><summary>Answer / 答案</summary>meinen</details>
 - Find the missing word / 补上缺的词: Ich habe meine Tasche im Zug verloren. Wo ist das ___? (Fund…)
   <details><summary>Answer / 答案</summary>Fundbüro</details>

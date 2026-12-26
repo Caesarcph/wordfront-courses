@@ -52,7 +52,7 @@ Use sich freuen auf for something you’re looking forward to and sich freuen ü
 - **Ärgerst du dich über den Preis für die Fahrkarte?**
   Are you annoyed about the price of the ticket? / 你觉得车票的价格让人生气吗？
 - **Ich mache mir Sorgen um meinen Bruder, weil er nicht zurückruft.**
-  I’m worried about my brother because he hasn’t called me back. / 我担心我的兄弟，因为他一直没回电话。
+  I’m worried about my brother because he hasn’t called me back. / 我哥哥一直没回电话，我很担心他。
 
 ## Practice / 练习
 
@@ -73,7 +73,7 @@ Use sich freuen auf for something you’re looking forward to and sich freuen ü
 
 > Mein Vater wollte um acht Uhr zu Hause sein. Um zehn war er noch nicht da. Ich habe mir Sorgen um ihn gemacht. Dann hat er angerufen. Sein Zug war zwei Stunden zu spät. Jetzt bin ich erleichtert.
 
-- What time did the speaker expect their father to be home? / 说话的人原本以为父亲几点到家？
+- What time did the father plan to be home? / 父亲原本打算几点到家？
   <details><summary>Answer / 答案</summary>um acht Uhr / acht Uhr / um acht</details>
 - Fill the gap / 填空: Mein Vater ist noch nicht zu Hause. Ich mache ___ Sorgen um ihn. (mich / mir)
   <details><summary>Answer / 答案</summary>mir</details>

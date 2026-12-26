@@ -78,7 +78,7 @@ Use vouloir to ask if someone wants to do something, pouvoir to say whether some
 — Alors, on dîne vendredi soir !
 
 - On which day and at what time of day do they agree to eat together? / 两人最后约在星期几的哪个时段吃饭？
-  <details><summary>Answer / 答案</summary>vendredi soir / le vendredi soir</details>
+  <details><summary>Answer / 答案</summary>vendredi soir / le vendredi soir / on dîne vendredi soir</details>
 - Fill the gap / 填空: Nous ___ venir dîner vendredi soir. (pouvoir)
   <details><summary>Answer / 答案</summary>pouvons</details>
 - Find the missing word / 补上缺的词: « Est-ce que vous avez une ___ disponible pour deux nuits ? » (ch…)

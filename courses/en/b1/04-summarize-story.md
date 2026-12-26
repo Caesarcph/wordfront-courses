@@ -1,4 +1,4 @@
-# Tell the story of a film or book / 讲一部电影或一本书
+# Tell the story of a film or book / 概述一部电影或一本书的情节
 
 English B1, lesson 4 of 30. Unit: Experiences and feelings / 经历与感受.
 
@@ -23,7 +23,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | Word | IPA | English | 中文 | Example |
 |---|---|---|---|---|
 | **a story** (pl. stories) | /ˈstɔri/ | a description of things that happen to people, real or imaginary | 故事 | The story starts in a small town near the ocean.<br>The story starts in a small town near the ocean.<br>故事从海边的一个小镇开始。 |
-| **a character** (pl. characters) | /ˈkærəktɚ/ | a person in a book, movie or story | 人物，角色 | My favorite character is a shy artist who lives on a boat.<br>My favorite character is a shy artist who lives on a boat.<br>我最喜欢的角色是一位住在船上的害羞的艺术家。 |
+| **a character** (pl. characters) | /ˈkærəktɚ/ | a person in a book, movie or story | 人物，角色 | My favorite character is a shy artist who lives on a boat.<br>My favorite character is a shy artist who lives on a boat.<br>我最喜欢的角色是个住在船上、性格腼腆的艺术家。 |
 | **a plot** (pl. plots) | /plɑt/ | the main events in a story and how they fit together | 情节 | The plot is simple, but the characters are interesting.<br>The plot is simple, but the characters are interesting.<br>情节很简单，但人物很有意思。 |
 | **a scene** (pl. scenes) | /sin/ | a part of a movie or book that usually happens in one place at one time | 场景，一幕 | I loved the scene where the two sisters finally meet.<br>I loved the scene where the two sisters finally meet.<br>我很喜欢姐妹俩终于见面的那一幕。 |
 | **an ending** (pl. endings) | /ˈɛndɪŋ/ | the last part of a story and what happens in it | 结局 | I was surprised by the ending of the book.<br>I was surprised by the ending of the book.<br>这本书的结局让我很惊讶。 |
@@ -61,7 +61,7 @@ Put a relative clause after a noun to show which person, thing or place you mean
 > The movie is about a nurse who discovers a family secret: she has a sister who lives in Canada. She travels to Canada to meet her. I thought the scene where they first meet was very moving.
 
 - Which country does the nurse’s sister live in? / 护士的姐妹住在哪个国家？
-  <details><summary>Answer / 答案</summary>Canada / in Canada</details>
+  <details><summary>Answer / 答案</summary>Canada / in Canada / she lives in Canada</details>
 - Fill the gap / 填空: The movie is about a nurse ___ discovers a family secret. (who / which)
   <details><summary>Answer / 答案</summary>who</details>
 - Find the missing word / 补上缺的词: The nurse discovers a family ___. (t, e, s, r, c, e)
@@ -74,7 +74,7 @@ Put a relative clause after a noun to show which person, thing or place you mean
 > In this book, a cook goes back to the town where he was born. He buys the café that his parents used to own. In the end, he opens a cooking school there. I loved the ending because it was so surprising.
 
 - What kind of school does the cook open? / 厨师最后开了一所什么学校？
-  <details><summary>Answer / 答案</summary>a cooking school / cooking school</details>
+  <details><summary>Answer / 答案</summary>a cooking school / cooking school / cooking</details>
 - Fill the gap / 填空: The cook goes back to the town ___ he was born. (where / which)
   <details><summary>Answer / 答案</summary>where</details>
 - Find the missing word / 补上缺的词: I loved the ___ of the book. (g, n, e, i, d, n)

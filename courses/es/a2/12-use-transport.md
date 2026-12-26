@@ -62,7 +62,7 @@ Use tomar with an article and a vehicle or line: tomo el metro, tomo la línea 2
 > Para ir al museo, tomo la línea 3 del metro. Cambio de línea en Sol y bajo en Banco de España.
 
 - At which station does the speaker change lines? Answer in Spanish. / 说话的人在哪一站换乘？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>Sol / en Sol</details>
+  <details><summary>Answer / 答案</summary>Sol / en Sol / cambia en Sol</details>
 - Fill the gap / 填空: Cambio ___ línea en la estación del centro. (de o en)
   <details><summary>Answer / 答案</summary>de</details>
 - Find the missing word / 补上缺的词: ¿Qué ___ de metro tomo para ir al museo? (línea o calle)

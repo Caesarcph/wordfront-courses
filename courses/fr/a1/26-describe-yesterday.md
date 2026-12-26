@@ -53,12 +53,12 @@ Use the present of avoir plus the past participle for a completed action. -er ve
 > Hier, j’ai regardé un film et j’ai mangé une soupe.
 
 - What did the speaker watch yesterday? / 说话者昨天看了什么？
-  <details><summary>Answer / 答案</summary>un film / film</details>
+  <details><summary>Answer / 答案</summary>un film / film / elle a regardé un film</details>
 - Fill the gap / 填空: Hier, j’ai ___ un film. (regarder)
   <details><summary>Answer / 答案</summary>regardé</details>
 - Find the missing word / 补上缺的词: Hier, j’ai regardé un ___. (fi…)
   <details><summary>Answer / 答案</summary>film</details>
-- Say it, then write it / 先说再写: Say you ate a soup yesterday. / 说你昨天吃了一碗汤。
+- Say it, then write it / 先说再写: Say you had soup yesterday. / 说你昨天喝了一碗汤。
   <details><summary>Answer / 答案</summary>Hier, j’ai mangé une soupe.</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
@@ -66,7 +66,7 @@ Use the present of avoir plus the past participle for a completed action. -er ve
 > Hier, elle a acheté un sandwich et elle a visité la gare.
 
 - What did she buy yesterday? / 她昨天买了什么？
-  <details><summary>Answer / 答案</summary>un sandwich / sandwich</details>
+  <details><summary>Answer / 答案</summary>un sandwich / sandwich / elle a acheté un sandwich</details>
 - Fill the gap / 填空: Hier, elle a ___ la gare. (visiter)
   <details><summary>Answer / 答案</summary>visité</details>
 - Find the missing word / 补上缺的词: Elle a ___ un sandwich hier. (acheter)

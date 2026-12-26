@@ -33,9 +33,9 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 ## Grammar / 语法
 
-Talk about the past with the Perfekt: the conjugated form of haben stands in second position and the past participle goes to the end. Regular verbs form the participle with ge- plus stem plus -t: machen → gemacht, lernen → gelernt.
+Talk about the past with the Perfekt. With most verbs, the conjugated form of haben stands in second position and the past participle goes to the end. Regular verbs form the participle with ge- plus stem plus -t: machen → gemacht, lernen → gelernt.
 
-讲过去的事用现在完成时（Perfekt）：haben 的变位形式在第二位，过去分词放在句末。规则动词的分词由 ge- 加词干加 -t 构成：machen → gemacht，lernen → gelernt。
+讲过去的事用现在完成时（Perfekt）。大多数动词的完成时用 haben 构成：haben 的变位形式在第二位，过去分词放在句末。规则动词的分词由 ge- 加词干加 -t 构成：machen → gemacht，lernen → gelernt。
 
 **Pattern / 句型:** `subject / 主语` + `habe / hast / hat / haben` + `rest of the sentence / 其他成分` + `past participle / 过去分词`
 

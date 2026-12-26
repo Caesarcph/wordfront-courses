@@ -73,7 +73,7 @@ When addressing one person formally, use the conditional ¿Podría + infinitive�
 —Claro, se la envío esta tarde.
 
 - When will the hotel staff member send the copy of the receipt? Answer in Spanish. / 酒店工作人员什么时候会发送收据副本？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>esta tarde</details>
+  <details><summary>Answer / 答案</summary>esta tarde / hoy por la tarde / hoy en la tarde</details>
 - Fill the gap / 填空: ¿Le ___ enviarme el recibo por correo electrónico? (importar, en condicional)
   <details><summary>Answer / 答案</summary>importaría</details>
 - Find the missing word / 补上缺的词: Perdí el recibo del hotel. ¿Podría enviarme una ___ del recibo? (copia o llamada)

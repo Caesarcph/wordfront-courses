@@ -153,8 +153,8 @@ facile	容易的<br><small>/fa.sil/</small><br><br>Ce travail est facile.<br><sm
 difficile	困难的<br><small>/di.fi.sil/</small><br><br>Ce travail est difficile.<br><small>这项工作很难。</small>	wordfront fr a1 a1-28
 la carte postale	明信片<br><small>/kaʁt pɔs.tal/</small><br><br>J’envoie une carte postale à Noé.<br><small>我给诺埃寄一张明信片。</small>	wordfront fr a1 a1-29
 le voyage	旅行；旅程<br><small>/vwa.jaʒ/</small><br><br>Je suis en voyage à Nice.<br><small>我正在尼斯旅行。</small>	wordfront fr a1 a1-29
-le soleil	太阳；阳光<br><small>/sɔ.lɛj/</small><br><br>Le soleil est beau aujourd’hui.<br><small>今天阳光很好。</small>	wordfront fr a1 a1-29
-la plage	海滩<br><small>/plaʒ/</small><br><br>La plage est près de la mer.<br><small>海滩在海边附近。</small>	wordfront fr a1 a1-29
+le soleil	太阳；阳光<br><small>/sɔ.lɛj/</small><br><br>Il y a du soleil aujourd’hui.<br><small>今天有太阳。</small>	wordfront fr a1 a1-29
+la plage	海滩<br><small>/plaʒ/</small><br><br>La plage est près de la gare.<br><small>海滩在车站附近。</small>	wordfront fr a1 a1-29
 la mer	大海<br><small>/mɛʁ/</small><br><br>La mer est calme aujourd’hui.<br><small>今天大海很平静。</small>	wordfront fr a1 a1-29
 envoyer	寄；发送<br><small>/ɑ̃.vwa.je/</small><br><br>Je vais envoyer une carte postale.<br><small>我将要寄一张明信片。</small>	wordfront fr a1 a1-29
 beau	美的；晴朗的<br><small>/bo/</small><br><br>Le soleil est beau le matin.<br><small>早晨的阳光很美。</small>	wordfront fr a1 a1-29
@@ -211,7 +211,7 @@ le printemps	春天<br><small>/pʁɛ̃.tɑ̃/</small><br><br>Au printemps, il fa
 l’été	夏天<br><small>/e.te/</small><br><br>En été, nous allons souvent à la plage.<br><small>夏天我们经常去海滩。</small>	wordfront fr a2 a2-08
 l’automne	秋天<br><small>/o.tɔn/</small><br><br>En automne, il pleut beaucoup dans ma ville.<br><small>秋天我所在的城市雨水很多。</small>	wordfront fr a2 a2-08
 l’hiver	冬天<br><small>/i.vɛʁ/</small><br><br>En hiver, il neige parfois à Paris.<br><small>冬天巴黎有时会下雪。</small>	wordfront fr a2 a2-08
-le médecin	医生<br><small>/med.sɛ̃/</small><br><br>J’ai rendez-vous chez le médecin cet après-midi.<br><small>我今天下午预约了看医生。</small>	wordfront fr a2 a2-09
+le médecin	医生<br><small>/med.sɛ̃/</small><br><br>J’ai rendez-vous chez le médecin cet après-midi.<br><small>我约了今天下午看医生。</small>	wordfront fr a2 a2-09
 la gorge	喉咙<br><small>/ɡɔʁʒ/</small><br><br>J’ai mal à la gorge quand je parle.<br><small>我说话时喉咙疼。</small>	wordfront fr a2 a2-09
 la tête	头<br><small>/tɛt/</small><br><br>J’ai souvent mal à la tête le soir.<br><small>我晚上经常头疼。</small>	wordfront fr a2 a2-09
 le dos	背部<br><small>/do/</small><br><br>Mon père a mal au dos depuis une semaine.<br><small>我爸爸背疼已经一周了。</small>	wordfront fr a2 a2-09
@@ -389,7 +389,7 @@ le remboursement	退款；退还的款项<br><small>/ʁɑ̃.buʁ.sə.mɑ̃/</sma
 annuler	取消<br><small>/a.ny.le/</small><br><br>On a annulé mon train à cause de la neige.<br><small>因为下雪，我要坐的那趟火车取消了。</small>	wordfront fr b1 b1-12
 le vol	航班<br><small>/vɔl/</small><br><br>Mon vol pour Lyon a deux heures de retard.<br><small>我飞往里昂的航班晚点了两个小时。</small>	wordfront fr b1 b1-12
 échanger	换；调换<br><small>/e.ʃɑ̃.ʒe/</small><br><br>Est-ce que je peux échanger mon billet contre un billet pour demain ?<br><small>我可以把这张票换成明天的票吗？</small>	wordfront fr b1 b1-12
-le bagage	一件行李<br><small>/ba.ɡaʒ/</small><br><br>Où est le bureau des bagages perdus, s’il vous plaît ?<br><small>请问，失物行李处在哪里？</small>	wordfront fr b1 b1-12
+le bagage	一件行李<br><small>/ba.ɡaʒ/</small><br><br>Où est le bureau des bagages perdus, s’il vous plaît ?<br><small>请问，行李报失处在哪里？</small>	wordfront fr b1 b1-12
 la valise	旅行箱；行李箱<br><small>/va.liz/</small><br><br>Ma valise est grande et bleue, avec une petite étiquette noire.<br><small>我的行李箱很大，是蓝色的，上面有一个黑色的小标签。</small>	wordfront fr b1 b1-12
 signaler	报告；告知<br><small>/si.ɲa.le/</small><br><br>Je voudrais signaler la perte de ma valise.<br><small>我想报告行李箱丢失的情况。</small>	wordfront fr b1 b1-12
 l’étiquette	标签；行李牌<br><small>/e.ti.kɛt/</small><br><br>J’ai noté mon numéro de téléphone sur l’étiquette de ma valise.<br><small>我在行李箱的标签上写了我的电话号码。</small>	wordfront fr b1 b1-12
@@ -461,7 +461,7 @@ la dispute	争吵；吵架<br><small>/dis.pyt/</small><br><br>Depuis notre dispu
 s’excuser	道歉<br><small>/sɛks.ky.ze/</small><br><br>Après notre dispute, mon frère m’a appelé pour s’excuser.<br><small>我们吵架后，我哥哥打电话向我道歉。</small>	wordfront fr b1 b1-24
 réfléchir	思考；仔细考虑<br><small>/ʁe.fle.ʃiʁ/</small><br><br>Je préfère réfléchir un peu avant de répondre.<br><small>我想先考虑一下再回答。</small>	wordfront fr b1 b1-24
 avoir raison	有道理；说得对<br><small>/a.vwaʁ ʁɛ.zɔ̃/</small><br><br>Tu as raison, je devrais lui parler calmement.<br><small>你说得对，我应该心平气和地跟他谈谈。</small>	wordfront fr b1 b1-24
-à ta place	换作是你；如果我是你<br><small>/a ta plas/</small><br><br>À ta place, je lui laisserais un message.<br><small>如果我是你，我会给他留个言。</small>	wordfront fr b1 b1-24
+à ta place	如果我是你；站在你的立场上<br><small>/a ta plas/</small><br><br>À ta place, je lui laisserais un message.<br><small>如果我是你，我会给他留个言。</small>	wordfront fr b1 b1-24
 l’environnement	自然环境<br><small>/ɑ̃.vi.ʁɔn.mɑ̃/</small><br><br>À la réunion, on a parlé de l’environnement et des transports.<br><small>会上，大家讨论了环境和交通问题。</small>	wordfront fr b1 b1-26
 protéger	保护<br><small>/pʁɔ.te.ʒe/</small><br><br>Que peut-on faire pour protéger notre lac ?<br><small>我们能做些什么来保护我们的湖泊？</small>	wordfront fr b1 b1-26
 la pollution	污染<br><small>/pɔ.ly.sjɔ̃/</small><br><br>La pollution de l’air inquiète les parents des élèves.<br><small>空气污染让学生家长感到担忧。</small>	wordfront fr b1 b1-26

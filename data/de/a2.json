@@ -434,7 +434,10 @@
       "braun",
       "braune Augen",
       "Seine Augen sind braun.",
-      "Er hat braune Augen."
+      "Er hat braune Augen.",
+      "Sie sind braun.",
+      "Pauls Augen sind braun.",
+      "Paul hat braune Augen."
      ],
      "grammar": {
       "stem": "Meine Schwester hat ___ Haare. (kurz)",
@@ -906,7 +909,11 @@
      },
      "answers": [
       "Cafés",
-      "viele Cafés"
+      "viele Cafés",
+      "Es gibt viele Cafés.",
+      "Hier gibt es viele Cafés.",
+      "In diesem Stadtteil gibt es viele Cafés.",
+      "von Cafés"
      ],
      "grammar": {
       "stem": "In meiner Stadt gibt es ___ Markt. (ein)",
@@ -947,7 +954,9 @@
      },
      "answers": [
       "Bonn",
-      "in Bonn"
+      "in Bonn",
+      "In Bonn gibt es zwei Schwimmbäder.",
+      "Bonn hat zwei Schwimmbäder."
      ],
      "grammar": {
       "stem": "Hier gibt es leider ___ Bahnhof. (kein)",
@@ -1405,7 +1414,16 @@
      },
      "answers": [
       "Tee",
-      "Tee."
+      "Sie trinkt manchmal Tee.",
+      "Er trinkt manchmal Tee.",
+      "Die Person trinkt manchmal Tee.",
+      "Sie trinkt Tee.",
+      "Er trinkt Tee.",
+      "Sie trinkt abends manchmal Tee.",
+      "Er trinkt abends manchmal Tee.",
+      "Abends trinkt sie manchmal Tee.",
+      "Abends trinkt er manchmal Tee.",
+      "Abends trinke ich manchmal Tee."
      ],
      "grammar": {
       "stem": "Morgens ___ oft Kaffee. (ich / trinken)",
@@ -1416,7 +1434,8 @@
      "vocabulary": {
       "stem": "Abends trinke ich ___ Kaffee. Kein einziges Mal! (ni…)",
       "answers": [
-       "nie"
+       "nie",
+       "niemals"
       ]
      },
      "writing": {
@@ -1446,7 +1465,11 @@
      "answers": [
       "ins Schwimmbad",
       "Schwimmbad",
-      "das Schwimmbad"
+      "in das Schwimmbad",
+      "Sie gehen ins Schwimmbad.",
+      "Sie gehen oft ins Schwimmbad.",
+      "das Schwimmbad",
+      "Am Samstag gehen sie oft ins Schwimmbad."
      ],
      "grammar": {
       "stem": "Am Sonntag ___ manchmal ins Kino. (wir / gehen)",
@@ -1880,7 +1903,15 @@
       "seit zwei Jahren",
       "zwei Jahre",
       "seit 2 Jahren",
-      "2 Jahre"
+      "2 Jahre",
+      "schon zwei Jahre",
+      "schon seit zwei Jahren",
+      "Sie arbeitet seit zwei Jahren als Köchin.",
+      "Sie arbeitet dort seit zwei Jahren.",
+      "schon 2 Jahre",
+      "schon seit 2 Jahren",
+      "Sie arbeitet seit zwei Jahren als Köchin im Café.",
+      "Anna arbeitet seit zwei Jahren als Köchin."
      ],
      "grammar": {
       "stem": "Ich arbeite seit drei ___ in Berlin. (Jahr)",
@@ -1904,8 +1935,7 @@
       },
       "examples": [
        "Ich arbeite seit zwei Jahren in einem Café.",
-       "Seit zwei Jahren arbeite ich in einem Café.",
-       "Ich arbeite in einem Café seit zwei Jahren."
+       "Seit zwei Jahren arbeite ich in einem Café."
       ]
      }
     },
@@ -1913,7 +1943,7 @@
      "text": "Mein Bruder studiert seit einem Jahr in Leipzig. Am Samstag arbeitet er in einem Geschäft in der Nähe der Universität.",
      "audio": "audio/de/a2.de.describe_work_study.check.transfer.mp3",
      "question": {
-      "zh-CN": "说话人的兄弟在哪座城市上大学？",
+      "zh-CN": "说话人的哥哥在哪座城市上大学？",
       "en": "In which city does the speaker’s brother study?",
       "fr": "Dans quelle ville le frère de la personne qui parle fait-il ses études ?",
       "es": "¿En qué ciudad estudia el hermano de la persona que habla?",
@@ -1921,7 +1951,9 @@
      },
      "answers": [
       "Leipzig",
-      "in Leipzig"
+      "in Leipzig",
+      "Er studiert in Leipzig.",
+      "Der Bruder studiert in Leipzig."
      ],
      "grammar": {
       "stem": "Mein Bruder studiert seit ___ Monat in Köln. (ein)",
@@ -2386,9 +2418,13 @@
      },
      "answers": [
       "in einem Café",
-      "In einem Café",
       "Café",
-      "einem Café"
+      "einem Café",
+      "im Café",
+      "Er arbeitet in einem Café.",
+      "Paul arbeitet in einem Café.",
+      "Er arbeitet als Koch in einem Café.",
+      "Paul arbeitet als Koch in einem Café."
      ],
      "grammar": {
       "stem": "Paul arbeitet seit zwei ___ als Koch. (Jahr)",
@@ -2427,7 +2463,14 @@
       "de": "Was kauft Lea samstags oft auf dem Markt?"
      },
      "answers": [
-      "Käse"
+      "Käse",
+      "Sie kauft Käse.",
+      "Sie kauft oft Käse.",
+      "Lea kauft Käse.",
+      "Lea kauft oft Käse.",
+      "Sie kauft dort oft Käse.",
+      "Samstags kauft sie dort oft Käse.",
+      "Lea kauft samstags oft Käse."
      ],
      "grammar": {
       "stem": "Lea studiert seit acht ___ in Köln. (Monat)",
@@ -2857,9 +2900,11 @@
      },
      "answers": [
       "Das Hotel am Markt",
-      "das Hotel am Markt",
       "Hotel am Markt",
-      "am Markt"
+      "am Markt",
+      "das am Markt",
+      "Das Hotel am Markt ist günstiger.",
+      "Das Hotel am Markt ist günstiger als das Hotel am Park."
      ],
      "grammar": {
       "stem": "Das Zimmer am Park ist ___ als das Zimmer am Markt. (ruhig)",
@@ -2900,9 +2945,15 @@
      },
      "answers": [
       "Meine Schwester",
-      "meine Schwester",
       "die Schwester",
-      "Schwester"
+      "Schwester",
+      "seine Schwester",
+      "ihre Schwester",
+      "Seine Schwester schwimmt schneller.",
+      "Ihre Schwester schwimmt schneller.",
+      "Die Schwester schwimmt schneller.",
+      "Meine Schwester schwimmt schneller.",
+      "Meine Schwester schwimmt schneller als wir."
      ],
      "grammar": {
       "stem": "Mein Bruder kocht ___ als ich. (gut)",
@@ -3331,8 +3382,11 @@
       "L",
       "Größe L",
       "in Größe L",
-      "Grösse L",
-      "in Grösse L"
+      "Sie kauft den Pullover in Größe L.",
+      "Sie kauft ihn in Größe L.",
+      "Er kauft den Pullover in Größe L.",
+      "Er kauft ihn in Größe L.",
+      "Die Person kauft den Pullover in Größe L."
      ],
      "grammar": {
       "stem": "Ich nehme ___ Pullover in Größe L. (dies…)",
@@ -3373,9 +3427,10 @@
      },
      "answers": [
       "Blau",
-      "blau",
       "in Blau",
-      "das Hemd in Blau"
+      "das Hemd in Blau",
+      "Es ist blau.",
+      "Das Hemd ist blau."
      ],
      "grammar": {
       "stem": "Dieses Hemd ist mir ___ klein. Haben Sie es eine Nummer größer? (z…)",
@@ -3807,9 +3862,11 @@
      },
      "answers": [
       "im Herbst",
-      "Im Herbst",
       "Herbst",
-      "der Herbst"
+      "der Herbst",
+      "Im Herbst regnet es oft.",
+      "Im Herbst regnet es dort oft.",
+      "Es regnet oft im Herbst."
      ],
      "grammar": {
       "stem": "Im Sommer ___ es hier oft sonnig. (sein)",
@@ -3850,9 +3907,13 @@
      },
      "answers": [
       "im Hotel",
-      "Im Hotel",
       "Hotel",
-      "das Hotel"
+      "in dem Hotel",
+      "Sie bleiben im Hotel.",
+      "Sie bleiben lieber im Hotel.",
+      "Sie bleiben heute lieber im Hotel.",
+      "das Hotel",
+      "Wir bleiben heute lieber im Hotel."
      ],
      "grammar": {
       "stem": "Im Winter ___ es hier manchmal. (schneien)",
@@ -3890,7 +3951,7 @@
     "zh-CN": "看病时说哪里不舒服",
     "en": "Say what is wrong at the doctor’s",
     "fr": "Dire où l’on a mal chez le médecin",
-    "es": "Explicar qué te duele en el médico",
+    "es": "Decirle al médico qué te duele",
     "de": "Beim Arzt sagen, was wehtut"
    },
    "isReview": false,
@@ -4260,7 +4321,11 @@
      "answers": [
       "warmen Tee",
       "Tee",
-      "Warmer Tee",
+      "einen warmen Tee",
+      "einen Tee",
+      "Er soll warmen Tee trinken.",
+      "Er soll Tee trinken.",
+      "Der Patient soll warmen Tee trinken.",
       "warmer Tee"
      ],
      "grammar": {
@@ -4303,7 +4368,15 @@
      "answers": [
       "die Beine",
       "Beine",
-      "Die Beine"
+      "Die Beine tun weh.",
+      "Ihr tun die Beine weh.",
+      "Ihm tun die Beine weh.",
+      "Mir tun die Beine weh.",
+      "Der Person tun die Beine weh.",
+      "ihre Beine",
+      "seine Beine",
+      "Ihre Beine tun weh.",
+      "Seine Beine tun weh."
      ],
      "grammar": {
       "stem": "Mir ___ die Augen weh. (wehtun)",
@@ -4341,7 +4414,7 @@
     "zh-CN": "出门办事",
     "en": "Out and about",
     "fr": "En ville",
-    "es": "De recados",
+    "es": "Por la ciudad",
     "de": "Unterwegs in der Stadt"
    },
    "isReview": true,
@@ -4757,7 +4830,17 @@
      },
      "answers": [
       "den Pullover",
-      "Pullover"
+      "Pullover",
+      "einen Pullover",
+      "Sie kauft den Pullover.",
+      "Er kauft den Pullover.",
+      "Die Person kauft den Pullover.",
+      "Sie kauft einen Pullover.",
+      "Er kauft einen Pullover.",
+      "der Pullover",
+      "Ich nehme den Pullover.",
+      "Sie nimmt den Pullover.",
+      "Er nimmt den Pullover."
      ],
      "grammar": {
       "stem": "Diese Jacke ist ___ als mein Pullover. (bequem)",
@@ -4768,7 +4851,8 @@
      "vocabulary": {
       "stem": "Dieser ___ ist mir zu groß. (Pu…)",
       "answers": [
-       "Pullover"
+       "Pullover",
+       "Pulli"
       ]
      },
      "writing": {
@@ -4798,7 +4882,12 @@
      },
      "answers": [
       "seit gestern",
-      "Seit gestern"
+      "gestern",
+      "Seit gestern tut ihr der Hals weh.",
+      "Seit gestern tut ihm der Hals weh.",
+      "Ihr tut seit gestern der Hals weh.",
+      "Ihm tut seit gestern der Hals weh.",
+      "Mir tut seit gestern der Hals weh."
      ],
      "grammar": {
       "stem": "Mir ___ die Beine weh. (wehtun)",
@@ -5229,7 +5318,6 @@
      },
      "answers": [
       "Um acht Uhr",
-      "um acht Uhr",
       "acht Uhr",
       "um 8 Uhr",
       "8 Uhr",
@@ -5246,7 +5334,13 @@
       "20",
       "um 20",
       "20 Uhr",
-      "um 20 Uhr"
+      "um 20 Uhr",
+      "acht",
+      "um acht",
+      "Der Zug fährt um acht Uhr",
+      "Der Zug fährt um 8 Uhr",
+      "Er fährt um acht Uhr",
+      "Er fährt um 8 Uhr"
      ],
      "grammar": {
       "stem": "Wann ___ der Zug nach Hamburg? (fahren)",
@@ -5291,7 +5385,14 @@
       "fünf",
       "Gleis 5",
       "von Gleis 5",
-      "5"
+      "5",
+      "Der Zug fährt von Gleis fünf",
+      "Der Zug fährt von Gleis 5",
+      "Er fährt von Gleis fünf",
+      "Er fährt von Gleis 5",
+      "Der Zug fährt um halb neun von Gleis fünf",
+      "Der Zug fährt um halb neun von Gleis 5",
+      "Er fährt um halb neun von Gleis fünf"
      ],
      "grammar": {
       "stem": "Ich möchte ___ Fahrkarte nach Bremen, hin und zurück. (ein / eine / einen)",
@@ -5712,7 +5813,14 @@
       "am Bahnhof",
       "Bahnhof",
       "der Bahnhof",
-      "Am Bahnhof"
+      "Am Bahnhof steige ich um",
+      "Ich steige am Bahnhof um",
+      "Sie steigt am Bahnhof um",
+      "Er steigt am Bahnhof um",
+      "Die Person steigt am Bahnhof um",
+      "Am Bahnhof steigt die Person um",
+      "Am Bahnhof steige ich um und nehme die Linie 8",
+      "Am Bahnhof steige ich um und nehme die Linie acht"
      ],
      "grammar": {
       "stem": "Ich fahre mit ___ Bus zum Markt. (der)",
@@ -5756,7 +5864,27 @@
       "die Linie 2",
       "2",
       "Linie zwei",
-      "die Linie zwei"
+      "die Linie zwei",
+      "zwei",
+      "U2",
+      "U 2",
+      "die U2",
+      "die U 2",
+      "U-Bahn-Linie 2",
+      "die U-Bahn-Linie 2",
+      "mit der Linie 2",
+      "mit der Linie zwei",
+      "Ich nehme die Linie 2",
+      "Ich nehme Linie 2",
+      "Ich nehme die Linie zwei",
+      "Ich nehme Linie zwei",
+      "Ich fahre mit der Linie 2",
+      "Ich fahre mit der Linie zwei",
+      "Mit der U-Bahn, Linie 2",
+      "Du fährst mit der U-Bahn, Linie 2",
+      "Du fährst mit der U-Bahn, Linie zwei",
+      "Ich nehme die U2",
+      "Mit der U-Bahn, Linie zwei"
      ],
      "grammar": {
       "stem": "Wir fahren mit ___ U-Bahn zur Universität. (die)",
@@ -6169,7 +6297,13 @@
       "drei",
       "3 Nächte",
       "für 3 Nächte",
-      "3"
+      "3",
+      "für drei",
+      "für 3",
+      "Die Person möchte das Zimmer für drei Nächte buchen",
+      "Die Person möchte das Zimmer für 3 Nächte buchen",
+      "Ich würde gern ein Einzelzimmer für drei Nächte buchen",
+      "Ich würde gern ein Einzelzimmer für 3 Nächte buchen"
      ],
      "grammar": {
       "stem": "Ich ___ gern ein Zimmer für zwei Nächte buchen. (werden, Konjunktiv II)",
@@ -6215,10 +6349,22 @@
       "neunzig Euro",
       "neunzig Euro pro Nacht",
       "90 €",
-      "90€",
       "90 € pro Nacht",
-      "90€ pro Nacht",
-      "neunzig"
+      "neunzig",
+      "90 pro Nacht",
+      "neunzig pro Nacht",
+      "Es kostet 90 Euro",
+      "Es kostet neunzig Euro",
+      "Es kostet 90 Euro pro Nacht",
+      "Es kostet neunzig Euro pro Nacht",
+      "Ein Doppelzimmer kostet 90 Euro pro Nacht",
+      "Das Doppelzimmer kostet 90 Euro pro Nacht",
+      "Das Doppelzimmer kostet 90 Euro",
+      "Das Doppelzimmer kostet neunzig Euro",
+      "Ein Doppelzimmer kostet neunzig Euro pro Nacht",
+      "Das Doppelzimmer kostet neunzig Euro pro Nacht",
+      "Ein Doppelzimmer kostet 90 Euro",
+      "Ein Doppelzimmer kostet neunzig Euro"
      ],
      "grammar": {
       "stem": "___ Sie am Freitag noch ein Einzelzimmer frei? (haben, Konjunktiv II)",
@@ -6695,7 +6841,19 @@
       "21",
       "bis 21",
       "21 Uhr",
-      "bis 21 Uhr"
+      "bis 21 Uhr",
+      "bis um neun",
+      "bis um neun Uhr",
+      "bis um 9",
+      "bis um 9 Uhr",
+      "Er muss bis neun Uhr arbeiten",
+      "Er muss bis 9 Uhr arbeiten",
+      "Tom muss bis neun Uhr arbeiten",
+      "Tom muss bis 9 Uhr arbeiten",
+      "Ich muss bis neun Uhr arbeiten",
+      "Ich muss bis 9 Uhr arbeiten",
+      "Tom muss bis 21 Uhr arbeiten",
+      "Er muss bis 21 Uhr arbeiten"
      ],
      "grammar": {
       "stem": "Ich ___ am Samstag arbeiten. (müssen)",
@@ -6746,7 +6904,24 @@
       "um 3:30",
       "um 3:30 Uhr",
       "15:30",
-      "um 15:30"
+      "um 15:30",
+      "um halb 4",
+      "halb 4",
+      "halb 4 Uhr",
+      "um halb 4 Uhr",
+      "um drei Uhr dreißig",
+      "drei Uhr dreißig",
+      "um fünfzehn Uhr dreißig",
+      "fünfzehn Uhr dreißig",
+      "Sie treffen sich um halb vier",
+      "Sie treffen sich um halb 4",
+      "Sie treffen sich um 15:30 Uhr",
+      "Sie treffen sich um 15:30",
+      "Mira und Felix treffen sich um halb vier",
+      "Mira und Felix treffen sich um 15:30 Uhr",
+      "Wir treffen uns um halb vier",
+      "Dann treffen wir uns um halb vier am Schwimmbad",
+      "Wir treffen uns um halb vier am Schwimmbad"
      ],
      "grammar": {
       "stem": "___ wir morgen zusammen schwimmen gehen? (Wollen / Will)",
@@ -7218,8 +7393,14 @@
      },
      "answers": [
       "am Markt",
-      "Am Markt",
-      "Markt"
+      "Markt",
+      "der Markt",
+      "Am Markt muss ich umsteigen",
+      "Am Markt muss man umsteigen",
+      "Man muss am Markt umsteigen",
+      "Ich muss am Markt umsteigen",
+      "Sie muss am Markt umsteigen",
+      "Er muss am Markt umsteigen"
      ],
      "grammar": {
       "stem": "Ich ___ am Bahnhof in die U-Bahn umsteigen. (müssen)",
@@ -7263,7 +7444,18 @@
       "drei",
       "3",
       "3 Nächte",
-      "für 3 Nächte"
+      "für 3 Nächte",
+      "für 3",
+      "für drei",
+      "Sie haben das Zimmer für drei Nächte reserviert",
+      "Sie haben das Zimmer für 3 Nächte reserviert",
+      "Sie haben für drei Nächte reserviert",
+      "Sie haben für 3 Nächte reserviert",
+      "Wir haben für drei Nächte reserviert",
+      "Wir haben für 3 Nächte reserviert",
+      "Im Hotel am Park haben wir ein Doppelzimmer für drei Nächte reserviert",
+      "Wir haben ein Doppelzimmer für drei Nächte reserviert",
+      "Wir haben das Zimmer für drei Nächte reserviert"
      ],
      "grammar": {
       "stem": "Wir ___ am Freitag mit dem Zug nach Hamburg fahren. (wollt / wollen)",
@@ -7734,7 +7926,20 @@
       "16",
       "um 16",
       "16 Uhr",
-      "um 16 Uhr"
+      "um 16 Uhr",
+      "Ich rufe sie um vier Uhr zurück",
+      "Ich rufe sie um 4 Uhr zurück",
+      "Dann rufe ich sie um vier Uhr zurück",
+      "Dann rufe ich sie um 4 Uhr zurück",
+      "Sie ruft Frau Berger um vier Uhr zurück",
+      "Sie ruft sie um vier Uhr zurück",
+      "Er ruft sie um vier Uhr zurück",
+      "Die Person ruft Frau Berger um vier Uhr zurück",
+      "Sie ruft sie um 4 Uhr zurück",
+      "Er ruft sie um 4 Uhr zurück",
+      "Die Person ruft Frau Berger um 4 Uhr zurück",
+      "Er ruft Frau Berger um vier Uhr zurück",
+      "Er ruft Frau Berger um 4 Uhr zurück"
      ],
      "grammar": {
       "stem": "Frau Berger ist nicht da. Ich rufe ___ später zurück. (Frau Berger → Pronomen)",
@@ -7775,7 +7980,17 @@
      },
      "answers": [
       "heute Abend",
-      "am Abend"
+      "am Abend",
+      "heute am Abend",
+      "heut Abend",
+      "Ich rufe ihn heute Abend zurück",
+      "Sie ruft ihn heute Abend zurück",
+      "Er ruft ihn heute Abend zurück",
+      "Die Person ruft ihn heute Abend zurück",
+      "Die Person ruft den Bruder heute Abend zurück",
+      "Sie ruft den Bruder heute Abend zurück",
+      "Er ruft den Bruder heute Abend zurück",
+      "Heute Abend ruft sie ihn zurück"
      ],
      "grammar": {
       "stem": "Mein Bruder ist im Schwimmbad. Ich rufe ___ heute Abend zurück. (mein Bruder → Pronomen)",
@@ -7809,7 +8024,7 @@
    "id": "lost_item",
    "position": 17,
    "title": {
-    "zh-CN": "说丢了东西",
+    "zh-CN": "说明自己丢了什么",
     "en": "Report something lost",
     "fr": "Signaler un objet perdu",
     "es": "Decir que has perdido algo",
@@ -7828,7 +8043,7 @@
    },
    "canDo": "Explain a simple problem: say what was lost or forgotten, where and when.",
    "focus": {
-    "fr": "passé composé of irregular verbs with avoir (perdu, oublié, laissé, pris); possessives",
+    "fr": "passé composé of regular and irregular verbs with avoir (perdu, oublié, laissé, pris); possessives",
     "en": "past simple of irregular verbs (lost, left, forgot); possessives",
     "es": "pretérito indefinido (perdí, dejé, olvidé); possessives mi, tu, su",
     "de": "Perfekt with haben (verloren, vergessen, liegen lassen); possessives"
@@ -8121,11 +8336,11 @@
      "verloren / vergessen / liegen lassen"
     ],
     "rule": {
-     "zh-CN": "用现在完成时说明丢了什么或忘带了什么：haben 的变位形式放在陈述句的第二位，verloren、vergessen 或 liegen lassen 放在句末。时间和地点可以放在两者之间。用物主限定词表示东西是谁的，词尾取决于名词的性和数：meinen Schlüssel、meine Tasche、mein Handy、meine Schlüssel。",
-     "en": "To say what you lost or forgot, use the perfect tense: put the correct form of haben in second position in a statement and verloren, vergessen or liegen lassen at the end. You can give the time and place in between. Use a possessive determiner to show whose item it is; its ending depends on the noun's gender and number: meinen Schlüssel, meine Tasche, mein Handy, meine Schlüssel.",
-     "fr": "Pour dire ce que vous avez perdu ou oublié, employez le parfait : placez la forme conjuguée de haben en deuxième position dans la phrase déclarative et verloren, vergessen ou liegen lassen à la fin. Vous pouvez indiquer le moment et le lieu entre les deux. Le déterminant possessif indique à qui appartient l’objet et sa terminaison dépend du genre et du nombre du nom : meinen Schlüssel, meine Tasche, mein Handy, meine Schlüssel.",
-     "es": "Para decir qué has perdido u olvidado, usa el pretérito perfecto: coloca la forma conjugada de haben en segunda posición en la oración enunciativa y verloren, vergessen o liegen lassen al final. Puedes indicar el momento y el lugar entre ambos. El posesivo indica de quién es el objeto y su terminación depende del género y del número del sustantivo: meinen Schlüssel, meine Tasche, mein Handy, meine Schlüssel.",
-     "de": "Wenn du etwas verloren oder vergessen hast, steht die passende Form von haben im Aussagesatz an zweiter Stelle und verloren, vergessen oder liegen lassen am Ende. Dazwischen kannst du sagen, wann und wo das passiert ist. Der Possessivartikel zeigt, wem etwas gehört, und seine Endung passt zum Nomen: meinen Schlüssel, meine Tasche, mein Handy, meine Schlüssel."
+     "zh-CN": "用现在完成时说明丢了什么或忘带了什么。陈述句中，haben 的变位形式放在第二位，verloren、vergessen 或 liegen lassen 放在句末。时间和地点可以放在两者之间。物主限定词表示东西是谁的。这里的名词都作第四格宾语，物主限定词的词尾要根据名词的性和数来定，如 meinen Schlüssel、meine Tasche、mein Handy、meine Schlüssel。",
+     "en": "To say what you lost or forgot, use the perfect tense: put the correct form of haben in second position in a statement and verloren, vergessen or liegen lassen at the end. You can give the time and place in between. Use a possessive determiner to show whose item it is; in the accusative here, its ending depends on the noun's gender and number: meinen Schlüssel, meine Tasche, mein Handy, meine Schlüssel.",
+     "fr": "Pour dire ce que vous avez perdu ou oublié, employez le parfait : placez la forme conjuguée de haben en deuxième position dans la phrase déclarative et verloren, vergessen ou liegen lassen à la fin. Vous pouvez indiquer le moment et le lieu entre les deux. Le déterminant possessif indique à qui appartient l’objet et, dans ces exemples à l’accusatif, sa terminaison dépend du genre et du nombre du nom : meinen Schlüssel, meine Tasche, mein Handy, meine Schlüssel.",
+     "es": "Para decir qué has perdido u olvidado, usa el pretérito perfecto: coloca la forma conjugada de haben en segunda posición en la oración enunciativa y verloren, vergessen o liegen lassen al final. Puedes indicar el momento y el lugar entre ambos. El posesivo indica de quién es el objeto y, en estos ejemplos en acusativo, su terminación depende del género y del número del sustantivo: meinen Schlüssel, meine Tasche, mein Handy, meine Schlüssel.",
+     "de": "Wenn du etwas verloren oder vergessen hast, steht die passende Form von haben im Aussagesatz an zweiter Stelle und verloren, vergessen oder liegen lassen am Ende. Dazwischen kannst du sagen, wann und wo das passiert ist. Der Possessivartikel zeigt, wem etwas gehört. Hier steht das Nomen im Akkusativ. Die Endung des Possessivartikels hängt dann vom Geschlecht des Nomens und davon ab, ob es im Singular oder im Plural steht: meinen Schlüssel, meine Tasche, mein Handy, meine Schlüssel."
     },
     "table": {
      "columns": [
@@ -8223,10 +8438,17 @@
       "im Bus",
       "in dem Bus",
       "Bus",
-      "der Bus"
+      "der Bus",
+      "im Autobus",
+      "Sie hat ihre Tasche im Bus verloren",
+      "Er hat seine Tasche im Bus verloren",
+      "Die Person hat ihre Tasche im Bus verloren",
+      "Ich habe meine Tasche im Bus verloren",
+      "Ich habe gestern um fünf Uhr meine Tasche im Bus verloren",
+      "Sie hat sie im Bus verloren"
      ],
      "grammar": {
-      "stem": "Ich habe gestern ___ Schlüssel verloren. (mein)",
+      "stem": "Ich habe gestern ___ Schlüssel verloren. (mein, Singular)",
       "answers": [
        "meinen"
       ]
@@ -8265,7 +8487,16 @@
      "answers": [
       "am Freitag",
       "Freitag",
-      "am Freitag nach dem Frühstück"
+      "am Freitag nach dem Frühstück",
+      "Freitag nach dem Frühstück",
+      "Anna hat ihr Handy am Freitag im Café liegen lassen",
+      "Sie hat ihr Handy am Freitag im Café liegen lassen",
+      "Anna hat ihr Handy am Freitag liegen lassen",
+      "Sie hat es am Freitag liegen lassen",
+      "Das war am Freitag",
+      "Es war am Freitag",
+      "Ich habe am Freitag nach dem Frühstück mein Handy im Café liegen lassen",
+      "Ich habe mein Handy am Freitag im Café liegen lassen"
      ],
      "grammar": {
       "stem": "Du hast deine Tasche im Büro ___. (liegen lassen, Perfekt)",
@@ -8342,7 +8573,7 @@
        "en": "cut",
        "fr": "coupez",
        "es": "corte",
-       "de": "machen Sie mit einem Messer Stücke"
+       "de": "teilen Sie etwas mit einem Messer in Stücke"
       }
      },
      {
@@ -8686,7 +8917,14 @@
      "answers": [
       "den Käse",
       "Käse",
-      "der Käse"
+      "der Käse",
+      "Ich gebe den Käse in den Salat",
+      "Ich gebe zum Schluss den Käse in den Salat",
+      "Zum Schluss gebe ich den Käse in den Salat",
+      "Zum Schluss den Käse",
+      "Zum Schluss kommt der Käse in den Salat",
+      "Man gibt zum Schluss den Käse in den Salat",
+      "Geben Sie zum Schluss den Käse in den Salat"
      ],
      "grammar": {
       "stem": "___ zuerst die Tomaten. (schneiden, Imperativ mit Sie)",
@@ -8729,7 +8967,17 @@
       "die rote Taste",
       "rote Taste",
       "die rote",
-      "rot"
+      "rot",
+      "die rote Taste drücken",
+      "Ich drücke die rote Taste",
+      "Ich drücke zum Schluss die rote Taste",
+      "Zum Schluss drücke ich die rote Taste",
+      "Zum Schluss die rote Taste",
+      "Man drückt zum Schluss die rote Taste",
+      "den roten Knopf",
+      "der rote Knopf",
+      "roter Knopf",
+      "die rote Taste zum Schluss"
      ],
      "grammar": {
       "stem": "___ dann die blaue Taste. (drücken, Imperativ mit Sie)",
@@ -9074,7 +9322,7 @@
      "en": "Man refers to people in general: man muss means you must do something, and man darf nicht means you must not do it. The infinitive goes at the end. Signs often use bitte nicht plus an infinitive for a polite request not to do something, or verboten for a prohibition, as in Rauchen verboten! (No smoking!).",
      "fr": "Man désigne les gens en général : man muss indique une obligation et man darf nicht une interdiction. L’infinitif se place à la fin. Sur les panneaux, bitte nicht suivi de l’infinitif exprime une demande polie de ne pas faire quelque chose, et verboten signale une interdiction, comme dans Rauchen verboten! (Défense de fumer !).",
      "es": "Man se refiere a la gente en general: man muss indica una obligación y man darf nicht expresa una prohibición. El infinitivo va al final. En los carteles se usa bitte nicht más infinitivo para pedir cortésmente que no se haga algo, y verboten para indicar una prohibición, como en Rauchen verboten! (¡Prohibido fumar!).",
-     "de": "Man meint Menschen allgemein: Man muss sagt, was nötig ist, und man darf nicht sagt, was verboten ist. Der Infinitiv steht am Ende. Auf Schildern steht oft eine höfliche Bitte mit bitte nicht und dem Infinitiv oder ein Verbot mit verboten, zum Beispiel: Rauchen verboten!"
+     "de": "Mit „man“ sind Menschen allgemein gemeint. „Man muss“ drückt aus, was nötig ist, und „man darf nicht“, was verboten ist. Der Infinitiv steht am Ende. Auf Schildern steht oft eine höfliche Bitte mit „bitte nicht“ und dem Infinitiv oder ein Verbot mit „verboten“, zum Beispiel: Rauchen verboten!"
     },
     "table": {
      "columns": [
@@ -9117,7 +9365,7 @@
      "en": "Do not confuse man darf nicht (you must not) with man muss nicht (you do not have to).",
      "fr": "Ne confondez pas man darf nicht (on n’a pas le droit de) et man muss nicht (on n’est pas obligé de).",
      "es": "No confundas man darf nicht (no se permite) con man muss nicht (no es obligatorio).",
-     "de": "Man darf nicht und man muss nicht sind verschieden: Man darf nicht heißt, es ist verboten. Man muss nicht heißt, es ist nicht nötig."
+     "de": "„Man darf nicht“ und „man muss nicht“ sind verschieden: „Man darf nicht“ heißt, es ist verboten. „Man muss nicht“ heißt, es ist nicht nötig."
     },
     "examples": [
      {
@@ -9160,7 +9408,11 @@
      "answers": [
       "Montag",
       "am Montag",
-      "Am Montag"
+      "der Montag",
+      "Am Montag ist das Schwimmbad geschlossen",
+      "Das Schwimmbad ist am Montag geschlossen",
+      "Es ist am Montag geschlossen",
+      "Am Montag ist es geschlossen"
      ],
      "grammar": {
       "stem": "Man ___ den Eingang links benutzen. (müssen)",
@@ -9169,7 +9421,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Am Eingang steht ein ___. (Sch…)",
+      "stem": "Am Eingang steht ein ___ mit der Aufschrift „Rauchen verboten“. (Sch…)",
       "answers": [
        "Schild"
       ]
@@ -9201,9 +9453,17 @@
      },
      "answers": [
       "vor dem Eingang",
-      "Vor dem Eingang",
       "vor dem Eingang zum Hotel",
-      "vor dem Hoteleingang"
+      "vor dem Hoteleingang",
+      "vor dem Eingang des Hotels",
+      "vor dem Eingang vom Hotel",
+      "Parken vor dem Eingang verboten",
+      "Vor dem Eingang ist Parken verboten",
+      "Vor dem Eingang ist das Parken verboten",
+      "Parken ist vor dem Eingang verboten",
+      "Das Parken ist vor dem Eingang verboten",
+      "Man darf vor dem Eingang nicht parken",
+      "Vor dem Eingang darf man nicht parken"
      ],
      "grammar": {
       "stem": "Man ___ vor dem Eingang nicht parken. (dürfen)",
@@ -9563,11 +9823,11 @@
      "verloren / vergessen / liegen lassen"
     ],
     "rule": {
-     "zh-CN": "用现在完成时说明丢了什么或忘带了什么：haben 的变位形式放在陈述句的第二位，verloren、vergessen 或 liegen lassen 放在句末。时间和地点可以放在两者之间。用物主限定词表示东西是谁的，词尾取决于名词的性和数：meinen Schlüssel、meine Tasche、mein Handy、meine Schlüssel。",
-     "en": "To say what you lost or forgot, use the perfect tense: put the correct form of haben in second position in a statement and verloren, vergessen or liegen lassen at the end. You can give the time and place in between. Use a possessive determiner to show whose item it is; its ending depends on the noun's gender and number: meinen Schlüssel, meine Tasche, mein Handy, meine Schlüssel.",
-     "fr": "Pour dire ce que vous avez perdu ou oublié, employez le parfait : placez la forme conjuguée de haben en deuxième position dans la phrase déclarative et verloren, vergessen ou liegen lassen à la fin. Vous pouvez indiquer le moment et le lieu entre les deux. Le déterminant possessif indique à qui appartient l’objet et sa terminaison dépend du genre et du nombre du nom : meinen Schlüssel, meine Tasche, mein Handy, meine Schlüssel.",
-     "es": "Para decir qué has perdido u olvidado, usa el pretérito perfecto: coloca la forma conjugada de haben en segunda posición en la oración enunciativa y verloren, vergessen o liegen lassen al final. Puedes indicar el momento y el lugar entre ambos. El posesivo indica de quién es el objeto y su terminación depende del género y del número del sustantivo: meinen Schlüssel, meine Tasche, mein Handy, meine Schlüssel.",
-     "de": "Wenn du etwas verloren oder vergessen hast, steht die passende Form von haben im Aussagesatz an zweiter Stelle und verloren, vergessen oder liegen lassen am Ende. Dazwischen kannst du sagen, wann und wo das passiert ist. Der Possessivartikel zeigt, wem etwas gehört, und seine Endung passt zum Nomen: meinen Schlüssel, meine Tasche, mein Handy, meine Schlüssel."
+     "zh-CN": "用现在完成时说明丢了什么或忘带了什么。陈述句中，haben 的变位形式放在第二位，verloren、vergessen 或 liegen lassen 放在句末。时间和地点可以放在两者之间。物主限定词表示东西是谁的。这里的名词都作第四格宾语，物主限定词的词尾要根据名词的性和数来定，如 meinen Schlüssel、meine Tasche、mein Handy、meine Schlüssel。",
+     "en": "To say what you lost or forgot, use the perfect tense: put the correct form of haben in second position in a statement and verloren, vergessen or liegen lassen at the end. You can give the time and place in between. Use a possessive determiner to show whose item it is; in the accusative here, its ending depends on the noun's gender and number: meinen Schlüssel, meine Tasche, mein Handy, meine Schlüssel.",
+     "fr": "Pour dire ce que vous avez perdu ou oublié, employez le parfait : placez la forme conjuguée de haben en deuxième position dans la phrase déclarative et verloren, vergessen ou liegen lassen à la fin. Vous pouvez indiquer le moment et le lieu entre les deux. Le déterminant possessif indique à qui appartient l’objet et, dans ces exemples à l’accusatif, sa terminaison dépend du genre et du nombre du nom : meinen Schlüssel, meine Tasche, mein Handy, meine Schlüssel.",
+     "es": "Para decir qué has perdido u olvidado, usa el pretérito perfecto: coloca la forma conjugada de haben en segunda posición en la oración enunciativa y verloren, vergessen o liegen lassen al final. Puedes indicar el momento y el lugar entre ambos. El posesivo indica de quién es el objeto y, en estos ejemplos en acusativo, su terminación depende del género y del número del sustantivo: meinen Schlüssel, meine Tasche, mein Handy, meine Schlüssel.",
+     "de": "Wenn du etwas verloren oder vergessen hast, steht die passende Form von haben im Aussagesatz an zweiter Stelle und verloren, vergessen oder liegen lassen am Ende. Dazwischen kannst du sagen, wann und wo das passiert ist. Der Possessivartikel zeigt, wem etwas gehört. Hier steht das Nomen im Akkusativ. Die Endung des Possessivartikels hängt dann vom Geschlecht des Nomens und davon ab, ob es im Singular oder im Plural steht: meinen Schlüssel, meine Tasche, mein Handy, meine Schlüssel."
     },
     "table": {
      "columns": [
@@ -9663,7 +9923,6 @@
      },
      "answers": [
       "ab drei Uhr",
-      "Ab drei Uhr",
       "drei Uhr",
       "ab 3 Uhr",
       "3 Uhr",
@@ -9680,7 +9939,17 @@
       "15",
       "ab 15",
       "15 Uhr",
-      "ab 15 Uhr"
+      "ab 15 Uhr",
+      "ab drei",
+      "drei",
+      "Ich bin ab drei Uhr erreichbar",
+      "Ich bin ab 3 Uhr erreichbar",
+      "Sie ist ab drei Uhr erreichbar",
+      "Sie ist ab 3 Uhr erreichbar",
+      "Anna Klein ist ab drei Uhr erreichbar",
+      "Anna Klein ist ab 3 Uhr erreichbar",
+      "Anna ist ab drei Uhr erreichbar",
+      "Anna ist ab 3 Uhr erreichbar"
      ],
      "grammar": {
       "stem": "Ich habe ___ Rucksack im Zug liegen lassen. (ich → Besitz)",
@@ -9724,7 +9993,22 @@
       "3",
       "die Taste drei",
       "Taste drei",
-      "drei"
+      "drei",
+      "die 3",
+      "die drei",
+      "Taste Nummer 3",
+      "Taste Nummer drei",
+      "die Taste Nummer 3",
+      "die Taste Nummer drei",
+      "Zuerst die Taste 3",
+      "Zuerst die Taste drei",
+      "Man muss zuerst die Taste 3 drücken",
+      "Man muss zuerst die Taste drei drücken",
+      "Zuerst muss man die Taste 3 drücken",
+      "Zuerst muss man die Taste drei drücken",
+      "Ich drücke zuerst die Taste 3",
+      "Ich drücke zuerst die Taste drei",
+      "Drücken Sie zuerst die Taste 3"
      ],
      "grammar": {
       "stem": "Parken ist hier verboten. Man ___ hier nicht parken. (dürfen)",
@@ -10150,7 +10434,15 @@
       "ins Café",
       "Café",
       "das Café",
-      "in das Café"
+      "in das Café",
+      "in ein Café",
+      "Danach sind wir ins Café gegangen",
+      "Danach sind sie ins Café gegangen",
+      "Sie sind ins Café gegangen",
+      "Wir sind ins Café gegangen",
+      "Nach dem Wandern sind sie ins Café gegangen",
+      "Sie sind nach dem Wandern ins Café gegangen",
+      "Sie sind danach ins Café gegangen"
      ],
      "grammar": {
       "stem": "Zuerst ___ ich mit dem Bus zum See gefahren. (sein)",
@@ -10159,7 +10451,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Am Sonntag haben wir einen ___ zum See gemacht. (Aus…)",
+      "stem": "Am Sonntag haben wir mit der ganzen Klasse einen ___ zum See gemacht. (Ausfl…)",
       "answers": [
        "Ausflug"
       ]
@@ -10191,7 +10483,16 @@
      "answers": [
       "in die Altstadt",
       "die Altstadt",
-      "Altstadt"
+      "Altstadt",
+      "in die Kölner Altstadt",
+      "in die Altstadt von Köln",
+      "Zuerst in die Altstadt",
+      "Sie sind zuerst in die Altstadt gegangen",
+      "Zuerst sind sie in die Altstadt gegangen",
+      "Zuerst sind wir in die Altstadt gegangen",
+      "Wir sind zuerst in die Altstadt gegangen",
+      "Sie sind in die Altstadt gegangen",
+      "Wir sind in die Altstadt gegangen"
      ],
      "grammar": {
       "stem": "Danach sind wir zu Fuß zum Bahnhof ___. (gehen)",
@@ -10606,8 +10907,8 @@
      "text": "Als ich klein war, hatte ich einen Hund. Nach der Schule war ich oft mit ihm im Park.",
      "audio": "audio/de/a2.de.describe_childhood.check.primary.mp3",
      "question": {
-      "zh-CN": "说话的人放学后常和狗一起在哪里？",
-      "en": "Where was the speaker often with the dog after school?",
+      "zh-CN": "放学后，说话的人常和狗一起待在哪儿？",
+      "en": "Where did the speaker often spend time with their dog after school?",
       "fr": "Où la personne était-elle souvent avec son chien après l’école ?",
       "es": "¿Dónde solía estar la persona con su perro después de clase?",
       "de": "Wo war die Person nach der Schule oft mit ihrem Hund?"
@@ -10615,7 +10916,17 @@
      "answers": [
       "im Park",
       "Park",
-      "der Park"
+      "der Park",
+      "in dem Park",
+      "oft im Park",
+      "mit ihm im Park",
+      "Sie war oft im Park",
+      "Er war oft im Park",
+      "Sie war oft mit ihrem Hund im Park",
+      "Er war oft mit seinem Hund im Park",
+      "Ich war oft mit ihm im Park",
+      "Die Person war oft mit ihrem Hund im Park",
+      "Nach der Schule war ich oft mit ihm im Park"
      ],
      "grammar": {
       "stem": "Als ich klein war, ___ ich einen Hund. (haben, Präteritum)",
@@ -10657,7 +10968,14 @@
       "am See",
       "See",
       "der See",
-      "an dem See"
+      "an dem See",
+      "Es war am See",
+      "Das Haus war am See",
+      "Das Haus der Oma war am See",
+      "Das Haus lag am See",
+      "Das Haus stand am See",
+      "Meine Oma hatte ein Haus am See",
+      "Am Ufer des Sees"
      ],
      "grammar": {
       "stem": "Im Sommer ___ wir oft bei meiner Oma. (sein, Präteritum)",
@@ -10692,10 +11010,10 @@
    "position": 23,
    "title": {
     "zh-CN": "讲人生大事",
-    "en": "Tell key events in your life",
+    "en": "Talk about key events in your life",
     "fr": "Raconter les étapes de sa vie",
     "es": "Contar las etapas de tu vida",
-    "de": "Lebensstationen erzählen"
+    "de": "Von wichtigen Stationen im Leben erzählen"
    },
    "isReview": false,
    "unit": {
@@ -11043,7 +11361,17 @@
      },
      "answers": [
       "Köln",
-      "nach Köln"
+      "nach Köln",
+      "nach Köln umgezogen",
+      "in die Stadt Köln",
+      "Vor vier Jahren bin ich nach Köln umgezogen",
+      "Ich bin nach Köln umgezogen",
+      "Sie ist nach Köln umgezogen",
+      "Er ist nach Köln umgezogen",
+      "Die Person ist nach Köln umgezogen",
+      "Sie ist vor vier Jahren nach Köln umgezogen",
+      "Er ist vor vier Jahren nach Köln umgezogen",
+      "Die Person ist vor vier Jahren nach Köln umgezogen"
      ],
      "grammar": {
       "stem": "Vor zwei ___ bin ich nach Köln umgezogen. (Jahr)",
@@ -11085,7 +11413,15 @@
       "in einem Hotel",
       "Hotel",
       "einem Hotel",
-      "im Hotel"
+      "im Hotel",
+      "ein Hotel",
+      "das Hotel",
+      "eine Stelle in einem Hotel",
+      "Sie hat in einem Hotel eine Stelle gefunden",
+      "Sie hat eine Stelle in einem Hotel gefunden",
+      "Die Person hat eine Stelle in einem Hotel gefunden",
+      "Vor einem Jahr habe ich eine Stelle in einem Hotel gefunden",
+      "Sie hat vor einem Jahr eine Stelle in einem Hotel gefunden"
      ],
      "grammar": {
       "stem": "Vor ___ Jahr habe ich eine Stelle gefunden. (ein)",
@@ -11096,7 +11432,8 @@
      "vocabulary": {
       "stem": "Nach meiner Ausbildung habe ich eine ___ als Köchin gefunden. (St…)",
       "answers": [
-       "Stelle"
+       "Stelle",
+       "Stellung"
       ]
      },
      "writing": {
@@ -11483,7 +11820,7 @@
      "text": "Ich habe schon mal mit meiner Schwester am See gezeltet. Im Wald habe ich noch nie gezeltet.",
      "audio": "audio/de/a2.de.share_experience.check.primary.mp3",
      "question": {
-      "zh-CN": "说话的人和姐妹在哪里露过营？",
+      "zh-CN": "说话的人和姐姐在哪儿露过营？",
       "en": "Where has the speaker camped with their sister?",
       "fr": "Où la personne a-t-elle déjà campé avec sa sœur ?",
       "es": "¿Dónde ha acampado esta persona con su hermana?",
@@ -11491,9 +11828,19 @@
      },
      "answers": [
       "am See",
-      "Am See",
       "See",
-      "der See"
+      "der See",
+      "an dem See",
+      "mit meiner Schwester am See",
+      "mit ihrer Schwester am See",
+      "Sie hat am See gezeltet",
+      "Er hat am See gezeltet",
+      "Ich habe schon mal mit meiner Schwester am See gezeltet",
+      "Sie hat mit ihrer Schwester am See gezeltet",
+      "Er hat mit seiner Schwester am See gezeltet",
+      "Die Person hat mit ihrer Schwester am See gezeltet",
+      "Ich habe am See gezeltet",
+      "Ich habe mit meiner Schwester am See gezeltet"
      ],
      "grammar": {
       "stem": "Ich ___ schon einmal am Strand gezeltet. (Perfekt von zelten)",
@@ -11534,9 +11881,22 @@
      },
      "answers": [
       "mit dem Zug",
-      "Mit dem Zug",
       "Zug",
-      "der Zug"
+      "der Zug",
+      "mit der Bahn",
+      "Bahn",
+      "die Bahn",
+      "mit dem Zug nach Wien",
+      "im Zug",
+      "per Zug",
+      "per Bahn",
+      "Ich bin mit dem Zug nach Wien gefahren",
+      "Sie ist mit dem Zug nach Wien gefahren",
+      "Er ist mit dem Zug nach Wien gefahren",
+      "Die Person ist mit dem Zug nach Wien gefahren",
+      "Sie ist mit dem Zug gefahren",
+      "Er ist mit dem Zug gefahren",
+      "Ich bin mit dem Zug gefahren"
      ],
      "grammar": {
       "stem": "Meine Eltern ___ noch nie nach Wien geflogen. (Perfekt von fliegen)",
@@ -11984,7 +12344,11 @@
       "de": "Wie hieß der Hund?"
      },
      "answers": [
-      "Max"
+      "Max",
+      "Er hieß Max",
+      "Der Hund hieß Max",
+      "Sein Name war Max",
+      "Der Name des Hundes war Max"
      ],
      "grammar": {
       "stem": "Ich ___ schon mal am See gezeltet. (haben oder sein?)",
@@ -12024,7 +12388,16 @@
      },
      "answers": [
       "Hamburg",
-      "nach Hamburg"
+      "nach Hamburg",
+      "nach Hamburg umgezogen",
+      "Sie ist nach Hamburg umgezogen",
+      "Er ist nach Hamburg umgezogen",
+      "Die Person ist nach Hamburg umgezogen",
+      "Ich bin nach Hamburg umgezogen",
+      "Vor drei Jahren bin ich nach Hamburg umgezogen",
+      "Sie ist vor drei Jahren nach Hamburg umgezogen",
+      "Er ist vor drei Jahren nach Hamburg umgezogen",
+      "Die Person ist vor drei Jahren nach Hamburg umgezogen"
      ],
      "grammar": {
       "stem": "Wir ___ noch nie geflogen. (haben oder sein?)",
@@ -12453,7 +12826,15 @@
      },
      "answers": [
       "Hamburg",
-      "nach Hamburg"
+      "nach Hamburg",
+      "Ich ziehe nach Hamburg um",
+      "Sie zieht nach Hamburg um",
+      "Er zieht nach Hamburg um",
+      "Die Person zieht nach Hamburg um",
+      "Nächstes Jahr ziehe ich nach Hamburg um",
+      "Sie zieht nächstes Jahr nach Hamburg um",
+      "Er zieht nächstes Jahr nach Hamburg um",
+      "Die Person zieht nächstes Jahr nach Hamburg um"
      ],
      "grammar": {
       "stem": "Nächstes Jahr ___ ich in Hamburg arbeiten. (werden)",
@@ -12494,8 +12875,15 @@
      },
      "answers": [
       "In zwei Jahren",
-      "in zwei Jahren",
-      "in 2 Jahren"
+      "in 2 Jahren",
+      "Sie fahren in zwei Jahren nach Rom",
+      "Sie fahren in 2 Jahren nach Rom",
+      "In zwei Jahren fahren sie nach Rom",
+      "In 2 Jahren fahren sie nach Rom",
+      "In zwei Jahren fahren wir mit dem Zug nach Rom",
+      "In 2 Jahren fahren wir mit dem Zug nach Rom",
+      "In zwei Jahren fahren sie mit dem Zug nach Rom",
+      "In 2 Jahren fahren sie mit dem Zug nach Rom"
      ],
      "grammar": {
       "stem": "In zwei Jahren ___ du mit dem Zug nach Rom. (fahren, Präsens)",
@@ -12851,11 +13239,11 @@
      }
     ],
     "rule": {
-     "zh-CN": "用 Ich bin einverstanden 表示同意，用 Ich bin nicht einverstanden 表示不同意。用 weil 说明理由，用 Ich finde, dass … 表达看法。weil 和 dass 引导的从句中，变位动词放在该从句的末尾，连词前要加逗号。",
-     "en": "Say Ich bin einverstanden to agree and Ich bin nicht einverstanden to disagree. Use weil to give a reason and Ich finde, dass … to express an opinion. In clauses introduced by weil or dass, put the conjugated verb at the end of its clause and a comma before the conjunction.",
-     "fr": "Dites Ich bin einverstanden pour exprimer votre accord et Ich bin nicht einverstanden pour exprimer votre désaccord. Employez weil pour donner une raison et Ich finde, dass … pour donner votre avis. Dans les propositions introduites par weil ou dass, placez le verbe conjugué à la fin de la proposition et une virgule avant la conjonction.",
-     "es": "Di Ich bin einverstanden para expresar acuerdo e Ich bin nicht einverstanden para expresar desacuerdo. Usa weil para dar una razón e Ich finde, dass … para expresar una opinión. En las oraciones subordinadas introducidas por weil o dass, coloca el verbo conjugado al final de la subordinada y una coma antes de la conjunción.",
-     "de": "Mit Ich bin einverstanden sagst du Ja zu einem Plan, mit Ich bin nicht einverstanden sagst du Nein. Mit weil nennst du einen Grund und mit Ich finde, dass … sagst du deine Meinung. In einem Nebensatz mit weil oder dass steht das Verb in der passenden Form am Ende des Nebensatzes; vor weil und dass steht ein Komma."
+     "zh-CN": "用 Ich bin einverstanden 表示同意，用 Ich bin nicht einverstanden 表示不同意。用 weil 说明理由，用 Ich finde, dass … 表达看法。weil 和 dass 引导的从句中，变位动词放在从句末尾。如果从句接在主句后面，要在连词前加逗号。",
+     "en": "Say Ich bin einverstanden to agree and Ich bin nicht einverstanden to disagree. Use weil to give a reason and Ich finde, dass … to express an opinion. In clauses introduced by weil or dass, put the conjugated verb at the end of its clause. When the subordinate clause follows the main clause, put a comma before the conjunction.",
+     "fr": "Dites Ich bin einverstanden pour exprimer votre accord et Ich bin nicht einverstanden pour exprimer votre désaccord. Employez weil pour donner une raison et Ich finde, dass … pour donner votre avis. Dans les propositions introduites par weil ou dass, placez le verbe conjugué à la fin de la proposition. Quand la subordonnée suit la principale, mettez une virgule avant la conjonction.",
+     "es": "Di Ich bin einverstanden para expresar acuerdo e Ich bin nicht einverstanden para expresar desacuerdo. Usa weil para dar una razón e Ich finde, dass … para expresar una opinión. En las oraciones subordinadas introducidas por weil o dass, coloca el verbo conjugado al final de la subordinada. Si la subordinada sigue a la principal, pon una coma antes de la conjunción.",
+     "de": "Mit „Ich bin einverstanden“ sagst du Ja zu einem Plan, mit „Ich bin nicht einverstanden“ sagst du Nein. Mit „weil“ nennst du einen Grund und mit „Ich finde, dass …“ sagst du deine Meinung. In einem Nebensatz mit weil oder dass steht das Verb in der passenden Form am Ende des Nebensatzes. Folgt der Nebensatz auf den Hauptsatz, steht vor „weil“ oder „dass“ ein Komma."
     },
     "table": {
      "columns": [
@@ -12940,10 +13328,20 @@
      },
      "answers": [
       "weil es dort zu laut ist",
-      "Weil es dort zu laut ist.",
       "Es ist dort zu laut.",
       "Dort ist es zu laut.",
-      "zu laut"
+      "zu laut",
+      "weil es zu laut ist",
+      "Es ist zu laut",
+      "Weil das Café zu laut ist",
+      "Das Café ist zu laut",
+      "Weil es im Café zu laut ist",
+      "Weil es ihr dort zu laut ist",
+      "Weil es ihm dort zu laut ist",
+      "Weil es da zu laut ist",
+      "Ich bin nicht einverstanden, weil es dort zu laut ist",
+      "Dort ist es ihr zu laut",
+      "Es ist da zu laut"
      ],
      "grammar": {
       "stem": "Ich gehe gern ins Café am Park, weil es dort ruhig ___. (sein)",
@@ -12986,7 +13384,17 @@
       "gemütlich",
       "Die Zimmer sind gemütlich.",
       "dass die Zimmer gemütlich sind",
-      "Ich finde, dass die Zimmer gemütlich sind."
+      "Ich finde, dass die Zimmer gemütlich sind.",
+      "Sie sind gemütlich",
+      "Sie findet die Zimmer gemütlich",
+      "Er findet die Zimmer gemütlich",
+      "Die Person findet die Zimmer gemütlich",
+      "Ich finde die Zimmer gemütlich",
+      "Sie findet sie gemütlich",
+      "Er findet sie gemütlich",
+      "Sie findet, dass die Zimmer gemütlich sind",
+      "Er findet, dass die Zimmer gemütlich sind",
+      "Die Person findet, dass die Zimmer gemütlich sind"
      ],
      "grammar": {
       "stem": "Ich finde, ___ die Zimmer gemütlich sind. (d…)",
@@ -13022,7 +13430,7 @@
    "position": 28,
    "title": {
     "zh-CN": "道谢和道歉",
-    "en": "Thank and apologise",
+    "en": "Say thank you and apologize",
     "fr": "Remercier et s’excuser",
     "es": "Dar las gracias y pedir perdón",
     "de": "Sich bedanken und entschuldigen"
@@ -13395,9 +13803,15 @@
      },
      "answers": [
       "das Buch",
-      "Das Buch",
       "Buch",
-      "ein Buch"
+      "ein Buch",
+      "ein interessantes Buch",
+      "ein sehr interessantes Buch",
+      "Es war ein Buch",
+      "Das Geschenk war ein Buch",
+      "Das Geschenk von Anna war ein Buch",
+      "Anna hat ein Buch geschenkt",
+      "Sie hat ein Buch geschenkt"
      ],
      "grammar": {
       "stem": "Danke für ___ Tipp! (der Tipp)",
@@ -13448,7 +13862,23 @@
       "19:30",
       "19:30 Uhr",
       "um 19:30",
-      "um 19:30 Uhr"
+      "um 19:30 Uhr",
+      "halb acht Uhr",
+      "halb 8",
+      "um halb 8",
+      "erst um halb 8",
+      "erst um 7:30",
+      "erst um 7:30 Uhr",
+      "erst um 19:30",
+      "erst um 19:30 Uhr",
+      "Der Bus kommt erst um halb acht",
+      "Der Bus kommt um halb acht",
+      "Er kommt um halb acht",
+      "Er kommt erst um halb acht",
+      "Der Bus kommt um 7:30 Uhr",
+      "Der Bus kommt um 19:30 Uhr",
+      "Der Bus kommt um 7:30",
+      "Der Bus kommt um 19:30"
      ],
      "grammar": {
       "stem": "Es tut mir leid, dass ich dich so spät ___. (anrufen)",
@@ -13891,7 +14321,16 @@
      },
      "answers": [
       "Dresden",
-      "in Dresden"
+      "in Dresden",
+      "Lena wohnt in Dresden",
+      "Lena wohnt jetzt in Dresden",
+      "Sie wohnt in Dresden",
+      "Sie wohnt jetzt in Dresden",
+      "Ich wohne jetzt in Dresden",
+      "Lena lebt in Dresden",
+      "Sie lebt in Dresden",
+      "Lena lebt jetzt in Dresden",
+      "Sie lebt jetzt in Dresden"
      ],
      "grammar": {
       "stem": "Lieber Paul, wie geht es ___? (du, Dativ)",
@@ -13932,7 +14371,21 @@
      "answers": [
       "ein Foto",
       "Foto",
-      "das Foto"
+      "das Foto",
+      "ein Photo",
+      "Photo",
+      "das Photo",
+      "ein Bild",
+      "Bild",
+      "Sie schickt ein Foto",
+      "Sie schickt ihnen ein Foto",
+      "Nina schickt ihnen ein Foto",
+      "Nina schickt Emma und Leo ein Foto",
+      "Ich schicke euch ein Foto",
+      "das Bild",
+      "Nina schickt ein Foto",
+      "Sie schickt ihnen ein Bild",
+      "Nina schickt ein Bild"
      ],
      "grammar": {
       "stem": "Liebe Emma, lieber Leo, ich schicke ___ meine Adresse. (ihr, Dativ)",
@@ -14282,11 +14735,11 @@
      }
     ],
     "rule": {
-     "zh-CN": "用 Ich bin einverstanden 表示同意，用 Ich bin nicht einverstanden 表示不同意。用 weil 说明理由，用 Ich finde, dass … 表达看法。weil 和 dass 引导的从句中，变位动词放在该从句的末尾，连词前要加逗号。",
-     "en": "Say Ich bin einverstanden to agree and Ich bin nicht einverstanden to disagree. Use weil to give a reason and Ich finde, dass … to express an opinion. In clauses introduced by weil or dass, put the conjugated verb at the end of its clause and a comma before the conjunction.",
-     "fr": "Dites Ich bin einverstanden pour exprimer votre accord et Ich bin nicht einverstanden pour exprimer votre désaccord. Employez weil pour donner une raison et Ich finde, dass … pour donner votre avis. Dans les propositions introduites par weil ou dass, placez le verbe conjugué à la fin de la proposition et une virgule avant la conjonction.",
-     "es": "Di Ich bin einverstanden para expresar acuerdo e Ich bin nicht einverstanden para expresar desacuerdo. Usa weil para dar una razón e Ich finde, dass … para expresar una opinión. En las oraciones subordinadas introducidas por weil o dass, coloca el verbo conjugado al final de la subordinada y una coma antes de la conjunción.",
-     "de": "Mit Ich bin einverstanden sagst du Ja zu einem Plan, mit Ich bin nicht einverstanden sagst du Nein. Mit weil nennst du einen Grund und mit Ich finde, dass … sagst du deine Meinung. In einem Nebensatz mit weil oder dass steht das Verb in der passenden Form am Ende des Nebensatzes; vor weil und dass steht ein Komma."
+     "zh-CN": "用 Ich bin einverstanden 表示同意，用 Ich bin nicht einverstanden 表示不同意。用 weil 说明理由，用 Ich finde, dass … 表达看法。weil 和 dass 引导的从句中，变位动词放在从句末尾。如果从句接在主句后面，要在连词前加逗号。",
+     "en": "Say Ich bin einverstanden to agree and Ich bin nicht einverstanden to disagree. Use weil to give a reason and Ich finde, dass … to express an opinion. In clauses introduced by weil or dass, put the conjugated verb at the end of its clause. When the subordinate clause follows the main clause, put a comma before the conjunction.",
+     "fr": "Dites Ich bin einverstanden pour exprimer votre accord et Ich bin nicht einverstanden pour exprimer votre désaccord. Employez weil pour donner une raison et Ich finde, dass … pour donner votre avis. Dans les propositions introduites par weil ou dass, placez le verbe conjugué à la fin de la proposition. Quand la subordonnée suit la principale, mettez une virgule avant la conjonction.",
+     "es": "Di Ich bin einverstanden para expresar acuerdo e Ich bin nicht einverstanden para expresar desacuerdo. Usa weil para dar una razón e Ich finde, dass … para expresar una opinión. En las oraciones subordinadas introducidas por weil o dass, coloca el verbo conjugado al final de la subordinada. Si la subordinada sigue a la principal, pon una coma antes de la conjunción.",
+     "de": "Mit „Ich bin einverstanden“ sagst du Ja zu einem Plan, mit „Ich bin nicht einverstanden“ sagst du Nein. Mit „weil“ nennst du einen Grund und mit „Ich finde, dass …“ sagst du deine Meinung. In einem Nebensatz mit weil oder dass steht das Verb in der passenden Form am Ende des Nebensatzes. Folgt der Nebensatz auf den Hauptsatz, steht vor „weil“ oder „dass“ ein Komma."
     },
     "table": {
      "columns": [
@@ -14371,7 +14824,13 @@
      },
      "answers": [
       "Hamburg",
-      "nach Hamburg"
+      "nach Hamburg",
+      "Sie reisen nach Hamburg",
+      "Sie reisen nächstes Jahr nach Hamburg",
+      "Nächstes Jahr reisen wir nach Hamburg",
+      "Nächstes Jahr reisen sie nach Hamburg",
+      "Ben und die anderen reisen nächstes Jahr nach Hamburg",
+      "Ben und die anderen reisen nach Hamburg"
      ],
      "grammar": {
       "stem": "Ich komme später, weil ich bis fünf Uhr arbeiten ___. (müssen)",
@@ -14412,7 +14871,16 @@
      "answers": [
       "meine Schwester",
       "die Schwester",
-      "Schwester"
+      "Schwester",
+      "ihre Schwester",
+      "seine Schwester",
+      "die Schwester der Person",
+      "Meine Schwester hat dort geheiratet",
+      "Meine Schwester hat in Bonn geheiratet",
+      "Die Schwester hat in Bonn geheiratet",
+      "Ihre Schwester hat in Bonn geheiratet",
+      "Seine Schwester hat in Bonn geheiratet",
+      "weil meine Schwester dort geheiratet hat"
      ],
      "grammar": {
       "stem": "Es tut mir leid, dass ich so spät ___. (antworten)",

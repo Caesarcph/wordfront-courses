@@ -21,7 +21,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 | Word | IPA | English | 中文 | Example |
 |---|---|---|---|---|
-| **a journey** (pl. journeys) | /ˈdʒɝni/ | the time you spend traveling from one place to another | 旅程 | The journey from the city to the beach took three hours.<br>The journey from the city to the beach took three hours.<br>从市区到海滩的路程花了三个小时。 |
+| **a journey** (pl. journeys) | /ˈdʒɝni/ | a trip from one place to another | 旅程 | The journey from the city to the beach took three hours.<br>The journey from the city to the beach took three hours.<br>从市区到海滩的路程花了三个小时。 |
 | **already** | /ɔlˈrɛdi/ | before now or before a particular time | 已经 | My sister had already bought our tickets when I arrived.<br>My sister had already bought our tickets when I arrived.<br>我到的时候，姐姐已经买好了我们的票。 |
 | **reach** | /ritʃ/ | to arrive at a place | 到达 | We reached the hotel just before midnight.<br>We reached the hotel just before midnight.<br>我们在快到午夜时到了酒店。 |
 | **miss** | /mɪs/ | to arrive too late to get on a bus, train or plane | 没赶上 | We missed the last bus and walked home.<br>We missed the last bus and walked home.<br>我们没赶上末班公交车，只好走路回家。 |
@@ -65,7 +65,7 @@ had 后面要用过去分词。有些动词的过去分词和过去式不同：�
   <details><summary>Answer / 答案</summary>had</details>
 - Find the missing word / 补上缺的词: We ___ the train because our bus was late. (s, d, m, i, e, s)
   <details><summary>Answer / 答案</summary>missed</details>
-- Say it, then write it / 先说再写: Say that the bus left before you and your friend reached the bus stop. Use the past perfect and already. / 说你们到达公交车站时，公交车已经开走了。
+- Say it, then write it / 先说再写: Say that the bus left before you and your friend reached the bus stop. Use the past perfect and already. / 请用过去完成时和 already 表达这句话：“我和朋友到达公交车站时，公交车已经开走了。”
   <details><summary>Answer / 答案</summary>The bus had already left when we reached the bus stop. / When we reached the bus stop, the bus had already left.</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境

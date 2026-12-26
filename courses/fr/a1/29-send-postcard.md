@@ -22,8 +22,8 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 |---|---|---|---|---|
 | **la carte postale** (pl. cartes postales) | /kaʁt pɔs.tal/ | a postcard | 明信片 | J’envoie une carte postale à Noé.<br>I am sending a postcard to Noé.<br>我给诺埃寄一张明信片。 |
 | **le voyage** (pl. voyages) | /vwa.jaʒ/ | a trip; a journey | 旅行；旅程 | Je suis en voyage à Nice.<br>I am on a trip in Nice.<br>我正在尼斯旅行。 |
-| **le soleil** (pl. soleils) | /sɔ.lɛj/ | the sun; sunshine | 太阳；阳光 | Le soleil est beau aujourd’hui.<br>The sun is beautiful today.<br>今天阳光很好。 |
-| **la plage** (pl. plages) | /plaʒ/ | a beach | 海滩 | La plage est près de la mer.<br>The beach is near the sea.<br>海滩在海边附近。 |
+| **le soleil** (pl. soleils) | /sɔ.lɛj/ | the sun; sunshine | 太阳；阳光 | Il y a du soleil aujourd’hui.<br>It is sunny today.<br>今天有太阳。 |
+| **la plage** (pl. plages) | /plaʒ/ | a beach | 海滩 | La plage est près de la gare.<br>The beach is near the station.<br>海滩在车站附近。 |
 | **la mer** (pl. mers) | /mɛʁ/ | the sea | 大海 | La mer est calme aujourd’hui.<br>The sea is calm today.<br>今天大海很平静。 |
 | **envoyer** | /ɑ̃.vwa.je/ | to send | 寄；发送 | Je vais envoyer une carte postale.<br>I am going to send a postcard.<br>我将要寄一张明信片。 |
 | **beau** | /bo/ | beautiful; lovely | 美的；晴朗的 | Le soleil est beau le matin.<br>The sun is lovely in the morning.<br>早晨的阳光很美。 |
@@ -43,32 +43,32 @@ envoyer 表示“寄、发送”。je t’envoie 中 te 在元音前缩写为 t�
 - **J’envoie une carte postale à ma sœur.**
   I am sending a postcard to my sister. / 我给姐姐寄一张明信片。
 - **Nous envoyons une carte postale de la plage.**
-  We are sending a postcard from the beach. / 我们从海滩寄一张明信片。
+  We are sending a postcard of the beach. / 我们寄一张印着海滩的明信片。
 
 ## Practice / 练习
 
 ### First round / 第一轮
 
-> Salut Noé, je suis en voyage. Le soleil est beau et la plage est près de la mer.
+> Salut Noé, je suis en voyage. Il y a du soleil et la plage est près de la gare.
 
 - Which two words mean “on a trip”? / 原文用哪两个词表示“在旅行中”？
   <details><summary>Answer / 答案</summary>en voyage</details>
-- Fill the gap / 填空: Je t’___ une carte postale.
+- Fill the gap / 填空: Je t’___ une carte postale. (envoyer, au présent)
   <details><summary>Answer / 答案</summary>envoie</details>
-- Find the missing word / 补上缺的词: La plage est près de la ___. (m…)
+- Find the missing word / 补上缺的词: La plage est au bord de la ___. (m…)
   <details><summary>Answer / 答案</summary>mer</details>
 - Say it, then write it / 先说再写: Say you are sending a postcard to a friend. / 说你给朋友寄一张明信片。
-  <details><summary>Answer / 答案</summary>Je t’envoie une carte postale. / J’envoie une carte postale à un ami.</details>
+  <details><summary>Answer / 答案</summary>J’envoie une carte postale à un ami.</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
 
 > Hier, j’ai regardé la mer. Aujourd’hui, j’envoie une carte postale à ma sœur.
 
-- To whom am I sending a postcard? / 我给谁寄明信片？
+- To whom is the speaker sending a postcard? / 说话者给谁寄明信片？
   <details><summary>Answer / 答案</summary>à ma sœur / ma sœur / à ma soeur</details>
-- Fill the gap / 填空: Nous ___ une carte postale.
+- Fill the gap / 填空: Nous ___ une carte postale. (envoyer, au présent)
   <details><summary>Answer / 答案</summary>envoyons</details>
 - Find the missing word / 补上缺的词: Je suis en ___ à Nice. (vo…)
   <details><summary>Answer / 答案</summary>voyage</details>
 - Say it, then write it / 先说再写: Say today you are sending a postcard to your brother. / 说你今天给哥哥寄一张明信片。
-  <details><summary>Answer / 答案</summary>Aujourd’hui, j’envoie une carte postale à mon frère. / J’envoie une carte postale à mon frère.</details>
+  <details><summary>Answer / 答案</summary>Aujourd’hui, j’envoie une carte postale à mon frère.</details>

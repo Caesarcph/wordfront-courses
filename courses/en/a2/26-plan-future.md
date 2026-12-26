@@ -67,7 +67,7 @@ Use am/is/are going to + verb for a plan you already have. Use will + verb to sa
 > My friend and I are going to open a café next year. We’ll buy the chairs in a month. My sister is going to work with us.
 
 - What will the speaker and their friend buy in a month? / 说话者和朋友一个月后会买什么？
-  <details><summary>Answer / 答案</summary>chairs / the chairs</details>
+  <details><summary>Answer / 答案</summary>chairs / the chairs / some chairs</details>
 - Fill the gap / 填空: We’ll ___ the café next year. (open / to open)
   <details><summary>Answer / 答案</summary>open</details>
 - Find the missing word / 补上缺的词: We’re going to ___ money for our new café. (save / travel / apply)

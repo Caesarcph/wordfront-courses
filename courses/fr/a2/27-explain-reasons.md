@@ -52,7 +52,7 @@ Introduce an opinion with je pense que or je trouve que, followed by a subject a
 > — Pourquoi tu préfères cette bibliothèque ? — Parce qu’elle est calme. Je n’aime pas étudier au café, car il est trop bruyant.
 
 - Why does the speaker prefer this library? / 说话者为什么更喜欢这家图书馆？
-  <details><summary>Answer / 答案</summary>Parce qu’elle est calme / Elle est calme / elle est calme</details>
+  <details><summary>Answer / 答案</summary>Parce qu’elle est calme / elle est calme / calme</details>
 - Fill the gap / 填空: Je pense ___ cette bibliothèque est plus calme.
   <details><summary>Answer / 答案</summary>que</details>
 - Find the missing word / 补上缺的词: — ___ tu préfères cette bibliothèque ? — Parce qu’elle est calme.
@@ -65,7 +65,7 @@ Introduce an opinion with je pense que or je trouve que, followed by a subject a
 > — Je trouve que le train est plus pratique. — Je ne suis pas d’accord. Je préfère le bus parce que le billet est moins cher.
 
 - Which form of transport does the second speaker prefer? / 第二个人更喜欢哪种交通工具？
-  <details><summary>Answer / 答案</summary>bus / le bus</details>
+  <details><summary>Answer / 答案</summary>bus / le bus / l’autobus</details>
 - Fill the gap / 填空: Je ne ___ pas d’accord avec toi.
   <details><summary>Answer / 答案</summary>suis</details>
 - Find the missing word / 补上缺的词: Je préfère le bus pour une seule ___ : le prix du billet.

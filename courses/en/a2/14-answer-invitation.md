@@ -40,7 +40,7 @@ Use Would you like to + a base verb to make a polite invitation or suggestion. S
 
 **Watch out / 注意:** Use the verb without to after can or can’t: I can come. Keep to in Would you like to come? and I have to work.
 
-can 和 can’t 后直接接动词原形：I can come。would like 和 have 后要加 to：Would you like to come? 和 I have to work。
+can 和 can’t 后直接接动词原形，如“I can come”。表示“想做某事”或“必须做某事”时，别漏掉 would like to 和 have to 中的 to，如“Would you like to come?”和“I have to work.”
 
 - **Would you like to join us for dinner on Saturday?**
   Would you like to join us for dinner on Saturday? / 你愿意星期六和我们一起吃晚饭吗？
@@ -58,7 +58,7 @@ Ben: Thanks for the invitation, but I can’t come. I have to work late.
   <details><summary>Answer / 答案</summary>work late / work / He has to work late.</details>
 - Fill the gap / 填空: Would you like ___ come to my party?
   <details><summary>Answer / 答案</summary>to</details>
-- Find the missing word / 补上缺的词: Thanks for the ___ to your party. (invite → noun)
+- Find the missing word / 补上缺的词: Thanks for the ___ to your party. (invite → noun ending in -tion)
   <details><summary>Answer / 答案</summary>invitation</details>
 - Say it, then write it / 先说再写: Say no politely to an invitation to dinner tonight. Say you can’t come because you have to study. / 礼貌地婉拒今晚的晚餐邀请。说你不能来，因为你得学习。
   <details><summary>Answer / 答案</summary>Sorry, I can’t come to dinner tonight. I have to study. / Sorry, I can’t come tonight because I have to study. / Thanks for the invitation, but I can’t come tonight. I have to study.</details>
@@ -70,7 +70,7 @@ Emma: Sorry, I can’t. I have to visit my parents. Can we meet on Thursday?
 Leo: Yes, of course!
 
 - What day do Leo and Emma agree to meet? / 利奥和埃玛最后约好星期几见面？
-  <details><summary>Answer / 答案</summary>Thursday / on Thursday</details>
+  <details><summary>Answer / 答案</summary>Thursday / on Thursday / meet on Thursday</details>
 - Fill the gap / 填空: Sorry, I can’t come. I have ___ work late tonight.
   <details><summary>Answer / 答案</summary>to</details>
 - Find the missing word / 补上缺的词: Would you like to ___ us for coffee? (j…)

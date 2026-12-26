@@ -62,7 +62,7 @@ Use the imperative to give instructions to several people or to someone you addr
 > Pour le sandwich, coupez d’abord le pain en deux. Puis mettez le fromage sur le pain. Enfin, ajoutez la salade.
 
 - What do you add last? / 最后加的是什么？
-  <details><summary>Answer / 答案</summary>la salade / salade</details>
+  <details><summary>Answer / 答案</summary>la salade / salade / de la salade</details>
 - Fill the gap / 填空: D’abord, ___ le fromage sur le pain. (mettre, impératif avec vous)
   <details><summary>Answer / 答案</summary>mettez</details>
 - Find the missing word / 补上缺的词: Vous coupez le pain. Pour le sandwich, vous devez ___ le pain en deux.

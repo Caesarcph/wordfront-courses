@@ -21,7 +21,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 | Word | IPA | English | 中文 | Example |
 |---|---|---|---|---|
-| **le médecin** (pl. médecins) | /med.sɛ̃/ | doctor | 医生 | J’ai rendez-vous chez le médecin cet après-midi.<br>I have a doctor’s appointment this afternoon.<br>我今天下午预约了看医生。 |
+| **le médecin** (pl. médecins) | /med.sɛ̃/ | doctor | 医生 | J’ai rendez-vous chez le médecin cet après-midi.<br>I have a doctor’s appointment this afternoon.<br>我约了今天下午看医生。 |
 | **la gorge** (pl. gorges) | /ɡɔʁʒ/ | throat | 喉咙 | J’ai mal à la gorge quand je parle.<br>My throat hurts when I speak.<br>我说话时喉咙疼。 |
 | **la tête** (pl. têtes) | /tɛt/ | head | 头 | J’ai souvent mal à la tête le soir.<br>I often have a headache in the evening.<br>我晚上经常头疼。 |
 | **le dos** (pl. dos) | /do/ | back of the body | 背部 | Mon père a mal au dos depuis une semaine.<br>My father has had back pain for a week.<br>我爸爸背疼已经一周了。 |
@@ -31,11 +31,11 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 ## Grammar / 语法
 
-Use avoir mal à to say where it hurts. Use au (à + le) before a masculine singular noun, à la before a feminine singular noun and aux (à + les) before a plural noun. If the pain continues, use the present tense with depuis and a duration to say how long you’ve had it.
+Use avoir mal à to say where it hurts. Use au (à + le) before a masculine singular noun, à la before a feminine singular noun, à l’ before any singular noun that starts with a vowel or silent h, and aux (à + les) before a plural noun. If the pain continues, use the present tense with depuis and a duration to say how long you’ve had it.
 
-用 avoir mal à 表示身体哪里疼。阳性单数名词前用 au（à + le），阴性单数名词前用 à la，复数名词前用 aux（à + les）。如果疼痛还在持续，用现在时加 depuis 和一段时间来说明已经疼了多久。
+用 avoir mal à 表示身体哪里疼。阳性单数名词前用 au（à + le），阴性单数名词前用 à la，以元音或哑音 h 开头的单数名词前用 à l’，复数名词前用 aux（à + les）。如果疼痛还在持续，用现在时加 depuis 和一段时间来说明已经疼了多久。
 
-**Pattern / 句型:** `J’ai mal` + `au / à la / aux` + `body part / 身体部位` + `depuis` + `duration / 时长`
+**Pattern / 句型:** `J’ai mal` + `au / à la / à l’ / aux` + `body part / 身体部位` + `depuis` + `duration / 时长`
 
 | Body part / 身体部位 | Describing pain / 表达疼痛 |
 |---|---|
@@ -62,7 +62,7 @@ Use avoir mal à to say where it hurts. Use au (à + le) before a masculine sing
   <details><summary>Answer / 答案</summary>trois jours / depuis trois jours / 3 jours</details>
 - Fill the gap / 填空: J’ai mal ___ dos depuis deux jours. (à + le)
   <details><summary>Answer / 答案</summary>au</details>
-- Find the missing word / 补上缺的词: J’ai 39 °C. J’ai de la ___.
+- Find the missing word / 补上缺的词: J’ai 39 °C. J’ai de la ___. (f…)
   <details><summary>Answer / 答案</summary>fièvre</details>
 - Say it, then write it / 先说再写: Tell the doctor you’ve had a sore throat for three days. / 告诉医生，你喉咙疼已经三天了。
   <details><summary>Answer / 答案</summary>J’ai mal à la gorge depuis trois jours. / Depuis trois jours, j’ai mal à la gorge.</details>

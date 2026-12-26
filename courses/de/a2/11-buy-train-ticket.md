@@ -61,7 +61,7 @@ To ask for a ticket politely, use Ich hätte gern or Ich möchte followed by the
 – Um acht Uhr. Die Fahrkarte kostet zwanzig Euro.
 
 - What time does the train to Dresden leave? / 去德累斯顿的火车几点开？
-  <details><summary>Answer / 答案</summary>Um acht Uhr / um acht Uhr / acht Uhr</details>
+  <details><summary>Answer / 答案</summary>Um acht Uhr / acht Uhr / um 8 Uhr</details>
 - Fill the gap / 填空: Wann ___ der Zug nach Hamburg? (fahren)
   <details><summary>Answer / 答案</summary>fährt</details>
 - Find the missing word / 补上缺的词: Der Zug nach Bonn fährt von ___ zwei. (Gl…)

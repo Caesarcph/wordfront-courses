@@ -60,7 +60,7 @@ To say which line you take, use je prends la ligne 1 or nous prenons la ligne 1.
 > Pour aller au bureau, je prends la ligne 1 du métro. Je change de ligne à Nation et je descends à République.
 
 - Where does the speaker change lines? / 说话者在哪一站换乘？
-  <details><summary>Answer / 答案</summary>Nation / à Nation</details>
+  <details><summary>Answer / 答案</summary>Nation / à Nation / à la station Nation</details>
 - Fill the gap / 填空: Nous ___ le bus pour aller au bureau. (prendre)
   <details><summary>Answer / 答案</summary>prenons</details>
 - Find the missing word / 补上缺的词: À Nation, je ___ de ligne. (ch…)

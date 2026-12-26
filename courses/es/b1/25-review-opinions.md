@@ -64,7 +64,7 @@ To imagine a present or future situation that is different from reality or seems
 > Creo que compartir el apartamento con Clara es una buena opción. Por un lado, pagaría menos de alquiler; por otro, tendría menos espacio. Mi hermana me dice: «Yo, en tu lugar, hablaría con Clara antes de aceptar».
 
 - Who does the speaker’s sister suggest talking to before agreeing? / 姐姐建议说话人在答应之前和谁谈谈？
-  <details><summary>Answer / 答案</summary>con Clara / Clara</details>
+  <details><summary>Answer / 答案</summary>con Clara / Clara / hablar con Clara</details>
 - Fill the gap / 填空: Si tuviera más dinero, yo ___ el apartamento del centro. (elegir)
   <details><summary>Answer / 答案</summary>elegiría</details>
 - Find the missing word / 补上缺的词: Cada mes pago el ___ del apartamento. (alquiler o espacio)
@@ -78,7 +78,7 @@ To imagine a present or future situation that is different from reality or seems
 
 - What form of transport would the speaker take in Luis’s place? / 如果说话人处在路易斯的位置，会选择哪种交通工具？
   <details><summary>Answer / 答案</summary>el metro / metro / tomaría el metro</details>
-- Fill the gap / 填空: No creo que ir en bicicleta por esta calle ___ seguro. (ser)
+- Fill the gap / 填空: No creo que ir en bicicleta por esta calle ___ seguro. (ser, presente)
   <details><summary>Answer / 答案</summary>sea</details>
 - Find the missing word / 补上缺的词: Ahorrar dinero es una ___ de ir en bicicleta al trabajo. (ventaja o desventaja)
   <details><summary>Answer / 答案</summary>ventaja</details>

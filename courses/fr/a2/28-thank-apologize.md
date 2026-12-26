@@ -1,4 +1,4 @@
-# Thank and apologise / 道谢和道歉
+# Say thank you and apologize / 道谢和道歉
 
 French A2, lesson 28 of 30. Unit: Stories and plans / 经历与打算.
 
@@ -67,7 +67,7 @@ To say thank you, use merci pour with a noun or merci de with an infinitive. To 
   <details><summary>Answer / 答案</summary>clés / mes clés / ses clés</details>
 - Fill the gap / 填空: Je suis désolée ___ vous déranger.
   <details><summary>Answer / 答案</summary>de</details>
-- Find the missing word / 补上缺的词: — Désolé de te déranger. — Ce n’est pas ___ !
+- Find the missing word / 补上缺的词: — Désolé de te déranger. — Ce n’est pas ___ ! (gr…)
   <details><summary>Answer / 答案</summary>grave</details>
 - Say it, then write it / 先说再写: Apologise to a friend for bothering them so late. / 为这么晚打扰朋友而道歉。
   <details><summary>Answer / 答案</summary>Désolé de te déranger si tard. / Désolée de te déranger si tard. / Je suis désolé de te déranger si tard.</details>

@@ -74,7 +74,7 @@ Use the first conditional to say what will happen if a possible future situation
 > My flight to Denver leaves on Friday. My ankle is still swollen, and my doctor says I should rest it for a few days. If it still hurts on Thursday, I’ll call the airline and rebook my flight.
 
 - What day will the speaker call the airline if the ankle still hurts? Answer in English. / 如果脚踝还疼，说话者会在星期几给航空公司打电话？请用英语回答。
-  <details><summary>Answer / 答案</summary>Thursday / on Thursday</details>
+  <details><summary>Answer / 答案</summary>Thursday / on Thursday / they’ll call the airline on Thursday</details>
 - Fill the gap / 填空: If my ankle still ___ on Thursday, I’ll rebook my flight. (hurts / will hurt)
   <details><summary>Answer / 答案</summary>hurts</details>
 - Find the missing word / 补上缺的词: My ___ is swollen, and it hurts when I walk. (ankle / flight)

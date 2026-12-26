@@ -74,7 +74,7 @@ más 和 menos 与 que 搭配，tan 与 como 搭配。mejor 本身就表示“�
 > Ana es tan alta como Clara. Clara es más alta que Marta. Marta es más simpática que Clara.
 
 - Who is as tall as Clara? Give the name. / 谁和克拉拉一样高？请写出名字。
-  <details><summary>Answer / 答案</summary>Ana</details>
+  <details><summary>Answer / 答案</summary>Ana / Ana es tan alta como Clara</details>
 - Fill the gap / 填空: Mi hermana es tan alta ___ mi madre. (que o como)
   <details><summary>Answer / 答案</summary>como</details>
 - Find the missing word / 补上缺的词: El libro cuesta treinta pesos y la postal cuesta diez. El libro es más ___ que la postal. (caro o barato)

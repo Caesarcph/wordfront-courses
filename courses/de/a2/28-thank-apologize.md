@@ -1,4 +1,4 @@
-# Thank and apologise / 道谢和道歉
+# Say thank you and apologize / 道谢和道歉
 
 German A2, lesson 28 of 30. Unit: Stories and plans / 经历与打算.
 
@@ -60,7 +60,7 @@ für 后的阳性单数定冠词要从 der 变成 den。注意 dass 前要加逗
 > Hallo Anna, danke für das Geschenk! Das Buch ist sehr interessant. – Gern geschehen!
 
 - What did Anna give as a gift? / 安娜送了什么礼物？
-  <details><summary>Answer / 答案</summary>das Buch / Das Buch / Buch</details>
+  <details><summary>Answer / 答案</summary>das Buch / Buch / ein Buch</details>
 - Fill the gap / 填空: Danke für ___ Tipp! (der Tipp)
   <details><summary>Answer / 答案</summary>den</details>
 - Find the missing word / 补上缺的词: Danke für das Buch! – Gern ___! (ge…)

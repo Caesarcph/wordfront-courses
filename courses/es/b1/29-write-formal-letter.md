@@ -54,7 +54,7 @@ Open a formal letter with Estimado señor or Estimada señora followed by the su
 | Saludo a un hombre | Estimado señor García: |
 | Saludo a una mujer | Estimada señora López: |
 | Motivo de la carta | Le escribo para solicitar información. |
-| Pregunta de usted | ¿Podría usted enviarme el horario? |
+| Pregunta con tratamiento de usted | ¿Podría usted enviarme el horario? |
 | Despedida | Atentamente, |
 | Firma | Ana Ruiz |
 

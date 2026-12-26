@@ -73,7 +73,7 @@ Use the second conditional to imagine a situation that is different from your li
 > We live in a small apartment downtown. If we moved to a house with a garden, we’d grow tomatoes. I’d use them to make soup.
 
 - What would they grow if they moved to a house with a garden? / 如果搬到带花园的房子里，他们会种什么？
-  <details><summary>Answer / 答案</summary>tomatoes</details>
+  <details><summary>Answer / 答案</summary>tomatoes / grow tomatoes / they would grow tomatoes</details>
 - Fill the gap / 填空: If we moved to a house with a garden, we ___ grow vegetables. (will / would)
   <details><summary>Answer / 答案</summary>would</details>
 - Find the missing word / 补上缺的词: We’d grow tomatoes in our ___. (d, n, a, g, e, r)

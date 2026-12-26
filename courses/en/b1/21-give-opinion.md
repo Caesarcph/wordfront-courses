@@ -25,7 +25,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **an opinion** (pl. opinions) | /əˈpɪnjən/ | what you think about someone or something | 看法，意见 | In my opinion, the library should stay open until nine.<br>In my opinion, the library should stay open until nine.<br>在我看来，图书馆应该开放到九点。 |
 | **a reason** (pl. reasons) | /ˈrizən/ | something that explains why you think or do something | 原因，理由 | One reason I like this neighborhood is that it’s quiet.<br>One reason I like this neighborhood is that it’s quiet.<br>我喜欢这个街区的一个原因是这里很安静。 |
 | **seem** | /sim/ | to give someone the idea that something is true | 似乎，好像 | It seems to me that we need more buses on Sundays.<br>It seems to me that we need more buses on Sundays.<br>我觉得我们星期天需要更多班次的公交车。 |
-| **convenient** | /kənˈvinjənt/ | easy to use or right for your plans and needs | 方便的，便利的 | The evening class is convenient for me because I work until five.<br>The evening class is convenient for me because I work until five.<br>晚上的课对我来说很方便，因为我上班要到五点。 |
+| **convenient** | /kənˈvinjənt/ | easy to use or right for your plans and needs | 方便的，便利的 | The evening class is convenient for me because I work until five.<br>The evening class is convenient for me because I work until five.<br>我得工作到五点，所以上晚课对我来说很方便。 |
 | **reliable** | /rɪˈlaɪəbəl/ | doing what you expect most or all of the time | 可靠的，靠得住的 | I think the train is reliable because it’s almost never late.<br>I think the train is reliable because it’s almost never late.<br>我觉得火车很可靠，因为它几乎从不晚点。 |
 | **safe** | /seɪf/ | not likely to hurt you or put you in danger | 安全的 | I don’t think this street is safe for children on bikes.<br>I don’t think this street is safe for children on bikes.<br>我觉得孩子们在这条街上骑车不安全。 |
 
@@ -73,8 +73,8 @@ Start with In my opinion, or I think (that) to give your opinion, and use I don�
 > My son wants to ride his bike to school. I don’t think the bridge is safe because there’s a lot of traffic. It seems to me that the park is a better option. There are no cars there.
 
 - What does the speaker think is a better option than the bridge? / 说话的人觉得哪里比那座桥更合适？
-  <details><summary>Answer / 答案</summary>park / the park</details>
-- Fill the gap / 填空: It ___ to me that the park is a better option. (seem)
+  <details><summary>Answer / 答案</summary>park / the park / through the park</details>
+- Fill the gap / 填空: It ___ to me that the park is a better option. (seem, present simple)
   <details><summary>Answer / 答案</summary>seems</details>
 - Find the missing word / 补上缺的词: I don’t think the bridge is ___ for children on bikes. (f, e, s, a)
   <details><summary>Answer / 答案</summary>safe</details>

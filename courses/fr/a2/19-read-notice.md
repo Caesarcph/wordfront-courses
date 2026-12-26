@@ -67,10 +67,10 @@ Il faut 后接动词原形，表示必须做某事。告示上常用 Interdit de
 > Piscine : fermeture le lundi. Du mardi au dimanche, il faut entrer à gauche et sortir à droite. Ne pas fumer à l’entrée.
 
 - Which day of the week is the swimming pool closed? / 游泳池每周哪天关闭？
-  <details><summary>Answer / 答案</summary>lundi / le lundi</details>
+  <details><summary>Answer / 答案</summary>lundi / le lundi / tous les lundis</details>
 - Fill the gap / 填空: Il faut ___ à gauche. (entrez / entrer)
   <details><summary>Answer / 答案</summary>entrer</details>
-- Find the missing word / 补上缺的词: Pour sortir de la piscine, il faut prendre la ___ de droite.
+- Find the missing word / 补上缺的词: Pour sortir de la piscine, il faut prendre la ___ de droite. (s…)
   <details><summary>Answer / 答案</summary>sortie</details>
 - Say it, then write it / 先说再写: Write a notice saying that people must enter on the left. / 写一条告示，说明必须从左边进入。
   <details><summary>Answer / 答案</summary>Il faut entrer à gauche. / Il faut prendre l’entrée de gauche.</details>

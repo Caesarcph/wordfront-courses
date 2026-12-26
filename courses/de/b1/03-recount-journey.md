@@ -24,7 +24,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **abfahren** | /ˈapˌfaːʁən/ | to depart; to leave | 出发；发车 | Unser Zug fährt ab, aber mein Bruder ist noch im Café.<br>Our train is leaving, but my brother is still in the café.<br>我们的火车要开了，可我哥哥还在咖啡馆里。 |
 | **ankommen** | /ˈanˌkɔmən/ | to arrive | 到达 | Der Bus kommt an, und viele Leute steigen aus.<br>The bus arrives and lots of people get off.<br>公共汽车到站了，很多人下了车。 |
 | **die Verspätung** (pl. Verspätungen) | /fɛɐ̯ˈʃpɛːtʊŋ/ | delay | 晚点；延误 | Unser Zug hatte zwanzig Minuten Verspätung.<br>Our train was twenty minutes late.<br>我们的火车晚点了二十分钟。 |
-| **der Anschluss** (pl. Anschlüsse) | /ˈanʃlʊs/ | connection; connecting service | 换乘的车次；接驳班次 | In Köln hatten wir sofort Anschluss nach Bonn.<br>In Cologne we had an immediate connection to Bonn.<br>我们在科隆马上就有车可以换乘去波恩。 |
+| **der Anschluss** (pl. Anschlüsse) | /ˈanʃlʊs/ | connection; connecting service | 换乘的车次；接驳班次 | In Köln hatten wir sofort Anschluss nach Bonn.<br>In Cologne we had an immediate connection to Bonn.<br>我们在科隆下车后，马上就能换乘去波恩的车。 |
 | **verpassen** | /fɛɐ̯ˈpasən/ | to miss | 错过；没赶上 | Leider haben wir in Köln unseren Anschluss verpasst.<br>Unfortunately, we missed our connection in Cologne.<br>可惜我们在科隆没赶上换乘的车。 |
 | **unterwegs** | /ʊntɐˈveːks/ | on the way; en route | 在路上；在途中 | Wir haben unterwegs viele Fotos gemacht.<br>We took lots of photos on the way.<br>我们在途中拍了很多照片。 |
 | **vorher** | /foːɐ̯ˈheːɐ̯/ | before that; beforehand | 之前；事先 | Wir sind um acht abgefahren und haben vorher noch gefrühstückt.<br>We left at eight and had breakfast before we set off.<br>我们八点出发，出发前还吃了早饭。 |
@@ -60,7 +60,7 @@ When recounting two past events, use the past perfect for what had already happe
 > Am Freitag sind wir mit dem Zug nach Bonn gefahren. Unser Zug hatte zwanzig Minuten Verspätung. Als wir in Köln ankamen, war unser Anschluss nach Bonn schon abgefahren. Zum Glück konnten wir eine halbe Stunde später weiterfahren.
 
 - In which city did they miss their connection? / 他们在哪座城市没赶上换乘的车？
-  <details><summary>Answer / 答案</summary>Köln / in Köln</details>
+  <details><summary>Answer / 答案</summary>Köln / in Köln / in Köln am Bahnhof</details>
 - Fill the gap / 填空: Als wir am Bahnhof ankamen, ___ der Zug schon abgefahren. (sein / haben, Präteritum)
   <details><summary>Answer / 答案</summary>war</details>
 - Find the missing word / 补上缺的词: Unser Zug hatte zwanzig Minuten ___. (Versp…)
@@ -73,7 +73,7 @@ When recounting two past events, use the past perfect for what had already happe
 > Im Sommer sind wir mit dem Bus zum See gefahren. Unterwegs hat es lange geregnet. Als wir am See ankamen, hatte mein Bruder schon eine Suppe gekocht. Zuerst haben wir zusammen gegessen. Danach sind wir schwimmen gegangen.
 
 - What had the brother already made when they arrived at the lake? / 他们到达湖边时，哥哥已经做好了什么？
-  <details><summary>Answer / 答案</summary>eine Suppe / Suppe</details>
+  <details><summary>Answer / 答案</summary>eine Suppe / Suppe / die Suppe</details>
 - Fill the gap / 填空: Als wir am See ankamen, ___ mein Bruder schon eine Suppe gekocht. (sein / haben, Präteritum)
   <details><summary>Answer / 答案</summary>hatte</details>
 - Find the missing word / 补上缺的词: Wir sind mit dem Bus zum See gefahren und es hat ___ lange geregnet. (unterw…)

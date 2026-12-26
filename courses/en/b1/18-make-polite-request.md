@@ -74,7 +74,7 @@ Office: Of course. The deadline is Thursday.
 Hotel: We have a room available, but you’ll have to change rooms on Saturday.
 
 - When will the guest have to change rooms? / 客人星期几需要换房间？
-  <details><summary>Answer / 答案</summary>Saturday / on Saturday</details>
+  <details><summary>Answer / 答案</summary>Saturday / on Saturday / change rooms on Saturday</details>
 - Fill the gap / 填空: I was ___ if you could extend my stay by one night. (wonder)
   <details><summary>Answer / 答案</summary>wondering</details>
 - Find the missing word / 补上缺的词: Could you send me a ___ of my hotel receipt? (p, y, c, o)

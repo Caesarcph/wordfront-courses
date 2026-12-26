@@ -62,7 +62,7 @@ Use le (masculine singular), la (feminine singular) or les (plural) for a direct
 > J’ai acheté un téléphone samedi. Il ne fonctionne déjà plus. Le vendeur propose de le réparer, mais je préfère un remboursement.
 
 - What would the customer prefer? / 顾客更希望得到什么？
-  <details><summary>Answer / 答案</summary>un remboursement / remboursement</details>
+  <details><summary>Answer / 答案</summary>un remboursement / remboursement / le remboursement</details>
 - Fill the gap / 填空: Ce téléphone ne fonctionne plus. Pourriez-vous ___ remplacer par un autre ?
   <details><summary>Answer / 答案</summary>le</details>
 - Find the missing word / 补上缺的词: Je voudrais récupérer mon argent. Je demande un ___. (r…)
@@ -74,8 +74,8 @@ Use le (masculine singular), la (feminine singular) or les (plural) for a direct
 
 > À l’hôtel, la douche de ma chambre ne fonctionne pas. J’ai écrit aux deux responsables de l’hôtel. Je leur ai demandé une autre chambre pour la nuit.
 
-- What did the guest ask for, for the night? / 客人要求酒店为今晚提供什么？
-  <details><summary>Answer / 答案</summary>une autre chambre / une autre chambre pour la nuit</details>
+- What did the guest request for the night? / 客人要求酒店为今晚提供什么？
+  <details><summary>Answer / 答案</summary>une autre chambre / une autre chambre pour la nuit / autre chambre</details>
 - Fill the gap / 填空: J’ai parlé aux deux responsables de l’hôtel. Je ___ ai demandé une autre chambre.
   <details><summary>Answer / 答案</summary>leur</details>
 - Find the missing word / 补上缺的词: Ma chambre est trop bruyante. Je voudrais faire une ___. (récl…)

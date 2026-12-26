@@ -1,4 +1,4 @@
-# Tell key events in your life / 讲人生大事
+# Talk about key events in your life / 讲人生大事
 
 Spanish A2, lesson 23 of 30. Unit: Stories and plans / 经历与打算.
 

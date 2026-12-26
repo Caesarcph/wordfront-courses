@@ -60,7 +60,7 @@ To say what will happen if a possible future situation arises, use si with the p
 > La aerolínea me cobró dos veces por el equipaje. En el mostrador me dijeron que necesitaban el recibo para hacer el reembolso. Si lo encuentro en casa, lo enviaré por correo electrónico.
 
 - What does the airline need to issue the refund? / 航空公司需要什么才能办理退款？
-  <details><summary>Answer / 答案</summary>el recibo / recibo</details>
+  <details><summary>Answer / 答案</summary>el recibo / recibo / un recibo</details>
 - Fill the gap / 填空: Si cancelan el vuelo, yo ___ a la empresa. (avisar, futuro simple)
   <details><summary>Answer / 答案</summary>avisaré</details>
 - Find the missing word / 补上缺的词: Me cobraron dos veces. Quisiera un ___: ¿me pueden devolver el dinero? (recibo o reembolso)
@@ -72,7 +72,7 @@ To say what will happen if a possible future situation arises, use si with the p
 
 > Mañana tengo una entrevista para un puesto en un hotel, pero tengo mucha tos. La médica me dijo que tenía que descansar esta tarde. Si mañana tengo fiebre, llamaré a la empresa para cambiar la hora de la entrevista.
 
-- What did the doctor say the speaker had to do this afternoon? / 医生说，说话的人今天下午必须做什么？
+- What did the doctor say the speaker had to do this afternoon? / 按照医生的嘱咐，讲述者今天下午得做什么？
   <details><summary>Answer / 答案</summary>descansar / descansar esta tarde / tenía que descansar</details>
 - Fill the gap / 填空: Si mañana tengo fiebre, ___ a la médica. (llamar, yo, futuro simple)
   <details><summary>Answer / 答案</summary>llamaré</details>

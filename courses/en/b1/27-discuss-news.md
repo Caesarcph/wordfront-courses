@@ -60,7 +60,7 @@ according to 后面直接接消息来源，不要再加 says。要说 According 
 
 > According to the local newspaper, the bridge will close on Monday for repairs. Apparently, the work will take two weeks. People say the buses will take a different street.
 
-- What is the source of the news that the bridge will close on Monday? / 哪家媒体报道了这座桥将于周一封闭的消息？
+- What is the source of the news that the bridge will close on Monday? / 这座桥将于周一封闭的消息来自哪里？
   <details><summary>Answer / 答案</summary>the local newspaper / local newspaper / the newspaper</details>
 - Fill the gap / 填空: According ___ the local newspaper, the bridge will close on Monday.
   <details><summary>Answer / 答案</summary>to</details>

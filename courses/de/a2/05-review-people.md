@@ -65,7 +65,7 @@ Use seit with the dative and a verb in the present tense for something that bega
 > Mein Bruder Paul ist freundlich und hat braune Augen. Er arbeitet seit zwei Jahren als Koch in einem Café. Abends geht er oft schwimmen.
 
 - Where does Paul work as a cook? Answer in German. / 保罗在哪里当厨师？请用德语回答。
-  <details><summary>Answer / 答案</summary>in einem Café / In einem Café / Café</details>
+  <details><summary>Answer / 答案</summary>in einem Café / Café / einem Café</details>
 - Fill the gap / 填空: Paul arbeitet seit zwei ___ als Koch. (Jahr)
   <details><summary>Answer / 答案</summary>Jahren</details>
 - Find the missing word / 补上缺的词: Paul hat ___ Augen. (brau…)
@@ -78,7 +78,7 @@ Use seit with the dative and a verb in the present tense for something that bega
 > Meine Schwester Lea ist ruhig und hat lange Haare. Sie studiert seit acht Monaten in Köln. In ihrem Stadtteil gibt es einen Markt. Samstags kauft sie dort oft Käse.
 
 - What does Lea often buy at the market on Saturdays? Answer in German. / 莱娅星期六经常在市场上买什么？请用德语回答。
-  <details><summary>Answer / 答案</summary>Käse</details>
+  <details><summary>Answer / 答案</summary>Käse / Sie kauft Käse. / Sie kauft oft Käse.</details>
 - Fill the gap / 填空: Lea studiert seit acht ___ in Köln. (Monat)
   <details><summary>Answer / 答案</summary>Monaten</details>
 - Find the missing word / 补上缺的词: In Leas Stadtteil gibt es einen ___. Dort kauft sie Käse. (Mar…)

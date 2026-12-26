@@ -64,7 +64,7 @@ il faut 后面可以直接接动词原形，如 il faut prendre ce médicament�
 — Il faut que vous preniez votre température ce soir et demain matin.
 
 - Apart from this evening, when does the doctor want the patient to take their temperature? / 除了今晚，医生还要求患者什么时候量体温？
-  <details><summary>Answer / 答案</summary>demain matin</details>
+  <details><summary>Answer / 答案</summary>demain matin / le lendemain matin / demain dans la matinée</details>
 - Fill the gap / 填空: Il faut que vous ___ votre température ce soir. (prendre)
   <details><summary>Answer / 答案</summary>preniez</details>
 - Find the missing word / 补上缺的词: Le médecin a écrit le nom du médicament sur mon ___. (o…)

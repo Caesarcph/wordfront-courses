@@ -65,7 +65,7 @@ To describe past journeys from one place to another, form the Perfekt of verbs l
   <details><summary>Answer / 答案</summary>ins Café / Café / das Café</details>
 - Fill the gap / 填空: Zuerst ___ ich mit dem Bus zum See gefahren. (sein)
   <details><summary>Answer / 答案</summary>bin</details>
-- Find the missing word / 补上缺的词: Am Sonntag haben wir einen ___ zum See gemacht. (Aus…)
+- Find the missing word / 补上缺的词: Am Sonntag haben wir mit der ganzen Klasse einen ___ zum See gemacht. (Ausfl…)
   <details><summary>Answer / 答案</summary>Ausflug</details>
 - Say it, then write it / 先说再写: Say that you first went to the lake by bus and then walked to the park. Use “we”. / 说你们先坐公交车去了湖边，然后步行去了公园。
   <details><summary>Answer / 答案</summary>Zuerst sind wir mit dem Bus zum See gefahren. Dann sind wir zu Fuß zum Park gegangen. / Wir sind zuerst mit dem Bus zum See gefahren und dann zu Fuß zum Park gegangen.</details>

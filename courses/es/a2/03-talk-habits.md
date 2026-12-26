@@ -63,7 +63,7 @@ Use soler in the present tense followed by an infinitive to describe a habit. On
 > Suelo desayunar en casa. Los sábados a veces desayuno en el parque con mi hermano. Nunca desayuno en el trabajo.
 
 - Where does the speaker usually have breakfast? Answer in Spanish. / 说话的人通常在哪里吃早饭？请用西班牙语回答。
-  <details><summary>Answer / 答案</summary>en casa / casa</details>
+  <details><summary>Answer / 答案</summary>en casa / casa / en su casa</details>
 - Fill the gap / 填空: Mi hermano ___ desayunar temprano. (suelo o suele)
   <details><summary>Answer / 答案</summary>suele</details>
 - Find the missing word / 补上缺的词: A ___ desayuno con mi familia. (veces o siempre)

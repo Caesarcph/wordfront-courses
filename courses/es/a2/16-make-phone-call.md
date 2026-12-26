@@ -9,7 +9,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 > **De acuerdo, la llamo luego, a las tres.**
 >
 > All right, I’ll call her later, at three.
-> 好的，我稍后在三点给她打电话。
+> 好的，那我三点再给她打电话。
 
 | Part | English | 中文 |
 |---|---|---|
@@ -27,7 +27,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **la reunión** (pl. reuniones) | /rewˈnjon/ | meeting | 会议 | Ana está en una reunión.<br>Ana is in a meeting.<br>安娜正在开会。 |
 | **anotar** | /anoˈtaɾ/ | to write down | 记下 | ¿Anoto su número de teléfono?<br>Shall I write down your phone number?<br>我把您的电话号码记下来好吗？ |
 | **la llamada** (pl. llamadas) | /ʝaˈmada/ | phone call | 电话；来电 | Tengo una llamada de mi hermana.<br>I have a call from my sister.<br>我姐姐打电话来了。 |
-| **devolver** | /debolˈbeɾ/ | to return; to call back | 归还；回（电话） | ¿Puede devolver la llamada esta tarde?<br>Can you return the call this afternoon?<br>您今天下午能回个电话吗？ |
+| **devolver** | /debolˈbeɾ/ | to return something (devolver la llamada means to call back) | 归还；回（电话） | ¿Puede devolver la llamada esta tarde?<br>Can you return the call this afternoon?<br>您今天下午能回个电话吗？ |
 | **luego** | /ˈlweɡo/ | later | 稍后；回头 | Lo llamo luego.<br>I’ll call him later.<br>我稍后给他打电话。 |
 
 ## Grammar / 语法
@@ -73,7 +73,7 @@ Use lo, la, los or las to replace a person or thing already mentioned as the dir
 
 > —Buenos días. Soy Elena. Devuelvo la llamada del hotel. —Hola, Elena. ¿Puede confirmar la reserva para dos noches? —Sí, la confirmo.
 
-- How many nights is the reservation Elena confirms for? Answer in Spanish. / 埃莱娜确认了几晚的预订？用西班牙语回答。
+- How many nights does Elena confirm the booking for? Answer in Spanish. / 埃莱娜确认了几晚的预订？用西班牙语回答。
   <details><summary>Answer / 答案</summary>dos / dos noches / para dos noches</details>
 - Fill the gap / 填空: Tengo los números de teléfono de los dos hoteles. ___ anoto ahora. (Los o Las)
   <details><summary>Answer / 答案</summary>Los</details>

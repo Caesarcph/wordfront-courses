@@ -9,12 +9,12 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 > **Yesterday I visited my sister and watched a movie.**
 >
 > Yesterday I visited my sister and watched a movie.
-> 昨天我看望了我的姐妹，还看了一部电影。
+> 昨天我看望了我姐姐，还看了一部电影。
 
 | Part | English | 中文 |
 |---|---|---|
 | Yesterday | Yesterday | 昨天 |
-| I visited my sister | I visited my sister | 我看望了我的姐妹 |
+| I visited my sister | I visited my sister | 我看望了我姐姐 |
 | and watched a movie | and watched a movie | 还看了一部电影 |
 
 ## Words / 词汇
@@ -28,7 +28,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **visit** | /ˈvɪzɪt/ | to go to see a person or a place | 看望；参观 | I visited my parents yesterday.<br>I visited my parents yesterday.<br>我昨天看望了父母。 |
 | **work** | /wɝk/ | to do your job | 工作 | She worked on Saturday.<br>She worked on Saturday.<br>她星期六工作了。 |
 | **a movie** (pl. movies) | /ˈmuvi/ | a story you watch on a screen | 电影 | This movie is from Japan.<br>This movie is from Japan.<br>这部电影来自日本。 |
-| **last night** | /læst naɪt/ | yesterday in the evening or at night | 昨晚 | I called my sister last night.<br>I called my sister last night.<br>我昨晚给我的姐妹打了电话。 |
+| **last night** | /læst naɪt/ | yesterday in the evening or at night | 昨晚 | I called my sister last night.<br>I called my sister last night.<br>我昨晚给我姐姐打了电话。 |
 
 ## Grammar / 语法
 

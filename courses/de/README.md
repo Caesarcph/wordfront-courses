@@ -59,18 +59,18 @@ Ninety lessons over eighteen weeks. Each week is four new lessons and one review
 | 9 | 14 | [Accept or decline an invitation](a2/14-answer-invitation.md) | 接受或婉拒邀请 | Ich kann leider nicht kommen. Ich muss bis acht Uhr arbeiten. |
 | 9 | 15 | [A few days away](a2/15-review-travel.md) (review) | 出门几天 | Wir wollen für zwei Nächte ein Doppelzimmer buchen. |
 | 10 | 16 | [Make a simple phone call](a2/16-make-phone-call.md) | 打个简单电话 | Frau Berger ist nicht da? Dann rufe ich sie um drei zurück. |
-| 10 | 17 | [Report something lost](a2/17-lost-item.md) | 说丢了东西 | Ich habe gestern im Bus meinen Schlüssel verloren. |
+| 10 | 17 | [Report something lost](a2/17-lost-item.md) | 说明自己丢了什么 | Ich habe gestern im Bus meinen Schlüssel verloren. |
 | 10 | 18 | [Follow simple instructions](a2/18-follow-recipe.md) | 按步骤做事 | Schneiden Sie zuerst das Brot, dann den Käse und zum Schluss die Tomaten. |
 | 10 | 19 | [Understand a notice](a2/19-read-notice.md) | 看懂告示 | Man muss den Eingang links benutzen. |
 | 10 | 20 | [Sorting things out](a2/20-review-services.md) (review) | 解决小麻烦 | Ich habe meinen Rucksack am Eingang liegen lassen. |
 | 11 | 21 | [Tell the story of a day out](a2/21-narrate-day-out.md) | 讲述一次外出 | Zuerst sind wir zum See gefahren, dann zum Park und danach nach Hause. |
 | 11 | 22 | [Talk about your childhood](a2/22-describe-childhood.md) | 谈童年 | Als ich klein war, hatte ich einen Hund. |
-| 11 | 23 | [Tell key events in your life](a2/23-tell-life-events.md) | 讲人生大事 | Ich bin im Jahr 1998 geboren und vor zwei Jahren nach Bonn umgezogen. |
+| 11 | 23 | [Talk about key events in your life](a2/23-tell-life-events.md) | 讲人生大事 | Ich bin im Jahr 1998 geboren und vor zwei Jahren nach Bonn umgezogen. |
 | 11 | 24 | [Say what you have done](a2/24-share-experience.md) | 说说做过的事 | Ich habe schon mal gezeltet, aber ich bin noch nie geflogen. |
 | 11 | 25 | [Your own story](a2/25-review-stories.md) (review) | 讲讲自己的故事 | Ich habe schon mal mit meiner Oma am See gezeltet. |
 | 12 | 26 | [Talk about future plans](a2/26-plan-future.md) | 谈将来的打算 | Nächstes Jahr ziehe ich nach Bonn um und werde dort studieren. |
 | 12 | 27 | [Give reasons](a2/27-explain-reasons.md) | 说明理由 | Ich bin einverstanden, weil ich finde, dass das Café gemütlich ist. |
-| 12 | 28 | [Thank and apologise](a2/28-thank-apologize.md) | 道谢和道歉 | Es tut mir leid, dass ich zu spät komme. – Kein Problem! |
+| 12 | 28 | [Say thank you and apologize](a2/28-thank-apologize.md) | 道谢和道歉 | Es tut mir leid, dass ich zu spät komme. – Kein Problem! |
 | 12 | 29 | [Write a short email](a2/29-write-email.md) | 写一封短邮件 | Liebe Mia, ich bin umgezogen. Wie geht es dir? Schreibst du mir? Viele Grüße Tom |
 | 12 | 30 | [Keeping in touch](a2/30-review-news.md) (review) | 保持联系 | Wir treffen uns morgen im Café, weil es dort gemütlich ist. |
 
@@ -81,7 +81,7 @@ Ninety lessons over eighteen weeks. Each week is four new lessons and one review
 | 13 | 1 | [Tell what happened](b1/01-tell-anecdote.md) | 讲一件发生过的事 | Es war spät, ich hatte Hunger und wollte kochen, aber dann hat mein Bruder eine Pizza mitgebracht. |
 | 13 | 2 | [Say how you feel](b1/02-describe-feelings.md) | 说出自己的感受 | Ich freue mich über deine Einladung und auf die Party am Samstag. |
 | 13 | 3 | [Recount a journey](b1/03-recount-journey.md) | 讲述一次旅行 | Unser Zug war schon abgefahren, als wir am Bahnhof ankamen. |
-| 13 | 4 | [Tell the story of a film or book](b1/04-summarize-story.md) | 讲一部电影或一本书 | Der Film handelt von einer Köchin, die ihren Bruder sucht. |
+| 13 | 4 | [Tell the story of a film or book](b1/04-summarize-story.md) | 概述一部电影或一本书的情节 | Der Film handelt von einer Köchin, die ihren Bruder sucht. |
 | 13 | 5 | [Stories from the past](b1/05-review-anecdotes.md) (review) | 聊聊往事 | Ich hatte mir schon Sorgen um meinen Bruder gemacht, als er plötzlich anrief. |
 | 14 | 6 | [Talk about hopes and dreams](b1/06-express-hopes.md) | 说说愿望和梦想 | Ich würde gern am Meer wohnen und hoffe, dass ich dort eine Stelle finde. |
 | 14 | 7 | [Talk about how things have changed](b1/07-talk-about-change.md) | 谈变化 | Früher hatten wir ein Auto, heute haben wir kein Auto mehr. |
@@ -96,7 +96,7 @@ Ninety lessons over eighteen weeks. Each week is four new lessons and one review
 | 16 | 16 | [Get something repaired](b1/16-arrange-repair.md) | 安排修理 | Morgen lasse ich die Heizung reparieren, weil sie nicht mehr warm wird. |
 | 16 | 17 | [Suggest a solution](b1/17-suggest-solution.md) | 提出解决办法 | Wir könnten den Termin auf Freitag verschieben. |
 | 16 | 18 | [Make a polite request](b1/18-make-polite-request.md) | 礼貌地请求 | Ich hätte eine Frage: Könnten Sie mir bitte diesen Betrag auf der Rechnung erklären? |
-| 16 | 19 | [Explain how something works](b1/19-explain-process.md) | 解释怎么做或怎么运作 | Zuerst werden die Zutaten gemischt, dann wird der Teig geknetet. |
+| 16 | 19 | [Explain how something works](b1/19-explain-process.md) | 说明操作步骤或工作原理 | Zuerst werden die Zutaten gemischt, dann wird der Teig geknetet. |
 | 16 | 20 | [Getting things done](b1/20-review-workplace.md) (review) | 把事情办好 | Wir könnten den Ofen am Montag reparieren lassen, weil wir dann nicht arbeiten. |
 | 17 | 21 | [Give your opinion](b1/21-give-opinion.md) | 发表看法 | Meiner Meinung nach ist die U-Bahn praktischer als der Bus, weil sie öfter fährt. |
 | 17 | 22 | [Weigh pros and cons](b1/22-weigh-pros-cons.md) | 权衡利弊 | Einerseits ist die Wohnung günstig, andererseits ist sie sehr klein. |

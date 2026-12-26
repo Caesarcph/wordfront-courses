@@ -73,7 +73,7 @@ Use sagen, dass … to report what someone said. Use fragen, ob … to report a 
 
 > Meine Schwester hat mir eine Nachricht geschickt. Sie schreibt, dass ihr Zug Verspätung hat. Sie fragt, ob ich am Eingang des Bahnhofs auf sie warten kann.
 
-- Where does the sister want the narrator to wait for her? / 姐姐希望讲述的人在哪里等她？
+- Where does the sister want the narrator to wait for her? / 姐姐希望收信人在哪儿等她？
   <details><summary>Answer / 答案</summary>am Eingang des Bahnhofs / Eingang des Bahnhofs / am Eingang</details>
 - Fill the gap / 填空: Meine Schwester fragt mich, ___ ich auf sie warten kann. (dass / ob)
   <details><summary>Answer / 答案</summary>ob</details>

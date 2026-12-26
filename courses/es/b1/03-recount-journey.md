@@ -22,7 +22,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | Word | IPA | English | 中文 | Example |
 |---|---|---|---|---|
 | **ya** | /ˈʝa/ | already | 已经 | Cuando llamaste, ya habíamos salido de casa.<br>When you called, we had already left home.<br>你打电话来的时候，我们已经出门了。 |
-| **antes** | /ˈantes/ | before; earlier | 之前；以前 | El tren había salido diez minutos antes.<br>The train had left ten minutes earlier.<br>火车十分钟前就已经开走了。 |
+| **antes** | /ˈantes/ | before; earlier | 之前；以前 | El tren había salido diez minutos antes.<br>The train had left ten minutes earlier.<br>火车在那之前十分钟就开走了。 |
 | **la maleta** (pl. maletas) | /maˈleta/ | suitcase | 行李箱 | Dejamos las maletas en el hotel y fuimos a la playa.<br>We left our suitcases at the hotel and went to the beach.<br>我们把行李箱放在酒店，然后去了海滩。 |
 | **el destino** (pl. destinos) | /desˈtino/ | destination | 目的地 | Al final, llegamos a nuestro destino a medianoche.<br>In the end, we reached our destination at midnight.<br>最后，我们在午夜到达了目的地。 |
 | **el trayecto** (pl. trayectos) | /tɾaˈʝekto/ | journey from one place to another | 路程；行程 | Durante el trayecto en tren, vimos el mar.<br>We saw the sea during the train journey.<br>坐火车的途中，我们看到了大海。 |

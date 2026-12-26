@@ -54,7 +54,7 @@ Use déjà with the passé composé to say you have done something before or to 
 > J’ai déjà voyagé en avion avec mes parents. Mon frère a déjà pris le bateau, mais moi, je n’ai jamais pris le bateau.
 
 - What form of transport has the speaker never taken? / 说话者从来没坐过哪种交通工具？
-  <details><summary>Answer / 答案</summary>bateau / le bateau</details>
+  <details><summary>Answer / 答案</summary>bateau / le bateau / un bateau</details>
 - Fill the gap / 填空: Je n’ai ___ voyagé en avion. (déjà / jamais)
   <details><summary>Answer / 答案</summary>jamais</details>
 - Find the missing word / 补上缺的词: Pour voyager sur la mer, on prend le ___. (b…)
@@ -71,6 +71,6 @@ Use déjà with the passé composé to say you have done something before or to 
 - Fill the gap / 填空: Tu as ___ goûté ce fromage ? (au moins une fois avant aujourd’hui, en d…)
   <details><summary>Answer / 答案</summary>déjà</details>
 - Find the missing word / 补上缺的词: Avant d’acheter ce fromage, je voudrais le ___. (g…)
-  <details><summary>Answer / 答案</summary>goûter</details>
+  <details><summary>Answer / 答案</summary>goûter / gouter</details>
 - Say it, then write it / 先说再写: Ask a friend if they have ever swum in the sea. / 问一位朋友是否在海里游过泳。
   <details><summary>Answer / 答案</summary>Tu as déjà nagé dans la mer ? / Est-ce que tu as déjà nagé dans la mer ?</details>

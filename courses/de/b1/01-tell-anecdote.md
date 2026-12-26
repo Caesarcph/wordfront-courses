@@ -64,7 +64,7 @@ wollte 后面的动词用原形，不加 zu：Ich wollte kochen。讲接下来�
 > Gestern war ich allein zu Hause. Ich hatte Hunger und wollte gerade eine Suppe kochen. Plötzlich hat meine Schwester angerufen. Sie war in der Nähe und hat mir eine Pizza mitgebracht. Die Suppe habe ich dann nicht mehr gekocht.
 
 - What food did the narrator’s sister bring? / 姐姐带来了什么吃的？
-  <details><summary>Answer / 答案</summary>eine Pizza / Pizza</details>
+  <details><summary>Answer / 答案</summary>eine Pizza / Pizza / die Pizza</details>
 - Fill the gap / 填空: Ich hatte Hunger und ___ eine Suppe kochen. (wollen, Präteritum)
   <details><summary>Answer / 答案</summary>wollte</details>
 - Find the missing word / 补上缺的词: Ich hatte seit dem Frühstück nichts gegessen und hatte großen ___. (Hun…)

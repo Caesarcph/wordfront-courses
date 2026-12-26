@@ -1,4 +1,4 @@
-# Tell key events in your life / 讲人生大事
+# Talk about key events in your life / 讲人生大事
 
 German A2, lesson 23 of 30. Unit: Stories and plans / 经历与打算.
 
@@ -60,7 +60,7 @@ vor 表示过去某个时间发生的事，seit 表示从过去持续到现在�
 > Ich bin im Jahr 1999 in Bremen geboren. Dort bin ich zur Schule gegangen. Vor vier Jahren bin ich nach Köln umgezogen.
 
 - Which city did the speaker move to four years ago? / 说话的人四年前搬到了哪座城市？
-  <details><summary>Answer / 答案</summary>Köln / nach Köln</details>
+  <details><summary>Answer / 答案</summary>Köln / nach Köln / nach Köln umgezogen</details>
 - Fill the gap / 填空: Vor zwei ___ bin ich nach Köln umgezogen. (Jahr)
   <details><summary>Answer / 答案</summary>Jahren</details>
 - Find the missing word / 补上缺的词: Ich bin im Jahr 1999 in Bremen ___. (geb…)
@@ -77,6 +77,6 @@ vor 表示过去某个时间发生的事，seit 表示从过去持续到现在�
 - Fill the gap / 填空: Vor ___ Jahr habe ich eine Stelle gefunden. (ein)
   <details><summary>Answer / 答案</summary>einem</details>
 - Find the missing word / 补上缺的词: Nach meiner Ausbildung habe ich eine ___ als Köchin gefunden. (St…)
-  <details><summary>Answer / 答案</summary>Stelle</details>
+  <details><summary>Answer / 答案</summary>Stelle / Stellung</details>
 - Say it, then write it / 先说再写: Say that you started vocational training three years ago and found a job a year ago. / 说你三年前开始接受职业培训，一年前找到了一份工作。
   <details><summary>Answer / 答案</summary>Vor drei Jahren habe ich eine Ausbildung angefangen. Vor einem Jahr habe ich eine Stelle gefunden. / Ich habe vor drei Jahren eine Ausbildung angefangen und vor einem Jahr eine Stelle gefunden.</details>

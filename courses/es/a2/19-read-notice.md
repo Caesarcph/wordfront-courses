@@ -60,7 +60,7 @@ Use hay que + infinitive for something everyone must do. On notices, prohibido +
 > Aviso: el museo está cerrado el martes. El miércoles hay que entrar por la puerta de la derecha.
 
 - On which day is the museum closed? Answer in Spanish. / 博物馆星期几闭馆？请用西班牙语回答。
-  <details><summary>Answer / 答案</summary>el martes / martes</details>
+  <details><summary>Answer / 答案</summary>el martes / martes / está cerrado el martes</details>
 - Fill the gap / 填空: Para entrar al museo, hay ___ dejar la mochila en la entrada. (que o de)
   <details><summary>Answer / 答案</summary>que</details>
 - Find the missing word / 补上缺的词: Para entrar al museo, hay que usar la ___. (entrada o salida)

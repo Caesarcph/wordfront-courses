@@ -50,7 +50,7 @@ Meiner Meinung nach 后面不加逗号，也不要先放主语：Meiner Meinung 
 - **Meiner Meinung nach ist der Kurs zu früh, weil viele morgens arbeiten.**
   In my opinion, the class is too early because many people work in the morning. / 在我看来，这门课的上课时间太早了，因为很多人早上要工作。
 - **Ich glaube, dass wir im Büro besser zusammenarbeiten können.**
-  I think we can work together better in the office. / 我觉得我们在办公室能更好地一起工作。
+  I think we can work together better in the office. / 我觉得我们在办公室里能配合得更好。
 
 ## Practice / 练习
 
@@ -59,7 +59,7 @@ Meiner Meinung nach 后面不加逗号，也不要先放主语：Meiner Meinung 
 > Ich arbeite lieber zu Hause. Meiner Meinung nach hat das einen großen Vorteil: Ich spare jeden Tag eine Stunde, weil ich nicht ins Büro fahren muss. Ein Nachteil ist, dass ich mein Team selten sehe.
 
 - How much time does the speaker save every day? / 说话的人每天能节省多少时间？
-  <details><summary>Answer / 答案</summary>eine Stunde / Eine Stunde / eine Stunde jeden Tag</details>
+  <details><summary>Answer / 答案</summary>eine Stunde / eine Stunde jeden Tag / jeden Tag eine Stunde</details>
 - Fill the gap / 填空: Meiner Meinung nach ___ zu Hause ruhiger als im Büro. (es / ist)
   <details><summary>Answer / 答案</summary>ist es</details>
 - Find the missing word / 补上缺的词: Ich spare jeden Tag eine Stunde. Das ist ein großer ___. (Vor…)
@@ -72,7 +72,7 @@ Meiner Meinung nach 后面不加逗号，也不要先放主语：Meiner Meinung 
 > Unser Deutschkurs beginnt um acht Uhr. Ich finde, dass der Kurs zu früh anfängt. Viele kommen zu spät, weil ihr Bus erst um acht Uhr ankommt. Meiner Meinung nach sollten wir um halb neun anfangen.
 
 - What time does the speaker think the German class should start? / 说话的人建议德语课几点开始？
-  <details><summary>Answer / 答案</summary>um halb neun / halb neun / Um halb neun</details>
+  <details><summary>Answer / 答案</summary>um halb neun / halb neun / 8:30</details>
 - Fill the gap / 填空: Ich finde, dass der Kurs ___. (anfängt / zu früh)
   <details><summary>Answer / 答案</summary>zu früh anfängt</details>
 - Find the missing word / 补上缺的词: Der Kurs am Abend hat einen ___: Ich komme erst sehr spät nach Hause. (Nach…)

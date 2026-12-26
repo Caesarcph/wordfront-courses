@@ -9,13 +9,13 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 > **Si tuviera más dinero, viajaría a Chile con mi hermana.**
 >
 > If I had more money, I would travel to Chile with my sister.
-> 如果我有更多的钱，我会和姐姐或妹妹一起去智利旅行。
+> 如果我有更多的钱，我就会和姐姐一起去智利旅行。
 
 | Part | English | 中文 |
 |---|---|---|
 | Si tuviera más dinero | if I had more money | 如果我有更多的钱 |
 | viajaría a Chile | I would travel to Chile | 我会去智利旅行 |
-| con mi hermana | with my sister | 和我的姐姐或妹妹一起 |
+| con mi hermana | with my sister | 和姐姐一起 |
 
 ## Words / 词汇
 
@@ -60,8 +60,8 @@ To imagine a present or future situation that is different from reality or seems
 > —¿Qué harías si ganaras un premio de diez mil pesos?
 —Compraría una bicicleta para mi hermano y ahorraría el resto del dinero para un viaje.
 
-- What would the speaker buy for their brother? Answer in Spanish. / 说话的人会给弟弟或哥哥买什么？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>una bicicleta / bicicleta</details>
+- What would the speaker buy for their brother? Answer in Spanish. / 回答问题的人会给哥哥买什么？请用西班牙语回答。
+  <details><summary>Answer / 答案</summary>una bicicleta / bicicleta / una bici</details>
 - Fill the gap / 填空: Si yo ___ más dinero, compraría una bicicleta. (tener, imperfecto de subjuntivo)
   <details><summary>Answer / 答案</summary>tuviera / tuviese</details>
 - Find the missing word / 补上缺的词: El primer ___ es un viaje a Chile. (premio o dinero)

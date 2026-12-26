@@ -70,10 +70,10 @@ Use the direct object pronouns le (masculine singular), la (feminine singular) o
 > Mes parents ne répondent pas. Je laisse un message sur leur répondeur : « Bonjour, c’est Léa. Je vous rappelle demain matin. »
 
 - When will Léa call her parents back? / 莱娅什么时候给父母回电话？
-  <details><summary>Answer / 答案</summary>demain matin</details>
+  <details><summary>Answer / 答案</summary>demain matin / je vous rappelle demain matin / elle les rappelle demain matin</details>
 - Fill the gap / 填空: Léa rappelle ses parents. → Léa ___ rappelle.
   <details><summary>Answer / 答案</summary>les</details>
-- Find the missing word / 补上缺的词: Vous pouvez ___ une minute, s’il vous plaît ? (p…)
+- Find the missing word / 补上缺的词: Vous pouvez ___ une minute, s’il vous plaît ? (pat…)
   <details><summary>Answer / 答案</summary>patienter</details>
 - Say it, then write it / 先说再写: Paul is busy. Use a pronoun instead of his name to say you’ll call him back this evening. / 保罗正忙。用代词代替他的名字，说你今晚给他回电话。
   <details><summary>Answer / 答案</summary>Je le rappelle ce soir. / Ce soir, je le rappelle.</details>

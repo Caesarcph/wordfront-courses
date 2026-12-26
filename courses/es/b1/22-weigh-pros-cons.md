@@ -35,7 +35,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 Use por un lado …; por otro, … to present two sides of an option, such as an advantage and a disadvantage. Use sin embargo to introduce a point that contrasts with the previous one. Use aunque to introduce a fact that does not prevent the main point from being true; here it takes the indicative because the speaker presents that fact as real.
 
-用 por un lado …; por otro, … 介绍一个选择的两个方面，比如一个优点和一个缺点。用 sin embargo 引出与前文形成对比的观点。用 aunque 引出一个不妨碍主要情况成立的事实；在本课中，aunque 后面用陈述式，因为说话人把这件事当作事实来陈述。
+用 por un lado …; por otro, … 介绍一个选择的两个方面，比如一个优点和一个缺点。用 sin embargo 引出与前文形成对比的观点。用 aunque 引出一个不妨碍主要情况成立的事实；在本课中，aunque 后面用直陈式，因为说话人把这件事当作事实来陈述。
 
 **Pattern / 句型:** `Por un lado` + `an advantage / 一个优点` + `por otro` + `a disadvantage / 一个缺点`
 

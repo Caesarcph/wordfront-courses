@@ -62,7 +62,7 @@ Use en primer lugar to introduce your first reason and además to add another on
 > Creo que debemos ir en tren. En primer lugar, el billete es barato. Además, la estación está cerca del hotel. Por eso el tren me parece la mejor opción.
 
 - What is the first reason the speaker gives? Answer in Spanish. / 说话人给出的第一个理由是什么？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>El billete es barato / el billete es barato / El billete es barato.</details>
+  <details><summary>Answer / 答案</summary>El billete es barato / porque el billete es barato / que el billete es barato</details>
 - Fill the gap / 填空: En ___ lugar, el billete es barato. (primer o primero)
   <details><summary>Answer / 答案</summary>primer</details>
 - Find the missing word / 补上缺的词: El precio del billete es un buen ___ para viajar en tren. (argumento o conclusión)
@@ -76,7 +76,7 @@ Use en primer lugar to introduce your first reason and además to add another on
 —En primer lugar, dos compañeros tienen una cita médica por la mañana. Además, el cliente llega al mediodía. Por lo tanto, es mejor hacer la reunión por la tarde.
 
 - What time of day does the speaker think is better for the meeting? Answer in Spanish. / 说话人认为一天中什么时候开会更好？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>por la tarde / la tarde / Por la tarde</details>
+  <details><summary>Answer / 答案</summary>por la tarde / la tarde / tarde</details>
 - Fill the gap / 填空: El cliente llega al mediodía. Por lo ___, es mejor hacer la reunión por la tarde. (tanto o eso)
   <details><summary>Answer / 答案</summary>tanto</details>
 - Find the missing word / 补上缺的词: Después de escuchar todas las razones, llegamos a una ___: es mejor cambiar el horario. (conclusión o argumento)

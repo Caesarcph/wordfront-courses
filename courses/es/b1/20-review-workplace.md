@@ -81,7 +81,7 @@ When addressing one person formally, use the conditional ¿Podría + infinitive�
   <details><summary>Answer / 答案</summary>se pegan las tapas / al final se pegan las tapas / pegar las tapas</details>
 - Fill the gap / 填空: ¿___ indicarme dónde se venden estos cuadernos? (poder, usted, condicional)
   <details><summary>Answer / 答案</summary>Podría / podría</details>
-- Find the missing word / 补上缺的词: Para fabricar un cuaderno, primero se juntan las ___ de papel. (hojas o tapas)
+- Find the missing word / 补上缺的词: Primero se corta el papel, luego se juntan las ___ y al final se pegan las tapas. (hojas o tapas)
   <details><summary>Answer / 答案</summary>hojas</details>
 - Say it, then write it / 先说再写: Suggest postponing the meeting until Friday and politely ask the other person to notify the clients. / 建议把会议推迟到星期五，并礼貌地请对方通知客户。
   <details><summary>Answer / 答案</summary>¿Por qué no aplazamos la reunión hasta el viernes? ¿Podría avisar a los clientes? / Podríamos aplazar la reunión hasta el viernes. ¿Le importaría avisar a los clientes? / ¿Y si aplazamos la reunión hasta el viernes? ¿Podría avisar a los clientes?</details>

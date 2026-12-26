@@ -26,7 +26,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **s’excuser** | /sɛks.ky.ze/ | to apologize | 道歉 | Après notre dispute, mon frère m’a appelé pour s’excuser.<br>After our argument, my brother called me to apologize.<br>我们吵架后，我哥哥打电话向我道歉。 |
 | **réfléchir** | /ʁe.fle.ʃiʁ/ | to think something over | 思考；仔细考虑 | Je préfère réfléchir un peu avant de répondre.<br>I’d rather think it over a bit before answering.<br>我想先考虑一下再回答。 |
 | **avoir raison** | /a.vwaʁ ʁɛ.zɔ̃/ | to be right | 有道理；说得对 | Tu as raison, je devrais lui parler calmement.<br>You’re right. I should talk to him calmly.<br>你说得对，我应该心平气和地跟他谈谈。 |
-| **à ta place** | /a ta plas/ | if I were you | 换作是你；如果我是你 | À ta place, je lui laisserais un message.<br>If I were you, I’d leave him a message.<br>如果我是你，我会给他留个言。 |
+| **à ta place** | /a ta plas/ | if I were you | 如果我是你；站在你的立场上 | À ta place, je lui laisserais un message.<br>If I were you, I’d leave him a message.<br>如果我是你，我会给他留个言。 |
 
 ## Grammar / 语法
 
@@ -54,7 +54,7 @@ To give advice, use tu devrais or vous devriez followed by an infinitive. This s
 — Tu as raison. Je vais lui envoyer un message ce soir.
 
 - When does the person asking for advice plan to send their sister a message? / 提问的人打算什么时候给姐姐发消息？
-  <details><summary>Answer / 答案</summary>ce soir / Ce soir</details>
+  <details><summary>Answer / 答案</summary>ce soir / dans la soirée / ce soir même</details>
 - Fill the gap / 填空: Tu ___ appeler ta sœur pour t’excuser. (devoir au conditionnel présent)
   <details><summary>Answer / 答案</summary>devrais</details>
 - Find the missing word / 补上缺的词: Merci pour ton ___, je vais faire ce que tu proposes. (c…)
@@ -69,7 +69,7 @@ To give advice, use tu devrais or vous devriez followed by an infinitive. This s
 — C’est une bonne idée, mais je dois donner ma réponse demain.
 
 - When does the person who was offered the job have to give an answer? / 这位求职者最迟什么时候要给出答复？
-  <details><summary>Answer / 答案</summary>demain / Demain</details>
+  <details><summary>Answer / 答案</summary>demain / le lendemain / demain au plus tard</details>
 - Fill the gap / 填空: À ta place, je ___ la ville avant de répondre. (visiter au conditionnel présent)
   <details><summary>Answer / 答案</summary>visiterais</details>
 - Find the missing word / 补上缺的词: Avant de donner ma réponse, je voudrais prendre le temps de ___. (r… : bien penser à mon choix)

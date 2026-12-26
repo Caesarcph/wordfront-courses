@@ -28,13 +28,13 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **der Arbeitsweg** (pl. Arbeitswege) | /ˈaʁbaɪ̯t͡sˌveːk/ | commute; journey to work | 上班路程；通勤路程 | Ein kurzer Arbeitsweg ist für mich ein großer Vorteil.<br>A short commute is a big advantage for me.<br>对我来说，上班路程短是一大优点。 |
 | **das Boot** (pl. Boote) | /boːt/ | boat | 小船；艇 | Wir sind mit dem Boot zur Insel gefahren.<br>We went to the island by boat.<br>我们乘船去了岛上。 |
 | **mieten** | /ˈmiːtn̩/ | to rent; to hire | 租用；租借 | Für den Ausflug würde ich ein Boot mieten.<br>I would rent a boat for the trip.<br>这次出游我会租一条船。 |
-| **an deiner Stelle** | /an ˈdaɪ̯nɐ ˈʃtɛlə/ | in your place; if I were you | 换作是你；如果我是你 | An deiner Stelle würde ich noch bis morgen warten.<br>If I were you, I’d wait until tomorrow.<br>如果我是你，我会再等到明天。 |
+| **an deiner Stelle** | /an ˈdaɪ̯nɐ ˈʃtɛlə/ | in your place; if I were you | 站在你的立场上；如果我是你 | An deiner Stelle würde ich noch bis morgen warten.<br>If I were you, I’d wait until tomorrow.<br>如果我是你，我会再等到明天。 |
 
 ## Grammar / 语法
 
 Use du solltest with an infinitive to give advice to someone you address informally. For a softer suggestion, use an deiner Stelle würde ich to say what you would do in their situation. In both patterns, the infinitive goes at the end without zu.
 
-给熟人提建议时，可以用 du solltest 加动词原形。用 an deiner Stelle würde ich 表示换作是你，你会怎么做，语气更委婉。这两种表达中的动词原形都放在句末，不加 zu。
+给熟人提建议时，可以用 du solltest 加动词原形。想说得委婉些，可以用 an deiner Stelle würde ich，意思是“如果我是你，我会……”。这两种说法中的动词原形都放在句末，不加 zu。
 
 **Pattern / 句型:** `Du solltest / An deiner Stelle würde ich` + `other sentence elements / 其他句子成分` + `infinitive / 动词原形`
 
@@ -61,8 +61,8 @@ an deiner Stelle 放在句首时，后面先接 würde，再接 ich。注意反�
 > Lena hat eine neue Stelle gefunden. Sie sagt: „Einerseits ist der Arbeitsweg kurz, andererseits muss ich samstags arbeiten.“
 Ihr Bruder meint: „Meiner Meinung nach ist der kurze Arbeitsweg ein großer Vorteil. An deiner Stelle würde ich die Stelle nehmen.“
 
-- Which day of the weekend does Lena have to work at her new job? Answer in German. / 莱娜在新工作中每周哪一天也得上班？请用德语回答。
-  <details><summary>Answer / 答案</summary>samstags / Samstags / am Samstag</details>
+- Which day of the weekend does Lena have to work at her new job? Answer in German. / 莱娜这份新工作要求她周末哪天上班？请用德语回答。
+  <details><summary>Answer / 答案</summary>samstags / am Samstag / Samstag</details>
 - Fill the gap / 填空: An deiner Stelle ___ ich die neue Stelle nehmen. (werden, Konjunktiv II)
   <details><summary>Answer / 答案</summary>würde</details>
 - Find the missing word / 补上缺的词: Einerseits ist der Arbeitsweg kurz, ___ muss ich samstags arbeiten. (anderer…)
@@ -76,7 +76,7 @@ Ihr Bruder meint: „Meiner Meinung nach ist der kurze Arbeitsweg ein großer Vo
 Mia antwortet: „Das wäre schön, aber ein Boot ist teuer. Wir sollten lieber mit dem Bus in die Altstadt fahren.“
 
 - How does Mia suggest they travel to the old town? Answer in German. / 米娅建议他们乘什么交通工具去老城区？请用德语回答。
-  <details><summary>Answer / 答案</summary>mit dem Bus / Mit dem Bus / Bus</details>
+  <details><summary>Answer / 答案</summary>mit dem Bus / Bus / dem Bus</details>
 - Fill the gap / 填空: Wenn wir mehr Geld ___, würde ich ein Boot mieten. (haben, Konjunktiv II)
   <details><summary>Answer / 答案</summary>hätten</details>
 - Find the missing word / 补上缺的词: Tom möchte ein ___ mieten und zu einer Insel segeln. (Boo…)

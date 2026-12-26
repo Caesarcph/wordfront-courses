@@ -11422,14 +11422,14 @@
       "de": "Person, die man gut kennt und mag"
      },
      "example": {
-      "text": "Mein Freund wohnt in Wien.",
+      "text": "Ein Freund von mir wohnt in Wien.",
       "focus": "Freund",
       "meaning": {
-       "zh-CN": "我的朋友住在维也纳。",
-       "en": "My friend lives in Vienna.",
-       "fr": "Mon ami habite à Vienne.",
-       "es": "Mi amigo vive en Viena.",
-       "de": "Mein Freund wohnt in Wien."
+       "zh-CN": "我的一个朋友住在维也纳。",
+       "en": "A friend of mine lives in Vienna.",
+       "fr": "Un de mes amis habite à Vienne.",
+       "es": "Un amigo mío vive en Viena.",
+       "de": "Ein Freund von mir wohnt in Wien."
       }
      },
      "audio": "audio/de/a1.de.describe_yesterday.word.freund.mp3"
@@ -11489,11 +11489,11 @@
      }
     ],
     "rule": {
-     "zh-CN": "讲过去的事用现在完成时（Perfekt）：haben 的变位形式在第二位，过去分词放在句末。规则动词的分词由 ge- 加词干加 -t 构成：machen → gemacht，lernen → gelernt。",
-     "en": "Talk about the past with the Perfekt: the conjugated form of haben stands in second position and the past participle goes to the end. Regular verbs form the participle with ge- plus stem plus -t: machen → gemacht, lernen → gelernt.",
-     "fr": "Pour parler du passé, employez le Perfekt : la forme conjuguée de haben occupe la deuxième position et le participe passé se place à la fin. Les verbes réguliers forment leur participe avec ge- + radical + -t : machen → gemacht, lernen → gelernt.",
-     "es": "Para hablar del pasado usa el Perfekt: la forma conjugada de haben ocupa la segunda posición y el participio va al final. Los verbos regulares forman el participio con ge- + raíz + -t: machen → gemacht, lernen → gelernt.",
-     "de": "Über Vergangenes spricht man im Perfekt: Die konjugierte Form von haben steht an zweiter Stelle, das Partizip II am Satzende. Regelmäßige Verben bilden das Partizip mit ge- + Stamm + -t: machen → gemacht, lernen → gelernt."
+     "zh-CN": "讲过去的事用现在完成时（Perfekt）。大多数动词的完成时用 haben 构成：haben 的变位形式在第二位，过去分词放在句末。规则动词的分词由 ge- 加词干加 -t 构成：machen → gemacht，lernen → gelernt。",
+     "en": "Talk about the past with the Perfekt. With most verbs, the conjugated form of haben stands in second position and the past participle goes to the end. Regular verbs form the participle with ge- plus stem plus -t: machen → gemacht, lernen → gelernt.",
+     "fr": "Pour parler du passé, employez le Perfekt. Avec la plupart des verbes, la forme conjuguée de haben occupe la deuxième position et le participe passé se place à la fin. Les verbes réguliers forment leur participe avec ge- + radical + -t : machen → gemacht, lernen → gelernt.",
+     "es": "Para hablar del pasado usa el Perfekt. Con la mayoría de los verbos, la forma conjugada de haben ocupa la segunda posición y el participio va al final. Los verbos regulares forman el participio con ge- + raíz + -t: machen → gemacht, lernen → gelernt.",
+     "de": "Über Vergangenes spricht man im Perfekt. Bei den meisten Verben steht die konjugierte Form von haben an zweiter Stelle, das Partizip II am Satzende. Regelmäßige Verben bilden das Partizip mit ge- + Stamm + -t: machen → gemacht, lernen → gelernt."
     },
     "table": {
      "columns": [
@@ -11583,7 +11583,9 @@
      "answers": [
       "im Park",
       "Park",
-      "in dem Park"
+      "in dem Park",
+      "Sie haben im Park gespielt",
+      "Wir haben im Park gespielt"
      ],
      "grammar": {
       "stem": "Gestern habe ich Deutsch ___. (lernen)",
@@ -11624,7 +11626,11 @@
      "answers": [
       "Brot",
       "ein Brot",
-      "das Brot"
+      "das Brot",
+      "Sie hat Brot gekauft",
+      "Er hat Brot gekauft",
+      "Die Person hat Brot gekauft",
+      "Ich habe Brot gekauft"
      ],
      "grammar": {
       "stem": "Wir ___ gestern im Park gespielt. (sind / haben)",
@@ -12050,7 +12056,9 @@
      },
      "answers": [
       "Bremen",
-      "nach Bremen"
+      "nach Bremen",
+      "Sie wollen nach Bremen fahren",
+      "Sie wollen nach Bremen"
      ],
      "grammar": {
       "stem": "Am Wochenende ___ ich schwimmen. (wollen)",
@@ -12510,7 +12518,7 @@
       "text": "Meine Schwester findet den Film langweilig.",
       "focus": "findet",
       "meaning": {
-       "zh-CN": "我的姐妹觉得这部电影很无聊。",
+       "zh-CN": "我姐姐觉得这部电影很无聊。",
        "en": "My sister finds the film boring.",
        "fr": "Ma sœur trouve le film ennuyeux.",
        "es": "A mi hermana la película le parece aburrida.",
@@ -12527,7 +12535,7 @@
      "question": {
       "zh-CN": "说话的人觉得这部电影怎么样？",
       "en": "What does the speaker think of the film?",
-      "fr": "Que pense la personne du film ?",
+      "fr": "Comment la personne trouve-t-elle le film ?",
       "es": "¿Qué le parece la película a la persona?",
       "de": "Wie findet die Person den Film?"
      },
@@ -12537,7 +12545,12 @@
       "Sie findet den Film sehr interessant",
       "Sie findet den Film interessant",
       "Er findet den Film sehr interessant",
-      "Er findet den Film interessant"
+      "Er findet den Film interessant",
+      "Ich finde den Film sehr interessant",
+      "Sie findet ihn sehr interessant",
+      "Sie findet ihn interessant",
+      "Er findet ihn sehr interessant",
+      "Er findet ihn interessant"
      ],
      "grammar": {
       "stem": "Wie ___ du das Buch? (finden)",
@@ -12546,7 +12559,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Der Film ist nicht interessant. Er ist ___. (lang…)",
+      "stem": "Der Film ist nicht interessant. Er ist ___. (langw…)",
       "answers": [
        "langweilig"
       ]
@@ -12571,16 +12584,18 @@
      "text": "Mein Bruder findet die Stadt langweilig. Ich finde die Stadt schön, aber sehr teuer.",
      "audio": "audio/de/a1.de.simple_opinion.check.transfer.mp3",
      "question": {
-      "zh-CN": "兄弟觉得这座城市怎么样？",
+      "zh-CN": "说话人的哥哥觉得这座城市怎么样？",
       "en": "What does the brother think of the city?",
-      "fr": "Que pense le frère de la ville ?",
+      "fr": "Comment le frère trouve-t-il la ville ?",
       "es": "¿Qué le parece la ciudad al hermano?",
       "de": "Wie findet der Bruder die Stadt?"
      },
      "answers": [
       "langweilig",
       "Er findet die Stadt langweilig",
-      "Er findet sie langweilig"
+      "Er findet sie langweilig",
+      "Mein Bruder findet die Stadt langweilig",
+      "Der Bruder findet die Stadt langweilig"
      ],
      "grammar": {
       "stem": "Ich finde ___ Film sehr schön. (der)",
@@ -13010,7 +13025,9 @@
       "schön",
       "sehr schön",
       "Das Wetter ist sehr schön",
-      "Das Wetter ist schön"
+      "Das Wetter ist schön",
+      "Es ist schön",
+      "Es ist sehr schön"
      ],
      "grammar": {
       "stem": "___ Paul, die Reise ist schön. (Anrede für einen Mann)",
@@ -13054,6 +13071,8 @@
       "vom Strand",
       "Strand",
       "von dem Strand",
+      "Sie kommt vom Strand",
+      "Die Postkarte kommt vom Strand",
       "der Strand"
      ],
      "grammar": {
@@ -13414,11 +13433,11 @@
      }
     ],
     "rule": {
-     "zh-CN": "讲过去的事用现在完成时（Perfekt）：haben 的变位形式在第二位，过去分词放在句末。规则动词的分词由 ge- 加词干加 -t 构成：machen → gemacht，lernen → gelernt。",
-     "en": "Talk about the past with the Perfekt: the conjugated form of haben stands in second position and the past participle goes to the end. Regular verbs form the participle with ge- plus stem plus -t: machen → gemacht, lernen → gelernt.",
-     "fr": "Pour parler du passé, employez le Perfekt : la forme conjuguée de haben occupe la deuxième position et le participe passé se place à la fin. Les verbes réguliers forment leur participe avec ge- + radical + -t : machen → gemacht, lernen → gelernt.",
-     "es": "Para hablar del pasado usa el Perfekt: la forma conjugada de haben ocupa la segunda posición y el participio va al final. Los verbos regulares forman el participio con ge- + raíz + -t: machen → gemacht, lernen → gelernt.",
-     "de": "Über Vergangenes spricht man im Perfekt: Die konjugierte Form von haben steht an zweiter Stelle, das Partizip II am Satzende. Regelmäßige Verben bilden das Partizip mit ge- + Stamm + -t: machen → gemacht, lernen → gelernt."
+     "zh-CN": "讲过去的事用现在完成时（Perfekt）。大多数动词的完成时用 haben 构成：haben 的变位形式在第二位，过去分词放在句末。规则动词的分词由 ge- 加词干加 -t 构成：machen → gemacht，lernen → gelernt。",
+     "en": "Talk about the past with the Perfekt. With most verbs, the conjugated form of haben stands in second position and the past participle goes to the end. Regular verbs form the participle with ge- plus stem plus -t: machen → gemacht, lernen → gelernt.",
+     "fr": "Pour parler du passé, employez le Perfekt. Avec la plupart des verbes, la forme conjuguée de haben occupe la deuxième position et le participe passé se place à la fin. Les verbes réguliers forment leur participe avec ge- + radical + -t : machen → gemacht, lernen → gelernt.",
+     "es": "Para hablar del pasado usa el Perfekt. Con la mayoría de los verbos, la forma conjugada de haben ocupa la segunda posición y el participio va al final. Los verbos regulares forman el participio con ge- + raíz + -t: machen → gemacht, lernen → gelernt.",
+     "de": "Über Vergangenes spricht man im Perfekt. Bei den meisten Verben steht die konjugierte Form von haben an zweiter Stelle, das Partizip II am Satzende. Regelmäßige Verben bilden das Partizip mit ge- + Stamm + -t: machen → gemacht, lernen → gelernt."
     },
     "table": {
      "columns": [
@@ -13509,7 +13528,10 @@
       "schön",
       "sehr schön",
       "Sie finden die Stadt sehr schön",
-      "Sie finden die Stadt schön"
+      "Sie finden die Stadt schön",
+      "Sie finden sie sehr schön",
+      "Sie finden sie schön",
+      "Wir finden die Stadt sehr schön"
      ],
      "grammar": {
       "stem": "Wir haben am Strand ___. (spielen)",
@@ -13551,7 +13573,13 @@
       "eine Postkarte",
       "Postkarte",
       "eine Postkarte vom Strand",
-      "die Postkarte"
+      "die Postkarte",
+      "Sie hat eine Postkarte gekauft",
+      "Er hat eine Postkarte gekauft",
+      "Die Person hat eine Postkarte gekauft",
+      "Ich habe eine Postkarte gekauft",
+      "Sie hat eine Postkarte vom Strand gekauft",
+      "Er hat eine Postkarte vom Strand gekauft"
      ],
      "grammar": {
       "stem": "Gestern ___ ich meine Schwester besucht. (haben)",

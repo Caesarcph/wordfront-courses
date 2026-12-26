@@ -69,7 +69,7 @@ pleut 和 neige 本身就是动词形式，前面不要加 fait。表示“在�
 > — Il neige chez vous en hiver ? — Oui, souvent ! Mais aujourd’hui, il pleut et il fait froid.
 
 - Besides being cold, what’s the weather like today? / 今天除了天气冷以外，还出现了什么天气现象？
-  <details><summary>Answer / 答案</summary>il pleut / pleut</details>
+  <details><summary>Answer / 答案</summary>il pleut / pleut / il pleut aujourd’hui</details>
 - Fill the gap / 填空: Il neige souvent ___ hiver.
   <details><summary>Answer / 答案</summary>en</details>
 - Find the missing word / 补上缺的词: Il fait très ___ ce matin : −10 °C !

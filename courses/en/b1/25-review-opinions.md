@@ -24,7 +24,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **an opinion** (pl. opinions) | /əˈpɪnjən/ | what you think about someone or something | 看法，意见 | In my opinion, the library should stay open until nine.<br>In my opinion, the library should stay open until nine.<br>在我看来，图书馆应该开放到九点。 |
 | **reliable** | /rɪˈlaɪəbəl/ | doing what you expect most or all of the time | 可靠的，靠得住的 | I think the train is reliable because it’s almost never late.<br>I think the train is reliable because it’s almost never late.<br>我觉得火车很可靠，因为它几乎从不晚点。 |
 | **an advantage** (pl. advantages) | /ədˈvæntɪdʒ/ | something good about an option | 优点；有利之处 | One advantage of this apartment is that it’s near my office.<br>One advantage of this apartment is that it’s near my office.<br>这套公寓的一个优点是离我的办公室很近。 |
-| **affordable** | /əˈfɔrdəbəl/ | not too expensive for you to pay for | 价格负担得起的 | Apartments in this neighborhood are still affordable.<br>Apartments in this neighborhood are still affordable.<br>这个街区的公寓价格仍在人们能负担的范围内。 |
+| **affordable** | /əˈfɔrdəbəl/ | not too expensive for you to pay for | 负担得起的 | Apartments in this neighborhood are still affordable.<br>Apartments in this neighborhood are still affordable.<br>这个街区的公寓价格仍在人们能负担的范围内。 |
 | **a garden** (pl. gardens) | /ˈɡɑrdən/ | a piece of land where people grow flowers or food | 花园；菜园 | We have a small garden behind our house.<br>We have a small garden behind our house.<br>我们家房子后面有个小花园。 |
 | **grow** | /ɡroʊ/ | to put plants in the ground and take care of them as they get bigger | 种植 | My sister grows tomatoes in her garden.<br>My sister grows tomatoes in her garden.<br>我姐姐在她的菜园里种西红柿。 |
 | **advice** (pl. advice) | /ədˈvaɪs/ | ideas about what someone should do | 建议；忠告 | Could you give me some advice about my job?<br>Could you give me some advice about my job?<br>你能就我的工作给我一些建议吗？ |
@@ -61,7 +61,7 @@ Use You should … to give direct advice. Use If I were you, I would … to say 
 Ben: Although the house has more space, the rent is high. If I were you, I’d take the apartment.
 
 - What would Mia grow if she had a garden? Answer in English. / 如果米娅有一个花园，她会种什么？请用英语回答。
-  <details><summary>Answer / 答案</summary>tomatoes</details>
+  <details><summary>Answer / 答案</summary>tomatoes / grow tomatoes / she’d grow tomatoes</details>
 - Fill the gap / 填空: If I ___ you, I’d take the apartment. (were / am)
   <details><summary>Answer / 答案</summary>were</details>
 - Find the missing word / 补上缺的词: The rent is low, so the apartment is ___. (affordable / reliable)

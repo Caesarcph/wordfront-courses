@@ -67,7 +67,7 @@ Use selon or d’après followed by a noun or noun phrase to name the source, as
 > D’après la radio, le musée sera gratuit le premier dimanche de chaque mois. On dit que la ville prépare aussi des ateliers de peinture, mais le musée ne l’a pas encore confirmé.
 
 - According to the radio, when will admission to the museum be free? / 据广播报道，博物馆什么时候免费开放？
-  <details><summary>Answer / 答案</summary>le premier dimanche de chaque mois / premier dimanche de chaque mois</details>
+  <details><summary>Answer / 答案</summary>le premier dimanche de chaque mois / premier dimanche de chaque mois / le 1er dimanche de chaque mois</details>
 - Fill the gap / 填空: On dit ___ la ville prépare des ateliers de peinture.
   <details><summary>Answer / 答案</summary>que</details>
 - Find the missing word / 补上缺的词: J’ai entendu cette nouvelle à la ___. (r…)

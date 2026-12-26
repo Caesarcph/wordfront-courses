@@ -56,7 +56,7 @@ Selon le journal, la ville veut réduire la pollution près des écoles. Beaucou
 
 - Where does the writer want a bus stop? / 写信人希望把公交车站设在哪里？
   <details><summary>Answer / 答案</summary>devant l’école de mon quartier / devant l’école / devant l’école de son quartier</details>
-- Fill the gap / 填空: Le bus est gratuit, ___ je le prends tous les jours. (d… : conclusion)
+- Fill the gap / 填空: Le bus est gratuit, ___ je le prends tous les jours. (d… : conclusion en un seul mot)
   <details><summary>Answer / 答案</summary>donc</details>
 - Find the missing word / 补上缺的词: Pour protéger l’environnement, il faut réduire la ___ de l’air. (p…)
   <details><summary>Answer / 答案</summary>pollution</details>

@@ -60,9 +60,9 @@ Leo: If I were you, I would apologize to him.
 Mia: That makes sense. I’ll call him tonight.
 
 - When will Mia call her brother? / 米娅打算什么时候给她哥哥打电话？
-  <details><summary>Answer / 答案</summary>tonight</details>
+  <details><summary>Answer / 答案</summary>tonight / this evening / later tonight</details>
 - Fill the gap / 填空: You should ___ to your brother for shouting. (apologize / to apologize)
-  <details><summary>Answer / 答案</summary>apologize</details>
+  <details><summary>Answer / 答案</summary>apologize / apologise</details>
 - Find the missing word / 补上缺的词: I had an ___ with my brother yesterday. (g, t, a, u, r, n, e, m)
   <details><summary>Answer / 答案</summary>argument</details>
 - Say it, then write it / 先说再写: Give a friend direct advice to apologize to their sister. / 用直接的方式建议朋友向姐姐道歉。

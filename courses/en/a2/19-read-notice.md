@@ -31,13 +31,13 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 ## Grammar / 语法
 
-Use must for something you have to do and must not for something you cannot do. Use the base verb after must, must not and the polite phrase Please do not. Short notices often use No + a verb ending in -ing to say something is not allowed.
+Use must for something you have to do and must not for something you are not allowed to do. Use the base verb after must, must not and the polite phrase Please do not. Short notices often use No + a verb ending in -ing to say something is not allowed.
 
 must 表示必须做某事，must not 表示禁止做某事，两者后面都接动词原形。Please do not 后接动词原形，礼貌地提醒人们不要做某事。简短的告示常用 No 加动词的 -ing 形式表示禁止。
 
-**Pattern / 句型:** `You must / must not / Please do not` + `base verb / 动词原形`
+**Pattern / 句型:** `You must / You must not / Please do not` + `base verb / 动词原形`
 
-**Watch out / 注意:** Must not means you cannot do something, not that you do not have to do it. Compare Please do not smoke and No smoking.
+**Watch out / 注意:** Must not means you are not allowed to do something, not that you do not have to do it. Compare Please do not smoke and No smoking.
 
 must not 表示“不准”，而不是“不必”。注意两种形式的区别：Please do not smoke 和 No smoking。
 

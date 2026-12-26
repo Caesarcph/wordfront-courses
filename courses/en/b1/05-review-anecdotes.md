@@ -22,7 +22,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 | Word | IPA | English | 中文 | Example |
 |---|---|---|---|---|
-| **hear** | /hɪr/ | to get a sound through your ears | 听见 | I heard music outside my apartment.<br>I heard music outside my apartment.<br>我听见公寓外面有音乐声。 |
+| **hear** | /hɪr/ | to notice a sound with your ears | 听见 | I heard music outside my apartment.<br>I heard music outside my apartment.<br>我听见公寓外面有音乐声。 |
 | **pick up** | /pɪk ˈʌp/ | to take something in your hand and lift it | 捡起；拿起 | A child picked up my keys and gave them to me.<br>A child picked up my keys and gave them to me.<br>一个孩子捡起我的钥匙，递给了我。 |
 | **worried** | /ˈwɝid/ | thinking that something bad might happen | 担心的；忧虑的 | I’m worried about my son because he has a high fever.<br>I’m worried about my son because he has a high fever.<br>我很担心儿子，因为他发高烧了。 |
 | **surprising** | /sɚˈpraɪzɪŋ/ | making you feel surprised because you did not expect it | 令人惊讶的；出人意料的 | My brother shared some surprising news at dinner.<br>My brother shared some surprising news at dinner.<br>晚饭时，我哥哥告诉了我们一些令人惊讶的消息。 |
@@ -62,7 +62,7 @@ Use the past continuous (was or were + the -ing form of a verb) to describe what
 > I was reading a book on the train when I heard a loud noise. The train suddenly stopped. I felt worried because I had already missed one train that day.
 
 - What was the speaker reading when they heard a loud noise? Answer in English. / 听到一声巨响时，说话者正在读什么？请用英语回答。
-  <details><summary>Answer / 答案</summary>a book / book</details>
+  <details><summary>Answer / 答案</summary>a book / book / the book</details>
 - Fill the gap / 填空: I ___ reading a book when the train stopped. (was / were)
   <details><summary>Answer / 答案</summary>was</details>
 - Find the missing word / 补上缺的词: The train suddenly stopped, and I felt ___. (worried / worrying)

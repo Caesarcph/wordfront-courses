@@ -74,7 +74,7 @@ Tom: Was für eine Überraschung! Herzlichen Glückwunsch! Wie schön, dass du b
 > Ben: Leider muss ich unseren Ausflug an den See absagen. Mein Bein tut immer noch weh.
 Sara: Wie schade! Das tut mir leid. Ich hoffe, dass du bald wieder wandern kannst.
 
-- What part of Ben’s body still hurts? / 本哪里还疼？
+- What part of Ben’s body still hurts? / 本说自己哪儿还疼？
   <details><summary>Answer / 答案</summary>Bein / das Bein / sein Bein</details>
 - Fill the gap / 填空: ___ schade, dass du nicht mitkommen kannst! (Wie/Was für)
   <details><summary>Answer / 答案</summary>Wie</details>

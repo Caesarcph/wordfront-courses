@@ -61,7 +61,7 @@ Use an exclamation to show surprise, pleasure or sympathy when you hear news. Us
 Ben: How wonderful! Congratulations! I know you’ve always wanted to work there.
 
 - What day does Mia start work? / 米娅星期几开始上班？
-  <details><summary>Answer / 答案</summary>Monday / on Monday</details>
+  <details><summary>Answer / 答案</summary>Monday / on Monday / I start on Monday</details>
 - Fill the gap / 填空: ___ wonderful! (What / How)
   <details><summary>Answer / 答案</summary>How</details>
 - Find the missing word / 补上缺的词: ___ on your new job! (t, o, n, g, r, a, c, u, l, a, t, i, o, n, s)
@@ -75,7 +75,7 @@ Ben: How wonderful! Congratulations! I know you’ve always wanted to work there
 Anna: What a shame! I hope she feels better soon.
 
 - Which country did Sam and his family plan to visit? / 萨姆一家原本打算去哪个国家？
-  <details><summary>Answer / 答案</summary>Japan</details>
+  <details><summary>Answer / 答案</summary>Japan / to Japan / visit Japan</details>
 - Fill the gap / 填空: ___ a shame! (What / How)
   <details><summary>Answer / 答案</summary>What</details>
 - Find the missing word / 补上缺的词: What a ___ that you had to cancel your trip! (m, e, s, h, a)

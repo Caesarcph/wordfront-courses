@@ -40,7 +40,7 @@ Use Would you like to + a base verb to make a polite invitation or suggestion. S
 
 **Watch out / 注意:** Use the verb without to after can or can’t: I can come. Keep to in Would you like to come? and I have to work.
 
-can 和 can’t 后直接接动词原形：I can come。would like 和 have 后要加 to：Would you like to come? 和 I have to work。
+can 和 can’t 后直接接动词原形，如“I can come”。表示“想做某事”或“必须做某事”时，别漏掉 would like to 和 have to 中的 to，如“Would you like to come?”和“I have to work.”
 
 - **Would you like to join us for dinner on Saturday?**
   Would you like to join us for dinner on Saturday? / 你愿意星期六和我们一起吃晚饭吗？
@@ -55,8 +55,8 @@ can 和 can’t 后直接接动词原形：I can come。would like 和 have 后�
 Hotel: Take the bus and get off at King Street. The hotel is near the bus stop.
 
 - Where does the traveler get off the bus? Write the street name. / 旅客应该在哪一站下车？请写出英文街名。
-  <details><summary>Answer / 答案</summary>King Street / at King Street</details>
-- Fill the gap / 填空: What time ___ the next train leave?
+  <details><summary>Answer / 答案</summary>King Street / at King Street / King St</details>
+- Fill the gap / 填空: What time ___ the next train leave? (do / does)
   <details><summary>Answer / 答案</summary>does</details>
 - Find the missing word / 补上缺的词: What ___ does the train leave from? (platform / ticket)
   <details><summary>Answer / 答案</summary>platform</details>

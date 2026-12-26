@@ -52,7 +52,7 @@ A personal pronoun can replace a noun already mentioned; its form depends on the
 - **Meine Mutter hat die Jacke gekauft. Können Sie ihr den Betrag erstatten?**
   My mother bought the jacket. Can you refund her the amount? / 这件夹克是我母亲买的。您能把这笔钱退给她吗？
 - **Mein Bruder braucht die Rechnung. Könnten Sie sie ihm bitte schicken?**
-  My brother needs the invoice. Could you please send it to him? / 我兄弟需要这张发票。您能把它寄给他吗？
+  My brother needs the invoice. Could you please send it to him? / 我哥哥需要这张发票。您能把它寄给他吗？
 
 ## Practice / 练习
 
@@ -61,7 +61,7 @@ A personal pronoun can replace a noun already mentioned; its form depends on the
 > Guten Tag, ich möchte diesen Rucksack reklamieren. Ich habe ihn vor zwei Wochen gekauft und er ist schon kaputt. Ich möchte ihn nicht umtauschen. Können Sie ihn bitte reparieren?
 
 - How long ago did the customer buy the backpack? / 顾客是多久前买的这个背包？
-  <details><summary>Answer / 答案</summary>vor zwei Wochen / Vor zwei Wochen / vor 2 Wochen</details>
+  <details><summary>Answer / 答案</summary>vor zwei Wochen / vor 2 Wochen / vor vierzehn Tagen</details>
 - Fill the gap / 填空: Der Rucksack ist kaputt. Ich möchte ___ umtauschen. (der Rucksack → Personalpronomen)
   <details><summary>Answer / 答案</summary>ihn</details>
 - Find the missing word / 补上缺的词: Mein Handy ist kaputt. Können Sie es bitte ___? (repa…)
@@ -79,5 +79,5 @@ A personal pronoun can replace a noun already mentioned; its form depends on the
   <details><summary>Answer / 答案</summary>ihr</details>
 - Find the missing word / 补上缺的词: Der Preis für das Zimmer ist falsch. Könnten Sie mir bitte die 20 Euro ___? (erst…)
   <details><summary>Answer / 答案</summary>erstatten</details>
-- Say it, then write it / 先说再写: Say that your brother paid 20 euros too much. Ask the hotel to refund him the money, using a personal pronoun for your brother. / 说你的兄弟多付了20欧元。请酒店把这笔钱退给他，用人称代词指代你的兄弟。
+- Say it, then write it / 先说再写: Say that your brother paid 20 euros too much. Ask the hotel to refund him the money, using a personal pronoun for your brother. / 说明你哥哥多付了20欧元，请酒店把这笔钱退给他。用人称代词指代你哥哥。
   <details><summary>Answer / 答案</summary>Mein Bruder hat 20 Euro zu viel bezahlt. Könnten Sie ihm bitte den Betrag erstatten? / Mein Bruder hat 20 Euro zu viel bezahlt. Bitte erstatten Sie ihm die 20 Euro. / Mein Bruder hat 20 Euro zu viel bezahlt. Können Sie ihm bitte 20 Euro erstatten?</details>

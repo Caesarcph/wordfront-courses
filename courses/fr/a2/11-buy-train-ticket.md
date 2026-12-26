@@ -66,7 +66,7 @@ heure 是阴性名词，所以要写 À quelle heure。注意问句中的语序�
 > Samedi, je vais à Nantes et dimanche, je rentre à la maison. Je prends un aller-retour. Mon frère reste à Nantes et prend un aller simple.
 
 - What type of ticket does the speaker get? / 说话者本人买的是哪种车票？
-  <details><summary>Answer / 答案</summary>aller-retour / un aller-retour</details>
+  <details><summary>Answer / 答案</summary>aller-retour / un aller-retour / je prends un aller-retour</details>
 - Fill the gap / 填空: Je ___ un aller-retour pour Nantes, s’il vous plaît. (vouloir, demande polie)
   <details><summary>Answer / 答案</summary>voudrais</details>
 - Find the missing word / 补上缺的词: Pour faire seulement l’aller, je prends un ___. (deux mots)

@@ -61,7 +61,7 @@ Use es gibt to say what there is in a place, followed by the accusative: einen M
 > Ich wohne in einem kleinen Stadtteil. Hier gibt es einen Markt, eine Apotheke und viele Cafés. Leider gibt es keinen Park.
 
 - What are there lots of in this neighbourhood? / 这个街区有很多什么？
-  <details><summary>Answer / 答案</summary>Cafés / viele Cafés</details>
+  <details><summary>Answer / 答案</summary>Cafés / viele Cafés / Es gibt viele Cafés.</details>
 - Fill the gap / 填空: In meiner Stadt gibt es ___ Markt. (ein)
   <details><summary>Answer / 答案</summary>einen</details>
 - Find the missing word / 补上缺的词: In meiner Straße gibt es eine ___. (Apo…)
@@ -74,7 +74,7 @@ Use es gibt to say what there is in a place, followed by the accusative: einen M
 > Möchtest du am Wochenende schwimmen gehen? In unserer Stadt gibt es leider kein Schwimmbad. Aber in Bonn gibt es zwei Schwimmbäder. Wir können zusammen nach Bonn fahren.
 
 - Which city has two swimming pools? / 哪座城市有两个游泳馆？
-  <details><summary>Answer / 答案</summary>Bonn / in Bonn</details>
+  <details><summary>Answer / 答案</summary>Bonn / in Bonn / In Bonn gibt es zwei Schwimmbäder.</details>
 - Fill the gap / 填空: Hier gibt es leider ___ Bahnhof. (kein)
   <details><summary>Answer / 答案</summary>keinen</details>
 - Find the missing word / 补上缺的词: Wir möchten schwimmen gehen. Gibt es hier ein ___? (Schwimm…)

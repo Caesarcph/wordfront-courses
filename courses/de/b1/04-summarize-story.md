@@ -1,4 +1,4 @@
-# Tell the story of a film or book / 讲一部电影或一本书
+# Tell the story of a film or book / 概述一部电影或一本书的情节
 
 German B1, lesson 4 of 30. Unit: Experiences and feelings / 经历与感受.
 
@@ -9,13 +9,13 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 > **Der Film handelt von einer Köchin, die ihren Bruder sucht.**
 >
 > The film is about a cook who is looking for her brother.
-> 这部电影讲述了一位女厨师寻找自己哥哥或弟弟的故事。
+> 这部电影讲的是一位女厨师寻找哥哥的故事。
 
 | Part | English | 中文 |
 |---|---|---|
 | Der Film | the film | 这部电影 |
 | handelt von einer Köchin, | is about a cook | 讲述了一位女厨师的故事 |
-| die ihren Bruder sucht. | who is looking for her brother | 她在寻找自己的兄弟 |
+| die ihren Bruder sucht. | who is looking for her brother | 她在寻找自己的哥哥 |
 
 ## Words / 词汇
 
@@ -72,7 +72,7 @@ A relative clause gives more information about a noun and starts after a comma. 
 
 > Ich habe ein Buch über ein Kind gelesen, das bei seiner Oma am Meer wohnt. Die beiden fahren jeden Sonntag mit dem Boot zu einer Insel. Dann muss das Kind zurück in die Stadt. Das Ende fand ich traurig.
 
-- Where do the child and the grandmother go every Sunday? / 孩子和奶奶或外婆每个星期天都去哪里？
+- Where do the child and the grandmother go every Sunday? / 孩子和奶奶每个星期天都去哪里？
   <details><summary>Answer / 答案</summary>zu einer Insel / einer Insel / Insel</details>
 - Fill the gap / 填空: Ich lese ein Buch über ein Kind, ___ bei seiner Oma wohnt. (der, die oder das)
   <details><summary>Answer / 答案</summary>das</details>

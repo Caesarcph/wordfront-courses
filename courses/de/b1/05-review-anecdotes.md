@@ -61,7 +61,7 @@ When recounting two past events, use the past perfect for what had already happe
 > Gestern wollte ich mit dem Zug nach Kiel fahren. Mein Bus hatte Verspätung. Als ich am Bahnhof ankam, war mein Zug schon abgefahren. Zum Glück konnte mein Bruder mich mit dem Auto nach Kiel fahren. Ich war sehr erleichtert.
 
 - Where did the person telling the story want to go by train? Answer in German. / 讲述这个故事的人想坐火车去哪里？请用德语回答。
-  <details><summary>Answer / 答案</summary>nach Kiel / Nach Kiel / Kiel</details>
+  <details><summary>Answer / 答案</summary>nach Kiel / Kiel / mit dem Zug nach Kiel</details>
 - Fill the gap / 填空: Als ich am Bahnhof ankam, ___ mein Zug schon abgefahren. (sein / haben, Präteritum)
   <details><summary>Answer / 答案</summary>war</details>
 - Find the missing word / 补上缺的词: Zum ___ konnte mein Bruder mich mit dem Auto nach Kiel fahren. (Glü…)
@@ -74,7 +74,7 @@ When recounting two past events, use the past perfect for what had already happe
 > Am Samstag war ich mit meiner Schwester im Kino. Der Film handelt von einer Lehrerin, die ihren Hund sucht. Die Hauptfigur fährt mit dem Bus durch die ganze Stadt. Am Ende findet sie den Hund im Garten ihrer Oma. Meine Schwester war erleichtert.
 
 - Where does the teacher in the film find her dog? Answer in German. / 电影里的老师在哪里找到了她的狗？请用德语回答。
-  <details><summary>Answer / 答案</summary>im Garten ihrer Oma / Im Garten ihrer Oma / im Garten</details>
+  <details><summary>Answer / 答案</summary>im Garten ihrer Oma / im Garten / Garten</details>
 - Fill the gap / 填空: Der Film handelt von einer Lehrerin, ___ ihren Hund sucht. (der, die oder das)
   <details><summary>Answer / 答案</summary>die</details>
 - Find the missing word / 补上缺的词: Die ___ im Film ist eine Lehrerin. (Hauptf…)

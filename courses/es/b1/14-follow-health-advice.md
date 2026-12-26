@@ -64,7 +64,7 @@ tener 后面要加 que，deber 后面则直接接动词原形：tiene que descan
 —Tome la pastilla después de cenar y descanse en casa.
 
 - When should the patient take the pill? Answer in Spanish. / 患者应该什么时候服药？请用西班牙语回答。
-  <details><summary>Answer / 答案</summary>después de cenar / Después de cenar / después de la cena</details>
+  <details><summary>Answer / 答案</summary>después de cenar / después de la cena / tras cenar</details>
 - Fill the gap / 填空: ¿Cuándo tengo ___ tomar la pastilla? (que o de)
   <details><summary>Answer / 答案</summary>que</details>
 - Find the missing word / 补上缺的词: Desde ayer tengo mucha ___ y me duele la garganta. (tos o pastilla)
@@ -78,7 +78,7 @@ tener 后面要加 que，deber 后面则直接接动词原形：tiene que descan
 —No, tiene que volver mañana por la mañana. Hoy debe beber más agua. Descanse esta tarde.
 
 - When does the woman need to come back? Answer in Spanish. / 这位女士得什么时候再来？请用西班牙语回答。
-  <details><summary>Answer / 答案</summary>mañana por la mañana / mañana</details>
+  <details><summary>Answer / 答案</summary>mañana por la mañana / mañana / mañana en la mañana</details>
 - Fill the gap / 填空: Señora, ___ esta tarde, por favor. (descanse o descansa)
   <details><summary>Answer / 答案</summary>descanse</details>
 - Find the missing word / 补上缺的词: La médica dice que debo ___ más agua. (beber o volver)

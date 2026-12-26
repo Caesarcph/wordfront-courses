@@ -77,7 +77,7 @@ Use querer plus an infinitive to ask if someone wants to do something, and poder
 > —¿Quieres ir al museo conmigo el sábado? —El sábado tengo que trabajar. ¿Podemos ir el domingo? —¡Claro! El domingo estoy libre.
 
 - Which day do they finally agree to go to the museum? Answer in Spanish. / 两人最后约好星期几去博物馆？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>el domingo / domingo</details>
+  <details><summary>Answer / 答案</summary>el domingo / domingo / van el domingo</details>
 - Fill the gap / 填空: ¿___ ir al museo conmigo? (Quieres o Quiero)
   <details><summary>Answer / 答案</summary>Quieres</details>
 - Find the missing word / 补上缺的词: Hoy no puedo. ¿Podemos quedar ___? (otro día o conmigo)

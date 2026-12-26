@@ -62,7 +62,7 @@ Use wenn to introduce a condition. The conjugated verb goes at the end of the we
   <details><summary>Answer / 答案</summary>um halb drei / halb drei / 2:30</details>
 - Fill the gap / 填空: Wenn der Zug nach Leipzig ___, nehme ich den Ersatzbus. (ausfallen)
   <details><summary>Answer / 答案</summary>ausfällt</details>
-- Find the missing word / 补上缺的词: Der Zug fährt heute nicht. Wo fährt der ___ ab? (Ersatz…)
+- Find the missing word / 补上缺的词: Der Zug fährt heute nicht. An welcher Bushaltestelle fährt der ___ ab? (Ersatz…)
   <details><summary>Answer / 答案</summary>Ersatzbus</details>
 - Say it, then write it / 先说再写: Start with wenn and say that if your train is delayed, you’ll call the hotel. / 用 wenn 开头，说如果你的火车晚点，你就给酒店打电话。
   <details><summary>Answer / 答案</summary>Wenn mein Zug Verspätung hat, rufe ich im Hotel an. / Wenn mein Zug Verspätung hat, rufe ich das Hotel an.</details>
@@ -74,7 +74,7 @@ Use wenn to introduce a condition. The conjugated verb goes at the end of the we
 - Where will the staff send the suitcase when it arrives? / 行李箱运到后，工作人员会把它送到哪里？
   <details><summary>Answer / 答案</summary>ins Hotel / zu Ihnen ins Hotel / in das Hotel</details>
 - Fill the gap / 填空: Wenn mein Koffer fehlt, ___ das am Schalter. (ich / melden)
-  <details><summary>Answer / 答案</summary>melde ich</details>
+  <details><summary>Answer / 答案</summary>melde ich / dann melde ich</details>
 - Find the missing word / 补上缺的词: Meine Tasche ist da, aber mein ___ fehlt. (Kof…)
   <details><summary>Answer / 答案</summary>Koffer</details>
 - Say it, then write it / 先说再写: Start with wenn and say that if your suitcase doesn’t arrive today, you’ll call tomorrow. / 用 wenn 开头，说如果你的行李箱今天没运到，你明天就打电话。

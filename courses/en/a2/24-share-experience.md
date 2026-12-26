@@ -64,7 +64,7 @@ never 本身就有否定含义，不要再加 not。要说 I’ve never ridden a
   <details><summary>Answer / 答案</summary>on the beach / the beach / beach</details>
 - Fill the gap / 填空: Have you ever ___ a horse? (ride)
   <details><summary>Answer / 答案</summary>ridden</details>
-- Find the missing word / 补上缺的词: I’ve been to Japan two times. I’ve been there ___.
+- Find the missing word / 补上缺的词: I’ve been to Japan two times. I’ve been there ___. (one word)
   <details><summary>Answer / 答案</summary>twice</details>
 - Say it, then write it / 先说再写: Ask a friend if they have ever climbed a mountain. / 问朋友是否爬过山。
   <details><summary>Answer / 答案</summary>Have you ever climbed a mountain?</details>
@@ -74,10 +74,10 @@ never 本身就有否定含义，不要再加 not。要说 I’ve never ridden a
 > My brother and I often swim in the river near our house. He’s swum in the ocean once, but I’ve never swum in the ocean.
 
 - How many times has the speaker’s brother swum in the ocean? / 说话者的哥哥在海里游过几次泳？
-  <details><summary>Answer / 答案</summary>once / one time</details>
+  <details><summary>Answer / 答案</summary>once / one time / one</details>
 - Fill the gap / 填空: My sister has never ___ in the ocean. (swim)
   <details><summary>Answer / 答案</summary>swum</details>
-- Find the missing word / 补上缺的词: I’ve visited Canada just one time. I’ve visited Canada just ___.
+- Find the missing word / 补上缺的词: I’ve visited Canada just one time. I’ve visited Canada just ___. (one word)
   <details><summary>Answer / 答案</summary>once</details>
 - Say it, then write it / 先说再写: Say you have never ridden a horse. / 说你从来没骑过马。
   <details><summary>Answer / 答案</summary>I’ve never ridden a horse. / I have never ridden a horse.</details>

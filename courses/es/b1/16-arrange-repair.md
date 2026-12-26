@@ -32,9 +32,9 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 ## Grammar / 语法
 
-To say that you need or want someone else to do something, use necesito que or quiero que followed by the present subjunctive. Match the second verb to the person or people doing the action: venga for one person or vengan for several.
+To say that you need or want someone else to do something, use necesito que or quiero que followed by the present subjunctive. Match the second verb to the person or people doing the action: use venga for usted, él or ella, vengan for ustedes, ellos or ellas, and vengas for tú.
 
-要表达你需要或希望别人做某件事，用 necesito que 或 quiero que，后接虚拟式现在时。第二个动词要根据执行动作的人变位：一个人来用 venga，多个人来用 vengan。
+要表达你需要或希望别人做某件事，用 necesito que 或 quiero que，后接虚拟式现在时。第二个动词要和自己的主语一致。例如，venir 的主语是 tú 时用 vengas，是 usted、él 或 ella 时用 venga，是 ustedes、ellos 或 ellas 时用 vengan。
 
 **Pattern / 句型:** `Necesito que / Quiero que` + `verb in the present subjunctive / 动词的虚拟式现在时`
 
@@ -78,7 +78,7 @@ To say that you need or want someone else to do something, use necesito que or q
 —Sí, por favor.
 
 - How will the repair company send the estimate? Answer in Spanish. / 维修公司会通过什么方式发送报价单？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>por correo electrónico / correo electrónico</details>
+  <details><summary>Answer / 答案</summary>por correo electrónico / correo electrónico / por email</details>
 - Fill the gap / 填空: Quiero que ustedes me ___ el presupuesto hoy. (envían o envíen)
   <details><summary>Answer / 答案</summary>envíen</details>
 - Find the missing word / 补上缺的词: Para saber cuánto va a costar el trabajo, quiero pedir un ___. (presupuesto o grifo)

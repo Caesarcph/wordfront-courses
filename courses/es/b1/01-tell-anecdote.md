@@ -27,7 +27,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **el grito** (pl. gritos) | /ˈɡɾito/ | shout; scream | 喊叫声；尖叫声 | Oí un grito cerca de la estación.<br>I heard a shout near the station.<br>我在车站附近听见了一声喊叫。 |
 | **aparecer** | /apaɾeˈseɾ/ | to appear; to show up | 出现；露面 | De repente, apareció mi hermano en la puerta.<br>Suddenly, my brother appeared in the doorway.<br>我哥哥突然出现在门口。 |
 | **el perro** (pl. perros) | /ˈpero/ | dog | 狗 | Un perro pequeño jugaba con una pelota en el parque.<br>A little dog was playing with a ball in the park.<br>一只小狗正在公园里玩球。 |
-| **correr** | /koˈrer/ | to run | 跑；奔跑 | Corrí hasta la parada, pero perdí el autobús.<br>I ran to the bus stop, but I missed the bus.<br>我跑到公交车站，但还是没赶上车。 |
+| **correr** | /koˈreɾ/ | to run | 跑；奔跑 | Corrí hasta la parada, pero perdí el autobús.<br>I ran to the bus stop, but I missed the bus.<br>我跑到公交车站，但还是没赶上车。 |
 | **el susto** (pl. sustos) | /ˈsusto/ | fright; scare | 惊吓 | ¡Qué susto! No te vi entrar.<br>What a fright! I didn’t see you come in.<br>吓我一跳！我没看见你进来。 |
 
 ## Grammar / 语法

@@ -59,7 +59,7 @@ Use the first conditional to say what will happen if a possible future situation
 > My flight to Boston is two hours late. I have to take a train after the flight. If I miss the last train, I’ll take a bus to my hotel.
 
 - What will the traveler take to the hotel if they miss the last train? / 如果没赶上末班火车，这位旅客会乘坐什么交通工具去酒店？
-  <details><summary>Answer / 答案</summary>bus / a bus</details>
+  <details><summary>Answer / 答案</summary>bus / a bus / the bus</details>
 - Fill the gap / 填空: If my flight ___ late, I’ll miss the last train. (arrive)
   <details><summary>Answer / 答案</summary>arrives</details>
 - Find the missing word / 补上缺的词: Could you ___ me on the next flight to Boston? (b, o, e, k, r, o)
@@ -72,9 +72,9 @@ Use the first conditional to say what will happen if a possible future situation
 > My suitcase didn’t arrive on my flight, so I called the airline. They asked for my phone number and the name of my hotel. If my suitcase arrives today, they’ll deliver it to my hotel tonight.
 
 - When will the airline deliver the suitcase to the hotel if it arrives today? / 如果行李箱今天到达，航空公司会在什么时候送到酒店？
-  <details><summary>Answer / 答案</summary>tonight</details>
+  <details><summary>Answer / 答案</summary>tonight / this evening / later tonight</details>
 - Fill the gap / 填空: If your luggage arrives today, we ___ it to your hotel tonight. (deliver; use will)
-  <details><summary>Answer / 答案</summary>will deliver</details>
+  <details><summary>Answer / 答案</summary>will deliver / ’ll deliver</details>
 - Find the missing word / 补上缺的词: Where can I report lost ___? (g, u, e, l, g, a, g)
   <details><summary>Answer / 答案</summary>luggage</details>
 - Say it, then write it / 先说再写: Say that if your luggage doesn’t arrive today, you will call the airline tomorrow. / 说如果你的行李今天没到，你明天就给航空公司打电话。

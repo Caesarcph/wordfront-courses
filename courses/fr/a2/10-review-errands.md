@@ -77,7 +77,7 @@ Put plus (more), moins (less) or aussi (as) before the adjective, then use que t
   <details><summary>Answer / 答案</summary>depuis trois jours / trois jours / depuis 3 jours</details>
 - Fill the gap / 填空: Le pantalon noir coûte 30 euros et le pantalon bleu coûte 50 euros. Le pantalon noir est ___ cher que le pantalon bleu.
   <details><summary>Answer / 答案</summary>moins</details>
-- Find the missing word / 补上缺的词: « J’ai mal au ___ depuis deux jours. » (d…)
+- Find the missing word / 补上缺的词: « J’ai mal au ___ depuis deux jours. » (derrière la poitrine et le ventre)
   <details><summary>Answer / 答案</summary>dos</details>
 - Say it, then write it / 先说再写: Say in one sentence that these black trousers are as comfortable as the blue trousers. / 用一句话说，这条黑色长裤和那条蓝色长裤一样舒适。
   <details><summary>Answer / 答案</summary>Ce pantalon noir est aussi confortable que le pantalon bleu. / Le pantalon noir est aussi confortable que le pantalon bleu.</details>

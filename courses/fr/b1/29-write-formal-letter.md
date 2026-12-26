@@ -31,9 +31,9 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 ## Grammar / 语法
 
-When writing a formal letter to an unknown recipient, open with Madame, Monsieur, and use the polite vous throughout. Use Je vous écris pour followed by an infinitive to state your purpose. You can close a formal letter with Je vous prie d’agréer, Madame, Monsieur, mes salutations distinguées. and then sign your name.
+When writing a formal letter to an unknown recipient, open with “Madame, Monsieur,” and use the polite vous throughout. Use “Je vous écris pour” followed by an infinitive to state your purpose. You can close the letter with “Je vous prie d’agréer, Madame, Monsieur, mes salutations distinguées.” Then sign your name.
 
-写正式信件时，如果不知道收信人是谁，可以用 Madame, Monsieur, 开头，全文使用敬称 vous。用 Je vous écris pour 加动词原形说明写信的目的。正式信件可以用 Je vous prie d’agréer, Madame, Monsieur, mes salutations distinguées. 结尾，然后署名。
+写正式信件时，如果不知道收信人是谁，可以用“Madame, Monsieur,”开头，全文使用敬称 vous。用“Je vous écris pour”加动词原形说明写信的目的。结尾可以写“Je vous prie d’agréer, Madame, Monsieur, mes salutations distinguées.”，然后署名。
 
 **Pattern / 句型:** `Madame, Monsieur, je vous écris pour` + `infinitive / 动词不定式`
 
@@ -58,7 +58,7 @@ Lina Martin
 
 - Which classes does Lina want to confirm the times of? / 莉娜想确认哪些课程的上课时间？
   <details><summary>Answer / 答案</summary>les cours du soir / cours du soir / des cours du soir</details>
-- Fill the gap / 填空: Madame, Monsieur, je vous écris ___ obtenir des renseignements sur vos cours.
+- Fill the gap / 填空: Madame, Monsieur, je vous écris ___ obtenir des renseignements sur vos cours. (p…)
   <details><summary>Answer / 答案</summary>pour</details>
 - Find the missing word / 补上缺的词: L’___ de mon e-mail est « Demande de renseignements ». (o…)
   <details><summary>Answer / 答案</summary>objet</details>

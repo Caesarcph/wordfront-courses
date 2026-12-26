@@ -23,12 +23,12 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | Word | IPA | English | 中文 | Example |
 |---|---|---|---|---|
 | **nowadays** | /ˈnaʊəˌdeɪz/ | now, especially when things were different in the past | 如今；现在 | We used to eat out often, but nowadays we cook at home.<br>We used to eat out often, but nowadays we cook at home.<br>我们以前经常出去吃饭，但现在我们在家做饭。 |
-| **no longer** | /noʊ ˈlɔŋɡɚ/ | not now, although it was true before | 不再 | My sister no longer works at the hospital.<br>My sister no longer works at the hospital.<br>我姐姐不再在那家医院工作了。 |
+| **no longer** | /noʊ ˈlɔŋɡɚ/ | not now, although it was true before | 不再 | My sister no longer works at the hospital.<br>My sister no longer works at the hospital.<br>我姐姐已经不在那家医院工作了。 |
 | **downtown** | /ˌdaʊnˈtaʊn/ | in or to the center of a city | 在市中心；到市中心 | We used to go downtown every Saturday.<br>We used to go downtown every Saturday.<br>我们以前每个星期六都去市中心。 |
 | **commute** | /kəˈmjut/ | to travel regularly between home and work | 通勤；上下班往返 | I used to commute by train, but now I work from home.<br>I used to commute by train, but now I work from home.<br>我以前坐火车上下班，但现在我在家工作。 |
 | **traffic** (pl. traffic) | /ˈtræfɪk/ | the cars, buses and other vehicles on a road | 路上的车辆；车流量 | There’s more traffic on our street than there used to be.<br>There’s more traffic on our street than there used to be.<br>我们这条街上的车比以前多了。 |
 | **a neighborhood** (pl. neighborhoods) | /ˈneɪbɚˌhʊd/ | an area of a town or city where people live | 街区；社区 | Our neighborhood used to be much quieter.<br>Our neighborhood used to be much quieter.<br>我们这个街区以前安静得多。 |
-| **a routine** (pl. routines) | /ruˈtin/ | the things you usually do in the same order each day | 日常惯例；固定的生活习惯 | My morning routine is different now because I start work later.<br>My morning routine is different now because I start work later.<br>我现在早上的日常安排不一样了，因为我上班的时间晚了。 |
+| **a routine** (pl. routines) | /ruˈtin/ | the things you usually do in the same order each day | 日常惯例；固定的生活习惯 | My morning routine is different now because I start work later.<br>My morning routine is different now because I start work later.<br>我现在上班时间推迟了，早上的安排也跟着变了。 |
 | **instead** | /ɪnˈstɛd/ | in place of someone or something else | 作为替代；改为 | I don’t take the bus anymore. I ride my bike instead.<br>I don’t take the bus anymore. I ride my bike instead.<br>我不再坐公交车了，改骑自行车了。 |
 
 ## Grammar / 语法
@@ -37,7 +37,7 @@ Use used to with the base form of a verb for a past habit or situation that is d
 
 用 used to 加动词原形表示过去经常做的事或过去的状态，而现在已经不同了。要表示“不再”，可以用否定句，在句末加 anymore。也可以用 no longer，它通常放在主要动词之前、be 动词之后。
 
-**Pattern / 句型:** `subject / 主语` + `used to` + `base form of the verb / 动词原形` + `but` + `subject / 主语` + `not … anymore / no longer`
+**Pattern / 句型:** `subject / 主语` + `used to` + `base form of the verb / 动词原形` + `but` + `subject / 主语` + `don’t/doesn’t … anymore / no longer …`
 
 | Before / 以前 | Now: not … anymore / 现在：否定句加 anymore | Now: no longer / 现在：用 no longer |
 |---|---|---|

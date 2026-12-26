@@ -53,7 +53,7 @@ Cher 或 Chère 要与收件人的性别一致，而不是写信人的性别。�
 > Chère Julie, je t’écris pour te donner de mes nouvelles. J’ai commencé un stage à Lyon. Et toi, comment vas-tu ? Tu peux me répondre ce week-end ? Bises !
 
 - Where did the writer start an internship? / 写邮件的人在哪里开始了实习？
-  <details><summary>Answer / 答案</summary>Lyon / à Lyon</details>
+  <details><summary>Answer / 答案</summary>Lyon / à Lyon / j’ai commencé un stage à Lyon</details>
 - Fill the gap / 填空: ___ Julie, je t’écris pour te donner de mes nouvelles. (Cher / Chère)
   <details><summary>Answer / 答案</summary>Chère</details>
 - Find the missing word / 补上缺的词: Merci pour ta ___ à mon e-mail. (réponse / bise)
@@ -66,7 +66,7 @@ Cher 或 Chère 要与收件人的性别一致，而不是写信人的性别。�
 > Cher Hugo, j’ai fini mes examens ! Je t’écris pour te proposer une promenade au bord du lac samedi. Tu peux me répondre avant vendredi ? À bientôt !
 
 - What day does the writer suggest for the walk? / 写邮件的人提议星期几去散步？
-  <details><summary>Answer / 答案</summary>samedi</details>
+  <details><summary>Answer / 答案</summary>samedi / pour samedi / ce samedi</details>
 - Fill the gap / 填空: Cher Hugo, je t’écris pour te ___ une promenade. (proposer / propose)
   <details><summary>Answer / 答案</summary>proposer</details>
 - Find the missing word / 补上缺的词: Je voudrais t’___ un e-mail ce soir. (écrire / espérer)

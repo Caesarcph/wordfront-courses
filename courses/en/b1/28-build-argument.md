@@ -36,7 +36,7 @@ Use first of all to give your first reason and moreover to add another reason fo
 
 用 First of all 引出第一个理由，用 Moreover 补充另一个支持你观点的理由。可以用 so 在同一句中引出结论，也可以用 That is why 或 Therefore 另起一句。Moreover 和 Therefore 比 so 更正式，常用于书面语。
 
-**Pattern / 句型:** `First of all` + `first reason / 第一个理由` + `Moreover` + `another reason / 另一个理由` + `Therefore, / That is why` + `conclusion / 结论`
+**Pattern / 句型:** `First of all,` + `first reason / 第一个理由` + `Moreover,` + `another reason / 另一个理由` + `Therefore, / That is why` + `conclusion / 结论`
 
 | Purpose / 作用 | Example / 例句 |
 |---|---|
@@ -62,7 +62,7 @@ Use first of all to give your first reason and moreover to add another reason fo
 > I think we should move to the new office. First of all, it has more space for our team. Moreover, the rent is lower. Therefore, we can save money every month.
 
 - What costs less at the new office? / 新办公室的哪项费用更低？
-  <details><summary>Answer / 答案</summary>rent / the rent</details>
+  <details><summary>Answer / 答案</summary>rent / the rent / the rent is lower</details>
 - Fill the gap / 填空: The rent is lower, ___ we can save money every month. (so / moreover)
   <details><summary>Answer / 答案</summary>so</details>
 - Find the missing word / 补上缺的词: We reached the same ___ about the new office. (c, n, o, l, u, c, s, i, o, n)

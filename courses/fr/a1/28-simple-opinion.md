@@ -37,9 +37,9 @@ Use Je trouve + noun + adjective to give a simple opinion. The adjective agrees 
 
 **Pattern / 句型:** `Je trouve` + `noun / 名词` + `adjective / 形容词`
 
-**Watch out / 注意:** Put the adjective after the noun and match its gender: une histoire intéressante, not une histoire intéressant.
+**Watch out / 注意:** After je trouve, put the adjective after the noun and match its gender: je trouve cette histoire intéressante, not je trouve cette histoire intéressant.
 
-形容词放在名词后面，并注意性：une histoire intéressante，不能写 une histoire intéressant。
+在 je trouve 句型中，形容词放在名词后面，并与名词的性保持一致：要说 je trouve cette histoire intéressante，不能说 je trouve cette histoire intéressant。
 
 - **Je trouve ce livre intéressant.**
   I find this book interesting. / 我觉得这本书很有意思。

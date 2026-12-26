@@ -75,7 +75,7 @@ Use según followed by a noun or noun phrase to name the source, as in según la
 > —¿Dónde leíste que van a cerrar el parque?
 —En el periódico. Según el periódico, van a reparar el puente del parque. Parece que el parque volverá a abrir el sábado.
 
-- Where did the speaker read that the park is going to close? Answer in Spanish. / 说话的人是在哪里读到公园要关闭的消息的？用西班牙语回答。
+- Where did the speaker read that the park is going to close? Answer in Spanish. / 回答问题的人在哪里读到了公园即将关闭的消息？请用西班牙语回答。
   <details><summary>Answer / 答案</summary>en el periódico / el periódico / periódico</details>
 - Fill the gap / 填空: Parece ___ el parque volverá a abrir el sábado. (que o de)
   <details><summary>Answer / 答案</summary>que</details>

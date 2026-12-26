@@ -64,7 +64,7 @@ Use à mon avis to introduce your opinion and parce que or car to give a brief r
   <details><summary>Answer / 答案</summary>soit</details>
 - Find the missing word / 补上缺的词: Le train a un ___ : on peut lire pendant le trajet. (a…)
   <details><summary>Answer / 答案</summary>avantage</details>
-- Say it, then write it / 先说再写: Say that you think the bus is convenient because it runs often. / 说说你认为公共汽车很方便，因为它经常有班次。
+- Say it, then write it / 先说再写: Say that you think the bus is convenient because it runs often. / 请表达这个意思：“我觉得坐公交车很方便，因为班次多。”
   <details><summary>Answer / 答案</summary>Je pense que le bus est pratique parce qu’il passe souvent. / À mon avis, le bus est pratique car il passe souvent.</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境

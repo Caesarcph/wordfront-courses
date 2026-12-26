@@ -59,7 +59,7 @@ Use there is with a singular noun or a noun you can’t count, and there are wit
 > There are a lot of stores in my town. There is a library near the station and a bakery near the park.
 
 - What is near the station? / 车站附近有什么？
-  <details><summary>Answer / 答案</summary>library / a library</details>
+  <details><summary>Answer / 答案</summary>library / a library / the library</details>
 - Fill the gap / 填空: There ___ some stores near the park. (be)
   <details><summary>Answer / 答案</summary>are</details>
 - Find the missing word / 补上缺的词: There is a ___ near the park. (k, b, a, y, e, r)
@@ -75,7 +75,7 @@ Use there is with a singular noun or a noun you can’t count, and there are wit
   <details><summary>Answer / 答案</summary>bridge / the bridge / near the bridge</details>
 - Fill the gap / 填空: There aren’t ___ cafés near the museum. (some / any)
   <details><summary>Answer / 答案</summary>any</details>
-- Find the missing word / 补上缺的词: There is a ___ near the bridge. (s, m, u, m, e, u)
+- Find the missing word / 补上缺的词: There is a ___ near my apartment. (s, m, u, m, e, u)
   <details><summary>Answer / 答案</summary>museum</details>
 - Say it, then write it / 先说再写: Ask if there are any supermarkets in the other person’s town. / 问对方住的镇上有没有超市。
   <details><summary>Answer / 答案</summary>Are there any supermarkets in your town? / Are there supermarkets in your town?</details>

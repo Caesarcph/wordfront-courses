@@ -55,7 +55,7 @@ Use it is (or it’s) and an adjective to describe the weather: It’s cold. Say
 > My favorite season is spring. It’s usually sunny here in spring. In summer, it’s too hot for me.
 
 - What is the speaker’s favorite season? / 说话者最喜欢哪个季节？
-  <details><summary>Answer / 答案</summary>spring / Spring</details>
+  <details><summary>Answer / 答案</summary>spring / it is spring / it’s spring</details>
 - Fill the gap / 填空: It ___ raining now. (be)
   <details><summary>Answer / 答案</summary>is</details>
 - Find the missing word / 补上缺的词: The season after spring is ___.

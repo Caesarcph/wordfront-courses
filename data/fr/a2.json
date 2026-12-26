@@ -452,7 +452,10 @@
      "answers": [
       "bleus",
       "les yeux bleus",
-      "bleu"
+      "bleu",
+      "ils sont bleus",
+      "ses yeux sont bleus",
+      "elle a les yeux bleus"
      ],
      "grammar": {
       "stem": "Ma sœur est ___. (grand)",
@@ -492,7 +495,9 @@
       "de": "Wer ist großzügig?"
      },
      "answers": [
-      "Lina"
+      "Lina",
+      "c’est Lina",
+      "Lina est généreuse"
      ],
      "grammar": {
       "stem": "Lina est très ___. (généreux)",
@@ -859,7 +864,10 @@
      "answers": [
       "boulangerie",
       "une boulangerie",
-      "la boulangerie"
+      "la boulangerie",
+      "il y a une boulangerie",
+      "il y a une boulangerie près du parc",
+      "une boulangerie près du parc"
      ],
      "grammar": {
       "stem": "Dans mon quartier, il n’y ___ pas de piscine.",
@@ -901,7 +909,8 @@
       "près du marché",
       "du marché",
       "le marché",
-      "marché"
+      "marché",
+      "il y a un peu de circulation près du marché"
      ],
      "grammar": {
       "stem": "Le matin, il y a un peu ___ circulation près du marché.",
@@ -1285,7 +1294,10 @@
       "fromage",
       "de fromage",
       "du fromage",
-      "le fromage"
+      "le fromage",
+      "elle ne mange jamais de fromage",
+      "il ne mange jamais de fromage",
+      "je ne mange jamais de fromage"
      ],
      "grammar": {
       "stem": "Je ___ travaille jamais le samedi.",
@@ -1319,14 +1331,20 @@
      "question": {
       "zh-CN": "这些人周末有时去哪里？",
       "en": "Where do these people sometimes go on weekends?",
-      "fr": "Où vont ces personnes parfois le week-end ?",
+      "fr": "Où ces personnes vont-elles parfois le week-end ?",
       "es": "¿Adónde van a veces estas personas los fines de semana?",
       "de": "Wohin gehen diese Personen am Wochenende manchmal?"
      },
      "answers": [
       "piscine",
       "la piscine",
-      "à la piscine"
+      "à la piscine",
+      "elles vont parfois à la piscine",
+      "ils vont parfois à la piscine",
+      "nous allons parfois à la piscine",
+      "elles vont à la piscine",
+      "ils vont à la piscine",
+      "parfois à la piscine"
      ],
      "grammar": {
       "stem": "Nous n’allons ___ au marché. (pas une seule fois)",
@@ -1735,7 +1753,15 @@
       "six mois",
       "depuis six mois",
       "6 mois",
-      "depuis 6 mois"
+      "depuis 6 mois",
+      "elle travaille dans ce quartier depuis six mois",
+      "elle travaille dans ce quartier depuis 6 mois",
+      "je travaille dans ce quartier depuis six mois",
+      "je travaille dans ce quartier depuis 6 mois",
+      "elle y travaille depuis six mois",
+      "elle y travaille depuis 6 mois",
+      "dans ce quartier depuis six mois",
+      "dans ce quartier depuis 6 mois"
      ],
      "grammar": {
       "stem": "Je travaille ici ___ deux ans et je travaille toujours ici aujourd’hui. (depuis ou pour ?)",
@@ -1775,7 +1801,14 @@
      },
      "answers": [
       "le droit",
-      "droit"
+      "droit",
+      "elle étudie le droit",
+      "il étudie le droit",
+      "j’étudie le droit",
+      "j’étudie le droit à l’université",
+      "elle étudie le droit à l’université",
+      "il étudie le droit à l’université",
+      "le droit à l’université"
      ],
      "grammar": {
       "stem": "Ma sœur ___ le droit depuis deux ans. (étudier, au présent)",
@@ -2179,7 +2212,15 @@
       "six mois",
       "depuis six mois",
       "6 mois",
-      "depuis 6 mois"
+      "depuis 6 mois",
+      "il travaille à la boulangerie depuis six mois",
+      "il travaille à la boulangerie depuis 6 mois",
+      "Paul travaille à la boulangerie depuis six mois",
+      "Paul travaille à la boulangerie depuis 6 mois",
+      "il y travaille depuis six mois",
+      "il y travaille depuis 6 mois",
+      "il travaille à la boulangerie du quartier depuis six mois",
+      "il travaille à la boulangerie du quartier depuis 6 mois"
      ],
      "grammar": {
       "stem": "Ma sœur ___ à la pharmacie depuis trois mois. (travailler)",
@@ -2220,7 +2261,11 @@
      "answers": [
       "le samedi",
       "samedi",
-      "jamais le samedi"
+      "jamais le samedi",
+      "elle n’y va jamais le samedi",
+      "elle ne va jamais à la bibliothèque le samedi",
+      "Léa ne va jamais à la bibliothèque le samedi",
+      "elle y va souvent mais jamais le samedi"
      ],
      "grammar": {
       "stem": "J’___ le droit à l’université depuis un an. (étudier)",
@@ -2492,7 +2537,7 @@
       "focus": "calme",
       "meaning": {
        "zh-CN": "公园附近的街区比火车站附近的街区安静。",
-       "en": "The neighborhood around the park is quieter than the neighborhood around the station.",
+       "en": "The neighbourhood around the park is quieter than the neighbourhood around the station.",
        "es": "El barrio del parque es más tranquilo que el barrio de la estación.",
        "de": "Das Viertel am Park ist ruhiger als das Viertel am Bahnhof.",
        "fr": "Le quartier du parc est plus calme que le quartier de la gare."
@@ -2681,8 +2726,11 @@
      },
      "answers": [
       "la maison",
-      "La maison",
-      "maison"
+      "maison",
+      "la maison est plus grande",
+      "la maison est plus grande que l’appartement",
+      "la maison est la plus grande",
+      "c’est la maison"
      ],
      "grammar": {
       "stem": "Cet appartement est moins cher ___ la maison.",
@@ -2722,7 +2770,17 @@
      },
      "answers": [
       "la soupe",
-      "soupe"
+      "soupe",
+      "elle préfère la soupe",
+      "il préfère la soupe",
+      "elle trouve la soupe meilleure",
+      "elle trouve la soupe meilleure que la salade",
+      "je trouve la soupe meilleure",
+      "je trouve la soupe meilleure que la salade",
+      "il trouve la soupe meilleure",
+      "il trouve la soupe meilleure que la salade",
+      "la soupe est meilleure",
+      "la soupe est meilleure que la salade"
      ],
      "grammar": {
       "stem": "La soupe est ___ que la salade. (bon au comparatif)",
@@ -3204,7 +3262,12 @@
      "answers": [
       "la veste bleue",
       "veste bleue",
-      "bleue"
+      "bleue",
+      "la bleue",
+      "il prend la veste bleue",
+      "elle prend la veste bleue",
+      "je prends la veste bleue",
+      "la veste bleue en taille 38"
      ],
      "grammar": {
       "stem": "Vous avez ___ ensemble noir en taille 40 ? (ce / cet / cette / ces)",
@@ -3243,13 +3306,18 @@
       "de": "Wie viel kostet die Hose, die der Kunde kauft?"
      },
      "answers": [
-      "Vingt euros",
       "vingt euros",
       "vingt",
       "20 euros",
       "20",
       "20 €",
-      "20€"
+      "il coûte vingt euros",
+      "il coûte 20 euros",
+      "le pantalon coûte vingt euros",
+      "le pantalon coûte 20 euros",
+      "le pantalon noir coûte vingt euros",
+      "le pantalon noir coûte 20 euros",
+      "il coûte 20 €"
      ],
      "grammar": {
       "stem": "Ces vestes ___ sont très confortables. (noir)",
@@ -3439,7 +3507,7 @@
      "gloss": {
       "zh-CN": "下雨",
       "en": "to rain",
-      "fr": "se dire quand de l’eau tombe du ciel",
+      "fr": "se dit quand de l’eau tombe du ciel",
       "es": "llover",
       "de": "regnen"
      },
@@ -3467,7 +3535,7 @@
      "gloss": {
       "zh-CN": "下雪",
       "en": "to snow",
-      "fr": "se dire quand de la neige tombe du ciel",
+      "fr": "se dit quand de la neige tombe du ciel",
       "es": "nevar",
       "de": "schneien"
      },
@@ -3671,7 +3739,10 @@
      "answers": [
       "au printemps",
       "le printemps",
-      "printemps"
+      "printemps",
+      "il pleut beaucoup au printemps",
+      "au printemps il pleut beaucoup",
+      "c’est au printemps"
      ],
      "grammar": {
       "stem": "Il fait souvent beau ___ printemps.",
@@ -3711,7 +3782,13 @@
      },
      "answers": [
       "il pleut",
-      "pleut"
+      "pleut",
+      "il pleut aujourd’hui",
+      "aujourd’hui il pleut",
+      "il pleut et il fait froid",
+      "la pluie",
+      "de la pluie",
+      "il y a de la pluie"
      ],
      "grammar": {
       "stem": "Il neige souvent ___ hiver.",
@@ -3748,7 +3825,7 @@
     "zh-CN": "看病时说哪里不舒服",
     "en": "Say what is wrong at the doctor’s",
     "fr": "Dire où l’on a mal chez le médecin",
-    "es": "Explicar qué te duele en el médico",
+    "es": "Decirle al médico qué te duele",
     "de": "Beim Arzt sagen, was wehtut"
    },
    "isReview": false,
@@ -3832,7 +3909,7 @@
       "text": "J’ai rendez-vous chez le médecin cet après-midi.",
       "focus": "médecin",
       "meaning": {
-       "zh-CN": "我今天下午预约了看医生。",
+       "zh-CN": "我约了今天下午看医生。",
        "en": "I have a doctor’s appointment this afternoon.",
        "es": "Tengo cita con el médico esta tarde.",
        "de": "Ich habe heute Nachmittag einen Arzttermin.",
@@ -4013,7 +4090,7 @@
    "grammar": {
     "pattern": [
      "J’ai mal",
-     "au / à la / aux",
+     "au / à la / à l’ / aux",
      {
       "zh-CN": "身体部位",
       "en": "body part",
@@ -4031,11 +4108,11 @@
      }
     ],
     "rule": {
-     "zh-CN": "用 avoir mal à 表示身体哪里疼。阳性单数名词前用 au（à + le），阴性单数名词前用 à la，复数名词前用 aux（à + les）。如果疼痛还在持续，用现在时加 depuis 和一段时间来说明已经疼了多久。",
-     "en": "Use avoir mal à to say where it hurts. Use au (à + le) before a masculine singular noun, à la before a feminine singular noun and aux (à + les) before a plural noun. If the pain continues, use the present tense with depuis and a duration to say how long you’ve had it.",
-     "fr": "Pour dire où vous avez mal, utilisez avoir mal à. Devant le nom de la partie du corps, utilisez au (à + le) au masculin singulier, à la au féminin singulier et aux (à + les) au pluriel. Si vous avez encore mal, utilisez le présent avec depuis et une durée.",
-     "es": "Usa avoir mal à para decir dónde te duele. Usa au (à + le) ante un sustantivo masculino singular, à la ante uno femenino singular y aux (à + les) ante uno plural. Si el dolor continúa, usa el presente con depuis y una duración para indicar desde hace cuánto tiempo te duele.",
-     "de": "Mit avoir mal à sagst du, wo es wehtut. Verwende au (à + le) vor einem männlichen Nomen im Singular, à la vor einem weiblichen Nomen im Singular und aux (à + les) vor einem Nomen im Plural. Wenn die Schmerzen noch anhalten, gibst du mit dem Präsens, depuis und einer Zeitdauer an, wie lange du sie schon hast."
+     "zh-CN": "用 avoir mal à 表示身体哪里疼。阳性单数名词前用 au（à + le），阴性单数名词前用 à la，以元音或哑音 h 开头的单数名词前用 à l’，复数名词前用 aux（à + les）。如果疼痛还在持续，用现在时加 depuis 和一段时间来说明已经疼了多久。",
+     "en": "Use avoir mal à to say where it hurts. Use au (à + le) before a masculine singular noun, à la before a feminine singular noun, à l’ before any singular noun that starts with a vowel or silent h, and aux (à + les) before a plural noun. If the pain continues, use the present tense with depuis and a duration to say how long you’ve had it.",
+     "fr": "Pour dire où vous avez mal, utilisez avoir mal à. Devant le nom de la partie du corps, utilisez au (à + le) au masculin singulier, à la au féminin singulier, à l’ au singulier devant une voyelle ou un h muet, et aux (à + les) au pluriel. Si vous avez encore mal, utilisez le présent avec depuis et une durée.",
+     "es": "Usa avoir mal à para decir dónde te duele. Usa au (à + le) ante un sustantivo masculino singular, à la ante uno femenino singular, à l’ ante uno singular que empieza por vocal o h muda y aux (à + les) ante uno plural. Si el dolor continúa, usa el presente con depuis y una duración para indicar desde hace cuánto tiempo te duele.",
+     "de": "Mit avoir mal à sagst du, wo es wehtut. Verwende au (à + le) vor einem männlichen Nomen im Singular, à la vor einem weiblichen Nomen im Singular, à l’ vor einem Nomen im Singular mit Vokal oder stummem h am Anfang und aux (à + les) vor einem Nomen im Plural. Wenn die Schmerzen noch anhalten, gibst du mit dem Präsens, depuis und einer Zeitdauer an, wie lange du sie schon hast."
     },
     "table": {
      "columns": [
@@ -4118,7 +4195,13 @@
       "trois jours",
       "depuis trois jours",
       "3 jours",
-      "depuis 3 jours"
+      "depuis 3 jours",
+      "elle a mal à la tête depuis trois jours",
+      "elle a mal à la tête depuis 3 jours",
+      "il a mal à la tête depuis trois jours",
+      "il a mal à la tête depuis 3 jours",
+      "j’ai mal à la tête depuis trois jours",
+      "j’ai mal à la tête depuis 3 jours"
      ],
      "grammar": {
       "stem": "J’ai mal ___ dos depuis deux jours. (à + le)",
@@ -4127,7 +4210,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "J’ai 39 °C. J’ai de la ___.",
+      "stem": "J’ai 39 °C. J’ai de la ___. (f…)",
       "answers": [
        "fièvre"
       ]
@@ -4159,7 +4242,12 @@
      "answers": [
       "eau",
       "de l’eau",
-      "beaucoup d’eau"
+      "beaucoup d’eau",
+      "l’eau",
+      "boire beaucoup d’eau",
+      "boire de l’eau",
+      "il conseille de boire beaucoup d’eau",
+      "buvez beaucoup d’eau"
      ],
      "grammar": {
       "stem": "Ma sœur a mal ___ jambes depuis une semaine. (à + les)",
@@ -4196,7 +4284,7 @@
     "zh-CN": "出门办事",
     "en": "Out and about",
     "fr": "En ville",
-    "es": "De recados",
+    "es": "Por la ciudad",
     "de": "Unterwegs in der Stadt"
    },
    "isReview": true,
@@ -4379,7 +4467,7 @@
      "gloss": {
       "zh-CN": "下雨",
       "en": "to rain",
-      "fr": "se dire quand de l’eau tombe du ciel",
+      "fr": "se dit quand de l’eau tombe du ciel",
       "es": "llover",
       "de": "regnen"
      },
@@ -4635,7 +4723,12 @@
       "la veste bleue",
       "veste bleue",
       "la bleue",
-      "bleue"
+      "bleue",
+      "elle achète la veste bleue",
+      "il achète la veste bleue",
+      "elle prend la veste bleue",
+      "il prend la veste bleue",
+      "je prends la veste bleue"
      ],
      "grammar": {
       "stem": "Cette veste est plus confortable ___ la veste noire.",
@@ -4677,7 +4770,13 @@
       "depuis trois jours",
       "trois jours",
       "depuis 3 jours",
-      "3 jours"
+      "3 jours",
+      "elle a mal au dos depuis trois jours",
+      "elle a mal au dos depuis 3 jours",
+      "il a mal au dos depuis trois jours",
+      "il a mal au dos depuis 3 jours",
+      "j’ai mal au dos depuis trois jours",
+      "j’ai mal au dos depuis 3 jours"
      ],
      "grammar": {
       "stem": "Le pantalon noir coûte 30 euros et le pantalon bleu coûte 50 euros. Le pantalon noir est ___ cher que le pantalon bleu.",
@@ -4686,7 +4785,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "« J’ai mal au ___ depuis deux jours. » (d…)",
+      "stem": "« J’ai mal au ___ depuis deux jours. » (derrière la poitrine et le ventre)",
       "answers": [
        "dos"
       ]
@@ -5028,13 +5127,20 @@
       "dix heures",
       "à dix heures",
       "10 h",
-      "10h",
       "10 heures",
       "10:00",
       "à 10 h",
-      "à 10h",
       "à 10 heures",
-      "à 10:00"
+      "à 10:00",
+      "il part à dix heures",
+      "le train part à dix heures",
+      "il part à 10 h",
+      "le train part à 10 h",
+      "il part à 10 heures",
+      "le train part à 10 heures",
+      "il part à 10:00",
+      "le train part à 10:00",
+      "le train pour Lyon part à dix heures"
      ],
      "grammar": {
       "stem": "À ___ heure part le train pour Paris ?",
@@ -5074,7 +5180,17 @@
      },
      "answers": [
       "aller-retour",
-      "un aller-retour"
+      "un aller-retour",
+      "je prends un aller-retour",
+      "elle prend un aller-retour",
+      "un billet aller-retour",
+      "la personne prend un aller-retour",
+      "il prend un aller-retour",
+      "un billet aller-retour pour Nantes",
+      "un aller-retour pour Nantes",
+      "je prends un billet aller-retour",
+      "elle prend un billet aller-retour",
+      "il prend un billet aller-retour"
      ],
      "grammar": {
       "stem": "Je ___ un aller-retour pour Nantes, s’il vous plaît. (vouloir, demande polie)",
@@ -5507,7 +5623,16 @@
      },
      "answers": [
       "Nation",
-      "à Nation"
+      "à Nation",
+      "à la station Nation",
+      "la station Nation",
+      "je change de ligne à Nation",
+      "elle change de ligne à Nation",
+      "il change de ligne à Nation",
+      "la personne change de ligne à Nation",
+      "je change à Nation",
+      "elle change à Nation",
+      "il change à Nation"
      ],
      "grammar": {
       "stem": "Nous ___ le bus pour aller au bureau. (prendre)",
@@ -5548,7 +5673,11 @@
      "answers": [
       "à la gare",
       "la gare",
-      "gare"
+      "gare",
+      "ils descendent à la gare",
+      "ils descendent du bus à la gare",
+      "nous descendons à la gare",
+      "nous descendons du bus à la gare"
      ],
      "grammar": {
       "stem": "De la gare au marché, nous allons ___ pied.",
@@ -5898,7 +6027,16 @@
       "trois",
       "3 nuits",
       "3",
-      "pour 3 nuits"
+      "pour 3 nuits",
+      "elle veut réserver une chambre pour trois nuits",
+      "elle veut réserver pour trois nuits",
+      "je voudrais réserver une chambre pour trois nuits",
+      "il veut réserver une chambre pour trois nuits",
+      "la personne veut réserver une chambre pour trois nuits",
+      "une chambre pour trois nuits",
+      "une chambre pour 3 nuits",
+      "je voudrais réserver une chambre pour 3 nuits",
+      "elle veut réserver une chambre pour 3 nuits"
      ],
      "grammar": {
       "stem": "Je ___ réserver une chambre pour deux nuits. (vouloir au conditionnel)",
@@ -5940,7 +6078,18 @@
       "deux lits",
       "deux",
       "2 lits",
-      "2"
+      "2",
+      "il y a deux lits",
+      "il y a 2 lits",
+      "il y en a deux",
+      "il y en a 2",
+      "avec deux lits",
+      "avec 2 lits",
+      "la chambre a deux lits",
+      "il y a deux lits dans la chambre",
+      "une chambre avec deux lits",
+      "une chambre disponible avec deux lits",
+      "nous avons une chambre disponible avec deux lits"
      ],
      "grammar": {
       "stem": "Est-ce que je ___ avoir cette chambre pour une nuit ? (pouvoir au conditionnel)",
@@ -5949,7 +6098,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Vous avez une chambre ___ pour ce soir ? (d…)",
+      "stem": "Vous avez une chambre ___ pour ce soir ? (dis…)",
       "answers": [
        "disponible"
       ]
@@ -6387,7 +6536,10 @@
      },
      "answers": [
       "samedi",
-      "Samedi"
+      "elle peut venir samedi",
+      "je peux venir samedi",
+      "mais je peux venir samedi",
+      "la personne invitée peut venir samedi"
      ],
      "grammar": {
       "stem": "Je ne ___ pas venir ce soir. (pouvoir)",
@@ -6429,7 +6581,14 @@
      "answers": [
       "au parc",
       "parc",
-      "le parc"
+      "le parc",
+      "aller au parc",
+      "ils veulent aller au parc",
+      "on peut aller au parc",
+      "ils vont au parc",
+      "on va au parc",
+      "ils veulent aller au parc dimanche matin",
+      "on peut aller au parc dimanche matin"
      ],
      "grammar": {
       "stem": "Tu ___ prendre un café avec moi ? (vouloir)",
@@ -6903,7 +7062,24 @@
       "ligne 4",
       "la ligne 4 du métro",
       "quatre",
-      "la ligne quatre"
+      "la ligne quatre",
+      "la 4",
+      "la quatre",
+      "ligne quatre",
+      "la ligne quatre du métro",
+      "ligne 4 du métro",
+      "je prends la ligne 4 du métro",
+      "elle prend la ligne 4 du métro",
+      "il prend la ligne 4 du métro",
+      "elle prend la ligne 4",
+      "il prend la ligne 4",
+      "je prends la ligne 4",
+      "la personne prend la ligne 4",
+      "la ligne numéro 4",
+      "ligne numéro 4",
+      "je prends la ligne quatre du métro",
+      "la ligne numéro quatre",
+      "la ligne n° 4"
      ],
      "grammar": {
       "stem": "Je ___ prendre le train à huit heures. (devoir)",
@@ -6944,7 +7120,13 @@
      },
      "answers": [
       "vendredi soir",
-      "le vendredi soir"
+      "le vendredi soir",
+      "on dîne vendredi soir",
+      "ils dînent vendredi soir",
+      "ils mangent ensemble vendredi soir",
+      "ils mangent vendredi soir",
+      "ils décident de manger ensemble vendredi soir",
+      "alors on dîne vendredi soir"
      ],
      "grammar": {
       "stem": "Nous ___ venir dîner vendredi soir. (pouvoir)",
@@ -7304,7 +7486,7 @@
       "zh-CN": "来电者几点给克莱尔回电话？",
       "en": "What time will the caller call Claire back?",
       "fr": "À quelle heure la personne rappelle-t-elle Claire ?",
-      "es": "¿A qué hora va a volver a llamar a Claire la persona que llama?",
+      "es": "¿A qué hora volverá a llamar a Claire?",
       "de": "Um wie viel Uhr ruft die anrufende Person Claire zurück?"
      },
      "answers": [
@@ -7313,11 +7495,27 @@
       "à 16 heures",
       "16 heures",
       "16 h",
-      "16h",
       "16:00",
       "à 16 h",
-      "à 16h",
-      "à 16:00"
+      "à 16:00",
+      "je la rappelle à seize heures",
+      "elle la rappelle à seize heures",
+      "il la rappelle à seize heures",
+      "elle rappelle Claire à seize heures",
+      "il rappelle Claire à seize heures",
+      "la personne rappelle Claire à seize heures",
+      "je la rappelle à 16 h",
+      "elle la rappelle à 16 h",
+      "elle rappelle Claire à 16 h",
+      "quatre heures de l’après-midi",
+      "à quatre heures de l’après-midi",
+      "4 heures de l’après-midi",
+      "à 4 heures de l’après-midi",
+      "je rappelle Claire à seize heures",
+      "je la rappelle à 16 heures",
+      "elle la rappelle à 16 heures",
+      "il la rappelle à 16 h",
+      "je la rappelle à 16:00"
      ],
      "grammar": {
       "stem": "Je rappelle Claire. → Je ___ rappelle.",
@@ -7356,7 +7554,15 @@
       "de": "Wann ruft Léa ihre Eltern zurück?"
      },
      "answers": [
-      "demain matin"
+      "demain matin",
+      "je vous rappelle demain matin",
+      "elle les rappelle demain matin",
+      "Léa les rappelle demain matin",
+      "Léa rappelle ses parents demain matin",
+      "elle rappelle ses parents demain matin",
+      "le lendemain matin",
+      "elle les rappellera demain matin",
+      "Léa rappellera ses parents demain matin"
      ],
      "grammar": {
       "stem": "Léa rappelle ses parents. → Léa ___ rappelle.",
@@ -7365,7 +7571,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Vous pouvez ___ une minute, s’il vous plaît ? (p…)",
+      "stem": "Vous pouvez ___ une minute, s’il vous plaît ? (pat…)",
       "answers": [
        "patienter"
       ]
@@ -7390,7 +7596,7 @@
    "id": "lost_item",
    "position": 17,
    "title": {
-    "zh-CN": "说丢了东西",
+    "zh-CN": "说明自己丢了什么",
     "en": "Report something lost",
     "fr": "Signaler un objet perdu",
     "es": "Decir que has perdido algo",
@@ -7409,7 +7615,7 @@
    },
    "canDo": "Explain a simple problem: say what was lost or forgotten, where and when.",
    "focus": {
-    "fr": "passé composé of irregular verbs with avoir (perdu, oublié, laissé, pris); possessives",
+    "fr": "passé composé of regular and irregular verbs with avoir (perdu, oublié, laissé, pris); possessives",
     "en": "past simple of irregular verbs (lost, left, forgot); possessives",
     "es": "pretérito indefinido (perdí, dejé, olvidé); possessives mi, tu, su",
     "de": "Perfekt with haben (verloren, vergessen, liegen lassen); possessives"
@@ -7747,11 +7953,11 @@
      ]
     },
     "caution": {
-     "zh-CN": "注意 prendre 的过去分词是 pris：写 j’ai pris mon sac。表示多件物品时用 mes：写 j’ai perdu mes clés。",
-     "en": "Remember that the past participle of prendre is pris: write j’ai pris mon sac. For more than one item, use mes: j’ai perdu mes clés.",
-     "fr": "Attention, le participe passé de prendre est pris : on écrit j’ai pris mon sac. Pour plusieurs objets, utilisez mes : j’ai perdu mes clés.",
-     "es": "Recuerda que el participio pasado de prendre es pris: se escribe j’ai pris mon sac. Para varios objetos, usa mes: j’ai perdu mes clés.",
-     "de": "Das Partizip Perfekt von prendre lautet pris: Schreibe j’ai pris mon sac. Bei mehreren Gegenständen verwendest du mes: j’ai perdu mes clés."
+     "zh-CN": "prendre 的过去分词是 pris，例如 j’ai pris mon sac。名词用复数时，表示“我的”要用 mes，例如 j’ai perdu mes clés。在以元音或哑音 h 开头的阴性单数名词前，要用 mon，例如 mon adresse。",
+     "en": "Remember that the past participle of prendre is pris: write j’ai pris mon sac. For more than one item, use mes: j’ai perdu mes clés. Before a feminine singular noun beginning with a vowel or a silent h, use mon, as in mon adresse.",
+     "fr": "Attention, le participe passé de prendre est pris : on écrit j’ai pris mon sac. Pour plusieurs objets, utilisez mes : j’ai perdu mes clés. Devant un nom féminin singulier qui commence par une voyelle ou un h muet, utilisez mon : mon adresse.",
+     "es": "Recuerda que el participio pasado de prendre es pris: se escribe j’ai pris mon sac. Para varios objetos, usa mes: j’ai perdu mes clés. Ante un sustantivo femenino singular que empieza por vocal o h muda, usa mon, como en mon adresse.",
+     "de": "Das Partizip Perfekt von prendre lautet pris: Schreibe j’ai pris mon sac. Bei mehreren Gegenständen verwendest du mes: j’ai perdu mes clés. Vor einem weiblichen Nomen im Singular, das mit einem Vokal oder einem stummen h beginnt, steht mon, etwa in mon adresse."
     },
     "examples": [
      {
@@ -7795,7 +8001,16 @@
       "portefeuille",
       "mon portefeuille",
       "son portefeuille",
-      "un portefeuille"
+      "un portefeuille",
+      "le portefeuille",
+      "j’ai perdu mon portefeuille",
+      "elle a perdu son portefeuille",
+      "il a perdu son portefeuille",
+      "la personne a perdu son portefeuille",
+      "elle a perdu un portefeuille",
+      "il a perdu un portefeuille",
+      "j’ai perdu mon portefeuille hier soir dans le métro",
+      "j’ai perdu mon portefeuille hier soir"
      ],
      "grammar": {
       "stem": "J’ai ___ mon sac dans le bus. (perdre)",
@@ -7836,7 +8051,15 @@
      "answers": [
       "au café",
       "café",
-      "le café"
+      "le café",
+      "au café ce matin",
+      "j’ai oublié ma veste au café",
+      "j’ai oublié ma veste au café ce matin",
+      "elle a oublié sa veste au café",
+      "il a oublié sa veste au café",
+      "la personne a oublié sa veste au café",
+      "elle l’a oubliée au café",
+      "il l’a oubliée au café"
      ],
      "grammar": {
       "stem": "J’ai ___ mon téléphone, mais j’ai oublié mon sac. (prendre)",
@@ -8301,7 +8524,16 @@
      },
      "answers": [
       "la salade",
-      "salade"
+      "salade",
+      "de la salade",
+      "ajoutez la salade",
+      "enfin ajoutez la salade",
+      "j’ajoute la salade",
+      "on ajoute la salade",
+      "vous ajoutez la salade",
+      "nous ajoutons la salade",
+      "j’ajoute la salade en dernier",
+      "on ajoute la salade en dernier"
      ],
      "grammar": {
       "stem": "D’abord, ___ le fromage sur le pain. (mettre, impératif avec vous)",
@@ -8343,7 +8575,15 @@
       "le bouton noir",
       "bouton noir",
       "le noir",
-      "noir"
+      "noir",
+      "sur le bouton noir",
+      "sur le noir",
+      "j’appuie sur le bouton noir",
+      "on appuie sur le bouton noir",
+      "vous appuyez sur le bouton noir",
+      "il faut appuyer sur le bouton noir",
+      "appuyez sur le bouton noir",
+      "puis appuyez sur le bouton noir"
      ],
      "grammar": {
       "stem": "Puis, ___ sur le bouton noir. (appuyer, impératif avec vous)",
@@ -8741,10 +8981,22 @@
       "à 16 h",
       "16 heures",
       "à 16 heures",
-      "16h",
       "16:00",
-      "à 16h",
-      "à 16:00"
+      "à 16:00",
+      "la bibliothèque ferme à seize heures",
+      "elle ferme à seize heures",
+      "la bibliothèque ferme à seize heures aujourd’hui",
+      "la bibliothèque ferme à 16 h",
+      "elle ferme à 16 h",
+      "elle ferme à 16 heures",
+      "la bibliothèque ferme à 16 heures",
+      "quatre heures de l’après-midi",
+      "à quatre heures de l’après-midi",
+      "4 heures de l’après-midi",
+      "à 4 heures de l’après-midi",
+      "elle ferme à seize heures aujourd’hui",
+      "elle ferme à 16:00",
+      "la bibliothèque ferme à 16:00"
      ],
      "grammar": {
       "stem": "Interdit ___ fumer dans la bibliothèque.",
@@ -8785,7 +9037,15 @@
      },
      "answers": [
       "lundi",
-      "le lundi"
+      "le lundi",
+      "tous les lundis",
+      "chaque lundi",
+      "les lundis",
+      "fermeture le lundi",
+      "elle est fermée le lundi",
+      "la piscine est fermée le lundi",
+      "la piscine ferme le lundi",
+      "elle ferme le lundi"
      ],
      "grammar": {
       "stem": "Il faut ___ à gauche. (entrez / entrer)",
@@ -8794,7 +9054,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Pour sortir de la piscine, il faut prendre la ___ de droite.",
+      "stem": "Pour sortir de la piscine, il faut prendre la ___ de droite. (s…)",
       "answers": [
        "sortie"
       ]
@@ -9189,11 +9449,11 @@
      ]
     },
     "caution": {
-     "zh-CN": "注意 prendre 的过去分词是 pris：写 j’ai pris mon sac。表示多件物品时用 mes：写 j’ai perdu mes clés。",
-     "en": "Remember that the past participle of prendre is pris: write j’ai pris mon sac. For more than one item, use mes: j’ai perdu mes clés.",
-     "fr": "Attention, le participe passé de prendre est pris : on écrit j’ai pris mon sac. Pour plusieurs objets, utilisez mes : j’ai perdu mes clés.",
-     "es": "Recuerda que el participio pasado de prendre es pris: se escribe j’ai pris mon sac. Para varios objetos, usa mes: j’ai perdu mes clés.",
-     "de": "Das Partizip Perfekt von prendre lautet pris: Schreibe j’ai pris mon sac. Bei mehreren Gegenständen verwendest du mes: j’ai perdu mes clés."
+     "zh-CN": "prendre 的过去分词是 pris，例如 j’ai pris mon sac。名词用复数时，表示“我的”要用 mes，例如 j’ai perdu mes clés。在以元音或哑音 h 开头的阴性单数名词前，要用 mon，例如 mon adresse。",
+     "en": "Remember that the past participle of prendre is pris: write j’ai pris mon sac. For more than one item, use mes: j’ai perdu mes clés. Before a feminine singular noun beginning with a vowel or a silent h, use mon, as in mon adresse.",
+     "fr": "Attention, le participe passé de prendre est pris : on écrit j’ai pris mon sac. Pour plusieurs objets, utilisez mes : j’ai perdu mes clés. Devant un nom féminin singulier qui commence par une voyelle ou un h muet, utilisez mon : mon adresse.",
+     "es": "Recuerda que el participio pasado de prendre es pris: se escribe j’ai pris mon sac. Para varios objetos, usa mes: j’ai perdu mes clés. Ante un sustantivo femenino singular que empieza por vocal o h muda, usa mon, como en mon adresse.",
+     "de": "Das Partizip Perfekt von prendre lautet pris: Schreibe j’ai pris mon sac. Bei mehreren Gegenständen verwendest du mes: j’ai perdu mes clés. Vor einem weiblichen Nomen im Singular, das mit einem Vokal oder einem stummen h beginnt, steht mon, etwa in mon adresse."
     },
     "examples": [
      {
@@ -9236,7 +9496,16 @@
      "answers": [
       "près de la sortie",
       "la sortie",
-      "sortie"
+      "sortie",
+      "à la sortie",
+      "à côté de la sortie",
+      "près de la sortie de la bibliothèque",
+      "on a retrouvé le parapluie près de la sortie",
+      "on l’a retrouvé près de la sortie",
+      "ils l’ont retrouvé près de la sortie",
+      "nous avons retrouvé votre parapluie près de la sortie",
+      "nous avons retrouvé le parapluie près de la sortie",
+      "le parapluie a été retrouvé près de la sortie"
      ],
      "grammar": {
       "stem": "J’ai ___ mon portefeuille dans le bus. (perdre)",
@@ -9278,7 +9547,16 @@
       "l’entrée de droite",
       "entrée de droite",
       "de droite",
-      "à droite"
+      "à droite",
+      "celle de droite",
+      "celle à droite",
+      "l’entrée à droite",
+      "entrée à droite",
+      "prendre l’entrée de droite",
+      "prenez l’entrée de droite",
+      "il faut prendre l’entrée de droite",
+      "après 18 heures prenez l’entrée de droite",
+      "celle qui est à droite"
      ],
      "grammar": {
       "stem": "Nous avons ___ nos clés à l’hôtel. (oublier)",
@@ -9753,7 +10031,11 @@
      "answers": [
       "au château",
       "le château",
-      "château"
+      "château",
+      "elles sont allées au château",
+      "d’abord elles sont allées au château",
+      "elles sont d’abord allées au château",
+      "Léa et sa sœur sont allées au château"
      ],
      "grammar": {
       "stem": "D’abord, Léa est ___ au musée. (aller)",
@@ -9793,7 +10075,20 @@
      },
      "answers": [
       "en bus",
-      "bus"
+      "bus",
+      "le bus",
+      "en autobus",
+      "nous sommes rentrés en bus",
+      "enfin nous sommes rentrés en bus",
+      "ils sont rentrés en bus",
+      "elles sont rentrées en bus",
+      "les deux personnes sont rentrées en bus",
+      "elles sont rentrées à la maison en bus",
+      "ils sont rentrés à la maison en bus",
+      "ils ont pris le bus",
+      "elles ont pris le bus",
+      "nous sommes rentrés à la maison en bus",
+      "nous avons pris le bus"
      ],
      "grammar": {
       "stem": "Mon frère et moi, nous sommes ___ en train. (partir)",
@@ -10207,7 +10502,17 @@
      "answers": [
       "dans le jardin",
       "le jardin",
-      "jardin"
+      "jardin",
+      "dans le jardin avec mon frère",
+      "dans le jardin avec son frère",
+      "je jouais au ballon dans le jardin",
+      "il jouait au ballon dans le jardin",
+      "elle jouait au ballon dans le jardin",
+      "après l’école je jouais au ballon dans le jardin avec mon frère",
+      "je jouais au ballon dans le jardin avec mon frère",
+      "il jouait dans le jardin",
+      "je jouais dans le jardin",
+      "elle jouait dans le jardin"
      ],
      "grammar": {
       "stem": "Quand j’___ petit, j’habitais près de la mer. (être à l’imparfait)",
@@ -10216,7 +10521,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Après l’école, je jouais au ___ avec ma sœur. (b…)",
+      "stem": "Après l’école, je jouais au ___ avec ma sœur. (b…, objet rond)",
       "answers": [
        "ballon"
       ]
@@ -10247,7 +10552,18 @@
      },
      "answers": [
       "à pied",
-      "toujours à pied"
+      "toujours à pied",
+      "à pied avec ma sœur",
+      "à pied avec sa sœur",
+      "elle allait à l’école à pied",
+      "elle allait toujours à l’école à pied",
+      "elle y allait à pied",
+      "j’allais à l’école à pied",
+      "j’allais toujours à l’école à pied",
+      "j’allais toujours à l’école à pied avec ma sœur",
+      "en marchant",
+      "elle allait à pied à l’école",
+      "je me rendais à l’école à pied"
      ],
      "grammar": {
       "stem": "Quand j’étais petite, je ___ souvent dans le parc. (jouer à l’imparfait)",
@@ -10256,7 +10572,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "À huit ans, j’avais un ___ bleu. (v…)",
+      "stem": "À huit ans, j’avais un ___ bleu. (v…, deux roues)",
       "answers": [
        "vélo"
       ]
@@ -10282,10 +10598,10 @@
    "position": 23,
    "title": {
     "zh-CN": "讲人生大事",
-    "en": "Tell key events in your life",
+    "en": "Talk about key events in your life",
     "fr": "Raconter les étapes de sa vie",
     "es": "Contar las etapas de tu vida",
-    "de": "Lebensstationen erzählen"
+    "de": "Von wichtigen Stationen im Leben erzählen"
    },
    "isReview": false,
    "unit": {
@@ -10632,12 +10948,15 @@
      },
      "answers": [
       "2019",
-      "En 2019",
       "en 2019",
       "deux mille dix-neuf",
       "en deux mille dix-neuf",
       "deux-mille-dix-neuf",
-      "en deux-mille-dix-neuf"
+      "en deux-mille-dix-neuf",
+      "il a obtenu son diplôme en 2019",
+      "il a obtenu son diplôme de droit en 2019",
+      "j’ai obtenu mon diplôme de droit en 2019",
+      "en 2019 j’ai obtenu mon diplôme de droit"
      ],
      "grammar": {
       "stem": "Je suis née ___ 1997 à Lyon.",
@@ -10680,7 +10999,17 @@
       "quatre ans",
       "il y a quatre ans",
       "4 ans",
-      "il y a 4 ans"
+      "il y a 4 ans",
+      "j’ai déménagé à Lille il y a quatre ans",
+      "elle a déménagé à Lille il y a quatre ans",
+      "il a déménagé à Lille il y a quatre ans",
+      "elle a déménagé il y a quatre ans",
+      "il a déménagé il y a quatre ans",
+      "ça fait quatre ans",
+      "ça fait 4 ans",
+      "il a déménagé à Lille il y a 4 ans",
+      "elle a déménagé à Lille il y a 4 ans",
+      "j’ai déménagé à Lille il y a 4 ans"
      ],
      "grammar": {
       "stem": "J’ai commencé à travailler dans cet hôtel il y ___ trois ans.",
@@ -10755,7 +11084,7 @@
        "en": "I’ve taken before",
        "fr": "J’ai déjà pris",
        "es": "ya he tomado",
-       "de": "ich bin schon gefahren mit"
+       "de": "ich bin schon mit … gefahren"
       }
      },
      {
@@ -10785,7 +11114,7 @@
        "en": "I’ve never taken",
        "fr": "je n’ai jamais pris",
        "es": "nunca he tomado",
-       "de": "ich bin noch nie geflogen mit"
+       "de": "ich bin noch nie mit … geflogen"
       }
      },
      {
@@ -11037,7 +11366,13 @@
      },
      "answers": [
       "bateau",
-      "le bateau"
+      "le bateau",
+      "un bateau",
+      "je n’ai jamais pris le bateau",
+      "elle n’a jamais pris le bateau",
+      "il n’a jamais pris le bateau",
+      "la personne n’a jamais pris le bateau",
+      "en bateau"
      ],
      "grammar": {
       "stem": "Je n’ai ___ voyagé en avion. (déjà / jamais)",
@@ -11078,7 +11413,16 @@
      "answers": [
       "pain",
       "ce pain",
-      "le pain"
+      "le pain",
+      "du pain",
+      "j’ai déjà goûté ce pain",
+      "elle a déjà goûté ce pain",
+      "il a déjà goûté ce pain",
+      "elle a déjà goûté le pain",
+      "il a déjà goûté le pain",
+      "j’ai déjà gouté ce pain",
+      "elle a déjà gouté ce pain",
+      "il a déjà gouté ce pain"
      ],
      "grammar": {
       "stem": "Tu as ___ goûté ce fromage ? (au moins une fois avant aujourd’hui, en d…)",
@@ -11089,7 +11433,8 @@
      "vocabulary": {
       "stem": "Avant d’acheter ce fromage, je voudrais le ___. (g…)",
       "answers": [
-       "goûter"
+       "goûter",
+       "gouter"
       ]
      },
      "writing": {
@@ -11516,7 +11861,10 @@
       "deux mille dix-neuf",
       "en deux mille dix-neuf",
       "deux-mille-dix-neuf",
-      "en deux-mille-dix-neuf"
+      "en deux-mille-dix-neuf",
+      "elle a déménagé à Lyon en 2019",
+      "elle a déménagé en 2019",
+      "j’ai déménagé à Lyon en 2019"
      ],
      "grammar": {
       "stem": "Quand j’___ petite, je jouais souvent dans le jardin. (être, imparfait)",
@@ -11562,13 +11910,19 @@
       "18 h",
       "à 18 h",
       "18 h 00",
-      "18:00",
-      "18h",
-      "18h00",
-      "à 18h",
       "à 18h00",
-      "à 18 h 00",
-      "à 18:00"
+      "nous sommes rentrés à dix-huit heures",
+      "ils sont rentrés à dix-huit heures",
+      "nous sommes rentrés à 18 heures",
+      "ils sont rentrés à 18 heures",
+      "nous sommes rentrés à 18 h",
+      "ils sont rentrés à 18 h",
+      "six heures du soir",
+      "à six heures du soir",
+      "6 heures du soir",
+      "à 6 heures du soir",
+      "nous sommes rentrés à 18:00",
+      "ils sont rentrés à 18:00"
      ],
      "grammar": {
       "stem": "Quand j’étais petit, je ___ souvent dans le lac. (nager, imparfait)",
@@ -12055,7 +12409,15 @@
      },
      "answers": [
       "Paris",
-      "à Paris"
+      "à Paris",
+      "dans une entreprise à Paris",
+      "elle fera son stage à Paris",
+      "il fera son stage à Paris",
+      "elle fera un stage à Paris",
+      "il fera un stage à Paris",
+      "je ferai un stage à Paris",
+      "je ferai un stage dans une entreprise à Paris",
+      "ensuite je ferai un stage dans une entreprise à Paris"
      ],
      "grammar": {
       "stem": "Dans trois semaines, nous ___ notre formation. (finir, futur simple)",
@@ -12096,7 +12458,11 @@
      "answers": [
       "jardin",
       "le jardin",
-      "dans le jardin"
+      "dans le jardin",
+      "la fête aura lieu dans le jardin",
+      "elle aura lieu dans le jardin",
+      "la fête sera dans le jardin",
+      "nous organiserons une fête dans le jardin"
      ],
      "grammar": {
       "stem": "Dans deux semaines, vous ___ à la fête. (aller, futur simple)",
@@ -12105,7 +12471,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Samedi, nous organiserons une ___ avec nos amis. (f…)",
+      "stem": "Samedi, nous organiserons une ___ avec nos amis. (f…, pour célébrer un anniversaire)",
       "answers": [
        "fête"
       ]
@@ -12460,9 +12826,17 @@
      },
      "answers": [
       "Parce qu’elle est calme",
-      "Elle est calme",
       "elle est calme",
-      "calme"
+      "calme",
+      "parce que la bibliothèque est calme",
+      "la bibliothèque est calme",
+      "parce que cette bibliothèque est calme",
+      "cette bibliothèque est calme",
+      "parce que c’est calme",
+      "c’est calme",
+      "parce que le café est trop bruyant",
+      "le café est trop bruyant",
+      "parce que c’est une bibliothèque calme"
      ],
      "grammar": {
       "stem": "Je pense ___ cette bibliothèque est plus calme.",
@@ -12502,7 +12876,15 @@
      },
      "answers": [
       "bus",
-      "le bus"
+      "le bus",
+      "l’autobus",
+      "autobus",
+      "je préfère le bus",
+      "elle préfère le bus",
+      "la deuxième personne préfère le bus",
+      "je préfère le bus parce que le billet est moins cher",
+      "il préfère le bus",
+      "la seconde personne préfère le bus"
      ],
      "grammar": {
       "stem": "Je ne ___ pas d’accord avec toi.",
@@ -12537,7 +12919,7 @@
    "position": 28,
    "title": {
     "zh-CN": "道谢和道歉",
-    "en": "Thank and apologise",
+    "en": "Say thank you and apologize",
     "fr": "Remercier et s’excuser",
     "es": "Dar las gracias y pedir perdón",
     "de": "Sich bedanken und entschuldigen"
@@ -12833,7 +13215,16 @@
       "veste bleue",
       "une veste bleue",
       "cette veste bleue",
-      "la veste bleue"
+      "la veste bleue",
+      "la veste",
+      "cette veste",
+      "elle a reçu une veste bleue",
+      "elle a reçu une veste",
+      "la personne a reçu une veste bleue",
+      "j’ai reçu une veste bleue",
+      "il a reçu une veste bleue",
+      "j’ai reçu une veste",
+      "il a reçu une veste"
      ],
      "grammar": {
       "stem": "Merci ___ m’attendre à la gare.",
@@ -12879,7 +13270,18 @@
       "clefs",
       "mes clefs",
       "ses clefs",
-      "les clefs"
+      "les clefs",
+      "elle a oublié ses clés",
+      "elle a oublié ses clés à la maison",
+      "j’ai oublié mes clés",
+      "j’ai oublié mes clés à la maison",
+      "la femme a oublié ses clés",
+      "elle a oublié ses clefs",
+      "elle a oublié ses clefs à la maison",
+      "j’ai oublié mes clefs à la maison",
+      "j’ai oublié mes clefs",
+      "la femme a oublié ses clés à la maison",
+      "la femme a oublié ses clefs à la maison"
      ],
      "grammar": {
       "stem": "Je suis désolée ___ vous déranger.",
@@ -12888,7 +13290,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "— Désolé de te déranger. — Ce n’est pas ___ !",
+      "stem": "— Désolé de te déranger. — Ce n’est pas ___ ! (gr…)",
       "answers": [
        "grave"
       ]
@@ -13237,7 +13639,11 @@
      },
      "answers": [
       "Lyon",
-      "à Lyon"
+      "à Lyon",
+      "j’ai commencé un stage à Lyon",
+      "elle a commencé un stage à Lyon",
+      "il a commencé un stage à Lyon",
+      "la personne a commencé un stage à Lyon"
      ],
      "grammar": {
       "stem": "___ Julie, je t’écris pour te donner de mes nouvelles. (Cher / Chère)",
@@ -13276,7 +13682,15 @@
       "de": "Welchen Tag schlägt die Person für den Spaziergang vor?"
      },
      "answers": [
-      "samedi"
+      "samedi",
+      "pour samedi",
+      "ce samedi",
+      "elle propose samedi",
+      "il propose samedi",
+      "elle propose une promenade samedi",
+      "il propose une promenade samedi",
+      "elle propose une promenade au bord du lac samedi",
+      "une promenade au bord du lac samedi"
      ],
      "grammar": {
       "stem": "Cher Hugo, je t’écris pour te ___ une promenade. (proposer / propose)",
@@ -13787,7 +14201,13 @@
      "answers": [
       "au parc",
       "le parc",
-      "parc"
+      "parc",
+      "dans le parc",
+      "la fête aura lieu au parc",
+      "elle aura lieu au parc",
+      "la fête sera au parc",
+      "la fête aura lieu dans le parc",
+      "j’organiserai une fête au parc"
      ],
      "grammar": {
       "stem": "Dans deux mois, je ___ ma formation. (finir, futur simple)",
@@ -13827,7 +14247,13 @@
      },
      "answers": [
       "un examen",
-      "examen"
+      "examen",
+      "son examen",
+      "l’examen",
+      "je prépare un examen",
+      "elle prépare un examen",
+      "Julie prépare un examen",
+      "pour un examen"
      ],
      "grammar": {
       "stem": "Demain, nous ___ une fête pour Julie. (organiser, futur simple)",
@@ -13836,7 +14262,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Je t’ai envoyé un e-mail et j’attends ta ___. (r…)",
+      "stem": "Je t’ai envoyé un e-mail et j’attends ta ___. (rép…)",
       "answers": [
        "réponse"
       ]

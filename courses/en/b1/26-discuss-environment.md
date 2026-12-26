@@ -31,7 +31,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 ## Grammar / 语法
 
-Use It is important to to say that an action matters and We need to to say that an action is necessary. We must and We have to both express a strong need to do something. We often use must to stress what we believe is necessary and have to when a rule or situation makes something necessary.
+“It is important to” shows that an action matters. “We need to” shows that an action is necessary. We must and We have to both express a strong need to do something. We often use must to stress what we believe is necessary and have to when a rule or situation makes something necessary.
 
 用 It is important to 说明某件事很重要，用 We need to 说明我们有必要做某件事。We must 和 We have to 都表示我们必须做某件事。强调自己认为必须做的事时，常用 must；说明规定或实际情况要求我们做什么时，常用 have to。
 
@@ -76,7 +76,7 @@ Mia: I agree. Let’s start this Saturday.
 Anna: I agree. The city could add a bus stop near the school. Then more students could come by bus.
 
 - What does Anna suggest the city add near the school? / 安娜建议市政府在学校附近增设什么？
-  <details><summary>Answer / 答案</summary>a bus stop / bus stop</details>
+  <details><summary>Answer / 答案</summary>a bus stop / bus stop / a new bus stop</details>
 - Fill the gap / 填空: It is important ___ protect the environment. (to / for)
   <details><summary>Answer / 答案</summary>to</details>
 - Find the missing word / 补上缺的词: We need to reduce air ___ near the school. (l, o, t, p, n, i, u, l, o)

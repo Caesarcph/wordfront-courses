@@ -79,5 +79,5 @@ Use dice que followed by the present tense to report what someone says about a c
   <details><summary>Answer / 答案</summary>si</details>
 - Find the missing word / 补上缺的词: No oí bien la hora. ¿Puedes ___ la hora, por favor? (repetir o pagar)
   <details><summary>Answer / 答案</summary>repetir</details>
-- Say it, then write it / 先说再写: Pass on Pablo’s message now: he’s already at the station and asks if you can go. / 转述巴勃罗现在说的话：他已经在车站了，问你能不能去。
+- Say it, then write it / 先说再写: Pass Pablo’s message on to a friend. Pablo is already at the station and asks if your friend can go. / 请把巴勃罗的消息转告朋友。巴勃罗已经到车站了，想知道这位朋友能不能过去。
   <details><summary>Answer / 答案</summary>Pablo dice que ya está en la estación y pregunta si puedes ir. / Pablo dice que ya está en la estación. Pregunta si puedes ir.</details>

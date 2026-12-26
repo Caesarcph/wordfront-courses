@@ -63,7 +63,7 @@ Use vouloir to ask if someone wants to do something, pouvoir to say whether some
 — Désolée, je ne peux pas venir vendredi. Je dois travailler. Mais je peux venir samedi !
 
 - What day can the invited person come? / 受邀的人哪天能来？
-  <details><summary>Answer / 答案</summary>samedi / Samedi</details>
+  <details><summary>Answer / 答案</summary>samedi / elle peut venir samedi / je peux venir samedi</details>
 - Fill the gap / 填空: Je ne ___ pas venir ce soir. (pouvoir)
   <details><summary>Answer / 答案</summary>peux</details>
 - Find the missing word / 补上缺的词: Merci pour ton ___ à dîner ! (inviter → nom)

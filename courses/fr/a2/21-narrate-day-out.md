@@ -76,7 +76,7 @@ Use d’abord (first), ensuite (next) and enfin (finally) to tell a story in ord
 > Samedi, mon frère et moi, nous sommes partis en train. D’abord, nous sommes allés à la plage. Ensuite, nous avons visité un musée. Enfin, nous sommes rentrés en bus.
 
 - How did the speaker and their brother get home? / 说话者和他的兄弟是乘什么交通工具回家的？
-  <details><summary>Answer / 答案</summary>en bus / bus</details>
+  <details><summary>Answer / 答案</summary>en bus / bus / le bus</details>
 - Fill the gap / 填空: Mon frère et moi, nous sommes ___ en train. (partir)
   <details><summary>Answer / 答案</summary>partis</details>
 - Find the missing word / 补上缺的词: Nous sommes ___ à la gare à neuf heures. (arriver)

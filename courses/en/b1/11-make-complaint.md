@@ -62,8 +62,8 @@ Use an object pronoun for someone or something you’ve already mentioned: it fo
 > I bought this lamp here on Saturday. I can’t turn it on. I have the receipt, and I’d like a refund, please.
 
 - When did the customer buy the lamp? / 这位顾客是什么时候买的灯？
-  <details><summary>Answer / 答案</summary>Saturday / on Saturday</details>
-- Fill the gap / 填空: This lamp is faulty. I can’t ___. (turn on / it)
+  <details><summary>Answer / 答案</summary>Saturday / on Saturday / I bought this lamp here on Saturday</details>
+- Fill the gap / 填空: This lamp is faulty. I can’t ___. (use “turn on” with “it”)
   <details><summary>Answer / 答案</summary>turn it on</details>
 - Find the missing word / 补上缺的词: Could I have a ___, please? (f, d, r, u, e, n)
   <details><summary>Answer / 答案</summary>refund</details>
@@ -75,8 +75,8 @@ Use an object pronoun for someone or something you’ve already mentioned: it fo
 > I’d like to make a complaint about my hotel room. The chairs are very uncomfortable. I asked the woman at the front desk to replace them. She said she would call me back this afternoon.
 
 - What did the guest ask the hotel to replace? / 客人请酒店更换什么？
-  <details><summary>Answer / 答案</summary>chairs / the chairs</details>
-- Fill the gap / 填空: The woman at the front desk left a message. Could you ___? (call back / her)
+  <details><summary>Answer / 答案</summary>chairs / the chairs / the uncomfortable chairs</details>
+- Fill the gap / 填空: The woman at the front desk left a message. Could you ___? (use “call back” with “her”)
   <details><summary>Answer / 答案</summary>call her back</details>
 - Find the missing word / 补上缺的词: I’d like to make a ___ about my room. (p, t, c, a, m, o, n, l, i)
   <details><summary>Answer / 答案</summary>complaint</details>

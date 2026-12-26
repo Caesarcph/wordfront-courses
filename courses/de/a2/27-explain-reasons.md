@@ -32,9 +32,9 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 ## Grammar / 语法
 
-Say Ich bin einverstanden to agree and Ich bin nicht einverstanden to disagree. Use weil to give a reason and Ich finde, dass … to express an opinion. In clauses introduced by weil or dass, put the conjugated verb at the end of its clause and a comma before the conjunction.
+Say Ich bin einverstanden to agree and Ich bin nicht einverstanden to disagree. Use weil to give a reason and Ich finde, dass … to express an opinion. In clauses introduced by weil or dass, put the conjugated verb at the end of its clause. When the subordinate clause follows the main clause, put a comma before the conjunction.
 
-用 Ich bin einverstanden 表示同意，用 Ich bin nicht einverstanden 表示不同意。用 weil 说明理由，用 Ich finde, dass … 表达看法。weil 和 dass 引导的从句中，变位动词放在该从句的末尾，连词前要加逗号。
+用 Ich bin einverstanden 表示同意，用 Ich bin nicht einverstanden 表示不同意。用 weil 说明理由，用 Ich finde, dass … 表达看法。weil 和 dass 引导的从句中，变位动词放在从句末尾。如果从句接在主句后面，要在连词前加逗号。
 
 **Pattern / 句型:** `Ich bin (nicht) einverstanden,` + `weil ich finde,` + `dass` + `subject / 主语` + `other words / 其他成分` + `conjugated verb / 变位动词`
 
@@ -61,7 +61,7 @@ Say Ich bin einverstanden to agree and Ich bin nicht einverstanden to disagree. 
 > Tom möchte sich mit uns im Café am Bahnhof treffen. Ich bin nicht einverstanden, weil es dort zu laut ist. Ich gehe lieber ins Café am Park.
 
 - Why doesn't the speaker want to meet at the café by the station? / 说话的人为什么不想在火车站旁边的咖啡馆见面？
-  <details><summary>Answer / 答案</summary>weil es dort zu laut ist / Weil es dort zu laut ist. / Es ist dort zu laut.</details>
+  <details><summary>Answer / 答案</summary>weil es dort zu laut ist / Es ist dort zu laut. / Dort ist es zu laut.</details>
 - Fill the gap / 填空: Ich gehe gern ins Café am Park, weil es dort ruhig ___. (sein)
   <details><summary>Answer / 答案</summary>ist</details>
 - Find the missing word / 补上缺的词: Ich finde deinen Plan gut. Ich bin ___. (einver…)

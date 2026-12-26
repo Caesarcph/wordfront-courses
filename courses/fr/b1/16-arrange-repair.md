@@ -37,7 +37,7 @@ Use faire followed by an infinitive to say that you arrange for someone else to 
 
 **Pattern / 句型:** `subject / 主语` + `faire` + `infinitive / 动词原形` + `object / 宾语`
 
-**Watch out / 注意:** Je répare le robinet means you repair the tap yourself. Je fais réparer le robinet means you get someone else to repair it. After je voudrais, both verbs are infinitives: je voudrais faire réparer.
+**Watch out / 注意:** Je répare le robinet means “I repair the tap myself.” Je fais réparer le robinet means “I get someone else to repair the tap.” After je voudrais, both verbs are infinitives: je voudrais faire réparer.
 
 Je répare le robinet 表示我自己修水龙头，Je fais réparer le robinet 表示我请人修。用 je voudrais 提出请求时，后面的两个动词都用原形：je voudrais faire réparer。
 

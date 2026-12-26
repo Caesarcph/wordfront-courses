@@ -25,7 +25,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **hope** | /hoʊp/ | to want something to happen and think it is possible | 希望 | I hope to study abroad next year.<br>I hope to study abroad next year.<br>我希望明年能出国留学。 |
 | **own** | /oʊn/ | belonging to you and not to someone else | 自己的 | I’d love to have my own apartment.<br>I’d love to have my own apartment.<br>我很想有一套自己的公寓。 |
 | **commute** | /kəˈmjut/ | to travel regularly between home and work | 通勤；上下班往返 | I used to commute by train, but now I work from home.<br>I used to commute by train, but now I work from home.<br>我以前坐火车上下班，但现在我在家工作。 |
-| **no longer** | /noʊ ˈlɔŋɡɚ/ | not now, although it was true before | 不再 | My sister no longer works at the hospital.<br>My sister no longer works at the hospital.<br>我姐姐不再在那家医院工作了。 |
+| **no longer** | /noʊ ˈlɔŋɡɚ/ | not now, although it was true before | 不再 | My sister no longer works at the hospital.<br>My sister no longer works at the hospital.<br>我姐姐已经不在那家医院工作了。 |
 | **say** | /seɪ/ | to use words to tell someone something | 说 | Ben said he was on the train.<br>Ben said he was on the train.<br>本说他在火车上。 |
 | **if** | /ɪf/ | a word used to report a question with a yes or no answer | 是否 | Mia asked if I was free on Saturday.<br>Mia asked if I was free on Saturday.<br>米娅问我星期六有没有空。 |
 | **a relief** (pl. reliefs) | /rɪˈlif/ | something that makes you stop feeling worried | 令人松一口气的事 | What a relief to hear that everyone is fine!<br>What a relief to hear that everyone is fine!<br>听说大家都没事，真让人松了一口气！ |
@@ -33,9 +33,9 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 ## Grammar / 语法
 
-Use said to report what someone said, with or without that. Use asked if to report a yes or no question. Change the pronouns to fit the people you’re talking about, and usually move the verb one step back: am or is becomes was, are becomes were, and can becomes could.
+Use said to report what someone said, with or without that. Use asked if to report a yes or no question. Change the pronouns to fit the people you’re talking about, and usually move the verb one step back: am, is and are become was or were to agree with the new subject, and can becomes could.
 
-转述别人说的话时，用 said，后面的 that 可以省略。转述能用“是”或“否”回答的问题时，用 asked if。根据说话人和听话人调整代词，通常还要把时态往过去移一步：am 或 is 变成 was，are 变成 were，can 变成 could。
+转述别人说的话时，用 said，后面的 that 可以省略。转述能用“是”或“否”回答的问题时，用 asked if。根据说话人和听话人调整代词，通常还要把时态往过去移一步：am、is、are 根据转述后的主语变成 was 或 were，can 变成 could。
 
 **Pattern / 句型:** `speaker / 说话的人` + `said (that) / asked if` + `subject / 主语` + `verb one tense back / 时态后移一步的动词`
 

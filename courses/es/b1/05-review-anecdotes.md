@@ -66,7 +66,7 @@ When telling a story about the past, use the past perfect for something that had
   <details><summary>Answer / 答案</summary>en su maleta / su maleta / en la maleta</details>
 - Fill the gap / 填空: Cuando llegué al andén, mis amigos ya ___ al tren. (subir, pluscuamperfecto)
   <details><summary>Answer / 答案</summary>habían subido</details>
-- Find the missing word / 补上缺的词: La médica es el personaje principal de la película. Es la ___. (protagonista o pasajera)
+- Find the missing word / 补上缺的词: ¿Qué nombre recibe el personaje principal de una película? Se llama ___. (protagonista o pasajera)
   <details><summary>Answer / 答案</summary>protagonista</details>
 - Say it, then write it / 先说再写: Say that when you got on the train, your sister had already read the letter and was worried. / 说你上火车时，你姐姐已经读过那封信了，她很担心。
   <details><summary>Answer / 答案</summary>Cuando subí al tren, mi hermana ya había leído la carta y estaba preocupada. / Mi hermana ya había leído la carta cuando subí al tren. Estaba preocupada.</details>
@@ -81,5 +81,5 @@ When telling a story about the past, use the past perfect for something that had
   <details><summary>Answer / 答案</summary>había comprado</details>
 - Find the missing word / 补上缺的词: El pasajero no encontraba su pasaporte y estaba muy ___. (preocupado o contento)
   <details><summary>Answer / 答案</summary>preocupado</details>
-- Say it, then write it / 先说再写: Say that you were walking through the station when you suddenly heard a shout. A passenger had lost his suitcase. / 说你当时正在车站走，突然听到一声喊叫。一位乘客丢了行李箱。
+- Say it, then write it / 先说再写: Say that you were walking through the station when you suddenly heard a shout. A passenger had lost his suitcase. / 说你正在车站里走着，突然听见一声喊叫。原来有位乘客弄丢了行李箱。
   <details><summary>Answer / 答案</summary>Caminaba por la estación cuando de repente oí un grito. Un pasajero había perdido su maleta. / Caminaba por la estación y de repente oí un grito. Un pasajero había perdido la maleta.</details>

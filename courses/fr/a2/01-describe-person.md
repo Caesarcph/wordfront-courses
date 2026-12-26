@@ -76,7 +76,7 @@ An adjective agrees in gender and number with the person or thing it describes: 
 > À la boulangerie, je travaille avec Paul et Lina. Paul est sérieux et Lina est généreuse. Lina a les cheveux courts.
 
 - Who is generous? / 谁很大方？
-  <details><summary>Answer / 答案</summary>Lina</details>
+  <details><summary>Answer / 答案</summary>Lina / c’est Lina / Lina est généreuse</details>
 - Fill the gap / 填空: Lina est très ___. (généreux)
   <details><summary>Answer / 答案</summary>généreuse</details>
 - Find the missing word / 补上缺的词: Paul a les ___ bruns. (pluriel de « cheveu »)

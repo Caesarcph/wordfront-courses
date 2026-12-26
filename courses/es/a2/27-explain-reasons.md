@@ -74,7 +74,7 @@ Use «Creo que» or «Me parece que» to introduce your opinion. Use «porque» 
 > —Me parece que el tren es mejor que el autobús. —Estoy de acuerdo. Me gusta viajar en tren porque es más cómodo.
 
 - Which means of transport does the second speaker find more comfortable? Answer in Spanish. / 第二个人觉得哪种交通工具更舒服？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>el tren / tren</details>
+  <details><summary>Answer / 答案</summary>el tren / tren / en tren</details>
 - Fill the gap / 填空: Me parece ___ el tren es mejor. (que o de)
   <details><summary>Answer / 答案</summary>que</details>
 - Find the missing word / 补上缺的词: En mi ___, el billete de tren es muy caro. (opinión o ruido)

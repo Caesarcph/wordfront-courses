@@ -62,7 +62,7 @@ Use the simple future to talk about plans and dans + a length of time to say how
 > Dans un mois, je finirai ma formation à Lyon. Ensuite, je ferai un stage dans une entreprise à Paris.
 
 - In which city will the speaker do an internship? / 说话者将在哪座城市实习？
-  <details><summary>Answer / 答案</summary>Paris / à Paris</details>
+  <details><summary>Answer / 答案</summary>Paris / à Paris / dans une entreprise à Paris</details>
 - Fill the gap / 填空: Dans trois semaines, nous ___ notre formation. (finir, futur simple)
   <details><summary>Answer / 答案</summary>finirons</details>
 - Find the missing word / 补上缺的词: Dans un mois, je passerai mon ___ de français. (e…)
@@ -78,7 +78,7 @@ Use the simple future to talk about plans and dans + a length of time to say how
   <details><summary>Answer / 答案</summary>jardin / le jardin / dans le jardin</details>
 - Fill the gap / 填空: Dans deux semaines, vous ___ à la fête. (aller, futur simple)
   <details><summary>Answer / 答案</summary>irez</details>
-- Find the missing word / 补上缺的词: Samedi, nous organiserons une ___ avec nos amis. (f…)
+- Find the missing word / 补上缺的词: Samedi, nous organiserons une ___ avec nos amis. (f…, pour célébrer un anniversaire)
   <details><summary>Answer / 答案</summary>fête</details>
 - Say it, then write it / 先说再写: Use the simple future to say that you and others will have a party at home in a week. / 用简单将来时说你们将在一周后在家里办一个聚会。
   <details><summary>Answer / 答案</summary>Dans une semaine, nous ferons une fête à la maison. / Nous organiserons une fête à la maison dans une semaine. / Dans une semaine, mes amis et moi, nous ferons une fête à la maison.</details>

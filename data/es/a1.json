@@ -11294,7 +11294,9 @@
       "mercado",
       "el mercado",
       "fue al mercado",
-      "fui al mercado"
+      "fui al mercado",
+      "por la tarde fui al mercado",
+      "por la tarde fue al mercado"
      ],
      "grammar": {
       "stem": "Ayer ___ arroz con pollo. (comí o comer)",
@@ -11337,7 +11339,11 @@
       "en casa de su hermano",
       "casa de mi hermano",
       "casa de su hermano",
-      "en la casa de su hermano"
+      "en la casa de su hermano",
+      "en la casa de mi hermano",
+      "comió en casa de su hermano",
+      "comí en casa de mi hermano",
+      "anoche comí en casa de mi hermano"
      ],
      "grammar": {
       "stem": "Ayer ___ al mercado con mi madre. (fui o ir)",
@@ -11730,7 +11736,9 @@
      "answers": [
       "descansar",
       "va a descansar",
-      "voy a descansar"
+      "voy a descansar",
+      "el domingo voy a descansar",
+      "el domingo va a descansar"
      ],
      "grammar": {
       "stem": "Mañana ___ a visitar a mi madre. (voy o fui)",
@@ -11771,7 +11779,9 @@
      "answers": [
       "en el parque",
       "parque",
-      "el parque"
+      "el parque",
+      "va a comer en el parque",
+      "Leo va a comer en el parque"
      ],
      "grammar": {
       "stem": "¿Tú ___ a ir a la playa mañana? (vas o va)",
@@ -12149,11 +12159,11 @@
      ]
     },
     "rule": {
-     "zh-CN": "表达看法用 creo que 加句子。形容词要和名词的性一致：以 -o 结尾的，阴性改为 -a；以 -e 或辅音结尾的不变。",
-     "en": "Give an opinion with creo que and a sentence. The adjective agrees with the noun: -o becomes -a in the feminine, while adjectives ending in -e or a consonant stay the same.",
-     "fr": "Donnez un avis avec creo que suivi d’une phrase. L’adjectif s’accorde avec le nom : -o devient -a au féminin ; les adjectifs en -e ou en consonne ne changent pas.",
-     "es": "Da tu opinión con creo que + frase. El adjetivo concuerda con el sustantivo: -o cambia a -a en femenino; los adjetivos en -e o en consonante no cambian.",
-     "de": "Eine Meinung äußerst du mit creo que und einem Satz. Das Adjektiv richtet sich nach dem Nomen: -o wird im Femininum zu -a, Adjektive auf -e oder Konsonant bleiben gleich."
+     "zh-CN": "表达看法用 creo que 加句子。形容词要和名词的性一致：以 -o 结尾的，阴性改为 -a；以 -e 结尾的不变，以辅音结尾的大多也不变。",
+     "en": "Give an opinion with creo que and a sentence. The adjective agrees with the noun: -o becomes -a in the feminine, while adjectives ending in -e, and most of those ending in a consonant, stay the same.",
+     "fr": "Donnez un avis avec creo que suivi d’une phrase. L’adjectif s’accorde avec le nom : -o devient -a au féminin ; les adjectifs en -e et la plupart de ceux qui finissent par une consonne ne changent pas.",
+     "es": "Da tu opinión con creo que + frase. El adjetivo concuerda con el sustantivo: -o cambia a -a en femenino; los adjetivos en -e y la mayoría de los que terminan en consonante no cambian.",
+     "de": "Eine Meinung äußerst du mit creo que und einem Satz. Das Adjektiv richtet sich nach dem Nomen: -o wird im Femininum zu -a, Adjektive auf -e und die meisten auf Konsonant bleiben gleich."
     },
     "caution": {
      "zh-CN": "形容词跟名词的性走，与说话人的性别无关：la película es aburrida。creo que 里的 que 不带重音符号。",
@@ -12204,7 +12214,9 @@
       "bonita",
       "muy bonita",
       "es muy bonita",
-      "es bonita"
+      "es bonita",
+      "creo que es muy bonita",
+      "cree que es muy bonita"
      ],
      "grammar": {
       "stem": "La clase es ___. (aburrido o aburrida)",
@@ -12243,7 +12255,9 @@
      },
      "answers": [
       "aburrida",
-      "es aburrida"
+      "es aburrida",
+      "la película es aburrida",
+      "cree que es aburrida"
      ],
      "grammar": {
       "stem": "Creo ___ el parque es bonito. (que o qué)",
@@ -12604,7 +12618,12 @@
      "answers": [
       "México",
       "en México",
-      "Mexico"
+      "Mexico",
+      "está en México",
+      "estoy en México",
+      "está de viaje en México",
+      "estoy de viaje en México",
+      "en Mexico"
      ],
      "grammar": {
       "stem": "Hoy ___ sol en la playa. (hace o es)",
@@ -12645,7 +12664,10 @@
      "answers": [
       "en el hotel",
       "hotel",
-      "el hotel"
+      "el hotel",
+      "va a descansar en el hotel",
+      "voy a descansar en el hotel",
+      "Hugo va a descansar en el hotel"
      ],
      "grammar": {
       "stem": "En Chile no ___ calor hoy. (hace o está)",
@@ -13047,7 +13069,9 @@
       "pollo con arroz",
       "pollo",
       "arroz con pollo",
-      "comió pollo con arroz"
+      "comió pollo con arroz",
+      "comí pollo con arroz",
+      "comió pollo"
      ],
      "grammar": {
       "stem": "Ayer ___ a la playa. (fui o voy)",
@@ -13088,7 +13112,12 @@
      "answers": [
       "una postal",
       "postal",
-      "la postal"
+      "la postal",
+      "compró una postal",
+      "compré una postal",
+      "una postal en el hotel",
+      "compró una postal en el hotel",
+      "ayer compré una postal en el hotel"
      ],
      "grammar": {
       "stem": "Ayer ___ en un parque muy bonito. (comí o como)",

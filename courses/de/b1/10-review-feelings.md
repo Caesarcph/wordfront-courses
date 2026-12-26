@@ -61,8 +61,8 @@ Use sagen, dass … to report what someone said. Use fragen, ob … to report a 
 
 > Ben sagt, dass er samstags nicht mehr arbeiten muss. Wie toll! Er hofft, dass er bald wieder mit uns wandern kann. Er fragt, ob wir am Samstag zum See fahren.
 
-- Ben asks if we’re going somewhere on Saturday. Where? Answer in German. / 本问我们星期六是否要去哪儿？请用德语写出目的地。
-  <details><summary>Answer / 答案</summary>zum See / Zum See / See</details>
+- Ben asks if we’re going somewhere on Saturday. Where? Answer in German. / 本问我们星期六去不去某个地方。他指的是哪儿？请用德语写出目的地。
+  <details><summary>Answer / 答案</summary>zum See / See / dem See</details>
 - Fill the gap / 填空: Ben fragt, ___ wir am Samstag zum See fahren. (dass / ob)
   <details><summary>Answer / 答案</summary>ob</details>
 - Find the missing word / 补上缺的词: Ben hat jetzt jeden Samstag frei. Er muss samstags ___ arbeiten. (nicht m…)
@@ -75,7 +75,7 @@ Use sagen, dass … to report what someone said. Use fragen, ob … to report a 
 > Früher wollte Nora ein Auto kaufen. Inzwischen spart sie für eine Reise nach Japan. Sie sagt, dass sie nächstes Jahr nach Japan fliegen möchte. Was für eine Überraschung! Ich hoffe, dass ich mitkommen kann.
 
 - What is Nora saving up for now? Answer in German. / 诺拉现在为了什么存钱？请用德语回答。
-  <details><summary>Answer / 答案</summary>für eine Reise nach Japan / Für eine Reise nach Japan / eine Reise nach Japan</details>
+  <details><summary>Answer / 答案</summary>für eine Reise nach Japan / eine Reise nach Japan / Reise nach Japan</details>
 - Fill the gap / 填空: Nora sagt, ___ sie nächstes Jahr nach Japan fliegen möchte. (dass / ob)
   <details><summary>Answer / 答案</summary>dass</details>
 - Find the missing word / 补上缺的词: Nora möchte nächstes Jahr nach Japan fliegen. Sie ___ für die Reise. (spa…)

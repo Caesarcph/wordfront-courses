@@ -55,7 +55,7 @@ Use I have a headache or I have a sore throat to say what is wrong. You can also
 Doctor: No. Stay home, drink water and rest.
 
 - What does the doctor tell the patient to drink? / 医生建议病人喝什么？
-  <details><summary>Answer / 答案</summary>water / Water</details>
+  <details><summary>Answer / 答案</summary>water / drink water / the doctor tells the patient to drink water</details>
 - Fill the gap / 填空: I have ___ sore throat. (a or an)
   <details><summary>Answer / 答案</summary>a</details>
 - Find the missing word / 补上缺的词: My head hurts. I have a ___. (h)

@@ -78,7 +78,7 @@ Customer: This jacket is too small. Do you have a bigger size?
 Clerk: Yes, but only in blue.
 
 - What color is the jacket in the bigger size? / 大一号的夹克只有什么颜色？
-  <details><summary>Answer / 答案</summary>blue / in blue</details>
+  <details><summary>Answer / 答案</summary>blue / in blue / only blue</details>
 - Fill the gap / 填空: ___ jacket is too expensive for me. (That / Those)
   <details><summary>Answer / 答案</summary>That</details>
 - Find the missing word / 补上缺的词: What ___ is this shirt: S or M?

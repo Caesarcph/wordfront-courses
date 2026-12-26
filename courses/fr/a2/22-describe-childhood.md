@@ -63,7 +63,7 @@ Use the imperfect tense (imparfait) to describe how things were or what you used
   <details><summary>Answer / 答案</summary>dans le jardin / le jardin / jardin</details>
 - Fill the gap / 填空: Quand j’___ petit, j’habitais près de la mer. (être à l’imparfait)
   <details><summary>Answer / 答案</summary>étais</details>
-- Find the missing word / 补上缺的词: Après l’école, je jouais au ___ avec ma sœur. (b…)
+- Find the missing word / 补上缺的词: Après l’école, je jouais au ___ avec ma sœur. (b…, objet rond)
   <details><summary>Answer / 答案</summary>ballon</details>
 - Say it, then write it / 先说再写: Say that you had a blue bicycle when you were little. / 说你小时候有一辆蓝色的自行车。
   <details><summary>Answer / 答案</summary>Quand j’étais petit, j’avais un vélo bleu. / Quand j’étais petite, j’avais un vélo bleu.</details>
@@ -73,10 +73,10 @@ Use the imperfect tense (imparfait) to describe how things were or what you used
 > Quand j’étais petite, j’habitais en ville. J’avais un vélo, mais le matin, j’allais toujours à l’école à pied avec ma sœur.
 
 - How did the speaker get to school in the morning as a child? / 说话者小时候早上怎么去上学？
-  <details><summary>Answer / 答案</summary>à pied / toujours à pied</details>
+  <details><summary>Answer / 答案</summary>à pied / toujours à pied / à pied avec ma sœur</details>
 - Fill the gap / 填空: Quand j’étais petite, je ___ souvent dans le parc. (jouer à l’imparfait)
   <details><summary>Answer / 答案</summary>jouais</details>
-- Find the missing word / 补上缺的词: À huit ans, j’avais un ___ bleu. (v…)
+- Find the missing word / 补上缺的词: À huit ans, j’avais un ___ bleu. (v…, deux roues)
   <details><summary>Answer / 答案</summary>vélo</details>
 - Say it, then write it / 先说再写: Say that you often played ball in the park when you were little. / 说你小时候经常在公园里玩球。
   <details><summary>Answer / 答案</summary>Quand j’étais petite, je jouais souvent au ballon dans le parc. / Quand j’étais petit, je jouais souvent au ballon dans le parc.</details>

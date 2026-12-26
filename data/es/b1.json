@@ -231,7 +231,7 @@
      "plural": null,
      "partOfSpeech": "verb",
      "gender": null,
-     "ipa": "/koˈrer/",
+     "ipa": "/koˈreɾ/",
      "gloss": {
       "zh-CN": "跑；奔跑",
       "en": "to run",
@@ -397,7 +397,14 @@
       "en la entrada del parque",
       "la entrada del parque",
       "en la entrada",
-      "la entrada"
+      "la entrada",
+      "entrada del parque",
+      "entrada",
+      "a la entrada del parque",
+      "a la entrada",
+      "en la entrada al parque",
+      "encontró su mochila en la entrada del parque",
+      "la encontró en la entrada del parque"
      ],
      "grammar": {
       "stem": "Ayer yo ___ por el parque cuando, de repente, oí un grito. (caminar, imperfecto)",
@@ -438,7 +445,14 @@
      "answers": [
       "mi hermana",
       "la hermana",
-      "su hermana"
+      "su hermana",
+      "hermana",
+      "la hermana del narrador",
+      "la hermana de la persona que habla",
+      "mi hermana abrió la puerta",
+      "su hermana abrió la puerta",
+      "la abrió su hermana",
+      "fue su hermana"
      ],
      "grammar": {
       "stem": "Anoche cenábamos en casa cuando de repente ___ un ruido en la cocina. (oír, nosotros, pretérito indefinido)",
@@ -597,7 +611,7 @@
      "gender": null,
      "ipa": "/soɾpɾenˈdido/",
      "gloss": {
-      "zh-CN": "惊讶的；意外的",
+      "zh-CN": "感到惊讶的；感到意外的",
       "en": "surprised",
       "fr": "surpris",
       "es": "que reacciona ante algo que no esperaba",
@@ -760,11 +774,11 @@
    "grammar": {
     "pattern": [
      {
-      "zh-CN": "原因（名词或动词原形）",
-      "en": "cause (noun or infinitive)",
-      "fr": "cause (nom ou infinitif)",
-      "es": "causa (sustantivo o infinitivo)",
-      "de": "Ursache (Nomen oder Infinitiv)"
+      "zh-CN": "原因（单数名词或动词原形）",
+      "en": "cause (singular noun or infinitive)",
+      "fr": "cause (nom au singulier ou infinitif)",
+      "es": "causa (sustantivo en singular o infinitivo)",
+      "de": "Ursache (Nomen im Singular oder Infinitiv)"
      },
      "me pone",
      {
@@ -873,7 +887,15 @@
       "del médico",
       "el médico",
       "médico",
-      "la llamada del médico"
+      "la llamada del médico",
+      "del doctor",
+      "el doctor",
+      "doctor",
+      "la llamada del doctor",
+      "es del médico",
+      "espera la llamada del médico",
+      "Ana espera la llamada del médico",
+      "la llamada es del médico"
      ],
      "grammar": {
       "stem": "Ana: Esperar la llamada me pone ___. (nervioso o nerviosa)",
@@ -920,7 +942,13 @@
       "sus amigos de la escuela",
       "a los amigos de la escuela",
       "los amigos de la escuela",
-      "amigos de la escuela"
+      "amigos de la escuela",
+      "a los de la escuela",
+      "los de la escuela",
+      "a sus amigos del colegio",
+      "sus amigos del colegio",
+      "le alegra ver a sus amigos de la escuela",
+      "me alegra ver a mis amigos de la escuela"
      ],
      "grammar": {
       "stem": "Me alegra ___ a mis amigos de la escuela. (ver o veo)",
@@ -1070,7 +1098,7 @@
      "example": {
       "text": "El tren había salido diez minutos antes.",
       "meaning": {
-       "zh-CN": "火车十分钟前就已经开走了。",
+       "zh-CN": "火车在那之前十分钟就开走了。",
        "en": "The train had left ten minutes earlier.",
        "fr": "Le train était parti dix minutes plus tôt.",
        "de": "Der Zug war zehn Minuten vorher abgefahren.",
@@ -1358,7 +1386,16 @@
       "el tren a Madrid ya había salido",
       "el de Madrid",
       "el tren que iba a Madrid",
-      "el tren con destino a Madrid"
+      "el tren con destino a Madrid",
+      "a Madrid",
+      "Madrid",
+      "para Madrid",
+      "el tren para Madrid",
+      "tren para Madrid",
+      "el que iba a Madrid",
+      "el que va a Madrid",
+      "el tren que va a Madrid",
+      "el tren a Madrid había salido"
      ],
      "grammar": {
       "stem": "Cuando llegamos al andén, el tren ya ___ salido. (había o habían)",
@@ -1399,7 +1436,15 @@
      "answers": [
       "en la habitación",
       "la habitación",
-      "en la habitación del hotel"
+      "en la habitación del hotel",
+      "habitación",
+      "habitación del hotel",
+      "la habitación del hotel",
+      "en su habitación",
+      "en su habitación del hotel",
+      "en el cuarto del hotel",
+      "había dejado la maleta en la habitación",
+      "la había dejado en la habitación"
      ],
      "grammar": {
       "stem": "Cuando llamó mi hermana, nosotros ya ___ subido al autobús. (habíamos o habían)",
@@ -1433,7 +1478,7 @@
    "id": "summarize_story",
    "position": 4,
    "title": {
-    "zh-CN": "讲一部电影或一本书",
+    "zh-CN": "概述一部电影或一本书的情节",
     "en": "Tell the story of a film or book",
     "fr": "Résumer un film ou un livre",
     "es": "Resumir una película o un libro",
@@ -1843,7 +1888,15 @@
      "answers": [
       "en la casa donde nació",
       "la casa donde nació",
-      "en la casa"
+      "en la casa",
+      "la casa",
+      "casa",
+      "en la casa en la que nació",
+      "la casa en la que nació",
+      "en su casa natal",
+      "la encuentra en la casa donde nació",
+      "encuentra una carta en la casa donde nació",
+      "la médica encuentra la carta en la casa donde nació"
      ],
      "grammar": {
       "stem": "La protagonista visita la casa ___ nació. (donde o quien)",
@@ -1886,7 +1939,17 @@
       "el amigo con quien estudiaba en la universidad",
       "al amigo",
       "a su amigo",
-      "su amigo"
+      "su amigo",
+      "amigo",
+      "el amigo",
+      "a un amigo",
+      "un amigo",
+      "a su amigo de la universidad",
+      "su amigo de la universidad",
+      "al amigo con el que estudiaba en la universidad",
+      "al amigo con quien estudiaba",
+      "a su amigo con quien estudiaba en la universidad",
+      "encuentra al amigo con quien estudiaba en la universidad"
      ],
      "grammar": {
       "stem": "El profesor encuentra al amigo con ___ estudiaba en la universidad. (quien o donde)",
@@ -2357,7 +2420,14 @@
       "maleta",
       "en el tren",
       "el tren",
-      "en su maleta en el tren"
+      "en su maleta en el tren",
+      "tren",
+      "en el tren, en su maleta",
+      "dentro de su maleta",
+      "dentro de la maleta",
+      "la encontró en su maleta",
+      "encuentra una carta en su maleta",
+      "la protagonista encuentra una carta en su maleta"
      ],
      "grammar": {
       "stem": "Cuando llegué al andén, mis amigos ya ___ al tren. (subir, pluscuamperfecto)",
@@ -2366,7 +2436,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "La médica es el personaje principal de la película. Es la ___. (protagonista o pasajera)",
+      "stem": "¿Qué nombre recibe el personaje principal de una película? Se llama ___. (protagonista o pasajera)",
       "answers": [
        "protagonista"
       ]
@@ -2399,7 +2469,15 @@
       "en la taquilla",
       "la taquilla",
       "taquilla",
-      "en la taquilla donde había comprado el billete"
+      "en la taquilla donde había comprado el billete",
+      "en la boletería",
+      "la boletería",
+      "boletería",
+      "en la ventanilla de billetes",
+      "la taquilla donde había comprado el billete",
+      "donde había comprado el billete",
+      "la encontró en la taquilla",
+      "la encontró en la taquilla donde había comprado el billete"
      ],
      "grammar": {
       "stem": "Cuando llegó el autobús, yo ya ___ el billete. (comprar, pluscuamperfecto)",
@@ -2415,7 +2493,7 @@
      },
      "writing": {
       "cue": {
-       "zh-CN": "说你当时正在车站走，突然听到一声喊叫。一位乘客丢了行李箱。",
+       "zh-CN": "说你正在车站里走着，突然听见一声喊叫。原来有位乘客弄丢了行李箱。",
        "en": "Say that you were walking through the station when you suddenly heard a shout. A passenger had lost his suitcase.",
        "fr": "Dites que vous marchiez dans la gare quand vous avez soudain entendu un cri. Un passager avait perdu sa valise.",
        "es": "Cuenta que caminabas por la estación cuando de repente oíste un grito. Un pasajero había perdido su maleta.",
@@ -2523,7 +2601,7 @@
       "zh-CN": "梦想",
       "en": "dream; aspiration",
       "fr": "rêve",
-      "es": "algo que quieres mucho hacer o tener algún día",
+      "es": "algo que deseas hacer o tener algún día",
       "de": "Traum; Wunschtraum"
      },
      "example": {
@@ -2795,7 +2873,13 @@
      },
      "answers": [
       "inglés",
-      "el inglés"
+      "el inglés",
+      "enseñar inglés",
+      "enseñar el inglés",
+      "el idioma inglés",
+      "le gustaría enseñar inglés",
+      "me gustaría enseñar inglés",
+      "quiere enseñar inglés"
      ],
      "grammar": {
       "stem": "Me gustaría ___ inglés en una escuela. (enseñar o enseño)",
@@ -2837,7 +2921,13 @@
       "en primavera",
       "primavera",
       "en la primavera",
-      "la primavera"
+      "la primavera",
+      "en primavera del año que viene",
+      "la próxima primavera",
+      "abrir la tienda en primavera",
+      "espera abrir la tienda en primavera",
+      "espero abrir la tienda en primavera",
+      "espera abrirla en primavera"
      ],
      "grammar": {
       "stem": "Espero ___ la tienda en primavera. (abrir o abro)",
@@ -3275,7 +3365,15 @@
       "tarda 10 minutos",
       "tarda diez minutos",
       "tarda diez minutos a pie",
-      "tarda 10 minutos a pie"
+      "tarda 10 minutos a pie",
+      "tardo 10 minutos",
+      "tardo 10 minutos a pie",
+      "ahora tarda diez minutos",
+      "ahora tarda 10 minutos",
+      "diez minutos andando",
+      "10 minutos andando",
+      "diez minutos caminando",
+      "10 minutos caminando"
      ],
      "grammar": {
       "stem": "Antes ___ lejos de la oficina, pero ahora vivo cerca. (vivía o vivo)",
@@ -3317,7 +3415,12 @@
       "en la oficina",
       "la oficina",
       "desayunaba en la oficina",
-      "en la oficina a las ocho"
+      "en la oficina a las ocho",
+      "oficina",
+      "antes desayunaba en la oficina",
+      "antes desayunaba en la oficina a las ocho",
+      "desayunaba en la oficina a las ocho",
+      "en la oficina a las 8"
      ],
      "grammar": {
       "stem": "Antes me levantaba a las seis, pero ahora ya no me ___ tan temprano. (levanto o levantaba)",
@@ -3735,7 +3838,10 @@
       "en la oficina",
       "la oficina",
       "oficina",
-      "estaba en la oficina"
+      "estaba en la oficina",
+      "que estaba en la oficina",
+      "dijo que estaba en la oficina",
+      "Luis dijo que estaba en la oficina"
      ],
      "grammar": {
       "stem": "Luis dijo que ___ en la oficina en ese momento. (estaba o estoy)",
@@ -3784,7 +3890,19 @@
       "a las 8:00",
       "20:00",
       "a las 20:00",
-      "a las ocho de la noche"
+      "a las ocho de la noche",
+      "a las 8 de la noche",
+      "las ocho de la noche",
+      "las 8 de la noche",
+      "las 20:00",
+      "a las veinte",
+      "a las veinte horas",
+      "quiere cenar a las ocho",
+      "quiere cenar a las 8",
+      "la hermana quiere cenar a las ocho",
+      "en el centro a las ocho",
+      "a las 8:00 de la noche",
+      "las 8:00 de la noche"
      ],
      "grammar": {
       "stem": "Mi hermana pregunta ___ podemos cenar con ella. (si o que)",
@@ -3800,11 +3918,11 @@
      },
      "writing": {
       "cue": {
-       "zh-CN": "转述巴勃罗现在说的话：他已经在车站了，问你能不能去。",
-       "en": "Pass on Pablo’s message now: he’s already at the station and asks if you can go.",
+       "zh-CN": "请把巴勃罗的消息转告朋友。巴勃罗已经到车站了，想知道这位朋友能不能过去。",
+       "en": "Pass Pablo’s message on to a friend. Pablo is already at the station and asks if your friend can go.",
        "fr": "Transmettez à un ami le message de Pablo : il est déjà à la gare et il demande si cet ami peut y aller.",
-       "es": "Cuenta lo que dice Pablo ahora: «Ya estoy en la estación. ¿Puedes ir?».",
-       "de": "Gib Pablos aktuelle Nachricht weiter: Er ist schon am Bahnhof und fragt, ob du hingehen kannst."
+       "es": "Transmite a un amigo el mensaje de Pablo. Pablo ya está en la estación y quiere saber si tu amigo puede ir allí.",
+       "de": "Gib Pablos Nachricht an einen Freund weiter. Pablo ist schon am Bahnhof und fragt, ob dein Freund hingehen kann."
       },
       "examples": [
        "Pablo dice que ya está en la estación y pregunta si puedes ir.",
@@ -4168,7 +4286,13 @@
      "answers": [
       "en el museo",
       "el museo",
-      "museo"
+      "museo",
+      "en un museo",
+      "un museo",
+      "encontró trabajo en el museo",
+      "encontré trabajo en el museo",
+      "en el museo cerca de su casa",
+      "en el museo que está cerca de su casa"
      ],
      "grammar": {
       "stem": "¡___ bien! ¿Empiezas el lunes? (Qué o Que)",
@@ -4209,7 +4333,14 @@
      "answers": [
       "el pasaporte",
       "pasaporte",
-      "su pasaporte"
+      "su pasaporte",
+      "mi pasaporte",
+      "un pasaporte",
+      "perdió el pasaporte",
+      "perdió su pasaporte",
+      "perdí el pasaporte",
+      "perdí el pasaporte en el tren",
+      "perdió el pasaporte en el tren"
      ],
      "grammar": {
       "stem": "¡___ pena! ¿Ya no puedes viajar? (Qué o Cuál)",
@@ -4338,7 +4469,7 @@
       "zh-CN": "梦想",
       "en": "dream; aspiration",
       "fr": "rêve",
-      "es": "algo que quieres mucho hacer o tener algún día",
+      "es": "algo que deseas hacer o tener algún día",
       "de": "Traum; Wunschtraum"
      },
      "example": {
@@ -4659,7 +4790,11 @@
      "answers": [
       "francés",
       "el francés",
-      "aprender francés"
+      "aprender francés",
+      "espera aprender francés",
+      "Marta espera aprender francés",
+      "dice que espera aprender francés",
+      "el idioma francés"
      ],
      "grammar": {
       "stem": "Marta dice ___ ahora tiene más tiempo libre. (que o si)",
@@ -4692,14 +4827,21 @@
      "audio": "audio/es/b1.es.review_feelings.check.transfer.mp3",
      "question": {
       "zh-CN": "巴勃罗邀请我们几月去看他？",
-      "en": "In which month does Pablo invite us to visit him?",
-      "fr": "Pour quel mois Pablo nous demande-t-il si nous voulons lui rendre visite ?",
-      "es": "¿En qué mes nos pregunta Pablo si queremos visitarlo?",
-      "de": "Für welchen Monat fragt Pablo uns, ob wir ihn besuchen möchten?"
+      "en": "Which month does Pablo suggest for our visit?",
+      "fr": "Quel mois Pablo propose-t-il pour notre visite ?",
+      "es": "¿Qué mes propone Pablo para nuestra visita?",
+      "de": "Welchen Monat schlägt Pablo für unseren Besuch vor?"
      },
      "answers": [
       "en julio",
-      "julio"
+      "julio",
+      "en el mes de julio",
+      "el mes de julio",
+      "visitarlo en julio",
+      "visitarle en julio",
+      "quiere que lo visitemos en julio",
+      "quiere que le visitemos en julio",
+      "si queremos visitarlo en julio"
      ],
      "grammar": {
       "stem": "Pablo nos pregunta ___ queremos ir a la playa con él. (que o si)",
@@ -4715,7 +4857,7 @@
      },
      "writing": {
       "cue": {
-       "zh-CN": "听说你的兄弟现在住在智利，表达惊讶之情。说他以前住在墨西哥，还问你明年是否想去看他。最后说你很想去。",
+       "zh-CN": "听说你哥哥现在住在智利，先表示惊讶。接着说他以前住在墨西哥，现在问你明年想不想去看他。最后说你很想去。",
        "en": "Express surprise at the news that your brother now lives in Chile. Say that he used to live in Mexico and asks if you want to visit him next year. Finish by saying you would like to go.",
        "fr": "Exprimez votre surprise en apprenant que votre frère habite maintenant au Chili. Dites qu’il habitait avant au Mexique et qu’il vous demande si vous voulez lui rendre visite l’année prochaine. Pour finir, dites que vous aimeriez y aller.",
        "es": "Expresa tu sorpresa: tu hermano ahora vive en Chile. Cuenta que antes vivía en México y que te pregunta si quieres visitarlo el año que viene. Al final, di que te gustaría ir.",
@@ -5127,7 +5269,13 @@
       "un reembolso",
       "reembolso",
       "prefiero un reembolso",
-      "prefiere un reembolso"
+      "prefiere un reembolso",
+      "el reembolso",
+      "la devolución del dinero",
+      "que le devuelvan el dinero",
+      "prefiere que le devuelvan el dinero",
+      "quiere un reembolso",
+      "que le reembolsen el dinero"
      ],
      "grammar": {
       "stem": "Esta bicicleta ___ compré aquí el lunes. (lo o la)",
@@ -5167,7 +5315,14 @@
      },
      "answers": [
       "el desayuno",
-      "desayuno"
+      "desayuno",
+      "por el desayuno",
+      "el precio del desayuno",
+      "cobraron dos veces el desayuno",
+      "cobraron el desayuno dos veces",
+      "me cobraron dos veces el desayuno",
+      "en el hotel me cobraron dos veces el desayuno",
+      "le cobraron dos veces el desayuno"
      ],
      "grammar": {
       "stem": "Ya le enseñé el recibo a Ana. También ___ enseñé a Luis. (se lo o se la)",
@@ -5365,7 +5520,7 @@
       "zh-CN": "服务柜台",
       "en": "counter; service desk",
       "fr": "comptoir; guichet",
-      "es": "lugar donde un empleado atiende a los clientes de pie",
+      "es": "mueble alargado desde el que se atiende a los clientes",
       "de": "Schalter"
      },
      "example": {
@@ -5580,7 +5735,24 @@
       "a las 9",
       "las 9",
       "el autobús de las 9:00",
-      "el de las 9:00"
+      "el de las 9:00",
+      "nueve",
+      "9",
+      "9:00",
+      "a las 9:00",
+      "las 9:00",
+      "el bus de las nueve",
+      "el bus de las 9",
+      "autobús de las nueve",
+      "tomará el autobús de las nueve",
+      "tomaré el autobús de las nueve",
+      "de las 9:00",
+      "09:00",
+      "a las 09:00",
+      "las 09:00",
+      "de las 09:00",
+      "el de las 09:00",
+      "el autobús de las 09:00"
      ],
      "grammar": {
       "stem": "Si ___ el tren, tomaré el autobús. (cancelan o cancelarán)",
@@ -5622,7 +5794,14 @@
       "a su hotel",
       "al hotel",
       "su hotel",
-      "el hotel"
+      "el hotel",
+      "hotel",
+      "al hotel del pasajero",
+      "al hotel de la persona",
+      "la llevarán a su hotel",
+      "la llevarán al hotel",
+      "la llevaremos a su hotel",
+      "llevarán la maleta a su hotel"
      ],
      "grammar": {
       "stem": "Si encontramos su maleta, le ___ un mensaje. (enviar, nosotros, futuro simple)",
@@ -6111,7 +6290,14 @@
       "desde hace 3 años",
       "lleva 3 años",
       "lleva tres años trabajando",
-      "lleva 3 años trabajando"
+      "lleva 3 años trabajando",
+      "llevo tres años",
+      "llevo 3 años",
+      "llevo tres años trabajando",
+      "llevo 3 años trabajando",
+      "llevo tres años trabajando en un hotel del centro",
+      "lleva tres años trabajando en un hotel del centro",
+      "lleva 3 años trabajando en el hotel del centro"
      ],
      "grammar": {
       "stem": "Llevo tres años ___ en un hotel. (trabajar o trabajando)",
@@ -6154,7 +6340,11 @@
       "quiero trabajar en inglés",
       "porque quiere trabajar en inglés",
       "quiere trabajar en inglés",
-      "para trabajar en inglés"
+      "para trabajar en inglés",
+      "trabajar en inglés",
+      "porque desea trabajar en inglés",
+      "le interesa porque quiere trabajar en inglés",
+      "le interesa el puesto porque quiere trabajar en inglés"
      ],
      "grammar": {
       "stem": "Sé ___ reuniones en inglés. (organizar u organizando)",
@@ -6595,10 +6785,15 @@
      },
      "answers": [
       "después de cenar",
-      "Después de cenar",
       "después de la cena",
       "tras cenar",
-      "tras la cena"
+      "tras la cena",
+      "luego de cenar",
+      "luego de la cena",
+      "tome la pastilla después de cenar",
+      "debe tomarla después de cenar",
+      "debe tomar la pastilla después de cenar",
+      "tiene que tomar la pastilla después de cenar"
      ],
      "grammar": {
       "stem": "¿Cuándo tengo ___ tomar la pastilla? (que o de)",
@@ -6638,7 +6833,14 @@
      },
      "answers": [
       "mañana por la mañana",
-      "mañana"
+      "mañana",
+      "mañana en la mañana",
+      "mañana a la mañana",
+      "mañana por la mañana tiene que volver",
+      "tiene que volver mañana",
+      "tiene que volver mañana por la mañana",
+      "debe volver mañana por la mañana",
+      "volver mañana por la mañana"
      ],
      "grammar": {
       "stem": "Señora, ___ esta tarde, por favor. (descanse o descansa)",
@@ -7064,7 +7266,15 @@
      },
      "answers": [
       "el recibo",
-      "recibo"
+      "recibo",
+      "un recibo",
+      "el recibo del equipaje",
+      "el recibo de pago",
+      "el comprobante de pago",
+      "necesita el recibo",
+      "necesitan el recibo",
+      "necesitaban el recibo",
+      "la aerolínea necesita el recibo"
      ],
      "grammar": {
       "stem": "Si cancelan el vuelo, yo ___ a la empresa. (avisar, futuro simple)",
@@ -7096,7 +7306,7 @@
      "text": "Mañana tengo una entrevista para un puesto en un hotel, pero tengo mucha tos. La médica me dijo que tenía que descansar esta tarde. Si mañana tengo fiebre, llamaré a la empresa para cambiar la hora de la entrevista.",
      "audio": "audio/es/b1.es.review_problems.check.transfer.mp3",
      "question": {
-      "zh-CN": "医生说，说话的人今天下午必须做什么？",
+      "zh-CN": "按照医生的嘱咐，讲述者今天下午得做什么？",
       "en": "What did the doctor say the speaker had to do this afternoon?",
       "fr": "D’après la médecin, que devait faire la personne cet après-midi ?",
       "es": "Según la médica, ¿qué tenía que hacer esta tarde la persona que cuenta la historia?",
@@ -7106,7 +7316,15 @@
       "descansar",
       "descansar esta tarde",
       "tenía que descansar",
-      "tenía que descansar esta tarde"
+      "tenía que descansar esta tarde",
+      "que descansara",
+      "que tenía que descansar",
+      "debía descansar",
+      "tiene que descansar",
+      "descansar por la tarde",
+      "reposar",
+      "hacer reposo",
+      "la médica le dijo que tenía que descansar esta tarde"
      ],
      "grammar": {
       "stem": "Si mañana tengo fiebre, ___ a la médica. (llamar, yo, futuro simple)",
@@ -7474,11 +7692,11 @@
      ]
     },
     "rule": {
-     "zh-CN": "要表达你需要或希望别人做某件事，用 necesito que 或 quiero que，后接虚拟式现在时。第二个动词要根据执行动作的人变位：一个人来用 venga，多个人来用 vengan。",
-     "en": "To say that you need or want someone else to do something, use necesito que or quiero que followed by the present subjunctive. Match the second verb to the person or people doing the action: venga for one person or vengan for several.",
-     "fr": "Pour dire que vous avez besoin ou envie que quelqu’un d’autre fasse quelque chose, utilisez necesito que ou quiero que suivi du présent du subjonctif. Accordez le deuxième verbe avec la personne ou les personnes qui font l’action : venga pour une personne, vengan pour plusieurs.",
-     "es": "Para decir que necesitas o quieres que otra persona haga algo, usa necesito que o quiero que con el presente de subjuntivo. El segundo verbo concuerda con la persona o las personas que hacen la acción: venga para una persona y vengan para varias.",
-     "de": "Wenn du möchtest oder es nötig ist, dass jemand anderes etwas tut, verwendest du necesito que oder quiero que mit dem Subjuntivo Präsens. Die Form des zweiten Verbs richtet sich danach, wer die Handlung ausführt: venga für eine Person, vengan für mehrere."
+     "zh-CN": "要表达你需要或希望别人做某件事，用 necesito que 或 quiero que，后接虚拟式现在时。第二个动词要和自己的主语一致。例如，venir 的主语是 tú 时用 vengas，是 usted、él 或 ella 时用 venga，是 ustedes、ellos 或 ellas 时用 vengan。",
+     "en": "To say that you need or want someone else to do something, use necesito que or quiero que followed by the present subjunctive. Match the second verb to the person or people doing the action: use venga for usted, él or ella, vengan for ustedes, ellos or ellas, and vengas for tú.",
+     "fr": "Pour exprimer le besoin ou le souhait que quelqu’un d’autre fasse quelque chose, faites suivre necesito que ou quiero que du présent du subjonctif. Accordez le deuxième verbe avec son sujet. Par exemple, pour venir, on dit vengas avec tú, venga avec usted, él ou ella et vengan avec ustedes, ellos ou ellas.",
+     "es": "Para decir que necesitas o quieres que otra persona haga algo, usa necesito que o quiero que con el presente de subjuntivo. El segundo verbo concuerda con su sujeto. Por ejemplo, con el verbo venir se usa «vengas» con «tú», «venga» con «usted», «él» o «ella» y «vengan» con «ustedes», «ellos» o «ellas».",
+     "de": "Wenn du möchtest oder es nötig ist, dass jemand anderes etwas tut, verwendest du necesito que oder quiero que mit dem Subjuntivo Präsens. Die Form des zweiten Verbs richtet sich danach, wer die Handlung ausführt: venga bei usted, él oder ella, vengan bei ustedes, ellos oder ellas und vengas bei tú."
     },
     "caution": {
      "zh-CN": "如果两个动作的主语相同，用不定式：Quiero revisar la lavadora（我想检查洗衣机）。如果希望技师来检查，就说 Quiero que el técnico revise la lavadora，注意用 revise，而不是直陈式的 revisa。",
@@ -7537,7 +7755,16 @@
       "a las 3 de la tarde",
       "las 3 de la tarde",
       "a las 3",
-      "las 3"
+      "las 3",
+      "tres",
+      "3",
+      "3:00",
+      "3 de la tarde",
+      "tres de la tarde",
+      "a las 3:00",
+      "a las tres está bien",
+      "han quedado a las tres de la tarde",
+      "a las 15 horas"
      ],
      "grammar": {
       "stem": "Necesito que el técnico ___ hoy a las tres. (viene o venga)",
@@ -7577,7 +7804,17 @@
      },
      "answers": [
       "por correo electrónico",
-      "correo electrónico"
+      "correo electrónico",
+      "por email",
+      "email",
+      "por e-mail",
+      "e-mail",
+      "por un correo electrónico",
+      "por medio del correo electrónico",
+      "lo enviará por correo electrónico",
+      "se lo enviará por correo electrónico",
+      "va a enviarlo por correo electrónico",
+      "se lo enviamos por correo electrónico"
      ],
      "grammar": {
       "stem": "Quiero que ustedes me ___ el presupuesto hoy. (envían o envíen)",
@@ -7931,11 +8168,11 @@
      ]
     },
     "rule": {
-     "zh-CN": "用 ¿Por qué no…? 或 ¿Y si…? 加直陈式现在时提出建议；建议大家一起做某事时，动词用第一人称复数。也可以用 Podríamos 加动词原形，语气比较委婉。接受建议时可以说 Me parece una buena idea，也可以先说明困难，再用 ¿Y si…? 提出另一种办法。",
-     "en": "Use ¿Por qué no…? or ¿Y si…? with the present indicative to make a suggestion; use the we form for something you can do together. Podríamos followed by an infinitive is a softer way to suggest an action. To agree, say Me parece una buena idea, or explain a difficulty and suggest an alternative with ¿Y si…?",
-     "fr": "Pour faire une suggestion, utilisez ¿Por qué no…? ou ¿Y si…? avec le présent de l’indicatif, à la première personne du pluriel pour une action à faire ensemble. Podríamos suivi de l’infinitif permet de faire une suggestion plus discrète. Pour accepter, dites Me parece una buena idea, ou expliquez une difficulté et proposez une autre solution avec ¿Y si…?",
+     "zh-CN": "用 ¿Por qué no…? 或 ¿Y si…? 加直陈式现在时提出建议。建议大家一起做某事时，动词用第一人称复数。也可以用 Podríamos 加动词原形，语气比较委婉。接受建议时可以说 Me parece una buena idea。如果觉得有困难，可以先说明原因，再用 ¿Y si…? 提出另一种办法。",
+     "en": "Use ¿Por qué no…? or ¿Y si…? with the present indicative to make a suggestion; use the we form for something you can do together. Podríamos followed by an infinitive is a softer way to suggest an action. To agree, say Me parece una buena idea. If you see a problem, explain it and suggest an alternative with ¿Y si…?",
+     "fr": "Pour faire une suggestion, utilisez ¿Por qué no…? ou ¿Y si…? avec le présent de l’indicatif, à la première personne du pluriel pour une action à faire ensemble. Podríamos suivi de l’infinitif permet de faire une suggestion plus discrète. Pour accepter, dites Me parece una buena idea. En cas de difficulté, expliquez-la et proposez une autre solution avec ¿Y si…?",
      "es": "Usa ¿Por qué no…? o ¿Y si…? con el presente de indicativo para hacer una propuesta; usa la forma de nosotros para hablar de algo que podemos hacer juntos. Con Podríamos y un infinitivo, la propuesta suena más suave. Para aceptar, puedes decir Me parece una buena idea; si hay una dificultad, puedes explicarla y ofrecer otra solución con ¿Y si…?",
-     "de": "Mit ¿Por qué no…? oder ¿Y si…? und dem Präsens des Indikativs machst du einen Vorschlag; für eine gemeinsame Handlung verwendest du die Wir-Form. Mit Podríamos und einem Infinitiv klingt der Vorschlag etwas zurückhaltender. Zur Zustimmung kannst du Me parece una buena idea sagen oder bei Schwierigkeiten das Problem erklären und mit ¿Y si…? eine Alternative vorschlagen."
+     "de": "Mit ¿Por qué no…? oder ¿Y si…? und dem Präsens des Indikativs machst du einen Vorschlag; für eine gemeinsame Handlung verwendest du die Wir-Form. Mit Podríamos und einem Infinitiv klingt der Vorschlag etwas zurückhaltender. Zur Zustimmung kannst du Me parece una buena idea sagen. Bei Schwierigkeiten kannst du das Problem erklären und mit ¿Y si…? eine Alternative vorschlagen."
     },
     "caution": {
      "zh-CN": "注意动词形式：说 Podríamos cambiar，但要说 ¿Y si cambiamos? 和 ¿Por qué no cambiamos?疑问句中的 por qué 分开写，qué 有重音符号。",
@@ -7985,7 +8222,13 @@
      "answers": [
       "llamar a los clientes",
       "puedo llamar a los clientes",
-      "yo puedo llamar a los clientes"
+      "yo puedo llamar a los clientes",
+      "puede llamar a los clientes",
+      "ofrece llamar a los clientes",
+      "se ofrece a llamar a los clientes",
+      "llamar por teléfono a los clientes",
+      "llamar a clientes",
+      "hacer llamadas a los clientes"
      ],
      "grammar": {
       "stem": "Podríamos ___ las tareas entre todos. (repartir o repartimos)",
@@ -8028,7 +8271,15 @@
       "próximo sábado",
       "el sábado que viene",
       "sábado que viene",
-      "el sábado siguiente"
+      "el sábado siguiente",
+      "sábado siguiente",
+      "el siguiente sábado",
+      "el sábado próximo",
+      "sábado próximo",
+      "el sábado de la semana que viene",
+      "van a ir el próximo sábado",
+      "van a ir al lago el próximo sábado",
+      "vamos el próximo sábado"
      ],
      "grammar": {
       "stem": "¿Y si ___ al lago el domingo? (vamos o ir)",
@@ -8417,7 +8668,13 @@
       "en la oficina 3",
       "oficina número 3",
       "la oficina número 3",
-      "en la oficina número 3"
+      "en la oficina número 3",
+      "en la número tres",
+      "en la número 3",
+      "en la tres",
+      "en la 3",
+      "hay que dejarlo en la oficina número tres",
+      "hay que dejar el formulario en la oficina número tres"
      ],
      "grammar": {
       "stem": "¿___ indicarme dónde está la oficina, por favor? (poder, en condicional, usted)",
@@ -8456,7 +8713,15 @@
       "de": "Wann wird die Person, die im Hotel arbeitet, die Kopie des Belegs schicken? Antworte auf Spanisch."
      },
      "answers": [
-      "esta tarde"
+      "esta tarde",
+      "hoy por la tarde",
+      "hoy en la tarde",
+      "hoy a la tarde",
+      "en la tarde de hoy",
+      "se la envío esta tarde",
+      "se la enviará esta tarde",
+      "va a enviarla esta tarde",
+      "la enviará esta tarde"
      ],
      "grammar": {
       "stem": "¿Le ___ enviarme el recibo por correo electrónico? (importar, en condicional)",
@@ -8490,7 +8755,7 @@
    "id": "explain_process",
    "position": 19,
    "title": {
-    "zh-CN": "解释怎么做或怎么运作",
+    "zh-CN": "说明操作步骤或工作原理",
     "en": "Explain how something works",
     "fr": "Expliquer comment ça marche",
     "es": "Explicar cómo funciona algo",
@@ -8876,7 +9141,7 @@
      {
       "text": "En esta empresa se fabrica el papel para los cuadernos.",
       "meaning": {
-       "zh-CN": "这家公司生产制作笔记本用的纸。",
+       "zh-CN": "这家公司生产笔记本用纸。",
        "en": "The paper for the notebooks is made at this company.",
        "fr": "Cette entreprise fabrique le papier pour les cahiers.",
        "de": "In diesem Unternehmen wird das Papier für die Hefte hergestellt.",
@@ -8916,7 +9181,14 @@
       "veinte hojas de papel",
       "20",
       "20 hojas",
-      "20 hojas de papel"
+      "20 hojas de papel",
+      "se juntan veinte hojas",
+      "se juntan 20 hojas",
+      "veinte hojas para cada cuaderno",
+      "20 hojas para cada cuaderno",
+      "se juntan veinte hojas para cada cuaderno",
+      "luego se juntan veinte hojas para cada cuaderno",
+      "se usan veinte hojas"
      ],
      "grammar": {
       "stem": "Primero se ___ el papel para los cuadernos. (corta o cortan)",
@@ -8958,7 +9230,15 @@
       "blanco",
       "papel blanco",
       "en papel blanco",
-      "de color blanco"
+      "de color blanco",
+      "es blanco",
+      "es de color blanco",
+      "color blanco",
+      "el papel es blanco",
+      "el papel es de color blanco",
+      "sobre papel blanco",
+      "en el papel blanco",
+      "se pegan en papel blanco"
      ],
      "grammar": {
       "stem": "Luego se ___ las fotos en papel blanco. (pega o pegan)",
@@ -9400,7 +9680,13 @@
       "a la empresa que la vendió",
       "la empresa que la vendió",
       "a la empresa que vendió la lavadora",
-      "la empresa que vendió la lavadora"
+      "la empresa que vendió la lavadora",
+      "a la que la vendió",
+      "la que la vendió",
+      "a la que vendió la lavadora",
+      "a la empresa que vendió la lavadora al hotel",
+      "llamar a la empresa que la vendió",
+      "proponen llamar a la empresa que la vendió"
      ],
      "grammar": {
       "stem": "¿Le ___ enviarme el presupuesto por correo electrónico? (importar, condicional)",
@@ -9441,7 +9727,13 @@
      "answers": [
       "se pegan las tapas",
       "al final se pegan las tapas",
-      "pegar las tapas"
+      "pegar las tapas",
+      "se pegan las tapas de los cuadernos",
+      "se pegan las cubiertas",
+      "pegar las cubiertas",
+      "pegan las tapas",
+      "hay que pegar las tapas",
+      "el último paso es pegar las tapas"
      ],
      "grammar": {
       "stem": "¿___ indicarme dónde se venden estos cuadernos? (poder, usted, condicional)",
@@ -9451,7 +9743,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Para fabricar un cuaderno, primero se juntan las ___ de papel. (hojas o tapas)",
+      "stem": "Primero se corta el papel, luego se juntan las ___ y al final se pegan las tapas. (hojas o tapas)",
       "answers": [
        "hojas"
       ]
@@ -9871,7 +10163,15 @@
       "tarda 1 hora en llegar a la oficina",
       "el autobús tarda 1 hora en llegar a la oficina",
       "que tarda una hora",
-      "que tarda 1 hora"
+      "que tarda 1 hora",
+      "la desventaja es que el autobús tarda una hora en llegar a la oficina",
+      "la desventaja es que tarda una hora",
+      "que el autobús tarda una hora",
+      "que tarda una hora en llegar a la oficina",
+      "tarda una hora en llegar",
+      "una hora de viaje",
+      "tarda mucho",
+      "el autobús tarda mucho"
      ],
      "grammar": {
       "stem": "No creo que el autobús ___ la mejor opción. (es o sea)",
@@ -9913,7 +10213,16 @@
       "porque hay demasiado ruido",
       "hay demasiado ruido",
       "demasiado ruido",
-      "por el ruido"
+      "por el ruido",
+      "porque hay mucho ruido",
+      "hay mucho ruido",
+      "mucho ruido",
+      "el ruido",
+      "ruido",
+      "porque es demasiado ruidoso",
+      "porque el café es muy ruidoso",
+      "por el exceso de ruido",
+      "no creo que sea una buena idea porque hay demasiado ruido"
      ],
      "grammar": {
       "stem": "Creo que estudiar en casa ___ mejor. (es o sea)",
@@ -10294,7 +10603,7 @@
      ]
     },
     "rule": {
-     "zh-CN": "用 por un lado …; por otro, … 介绍一个选择的两个方面，比如一个优点和一个缺点。用 sin embargo 引出与前文形成对比的观点。用 aunque 引出一个不妨碍主要情况成立的事实；在本课中，aunque 后面用陈述式，因为说话人把这件事当作事实来陈述。",
+     "zh-CN": "用 por un lado …; por otro, … 介绍一个选择的两个方面，比如一个优点和一个缺点。用 sin embargo 引出与前文形成对比的观点。用 aunque 引出一个不妨碍主要情况成立的事实；在本课中，aunque 后面用直陈式，因为说话人把这件事当作事实来陈述。",
      "en": "Use por un lado …; por otro, … to present two sides of an option, such as an advantage and a disadvantage. Use sin embargo to introduce a point that contrasts with the previous one. Use aunque to introduce a fact that does not prevent the main point from being true; here it takes the indicative because the speaker presents that fact as real.",
      "fr": "Utilisez por un lado …; por otro, … pour présenter deux aspects d’une option, par exemple un avantage et un inconvénient. Utilisez sin embargo pour introduire une idée qui contraste avec la précédente. Avec aunque, présentez un fait qui n’empêche pas ce que vous affirmez dans la proposition principale ; ici, le verbe est à l’indicatif parce que le fait est présenté comme réel.",
      "es": "Usa por un lado …; por otro, … para presentar dos aspectos de una opción, por ejemplo, una ventaja y una desventaja. Usa sin embargo para introducir una idea que contrasta con la anterior. Usa aunque para presentar un hecho que no impide lo que dice la oración principal; aquí usamos el indicativo porque presentamos ese hecho como real.",
@@ -10349,7 +10658,13 @@
       "con mi hermana",
       "mi hermana",
       "con su hermana",
-      "su hermana"
+      "su hermana",
+      "hermana",
+      "la hermana",
+      "con la hermana",
+      "quiere compartirlo con su hermana",
+      "quiere compartir un apartamento con su hermana",
+      "quiero compartir un apartamento con mi hermana"
      ],
      "grammar": {
       "stem": "Por un lado, vamos a ahorrar; por ___, vamos a tener menos espacio. (otro o embargo)",
@@ -10398,7 +10713,17 @@
       "a las 8:00",
       "20:00",
       "a las 20:00",
-      "las 20:00"
+      "las 20:00",
+      "ocho",
+      "a las 8 de la noche",
+      "a las veinte",
+      "a las veinte horas",
+      "las 8:00",
+      "sale a las ocho",
+      "sale a las 8",
+      "el último tren sale a las ocho",
+      "el último tren sale a las 8",
+      "sale a las 20:00"
      ],
      "grammar": {
       "stem": "___ el billete es caro, puedo leer durante el trayecto. (Aunque o Sin embargo)",
@@ -10459,7 +10784,7 @@
    "sentence": {
     "text": "Si tuviera más dinero, viajaría a Chile con mi hermana.",
     "meaning": {
-     "zh-CN": "如果我有更多的钱，我会和姐姐或妹妹一起去智利旅行。",
+     "zh-CN": "如果我有更多的钱，我就会和姐姐一起去智利旅行。",
      "en": "If I had more money, I would travel to Chile with my sister.",
      "fr": "Si j’avais plus d’argent, je voyagerais au Chili avec ma sœur.",
      "de": "Wenn ich mehr Geld hätte, würde ich mit meiner Schwester nach Chile reisen.",
@@ -10489,7 +10814,7 @@
      {
       "text": "con mi hermana",
       "meaning": {
-       "zh-CN": "和我的姐姐或妹妹一起",
+       "zh-CN": "和姐姐一起",
        "en": "with my sister",
        "fr": "avec ma sœur",
        "es": "con mi hermana",
@@ -10785,7 +11110,7 @@
      "text": "—¿Qué harías si ganaras un premio de diez mil pesos?\n—Compraría una bicicleta para mi hermano y ahorraría el resto del dinero para un viaje.",
      "audio": "audio/es/b1.es.imagine_situation.check.primary.mp3",
      "question": {
-      "zh-CN": "说话的人会给弟弟或哥哥买什么？用西班牙语回答。",
+      "zh-CN": "回答问题的人会给哥哥买什么？请用西班牙语回答。",
       "en": "What would the speaker buy for their brother? Answer in Spanish.",
       "fr": "Qu’est-ce que la personne achèterait à son frère ? Répondez en espagnol.",
       "es": "¿Qué compraría para su hermano la persona que responde?",
@@ -10793,7 +11118,16 @@
      },
      "answers": [
       "una bicicleta",
-      "bicicleta"
+      "bicicleta",
+      "una bici",
+      "bici",
+      "compraría una bicicleta",
+      "le compraría una bicicleta",
+      "una bicicleta para mi hermano",
+      "una bicicleta para su hermano",
+      "compraría una bicicleta para mi hermano",
+      "compraría una bicicleta para su hermano",
+      "le compraría una bici"
      ],
      "grammar": {
       "stem": "Si yo ___ más dinero, compraría una bicicleta. (tener, imperfecto de subjuntivo)",
@@ -10840,7 +11174,13 @@
       "2 días",
       "2 días a la semana",
       "dos días por semana",
-      "2 días por semana"
+      "2 días por semana",
+      "dos días semanales",
+      "2 días semanales",
+      "dos días cada semana",
+      "2 días cada semana",
+      "trabajaría en casa dos días a la semana",
+      "le gustaría trabajar en casa dos días a la semana"
      ],
      "grammar": {
       "stem": "Si pudiera elegir, yo ___ en casa los viernes. (trabajaría o trabajaré)",
@@ -11000,7 +11340,7 @@
       "meaning": {
        "zh-CN": "换作是我，我会等到明天。",
        "en": "If I were you, I’d wait until tomorrow.",
-       "fr": "Moi, à ta place, j’attendrais demain.",
+       "fr": "Moi, à ta place, j’attendrais jusqu’à demain.",
        "de": "Ich würde an deiner Stelle bis morgen warten.",
        "es": "Yo, en tu lugar, esperaría hasta mañana."
       },
@@ -11225,7 +11565,7 @@
      {
       "text": "Deberías escuchar a tu amigo. Yo, en tu lugar, hablaría con él después.",
       "meaning": {
-       "zh-CN": "你应该先听听你朋友怎么说。换作是我，我会之后再和他谈谈。",
+       "zh-CN": "你应该听听朋友怎么说。换作是我，我会听完再跟他谈。",
        "en": "You should listen to your friend. If I were you, I’d talk to him afterwards.",
        "fr": "Tu devrais écouter ton ami. Moi, à ta place, je lui parlerais ensuite.",
        "de": "Du solltest deinem Freund zuhören. Ich würde an deiner Stelle danach mit ihm sprechen.",
@@ -11260,7 +11600,15 @@
       "de": "Wann empfiehlt die andere Person, den Bruder anzurufen? Antworte auf Spanisch."
      },
      "answers": [
-      "esta tarde"
+      "esta tarde",
+      "hoy por la tarde",
+      "hoy en la tarde",
+      "hoy a la tarde",
+      "en la tarde de hoy",
+      "lo llamaría esta tarde",
+      "llamarlo esta tarde",
+      "que lo llame esta tarde",
+      "llamar a su hermano esta tarde"
      ],
      "grammar": {
       "stem": "Deberías ___ con tu hermano con calma. (hablar o hablarías)",
@@ -11300,7 +11648,15 @@
      },
      "answers": [
       "un cambio de horario",
-      "cambio de horario"
+      "cambio de horario",
+      "un cambio de horario de trabajo",
+      "un cambio de horario laboral",
+      "cambiar de horario",
+      "cambiar el horario",
+      "pedir un cambio de horario",
+      "pediría un cambio de horario",
+      "que le cambien el horario",
+      "yo en tu lugar pediría un cambio de horario"
      ],
      "grammar": {
       "stem": "Yo, en tu lugar, ___ un cambio de horario. (pediría o pedirías)",
@@ -11633,7 +11989,7 @@
       "meaning": {
        "zh-CN": "换作是我，我会等到明天。",
        "en": "If I were you, I’d wait until tomorrow.",
-       "fr": "Moi, à ta place, j’attendrais demain.",
+       "fr": "Moi, à ta place, j’attendrais jusqu’à demain.",
        "de": "Ich würde an deiner Stelle bis morgen warten.",
        "es": "Yo, en tu lugar, esperaría hasta mañana."
       },
@@ -11761,12 +12117,18 @@
       "zh-CN": "姐姐建议说话人在答应之前和谁谈谈？",
       "en": "Who does the speaker’s sister suggest talking to before agreeing?",
       "fr": "Avec qui la sœur de la personne qui parle lui conseille-t-elle de discuter avant d’accepter ?",
-      "es": "Según su hermana, ¿con quién debería hablar la persona que habla antes de aceptar?",
+      "es": "¿Con quién le aconseja hablar su hermana antes de aceptar?",
       "de": "Mit wem sollte die erzählende Person laut ihrer Schwester sprechen, bevor sie zusagt?"
      },
      "answers": [
       "con Clara",
-      "Clara"
+      "Clara",
+      "hablar con Clara",
+      "hablaría con Clara",
+      "debería hablar con Clara",
+      "con Clara antes de aceptar",
+      "hablaría con Clara antes de aceptar",
+      "debería hablar con Clara antes de aceptar"
      ],
      "grammar": {
       "stem": "Si tuviera más dinero, yo ___ el apartamento del centro. (elegir)",
@@ -11807,10 +12169,19 @@
      "answers": [
       "el metro",
       "metro",
-      "tomaría el metro"
+      "tomaría el metro",
+      "en metro",
+      "ir en metro",
+      "iría en metro",
+      "el subte",
+      "subte",
+      "tomaría el subte",
+      "cogería el metro",
+      "yo tomaría el metro",
+      "si yo estuviera en su lugar tomaría el metro"
      ],
      "grammar": {
-      "stem": "No creo que ir en bicicleta por esta calle ___ seguro. (ser)",
+      "stem": "No creo que ir en bicicleta por esta calle ___ seguro. (ser, presente)",
       "answers": [
        "sea"
       ]
@@ -12261,7 +12632,15 @@
       "el metro",
       "metro",
       "tomar el metro",
-      "tomar más a menudo el metro"
+      "tomar más a menudo el metro",
+      "en metro",
+      "el subte",
+      "subte",
+      "hay que tomar el metro",
+      "hay que tomar más a menudo el metro",
+      "hay que tomar el metro más a menudo",
+      "creo que hay que tomar más a menudo el metro",
+      "tomar el metro más a menudo"
      ],
      "grammar": {
       "stem": "Hay ___ tomar más a menudo el metro para reducir la contaminación. (que o de)",
@@ -12301,7 +12680,13 @@
      },
      "answers": [
       "cerca de la puerta",
-      "en la oficina, cerca de la puerta"
+      "en la oficina, cerca de la puerta",
+      "cerca de la puerta de la oficina",
+      "en las proximidades de la puerta",
+      "ponerla cerca de la puerta",
+      "poner una caja para el papel cerca de la puerta",
+      "proponen ponerla cerca de la puerta",
+      "podríamos poner una caja para el papel cerca de la puerta"
      ],
      "grammar": {
       "stem": "Es importante separar el papel del plástico para ___ los dos materiales. (reciclar o reciclamos)",
@@ -12748,7 +13133,14 @@
       "dicen que durará tres días",
       "3 días",
       "durará 3 días",
-      "dicen que durará 3 días"
+      "dicen que durará 3 días",
+      "la huelga durará tres días",
+      "la huelga durará 3 días",
+      "va a durar tres días",
+      "va a durar 3 días",
+      "que durará tres días",
+      "dicen que la huelga durará tres días",
+      "durante tres días"
      ],
      "grammar": {
       "stem": "___ el periódico, mañana empieza una huelga. (Según o Dicen que)",
@@ -12780,7 +13172,7 @@
      "text": "—¿Dónde leíste que van a cerrar el parque?\n—En el periódico. Según el periódico, van a reparar el puente del parque. Parece que el parque volverá a abrir el sábado.",
      "audio": "audio/es/b1.es.discuss_news.check.transfer.mp3",
      "question": {
-      "zh-CN": "说话的人是在哪里读到公园要关闭的消息的？用西班牙语回答。",
+      "zh-CN": "回答问题的人在哪里读到了公园即将关闭的消息？请用西班牙语回答。",
       "en": "Where did the speaker read that the park is going to close? Answer in Spanish.",
       "fr": "Où la personne a-t-elle lu que le parc allait fermer ? Répondez en espagnol.",
       "es": "¿Dónde leyó la persona que van a cerrar el parque?",
@@ -12789,7 +13181,16 @@
      "answers": [
       "en el periódico",
       "el periódico",
-      "periódico"
+      "periódico",
+      "en un periódico",
+      "un periódico",
+      "en el diario",
+      "el diario",
+      "diario",
+      "en la prensa",
+      "lo leyó en el periódico",
+      "lo leí en el periódico",
+      "leyó la noticia en el periódico"
      ],
      "grammar": {
       "stem": "Parece ___ el parque volverá a abrir el sábado. (que o de)",
@@ -13218,11 +13619,16 @@
      },
      "answers": [
       "El billete es barato",
-      "el billete es barato",
-      "El billete es barato.",
       "porque el billete es barato",
       "que el billete es barato",
-      "el bajo precio del billete"
+      "el bajo precio del billete",
+      "en primer lugar el billete es barato",
+      "el billete cuesta poco",
+      "el precio del billete es bajo",
+      "el boleto es barato",
+      "porque el boleto es barato",
+      "el billete es económico",
+      "es barato"
      ],
      "grammar": {
       "stem": "En ___ lugar, el billete es barato. (primer o primero)",
@@ -13263,8 +13669,12 @@
      "answers": [
       "por la tarde",
       "la tarde",
-      "Por la tarde",
-      "Por la tarde."
+      "tarde",
+      "en la tarde",
+      "a la tarde",
+      "hacer la reunión por la tarde",
+      "es mejor hacer la reunión por la tarde",
+      "por lo tanto es mejor hacer la reunión por la tarde"
      ],
      "grammar": {
       "stem": "El cliente llega al mediodía. Por lo ___, es mejor hacer la reunión por la tarde. (tanto o eso)",
@@ -13651,7 +14061,7 @@
        "Le escribo para solicitar información."
       ],
       [
-       "Pregunta de usted",
+       "Pregunta con tratamiento de usted",
        "¿Podría usted enviarme el horario?"
       ],
       [
@@ -13724,7 +14134,16 @@
       "el precio y el horario del curso",
       "precio y horario",
       "precio y horario del curso",
-      "horario y precio del curso"
+      "horario y precio del curso",
+      "el horario y precio",
+      "el horario y precio del curso",
+      "el precio y horario",
+      "el precio y horario del curso",
+      "el horario y el precio del curso de inglés",
+      "el horario y el coste del curso",
+      "el horario y el costo del curso",
+      "los horarios y el precio",
+      "quiere recibir el horario y el precio del curso"
      ],
      "grammar": {
       "stem": "Estimada señora Martín:\nLe escribo para ___ información sobre el curso. (solicitar o solicito)",
@@ -13767,7 +14186,16 @@
       "tiene una cita médica",
       "una cita médica",
       "porque tengo una cita médica",
-      "tengo una cita médica"
+      "tengo una cita médica",
+      "cita médica",
+      "por una cita médica",
+      "por su cita médica",
+      "tiene cita médica",
+      "porque tiene cita médica",
+      "porque tiene una cita con el médico",
+      "porque tiene que ir al médico",
+      "no puedo ir el martes porque tengo una cita médica",
+      "no puede ir el martes porque tiene una cita médica"
      ],
      "grammar": {
       "stem": "Estimado señor López:\n¿___ usted hacer la entrevista el jueves? (Podría o Podrías)",
@@ -14240,7 +14668,16 @@
       "el horario",
       "horario",
       "información sobre el horario del curso",
-      "información sobre el horario"
+      "información sobre el horario",
+      "horario del curso",
+      "los horarios",
+      "los horarios del curso",
+      "sobre el horario del curso",
+      "cuál es el horario",
+      "cuál es el horario del curso",
+      "quiere saber el horario del curso",
+      "quiere saber cuál es el horario del curso",
+      "a qué hora es el curso"
      ],
      "grammar": {
       "stem": "En ___ lugar, hay que separar el papel del plástico. (primer o primero)",
@@ -14280,7 +14717,12 @@
      },
      "answers": [
       "cerca de la escuela",
-      "cerca de la escuela."
+      "cerca del colegio",
+      "cerca de la escuela hay mucho tráfico",
+      "hay mucho tráfico cerca de la escuela",
+      "según la radio hay mucho tráfico cerca de la escuela",
+      "en los alrededores de la escuela",
+      "en las cercanías de la escuela"
      ],
      "grammar": {
       "stem": "Vivimos cerca de la escuela. Por lo ___, podemos ir a pie. (tanto o eso)",

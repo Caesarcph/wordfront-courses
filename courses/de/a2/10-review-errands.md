@@ -62,11 +62,11 @@ To express a difference, usually add -er to the adjective and use als before the
 > Die Jacke ist günstiger als der Pullover, aber sie ist mir zu klein. Der Pullover passt mir gut. Ich nehme den Pullover.
 
 - What does the speaker decide to buy? Answer in German. / 说话的人决定买什么？请用德语回答。
-  <details><summary>Answer / 答案</summary>den Pullover / Pullover</details>
+  <details><summary>Answer / 答案</summary>den Pullover / Pullover / einen Pullover</details>
 - Fill the gap / 填空: Diese Jacke ist ___ als mein Pullover. (bequem)
   <details><summary>Answer / 答案</summary>bequemer</details>
 - Find the missing word / 补上缺的词: Dieser ___ ist mir zu groß. (Pu…)
-  <details><summary>Answer / 答案</summary>Pullover</details>
+  <details><summary>Answer / 答案</summary>Pullover / Pulli</details>
 - Say it, then write it / 先说再写: Say in two sentences that it is cold and your throat hurts. / 用两句话说天气很冷，你的嗓子疼。
   <details><summary>Answer / 答案</summary>Es ist kalt. Mir tut der Hals weh. / Es ist kalt. Mein Hals tut weh. / Es ist kalt. Der Hals tut mir weh.</details>
 
@@ -75,7 +75,7 @@ To express a difference, usually add -er to the adjective and use als before the
 > Es ist kalt und es schneit. Ich gehe heute zum Arzt. Mir tut seit gestern der Hals weh und ich schlafe schlecht.
 
 - Since when has the speaker had a sore throat? Answer in German. / 说话的人从什么时候开始嗓子疼？请用德语回答。
-  <details><summary>Answer / 答案</summary>seit gestern / Seit gestern</details>
+  <details><summary>Answer / 答案</summary>seit gestern / gestern / Seit gestern tut ihr der Hals weh.</details>
 - Fill the gap / 填空: Mir ___ die Beine weh. (wehtun)
   <details><summary>Answer / 答案</summary>tun</details>
 - Find the missing word / 补上缺的词: Im Winter ist es kalt und es ___ oft. (schn…)

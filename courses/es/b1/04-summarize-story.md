@@ -1,4 +1,4 @@
-# Tell the story of a film or book / 讲一部电影或一本书
+# Tell the story of a film or book / 概述一部电影或一本书的情节
 
 Spanish B1, lesson 4 of 30. Unit: Experiences and feelings / 经历与感受.
 

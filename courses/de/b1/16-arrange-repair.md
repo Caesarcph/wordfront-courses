@@ -24,7 +24,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **lassen** | /ˈlasn̩/ | to have something done | 请别人做某事 | Ich lasse meine Waschmaschine reparieren.<br>I’m having my washing machine repaired.<br>我请人修洗衣机。 |
 | **die Heizung** (pl. Heizungen) | /ˈhaɪ̯t͡sʊŋ/ | heating system; heater | 暖气；供暖设备 | Seit gestern wird die Heizung nicht mehr warm.<br>The heating hasn’t been warming up since yesterday.<br>从昨天开始，暖气就不热了。 |
 | **der Wasserhahn** (pl. Wasserhähne) | /ˈvasɐˌhaːn/ | tap; faucet | 水龙头 | Aus dem Wasserhahn kommt nur kaltes Wasser.<br>Only cold water comes out of the tap.<br>水龙头里只出冷水。 |
-| **tropfen** | /ˈtʁɔp͡fn̩/ | to drip | 滴水 | Der Wasserhahn tropft schon seit einer Woche.<br>The tap has been dripping for a week now.<br>水龙头已经滴了一个星期的水了。 |
+| **tropfen** | /ˈtʁɔp͡fn̩/ | to drip | 滴水 | Der Wasserhahn tropft schon seit einer Woche.<br>The tap has been dripping for a week now.<br>水龙头一直在滴水，已经一个星期了。 |
 | **die Waschmaschine** (pl. Waschmaschinen) | /ˈvaʃmaˌʃiːnə/ | washing machine | 洗衣机 | Unsere Waschmaschine ist plötzlich sehr laut.<br>Our washing machine is suddenly very noisy.<br>我们家的洗衣机突然变得很响。 |
 | **die Reparatur** (pl. Reparaturen) | /ʁepaʁaˈtuːɐ̯/ | repair | 修理；维修 | Wie viel kostet die Reparatur der Heizung?<br>How much does it cost to repair the heating system?<br>修暖气要多少钱？ |
 | **der Termin** (pl. Termine) | /tɛʁˈmiːn/ | appointment | 预约；约定的时间 | Hätten Sie morgen noch einen Termin frei?<br>Do you have any appointments available tomorrow?<br>您明天还有可以预约的时间吗？ |
@@ -65,7 +65,7 @@ lassen 后面的动词原形不加 zu。注意区别：Ich repariere den Wasserh
 – Ja, das passt gut.
 
 - What day do they agree on for the repair visit? / 维修人员最后约好星期几来？
-  <details><summary>Answer / 答案</summary>Mittwoch / am Mittwoch / Am Mittwoch</details>
+  <details><summary>Answer / 答案</summary>Mittwoch / am Mittwoch / für Mittwoch</details>
 - Fill the gap / 填空: Frau Klein ___ die Heizung am Mittwoch reparieren. (lassen)
   <details><summary>Answer / 答案</summary>lässt</details>
 - Find the missing word / 补上缺的词: Ich würde gern einen ___ für die Reparatur vereinbaren. (Ter…)
@@ -77,8 +77,8 @@ lassen 后面的动词原形不加 zu。注意区别：Ich repariere den Wasserh
 
 > Bei uns zu Hause tropft der Wasserhahn und die Waschmaschine ist kaputt. Den Wasserhahn repariert mein Bruder selbst. Die Waschmaschine lassen wir reparieren. Dafür haben wir schon einen Termin am Freitag um acht Uhr.
 
-- What does the speaker’s brother repair himself? / 说话人的哥哥或弟弟自己修什么？
-  <details><summary>Answer / 答案</summary>den Wasserhahn / Den Wasserhahn / Wasserhahn</details>
+- What does the speaker’s brother repair himself? / 说话人的哥哥自己修的是什么？
+  <details><summary>Answer / 答案</summary>den Wasserhahn / Wasserhahn / der Wasserhahn</details>
 - Fill the gap / 填空: Wann ___ du die Waschmaschine reparieren? (lassen)
   <details><summary>Answer / 答案</summary>lässt</details>
 - Find the missing word / 补上缺的词: Der Wasserhahn ___ schon seit gestern. (trop…)

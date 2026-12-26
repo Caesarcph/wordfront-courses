@@ -24,7 +24,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | Word | IPA | English | 中文 | Example |
 |---|---|---|---|---|
 | **contento** | /konˈtento/ | happy; pleased | 高兴的；开心的 | Estoy muy contenta porque mi hermana viene mañana.<br>I’m very happy because my sister is coming tomorrow.<br>我很开心，因为我姐姐明天要来。 |
-| **sorprendido** | /soɾpɾenˈdido/ | surprised | 惊讶的；意外的 | Estamos sorprendidos por la noticia de tu boda.<br>We’re surprised by the news of your wedding.<br>听到你要结婚的消息，我们很惊讶。 |
+| **sorprendido** | /soɾpɾenˈdido/ | surprised | 感到惊讶的；感到意外的 | Estamos sorprendidos por la noticia de tu boda.<br>We’re surprised by the news of your wedding.<br>听到你要结婚的消息，我们很惊讶。 |
 | **preocupado** | /pɾeokuˈpado/ | worried; concerned | 担心的；忧虑的 | Estoy preocupada porque mi hijo tiene fiebre.<br>I’m worried because my son has a fever.<br>我很担心，因为我儿子发烧了。 |
 | **enojado** | /enoˈxado/ | angry; annoyed | 生气的；恼火的 | Mi hermano está enojado conmigo porque perdí sus llaves.<br>My brother is angry with me because I lost his keys.<br>我哥哥在生我的气，因为我弄丢了他的钥匙。 |
 | **nervioso** | /neɾˈbjoso/ | nervous; anxious | 紧张的；不安的 | Hablar por teléfono en inglés me pone nervioso.<br>Speaking English on the phone makes me nervous.<br>用英语打电话让我紧张。 |
@@ -37,7 +37,7 @@ Use estar with an adjective to describe a mood, making the adjective agree in ge
 
 用 estar 加形容词描述心情，形容词要与有这种感受的人保持性和数的一致。要说某件事让你产生什么感受，可以用“原因 + me pone + 形容词”，形容词要与说话者的性别一致。要说做什么事让你高兴，用 me alegra 加动词原形。
 
-**Pattern / 句型:** `cause (noun or infinitive) / 原因（名词或动词原形）` + `me pone` + `adjective / 形容词`
+**Pattern / 句型:** `cause (singular noun or infinitive) / 原因（单数名词或动词原形）` + `me pone` + `adjective / 形容词`
 
 | purpose / 表达目的 | structure / 结构 | example / 示例 |
 |---|---|---|

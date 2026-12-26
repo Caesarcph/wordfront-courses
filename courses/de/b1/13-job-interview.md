@@ -76,7 +76,7 @@ Use Lust haben, versuchen or es macht mir Spaß with a zu-infinitive phrase to s
 – Ich kann gut planen und arbeite gern im Team. Wenn viele Gäste gleichzeitig kommen, versuche ich, ruhig zu bleiben. Ich habe Lust, in Ihrer Küche etwas Neues zu lernen.
 
 - What does the cook try to do when many guests arrive at the same time? / 很多客人同时到来时，这位厨师努力做到什么？
-  <details><summary>Answer / 答案</summary>ruhig zu bleiben / ruhig bleiben</details>
+  <details><summary>Answer / 答案</summary>ruhig zu bleiben / ruhig bleiben / Er versucht, ruhig zu bleiben</details>
 - Fill the gap / 填空: Ich habe Lust, in Ihrem Team ___ arbeiten.
   <details><summary>Answer / 答案</summary>zu</details>
 - Find the missing word / 补上缺的词: Was können Sie besonders gut? Was sind Ihre ___? (Stä…)

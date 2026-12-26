@@ -59,18 +59,18 @@ Ninety lessons over eighteen weeks. Each week is four new lessons and one review
 | 9 | 14 | [Accept or decline an invitation](a2/14-answer-invitation.md) | 接受或婉拒邀请 | Lo siento, no puedo ir a la fiesta porque tengo que trabajar. |
 | 9 | 15 | [A few days away](a2/15-review-travel.md) (review) | 出门几天 | ¿Quieres venir conmigo en tren a Madrid este fin de semana? |
 | 10 | 16 | [Make a simple phone call](a2/16-make-phone-call.md) | 打个简单电话 | De acuerdo, la llamo luego, a las tres. |
-| 10 | 17 | [Report something lost](a2/17-lost-item.md) | 说丢了东西 | Ayer por la tarde perdí mi mochila en el tren. |
+| 10 | 17 | [Report something lost](a2/17-lost-item.md) | 说明自己丢了什么 | Ayer por la tarde perdí mi mochila en el tren. |
 | 10 | 18 | [Follow simple instructions](a2/18-follow-recipe.md) | 按步骤做事 | Primero corta el pan, luego pon el pollo y al final añade el queso. |
 | 10 | 19 | [Understand a notice](a2/19-read-notice.md) | 看懂告示 | Para entrar al museo, hay que dejar la mochila en la entrada. |
 | 10 | 20 | [Sorting things out](a2/20-review-services.md) (review) | 解决小麻烦 | Primero lee el aviso y luego pulsa el botón de la entrada. |
 | 11 | 21 | [Tell the story of a day out](a2/21-narrate-day-out.md) | 讲述一次外出 | Primero fui al lago, luego hice fotos y después vi un barco. |
 | 11 | 22 | [Talk about your childhood](a2/22-describe-childhood.md) | 谈童年 | Cuando era pequeña, jugaba a la pelota en el patio de la escuela. |
-| 11 | 23 | [Tell key events in your life](a2/23-tell-life-events.md) | 讲人生大事 | Nací en 1995 y me mudé a Chile hace tres años. |
+| 11 | 23 | [Talk about key events in your life](a2/23-tell-life-events.md) | 讲人生大事 | Nací en 1995 y me mudé a Chile hace tres años. |
 | 11 | 24 | [Say what you have done](a2/24-share-experience.md) | 说说做过的事 | ¿Has viajado alguna vez en avión? |
 | 11 | 25 | [Your own story](a2/25-review-stories.md) (review) | 讲讲自己的故事 | Cuando era pequeña, nadaba en el lago con mi familia. |
 | 12 | 26 | [Talk about future plans](a2/26-plan-future.md) | 谈将来的打算 | Dentro de dos meses voy a graduarme y el año que viene trabajaré. |
 | 12 | 27 | [Give reasons](a2/27-explain-reasons.md) | 说明理由 | No me gusta este hotel porque me parece que es demasiado ruidoso. |
-| 12 | 28 | [Thank and apologise](a2/28-thank-apologize.md) | 道谢和道歉 | Gracias por esperar y perdona por el retraso. |
+| 12 | 28 | [Say thank you and apologize](a2/28-thank-apologize.md) | 道谢和道歉 | Gracias por esperar y perdona por el retraso. |
 | 12 | 29 | [Write a short email](a2/29-write-email.md) | 写一封短邮件 | Querida Ana: Te escribo para contarte que me mudé a Madrid. Un abrazo, Luis |
 | 12 | 30 | [Keeping in touch](a2/30-review-news.md) (review) | 保持联系 | Te escribo para contarte que voy a casarme dentro de dos meses. |
 
@@ -81,7 +81,7 @@ Ninety lessons over eighteen weeks. Each week is four new lessons and one review
 | 13 | 1 | [Tell what happened](b1/01-tell-anecdote.md) | 讲一件发生过的事 | Ayer caminaba por el parque cuando de repente oí un grito. |
 | 13 | 2 | [Say how you feel](b1/02-describe-feelings.md) | 说出自己的感受 | Estoy contenta: me alegra ir a México, pero viajar en avión me pone nerviosa. |
 | 13 | 3 | [Recount a journey](b1/03-recount-journey.md) | 讲述一次旅行 | Cuando llegamos al andén, el tren ya había salido. |
-| 13 | 4 | [Tell the story of a film or book](b1/04-summarize-story.md) | 讲一部电影或一本书 | La película cuenta la historia de una médica que descubre un secreto de familia. |
+| 13 | 4 | [Tell the story of a film or book](b1/04-summarize-story.md) | 概述一部电影或一本书的情节 | La película cuenta la historia de una médica que descubre un secreto de familia. |
 | 13 | 5 | [Stories from the past](b1/05-review-anecdotes.md) (review) | 聊聊往事 | Cuando subí al tren, mi hermana ya había descubierto el secreto. |
 | 14 | 6 | [Talk about hopes and dreams](b1/06-express-hopes.md) | 说说愿望和梦想 | Me gustaría escribir un libro porque quiero contar la historia de mi familia. |
 | 14 | 7 | [Talk about how things have changed](b1/07-talk-about-change.md) | 谈变化 | Antes iba al trabajo en autobús, pero ahora vivo cerca y ya no lo tomo. |
@@ -96,7 +96,7 @@ Ninety lessons over eighteen weeks. Each week is four new lessons and one review
 | 16 | 16 | [Get something repaired](b1/16-arrange-repair.md) | 安排修理 | La lavadora pierde agua y necesito que venga un técnico esta tarde. |
 | 16 | 17 | [Suggest a solution](b1/17-suggest-solution.md) | 提出解决办法 | ¿Por qué no repartimos las tareas entre todos? |
 | 16 | 18 | [Make a polite request](b1/18-make-polite-request.md) | 礼貌地请求 | ¿Podría indicarme dónde tengo que firmar el formulario? |
-| 16 | 19 | [Explain how something works](b1/19-explain-process.md) | 解释怎么做或怎么运作 | Primero se corta el papel y luego se juntan las hojas. |
+| 16 | 19 | [Explain how something works](b1/19-explain-process.md) | 说明操作步骤或工作原理 | Primero se corta el papel y luego se juntan las hojas. |
 | 16 | 20 | [Getting things done](b1/20-review-workplace.md) (review) | 把事情办好 | ¿Podría enviarme una copia del presupuesto antes de reparar la lavadora? |
 | 17 | 21 | [Give your opinion](b1/21-give-opinion.md) | 发表看法 | Creo que ir en bicicleta es barato, pero no creo que sea seguro porque hay mucho tráfico. |
 | 17 | 22 | [Weigh pros and cons](b1/22-weigh-pros-cons.md) | 权衡利弊 | Por un lado, el alquiler es barato; por otro, el apartamento está lejos del centro. |

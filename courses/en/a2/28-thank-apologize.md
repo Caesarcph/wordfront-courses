@@ -1,4 +1,4 @@
-# Thank and apologise / 道谢和道歉
+# Say thank you and apologize / 道谢和道歉
 
 English A2, lesson 28 of 30. Unit: Stories and plans / 经历与打算.
 
@@ -64,7 +64,7 @@ Use Thank you for with a noun or a verb ending in -ing. To apologize, use I’m 
 
 > Leo: I’m sorry for being late. I waited twenty minutes for the bus. Ana: No problem. I just got here.
 
-- How long did Leo wait for the bus? / 利奥等了多长时间的公交车？
+- How long did Leo wait for the bus? / 利奥等公交车等了多久？
   <details><summary>Answer / 答案</summary>twenty minutes / 20 minutes / for twenty minutes</details>
 - Fill the gap / 填空: I’m sorry for ___ late. (be)
   <details><summary>Answer / 答案</summary>being</details>

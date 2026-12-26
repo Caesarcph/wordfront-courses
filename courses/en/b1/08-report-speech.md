@@ -32,9 +32,9 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 ## Grammar / 语法
 
-Use said to report what someone said, with or without that. Use asked if to report a yes or no question. Change the pronouns to fit the people you’re talking about, and usually move the verb one step back: am or is becomes was, are becomes were, and can becomes could.
+Use said to report what someone said, with or without that. Use asked if to report a yes or no question. Change the pronouns to fit the people you’re talking about, and usually move the verb one step back: am, is and are become was or were to agree with the new subject, and can becomes could.
 
-转述别人说的话时，用 said，后面的 that 可以省略。转述能用“是”或“否”回答的问题时，用 asked if。根据说话人和听话人调整代词，通常还要把时态往过去移一步：am 或 is 变成 was，are 变成 were，can 变成 could。
+转述别人说的话时，用 said，后面的 that 可以省略。转述能用“是”或“否”回答的问题时，用 asked if。根据说话人和听话人调整代词，通常还要把时态往过去移一步：am、is、are 根据转述后的主语变成 was 或 were，can 变成 could。
 
 **Pattern / 句型:** `speaker / 说话的人` + `said (that) / asked if` + `subject / 主语` + `verb one tense back / 时态后移一步的动词`
 
@@ -61,7 +61,7 @@ Use said to report what someone said, with or without that. Use asked if to repo
 > The nurse left a voicemail. She said the doctor was busy on Tuesday and asked if I could come on Thursday instead. She said it wasn’t urgent.
 
 - Which day did the nurse ask the speaker to come instead? / 护士问说话的人能不能改到星期几来？
-  <details><summary>Answer / 答案</summary>Thursday / on Thursday</details>
+  <details><summary>Answer / 答案</summary>Thursday / on Thursday / Thursday instead</details>
 - Fill the gap / 填空: The nurse said the doctor ___ busy on Tuesday. (be, past simple)
   <details><summary>Answer / 答案</summary>was</details>
 - Find the missing word / 补上缺的词: The nurse called and left a ___. (a, i, v, m, l, o, e, c, i)

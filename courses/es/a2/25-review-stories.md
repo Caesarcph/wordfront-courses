@@ -63,7 +63,7 @@ Use the imperfect to describe how things were or what you used to do: era (I was
 > Nací en Chile. Cuando era pequeño, jugaba a la pelota con mi hermano. Ayer mi hermano y yo fuimos de excursión al lago y vimos un barco.
 
 - What did the speaker and his brother see on the lake yesterday? / 说话的人和他的兄弟昨天在湖上看到了什么？
-  <details><summary>Answer / 答案</summary>un barco / barco</details>
+  <details><summary>Answer / 答案</summary>un barco / barco / el barco</details>
 - Fill the gap / 填空: Cuando era pequeña, yo ___ a la pelota todos los días. (jugar, imperfecto)
   <details><summary>Answer / 答案</summary>jugaba</details>
 - Find the missing word / 补上缺的词: En el lago vimos un ___ con diez personas. (barco o pato)

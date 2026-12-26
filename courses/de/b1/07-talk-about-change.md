@@ -66,7 +66,7 @@ früher 或 heute 放在句首时，变位动词仍然在第二位：Früher hat
 - Fill the gap / 填空: Früher hatte ich einen Hund, heute habe ich ___ Hund mehr. (kein)
   <details><summary>Answer / 答案</summary>keinen</details>
 - Find the missing word / 补上缺的词: Früher war mein Alltag ruhig, ___ habe ich oft wenig Zeit. (heu…)
-  <details><summary>Answer / 答案</summary>heute</details>
+  <details><summary>Answer / 答案</summary>heute / heutzutage</details>
 - Say it, then write it / 先说再写: Say that you used to have a car but don’t have one any more. / 说你以前有一辆车，现在已经没车了。
   <details><summary>Answer / 答案</summary>Früher hatte ich ein Auto, heute habe ich kein Auto mehr. / Früher hatte ich ein Auto. Heute habe ich kein Auto mehr. / Ich hatte früher ein Auto, aber heute habe ich kein Auto mehr.</details>
 

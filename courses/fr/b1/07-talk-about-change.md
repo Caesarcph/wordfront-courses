@@ -53,7 +53,7 @@ Use avant with the imperfect to describe a past habit or situation, and maintena
 > Avant, je prenais la voiture pour aller au bureau. Maintenant, je ne la prends plus. Mon bureau est près de chez moi et je vais travailler à vélo.
 
 - How does the speaker get to work now? / 说话的人现在怎么去上班？
-  <details><summary>Answer / 答案</summary>à vélo / vélo</details>
+  <details><summary>Answer / 答案</summary>à vélo / vélo / à bicyclette</details>
 - Fill the gap / 填空: Avant, je ___ la voiture pour aller au bureau ; maintenant, je ne la prends plus. (prendre à l’imparfait)
   <details><summary>Answer / 答案</summary>prenais</details>
 - Find the missing word / 补上缺的词: Avant, je prenais ma ___ pour aller au bureau. (v…)

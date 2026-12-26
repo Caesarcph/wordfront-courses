@@ -1,4 +1,4 @@
-# Explain how something works / 解释怎么做或怎么运作
+# Explain how something works / 说明操作步骤或工作原理
 
 German B1, lesson 19 of 30. Unit: Sorting things out / 解决问题.
 
@@ -65,7 +65,7 @@ Use the passive to explain a process when what happens matters more than who doe
   <details><summary>Answer / 答案</summary>zehn Minuten / zehn Minuten lang / 10 Minuten</details>
 - Fill the gap / 填空: Zuerst ___ die Zutaten gemischt. (Passiv im Präsens)
   <details><summary>Answer / 答案</summary>werden</details>
-- Find the missing word / 补上缺的词: Für die Pizza brauchen wir einen ___. (Te…)
+- Find the missing word / 补上缺的词: Für den Boden der Pizza kneten wir einen ___. (Te…)
   <details><summary>Answer / 答案</summary>Teig</details>
 - Say it, then write it / 先说再写: Use the passive to explain these two steps: first mix the ingredients, then knead the dough. / 用被动态说明这两个步骤：先混合食材，然后揉面团。
   <details><summary>Answer / 答案</summary>Zuerst werden die Zutaten gemischt. Dann wird der Teig geknetet. / Zuerst werden die Zutaten gemischt, danach wird der Teig geknetet. / Die Zutaten werden zuerst gemischt. Dann wird der Teig geknetet.</details>

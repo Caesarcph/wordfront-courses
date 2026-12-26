@@ -10199,7 +10199,7 @@
    "sentence": {
     "text": "Yesterday I visited my sister and watched a movie.",
     "meaning": {
-     "zh-CN": "昨天我看望了我的姐妹，还看了一部电影。",
+     "zh-CN": "昨天我看望了我姐姐，还看了一部电影。",
      "en": "Yesterday I visited my sister and watched a movie.",
      "es": "Ayer visité a mi hermana y vi una película.",
      "de": "Gestern habe ich meine Schwester besucht und einen Film gesehen.",
@@ -10219,7 +10219,7 @@
      {
       "text": "I visited my sister",
       "meaning": {
-       "zh-CN": "我看望了我的姐妹",
+       "zh-CN": "我看望了我姐姐",
        "en": "I visited my sister",
        "es": "visité a mi hermana",
        "de": "ich habe meine Schwester besucht",
@@ -10455,7 +10455,7 @@
       "text": "I called my sister last night.",
       "focus": "last night",
       "meaning": {
-       "zh-CN": "我昨晚给我的姐妹打了电话。",
+       "zh-CN": "我昨晚给我姐姐打了电话。",
        "en": "I called my sister last night.",
        "es": "Anoche llamé a mi hermana.",
        "de": "Gestern Abend habe ich meine Schwester angerufen.",
@@ -10548,7 +10548,21 @@
       "café",
       "to the cafe",
       "the cafe",
-      "cafe"
+      "cafe",
+      "to a café",
+      "to a cafe",
+      "a café",
+      "a cafe",
+      "the speaker went to the café",
+      "the speaker went to the cafe",
+      "he went to the café",
+      "he went to the cafe",
+      "she went to the café",
+      "she went to the cafe",
+      "they went to the café",
+      "they went to the cafe",
+      "I went to the café",
+      "I went to the cafe"
      ],
      "grammar": {
       "stem": "Yesterday I ___ a movie. (watch)",
@@ -10589,7 +10603,14 @@
      "answers": [
       "a movie",
       "movie",
-      "the movie"
+      "the movie",
+      "a film",
+      "film",
+      "the speaker watched a movie",
+      "he watched a movie",
+      "she watched a movie",
+      "they watched a movie",
+      "I watched a movie"
      ],
      "grammar": {
       "stem": "Yesterday we ___ to the station. (go)",
@@ -10735,7 +10756,7 @@
       "text": "I am going to call my brother.",
       "focus": "am going to",
       "meaning": {
-       "zh-CN": "我打算给我的兄弟打电话。",
+       "zh-CN": "我打算给我哥哥打电话。",
        "en": "I am going to call my brother.",
        "es": "Voy a llamar a mi hermano.",
        "de": "Ich werde meinen Bruder anrufen.",
@@ -10755,7 +10776,7 @@
      "gloss": {
       "zh-CN": "星期日",
       "en": "the day after Saturday",
-      "fr": "jour qui suit samedi",
+      "fr": "dimanche",
       "es": "domingo",
       "de": "Sonntag"
      },
@@ -10990,7 +11011,17 @@
       "walk in the park with a friend",
       "walk",
       "walk with a friend",
-      "go to the park"
+      "go to the park",
+      "go for a walk",
+      "go for a walk in the park",
+      "going to walk in the park",
+      "the speaker is going to walk in the park",
+      "he is going to walk in the park",
+      "he’s going to walk in the park",
+      "she is going to walk in the park",
+      "she’s going to walk in the park",
+      "I am going to walk in the park",
+      "I’m going to walk in the park"
      ],
      "grammar": {
       "stem": "On Sunday I am ___ to visit my parents. (going / go)",
@@ -11036,7 +11067,11 @@
       "on Saturday evening",
       "Saturday evening",
       "on Saturday",
-      "Saturday"
+      "Saturday",
+      "they are going to watch a movie on Saturday evening",
+      "they’re going to watch a movie on Saturday evening",
+      "they are going to watch a movie on Saturday",
+      "they’re going to watch a movie on Saturday"
      ],
      "grammar": {
       "stem": "My sister ___ going to visit a friend. (is / are)",
@@ -11240,7 +11275,7 @@
       "meaning": {
        "zh-CN": "今天的课很无聊。",
        "en": "The class is boring today.",
-       "es": "La clase es aburrida hoy.",
+       "es": "La clase de hoy es aburrida.",
        "de": "Der Unterricht ist heute langweilig.",
        "fr": "Le cours est ennuyeux aujourd’hui."
       }
@@ -11350,7 +11385,7 @@
       "text": "I agree with my sister.",
       "focus": "agree",
       "meaning": {
-       "zh-CN": "我同意我姐妹的看法。",
+       "zh-CN": "我同意我姐姐的看法。",
        "en": "I agree with my sister.",
        "es": "Estoy de acuerdo con mi hermana.",
        "de": "Ich stimme meiner Schwester zu.",
@@ -11428,15 +11463,29 @@
      "question": {
       "zh-CN": "朋友觉得这部电影怎么样？请用英语回答。",
       "en": "What does the friend think of the movie? Answer in English.",
-      "fr": "Que pense l’ami du film ? Répondez en anglais.",
-      "es": "¿Qué piensa el amigo de la película? Responde en inglés.",
+      "fr": "Comment l’ami trouve-t-il le film ? Répondez en anglais.",
+      "es": "¿Qué le parece la película al amigo? Responde en inglés.",
       "de": "Wie findet der Freund den Film? Antworte auf Englisch."
      },
      "answers": [
       "very good",
       "good",
       "it is very good",
-      "it is good"
+      "it is good",
+      "it’s very good",
+      "it’s good",
+      "the movie is very good",
+      "the movie is good",
+      "the friend thinks it is very good",
+      "the friend thinks it’s very good",
+      "the friend thinks the movie is very good",
+      "he thinks it is very good",
+      "he thinks it’s very good",
+      "he thinks the movie is very good",
+      "she thinks it is very good",
+      "she thinks it’s very good",
+      "she thinks the movie is very good",
+      "my friend thinks it is very good"
      ],
      "grammar": {
       "stem": "I ___ the park is beautiful. (think / thinks)",
@@ -11476,7 +11525,14 @@
      },
      "answers": [
       "tea",
-      "the tea"
+      "the tea",
+      "the tea is very good",
+      "the tea is good",
+      "tea is good",
+      "the speaker thinks the tea is very good",
+      "he thinks the tea is very good",
+      "she thinks the tea is very good",
+      "I think the tea is very good"
      ],
      "grammar": {
       "stem": "I like the park ___ it is beautiful. (because / but)",
@@ -11485,7 +11541,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "You think the movie is good, and I think it is good. I ___ with you. (ag…)",
+      "stem": "You think the movie is good, and I think it is good, too. I ___ with you. (ag…)",
       "answers": [
        "agree"
       ]
@@ -11623,7 +11679,7 @@
       "text": "I send a message to my sister.",
       "focus": "send",
       "meaning": {
-       "zh-CN": "我给我的姐妹发一条消息。",
+       "zh-CN": "我给我姐姐发一条消息。",
        "en": "I send a message to my sister.",
        "es": "Le envío un mensaje a mi hermana.",
        "de": "Ich schicke meiner Schwester eine Nachricht.",
@@ -11642,7 +11698,7 @@
      "ipa": "/trɪp/",
      "gloss": {
       "zh-CN": "旅行",
-      "en": "a visit to another place and back",
+      "en": "a journey to another place and back",
       "fr": "voyage",
       "es": "viaje",
       "de": "Reise"
@@ -11892,7 +11948,12 @@
      "answers": [
       "to the beach",
       "the beach",
-      "beach"
+      "beach",
+      "they went to the beach",
+      "we went to the beach",
+      "they went to the beach yesterday",
+      "yesterday they went to the beach",
+      "yesterday we went to the beach"
      ],
      "grammar": {
       "stem": "There ___ two cafés near the station. (is / are)",
@@ -12167,7 +12228,7 @@
      "ipa": "/trɪp/",
      "gloss": {
       "zh-CN": "旅行",
-      "en": "a visit to another place and back",
+      "en": "a journey to another place and back",
       "fr": "voyage",
       "es": "viaje",
       "de": "Reise"
@@ -12287,15 +12348,31 @@
      "question": {
       "zh-CN": "说话者觉得海滩怎么样？请用英语回答。",
       "en": "What does the speaker think of the beach? Answer in English.",
-      "fr": "Que pense la personne de la plage ? Répondez en anglais.",
-      "es": "¿Qué piensa la persona de la playa? Responde en inglés.",
+      "fr": "Comment la personne trouve-t-elle la plage ? Répondez en anglais.",
+      "es": "¿Qué le parece la playa a la persona? Responde en inglés.",
       "de": "Wie findet die Person den Strand? Antworte auf Englisch."
      },
      "answers": [
       "very beautiful",
       "beautiful",
       "it is very beautiful",
-      "it is beautiful"
+      "it is beautiful",
+      "it’s very beautiful",
+      "it’s beautiful",
+      "the beach is very beautiful",
+      "the beach is beautiful",
+      "the speaker thinks it is very beautiful",
+      "the speaker thinks it’s very beautiful",
+      "the speaker thinks the beach is very beautiful",
+      "he thinks it is very beautiful",
+      "he thinks it’s very beautiful",
+      "he thinks the beach is very beautiful",
+      "she thinks it is very beautiful",
+      "she thinks it’s very beautiful",
+      "she thinks the beach is very beautiful",
+      "I think it is very beautiful",
+      "I think it’s very beautiful",
+      "I think the beach is very beautiful"
      ],
      "grammar": {
       "stem": "Yesterday we ___ a small town. (visit)",
@@ -12304,7 +12381,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "I am not home this week. I am on a ___ in Japan. (tr…)",
+      "stem": "I am not home this week. I am on a ___ in Japan. (tri…)",
       "answers": [
        "trip"
       ]
@@ -12336,7 +12413,22 @@
      "answers": [
       "stay home",
       "stay at home",
-      "the speaker is going to stay home"
+      "the speaker is going to stay home",
+      "going to stay home",
+      "he is going to stay home",
+      "he’s going to stay home",
+      "she is going to stay home",
+      "she’s going to stay home",
+      "I am going to stay home",
+      "I’m going to stay home",
+      "going to stay at home",
+      "the speaker is going to stay at home",
+      "he is going to stay at home",
+      "he’s going to stay at home",
+      "she is going to stay at home",
+      "she’s going to stay at home",
+      "I am going to stay at home",
+      "I’m going to stay at home"
      ],
      "grammar": {
       "stem": "Last night I ___ at the beach with my friend. (am)",

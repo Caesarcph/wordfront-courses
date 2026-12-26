@@ -133,7 +133,7 @@ hier	gestern<br><small>/jɛʁ/</small><br><br>Hier, j’ai mangé à la maison.<
 regarder	ansehen<br><small>/ʁə.ɡaʁ.de/</small><br><br>Hier, j’ai regardé un film.<br><small>Gestern habe ich einen Film angesehen.</small>	wordfront fr a1 a1-26
 manger	essen<br><small>/mɑ̃.ʒe/</small><br><br>Hier, j’ai mangé une soupe.<br><small>Gestern habe ich eine Suppe gegessen.</small>	wordfront fr a1 a1-26
 acheter	kaufen<br><small>/aʃ.te/</small><br><br>Elle a acheté un sandwich hier.<br><small>Sie hat gestern ein Sandwich gekauft.</small>	wordfront fr a1 a1-26
-visiter	besuchen<br><small>/vi.zi.te/</small><br><br>Hier, nous avons visité la gare.<br><small>Gestern haben wir den Bahnhof besucht.</small>	wordfront fr a1 a1-26
+visiter	besichtigen; besuchen<br><small>/vi.zi.te/</small><br><br>Hier, nous avons visité la gare.<br><small>Gestern haben wir den Bahnhof besichtigt.</small>	wordfront fr a1 a1-26
 jouer	spielen<br><small>/ʒwe/</small><br><br>Hier soir, j’ai joué avec mon frère.<br><small>Gestern Abend habe ich mit meinem Bruder gespielt.</small>	wordfront fr a1 a1-26
 le film	Film<br><small>/film/</small><br><br>J’ai regardé le film hier.<br><small>Ich habe den Film gestern angesehen.</small>	wordfront fr a1 a1-26
 le week-end	das Wochenende<br><small>/wi.kɛnd/</small><br><br>Le week-end, je reste à la maison.<br><small>Am Wochenende bleibe ich zu Hause.</small>	wordfront fr a1 a1-27
@@ -153,8 +153,8 @@ facile	leicht<br><small>/fa.sil/</small><br><br>Ce travail est facile.<br><small
 difficile	schwierig<br><small>/di.fi.sil/</small><br><br>Ce travail est difficile.<br><small>Diese Arbeit ist schwierig.</small>	wordfront fr a1 a1-28
 la carte postale	Postkarte<br><small>/kaʁt pɔs.tal/</small><br><br>J’envoie une carte postale à Noé.<br><small>Ich schicke eine Postkarte an Noé.</small>	wordfront fr a1 a1-29
 le voyage	Reise<br><small>/vwa.jaʒ/</small><br><br>Je suis en voyage à Nice.<br><small>Ich bin auf einer Reise in Nizza.</small>	wordfront fr a1 a1-29
-le soleil	Sonne<br><small>/sɔ.lɛj/</small><br><br>Le soleil est beau aujourd’hui.<br><small>Die Sonne ist heute schön.</small>	wordfront fr a1 a1-29
-la plage	Strand<br><small>/plaʒ/</small><br><br>La plage est près de la mer.<br><small>Der Strand ist in der Nähe des Meeres.</small>	wordfront fr a1 a1-29
+le soleil	Sonne<br><small>/sɔ.lɛj/</small><br><br>Il y a du soleil aujourd’hui.<br><small>Heute scheint die Sonne.</small>	wordfront fr a1 a1-29
+la plage	Strand<br><small>/plaʒ/</small><br><br>La plage est près de la gare.<br><small>Der Strand ist in der Nähe des Bahnhofs.</small>	wordfront fr a1 a1-29
 la mer	Meer<br><small>/mɛʁ/</small><br><br>La mer est calme aujourd’hui.<br><small>Das Meer ist heute ruhig.</small>	wordfront fr a1 a1-29
 envoyer	schicken<br><small>/ɑ̃.vwa.je/</small><br><br>Je vais envoyer une carte postale.<br><small>Ich werde eine Postkarte schicken.</small>	wordfront fr a1 a1-29
 beau	schön<br><small>/bo/</small><br><br>Le soleil est beau le matin.<br><small>Die Sonne ist morgens schön.</small>	wordfront fr a1 a1-29
@@ -398,8 +398,8 @@ le poste	Stelle<br><small>/pɔst/</small><br><br>Ce poste m’intéresse parce q
 l’expérience	Berufserfahrung<br><small>/ɛk.spe.ʁjɑ̃s/</small><br><br>J’ai trois ans d’expérience dans la vente.<br><small>Ich habe drei Jahre Erfahrung im Verkauf.</small>	wordfront fr b1 b1-13
 la compétence	Fähigkeit; Kompetenz<br><small>/kɔ̃.pe.tɑ̃s/</small><br><br>Quelles compétences avez-vous pour ce poste ?<br><small>Welche Fähigkeiten bringen Sie für diese Stelle mit?</small>	wordfront fr b1 b1-13
 savoir	wissen, wie man etwas macht; können<br><small>/sa.vwaʁ/</small><br><br>Je sais écrire des e-mails en français et en anglais.<br><small>Ich kann E-Mails auf Französisch und Englisch schreiben.</small>	wordfront fr b1 b1-13
-capable	fähig; in der Lage<br><small>/ka.pabl/</small><br><br>Je suis capable de travailler seul ou avec d’autres personnes.<br><small>Ich kann selbstständig oder mit anderen zusammenarbeiten.</small>	wordfront fr b1 b1-13
-gérer	organisieren; bearbeiten<br><small>/ʒe.ʁe/</small><br><br>Dans mon ancien poste, je gérais les réclamations des clients.<br><small>In meiner früheren Stelle bearbeitete ich Kundenbeschwerden.</small>	wordfront fr b1 b1-13
+capable	fähig; in der Lage<br><small>/ka.pabl/</small><br><br>Je suis capable de travailler seul ou avec d’autres personnes.<br><small>Ich kann allein oder im Team arbeiten.</small>	wordfront fr b1 b1-13
+gérer	organisieren; bearbeiten<br><small>/ʒe.ʁe/</small><br><br>Dans mon ancien poste, je gérais les réclamations des clients.<br><small>In meiner vorherigen Position habe ich Kundenbeschwerden bearbeitet.</small>	wordfront fr b1 b1-13
 le client	Kunde<br><small>/kli.jɑ̃/</small><br><br>J’ai l’habitude de répondre aux clients par téléphone.<br><small>Ich bin es gewohnt, Kunden am Telefon zu antworten.</small>	wordfront fr b1 b1-13
 tousser	husten<br><small>/tu.se/</small><br><br>Je tousse depuis trois jours, surtout la nuit.<br><small>Ich huste seit drei Tagen, vor allem nachts.</small>	wordfront fr b1 b1-14
 la douleur	Schmerz<br><small>/du.lœʁ/</small><br><br>La douleur dans le dos est plus forte quand je marche.<br><small>Die Schmerzen im Rücken sind stärker, wenn ich gehe.</small>	wordfront fr b1 b1-14

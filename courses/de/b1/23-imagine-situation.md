@@ -62,7 +62,7 @@ Use wenn and the Konjunktiv II to imagine a situation that is different from rea
 > Dieses Jahr habe ich nur eine Woche Urlaub. Wenn ich drei Wochen Urlaub hätte, würde ich auf einer Insel segeln lernen. Mein Bruder würde auch mitkommen.
 
 - What would the speaker learn if they had three weeks’ holiday? / 说话的人如果有三个星期的假期，会想学什么？
-  <details><summary>Answer / 答案</summary>segeln / segeln lernen</details>
+  <details><summary>Answer / 答案</summary>segeln / segeln lernen / das Segeln</details>
 - Fill the gap / 填空: Wenn ich mehr Urlaub ___, würde ich länger am Meer bleiben. (haben, Konjunktiv II)
   <details><summary>Answer / 答案</summary>hätte</details>
 - Find the missing word / 补上缺的词: Wir möchten auf einer kleinen ___ im Meer Urlaub machen. (Ins…)

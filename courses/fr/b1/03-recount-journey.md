@@ -62,7 +62,7 @@ Use the plus-que-parfait to say what had already happened before another point i
 > Notre train avait trente minutes de retard. Quand nous sommes arrivés à Lyon, notre correspondance pour Marseille était déjà partie. Nous avons acheté des sandwichs, puis nous avons pris le train de midi.
 
 - Which city was the train they missed in Lyon going to? / 他们在里昂没赶上的是开往哪个城市的火车？
-  <details><summary>Answer / 答案</summary>Marseille / pour Marseille</details>
+  <details><summary>Answer / 答案</summary>Marseille / pour Marseille / à Marseille</details>
 - Fill the gap / 填空: Quand nous sommes arrivés à Lyon, notre correspondance ___ déjà partie. (auxiliaire être à l’imparfait)
   <details><summary>Answer / 答案</summary>était</details>
 - Find the missing word / 补上缺的词: Notre train est arrivé à 10 h 20 au lieu de 10 h. Il avait vingt minutes de ___. (r…)

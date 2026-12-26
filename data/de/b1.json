@@ -428,7 +428,15 @@
      },
      "answers": [
       "eine Pizza",
-      "Pizza"
+      "Pizza",
+      "die Pizza",
+      "Sie hat eine Pizza mitgebracht",
+      "Die Schwester hat eine Pizza mitgebracht",
+      "Ihre Schwester hat eine Pizza mitgebracht",
+      "Seine Schwester hat eine Pizza mitgebracht",
+      "Sie hat mir eine Pizza mitgebracht",
+      "Meine Schwester hat mir eine Pizza mitgebracht",
+      "Sie war in der Nähe und hat mir eine Pizza mitgebracht"
      ],
      "grammar": {
       "stem": "Ich hatte Hunger und ___ eine Suppe kochen. (wollen, Präteritum)",
@@ -469,7 +477,14 @@
      "answers": [
       "ins Museum",
       "Museum",
-      "das Museum"
+      "das Museum",
+      "in das Museum",
+      "in ein Museum",
+      "ins Museum in der Nähe",
+      "Sie sind ins Museum gegangen",
+      "Wir sind ins Museum gegangen",
+      "Sie sind in ein Museum gegangen",
+      "Sie gingen ins Museum"
      ],
      "grammar": {
       "stem": "Das Wetter war schön und wir ___ im Wald wandern. (wollen, Präteritum)",
@@ -815,7 +830,7 @@
      "en": "Use sich freuen auf for something you’re looking forward to and sich freuen über for something you’re happy about now or that has already happened. Use sich ärgern über for what annoys you and sich Sorgen machen um for someone or something you’re worried about. In these expressions, auf, über and um all take the accusative.",
      "fr": "Employez sich freuen auf pour un événement que vous attendez avec plaisir et sich freuen über pour ce qui vous réjouit maintenant ou ce qui s’est déjà passé. Utilisez sich ärgern über pour ce qui vous énerve et sich Sorgen machen um pour une personne ou une chose qui vous inquiète. Dans ces expressions, auf, über et um sont suivis de l’accusatif.",
      "es": "Usa sich freuen auf para algo que esperas con ilusión y sich freuen über para algo que te alegra ahora o que ya ha ocurrido. Usa sich ärgern über para lo que te molesta y sich Sorgen machen um para la persona o cosa que te preocupa. En estas expresiones, auf, über y um van seguidas de acusativo.",
-     "de": "Mit sich freuen auf sprichst du über etwas Schönes, das noch kommt, mit sich freuen über über etwas Schönes, das schon da ist oder passiert ist. Mit sich ärgern über sagst du, was dich ärgert, und mit sich Sorgen machen um sagst du, um wen oder was du dir Sorgen machst. Nach auf, über und um steht in diesen Ausdrücken der Akkusativ."
+     "de": "Mit „sich freuen auf“ sagst du, was du mit Freude erwartest. „Sich freuen über“ verwendest du, wenn dich etwas freut, das schon da ist oder passiert ist. Mit „sich ärgern über“ sagst du, was dich ärgert, und mit „sich Sorgen machen um“ sagst du, um wen oder was du dir Sorgen machst. Nach „auf“, „über“ und „um“ steht in diesen Ausdrücken der Akkusativ."
     },
     "table": {
      "columns": [
@@ -888,7 +903,7 @@
       "text": "Ich mache mir Sorgen um meinen Bruder, weil er nicht zurückruft.",
       "focus": "mache mir Sorgen um meinen Bruder",
       "meaning": {
-       "zh-CN": "我担心我的兄弟，因为他一直没回电话。",
+       "zh-CN": "我哥哥一直没回电话，我很担心他。",
        "en": "I’m worried about my brother because he hasn’t called me back.",
        "fr": "Je m’inquiète pour mon frère parce qu’il ne me rappelle pas.",
        "es": "Me preocupa mi hermano porque no me devuelve la llamada.",
@@ -912,7 +927,22 @@
      "answers": [
       "auf das Essen",
       "das Essen",
-      "Essen"
+      "Essen",
+      "aufs Essen",
+      "auf das Essen, weil meine Schwester so gut kocht",
+      "besonders auf das Essen",
+      "Besonders freue ich mich auf das Essen",
+      "Ich freue mich besonders auf das Essen",
+      "Sie freut sich besonders auf das Essen",
+      "Er freut sich besonders auf das Essen",
+      "Die Person freut sich besonders auf das Essen",
+      "Sie freut sich aufs Essen",
+      "Er freut sich aufs Essen",
+      "Besonders freue ich mich auf das Essen, weil meine Schwester so gut kocht",
+      "Sie freut sich auf das Essen",
+      "Er freut sich auf das Essen",
+      "Ich freue mich auf das Essen",
+      "Ich freue mich aufs Essen"
      ],
      "grammar": {
       "stem": "Die Party ist erst morgen. Ich freue mich schon ___ die Party. (auf / über)",
@@ -945,10 +975,10 @@
      "text": "Mein Vater wollte um acht Uhr zu Hause sein. Um zehn war er noch nicht da. Ich habe mir Sorgen um ihn gemacht. Dann hat er angerufen. Sein Zug war zwei Stunden zu spät. Jetzt bin ich erleichtert.",
      "audio": "audio/de/b1.de.describe_feelings.check.transfer.mp3",
      "question": {
-      "zh-CN": "说话的人原本以为父亲几点到家？",
-      "en": "What time did the speaker expect their father to be home?",
-      "fr": "À quelle heure la personne pensait-elle que son père serait à la maison ?",
-      "es": "¿A qué hora esperaba la persona que su padre estuviera en casa?",
+      "zh-CN": "父亲原本打算几点到家？",
+      "en": "What time did the father plan to be home?",
+      "fr": "À quelle heure le père comptait-il être à la maison ?",
+      "es": "¿A qué hora pensaba estar en casa el padre?",
       "de": "Um wie viel Uhr wollte der Vater zu Hause sein?"
      },
      "answers": [
@@ -971,7 +1001,14 @@
       "20",
       "um 20",
       "20 Uhr",
-      "um 20 Uhr"
+      "um 20 Uhr",
+      "Mein Vater wollte um acht Uhr zu Hause sein",
+      "Mein Vater wollte um 8 Uhr zu Hause sein",
+      "Der Vater wollte um acht Uhr zu Hause sein",
+      "Der Vater wollte um 8 Uhr zu Hause sein",
+      "Er wollte um acht Uhr zu Hause sein",
+      "Er wollte um 8 Uhr zu Hause sein",
+      "Er wollte um acht zu Hause sein"
      ],
      "grammar": {
       "stem": "Mein Vater ist noch nicht zu Hause. Ich mache ___ Sorgen um ihn. (mich / mir)",
@@ -1143,7 +1180,7 @@
       "en": "delay",
       "fr": "retard",
       "es": "retraso",
-      "de": "die Zeit, die man zu spät kommt"
+      "de": "die Zeit, um die jemand oder etwas zu spät kommt"
      },
      "example": {
       "text": "Unser Zug hatte zwanzig Minuten Verspätung.",
@@ -1177,7 +1214,7 @@
       "text": "In Köln hatten wir sofort Anschluss nach Bonn.",
       "focus": "Anschluss",
       "meaning": {
-       "zh-CN": "我们在科隆马上就有车可以换乘去波恩。",
+       "zh-CN": "我们在科隆下车后，马上就能换乘去波恩的车。",
        "en": "In Cologne we had an immediate connection to Bonn.",
        "fr": "À Cologne, nous avions une correspondance immédiate pour Bonn.",
        "es": "En Colonia teníamos una conexión inmediata a Bonn.",
@@ -1405,7 +1442,14 @@
      },
      "answers": [
       "Köln",
-      "in Köln"
+      "in Köln",
+      "in Köln am Bahnhof",
+      "am Bahnhof in Köln",
+      "Sie haben in Köln ihren Anschluss verpasst",
+      "Sie haben ihren Anschluss in Köln verpasst",
+      "Wir haben in Köln unseren Anschluss verpasst",
+      "In Köln haben sie ihren Anschluss verpasst",
+      "Wir haben unseren Anschluss in Köln verpasst"
      ],
      "grammar": {
       "stem": "Als wir am Bahnhof ankamen, ___ der Zug schon abgefahren. (sein / haben, Präteritum)",
@@ -1445,7 +1489,18 @@
      },
      "answers": [
       "eine Suppe",
-      "Suppe"
+      "Suppe",
+      "die Suppe",
+      "eine Suppe gekocht",
+      "schon eine Suppe",
+      "schon eine Suppe gekocht",
+      "Er hatte eine Suppe gekocht",
+      "Er hatte schon eine Suppe gekocht",
+      "Der Bruder hatte schon eine Suppe gekocht",
+      "Mein Bruder hatte schon eine Suppe gekocht",
+      "Der Bruder hatte eine Suppe gekocht",
+      "Er hatte bereits eine Suppe gekocht",
+      "Als wir am See ankamen, hatte mein Bruder schon eine Suppe gekocht"
      ],
      "grammar": {
       "stem": "Als wir am See ankamen, ___ mein Bruder schon eine Suppe gekocht. (sein / haben, Präteritum)",
@@ -1480,7 +1535,7 @@
    "id": "summarize_story",
    "position": 4,
    "title": {
-    "zh-CN": "讲一部电影或一本书",
+    "zh-CN": "概述一部电影或一本书的情节",
     "en": "Tell the story of a film or book",
     "fr": "Résumer un film ou un livre",
     "es": "Resumir una película o un libro",
@@ -1507,7 +1562,7 @@
    "sentence": {
     "text": "Der Film handelt von einer Köchin, die ihren Bruder sucht.",
     "meaning": {
-     "zh-CN": "这部电影讲述了一位女厨师寻找自己哥哥或弟弟的故事。",
+     "zh-CN": "这部电影讲的是一位女厨师寻找哥哥的故事。",
      "en": "The film is about a cook who is looking for her brother.",
      "fr": "Le film raconte l’histoire d’une cuisinière qui cherche son frère.",
      "es": "La película trata de una cocinera que busca a su hermano.",
@@ -1537,7 +1592,7 @@
      {
       "text": "die ihren Bruder sucht.",
       "meaning": {
-       "zh-CN": "她在寻找自己的兄弟",
+       "zh-CN": "她在寻找自己的哥哥",
        "en": "who is looking for her brother",
        "fr": "qui cherche son frère",
        "es": "que busca a su hermano",
@@ -1873,7 +1928,18 @@
       "seinen Rucksack",
       "nur seinen Rucksack",
       "den Rucksack",
-      "Rucksack"
+      "Rucksack",
+      "den Rucksack ihres Bruders",
+      "nur den Rucksack ihres Bruders",
+      "den Rucksack von ihrem Bruder",
+      "Sie findet nur seinen Rucksack",
+      "Dort findet sie nur seinen Rucksack",
+      "Sie hat nur seinen Rucksack gefunden",
+      "Sie hat seinen Rucksack gefunden",
+      "Die Köchin hat nur seinen Rucksack gefunden",
+      "Sie hat nur den Rucksack ihres Bruders gefunden",
+      "den Rucksack des Bruders",
+      "nur den Rucksack"
      ],
      "grammar": {
       "stem": "Der Film handelt von einer Köchin, ___ ihren Bruder sucht. (der, die oder das)",
@@ -1905,7 +1971,7 @@
      "text": "Ich habe ein Buch über ein Kind gelesen, das bei seiner Oma am Meer wohnt. Die beiden fahren jeden Sonntag mit dem Boot zu einer Insel. Dann muss das Kind zurück in die Stadt. Das Ende fand ich traurig.",
      "audio": "audio/de/b1.de.summarize_story.check.transfer.mp3",
      "question": {
-      "zh-CN": "孩子和奶奶或外婆每个星期天都去哪里？",
+      "zh-CN": "孩子和奶奶每个星期天都去哪里？",
       "en": "Where do the child and the grandmother go every Sunday?",
       "fr": "Où l’enfant et sa grand-mère vont-ils tous les dimanches ?",
       "es": "¿Adónde van el niño y su abuela todos los domingos?",
@@ -1916,7 +1982,18 @@
       "einer Insel",
       "Insel",
       "zu einer Insel mit dem Boot",
-      "mit dem Boot zu einer Insel"
+      "mit dem Boot zu einer Insel",
+      "eine Insel",
+      "die Insel",
+      "auf eine Insel",
+      "zur Insel",
+      "mit dem Boot auf eine Insel",
+      "Sie fahren zu einer Insel",
+      "Sie fahren mit dem Boot zu einer Insel",
+      "Sie fahren jeden Sonntag mit dem Boot zu einer Insel",
+      "Die beiden fahren jeden Sonntag mit dem Boot zu einer Insel",
+      "Sie fahren auf eine Insel",
+      "Die beiden fahren zu einer Insel"
      ],
      "grammar": {
       "stem": "Ich lese ein Buch über ein Kind, ___ bei seiner Oma wohnt. (der, die oder das)",
@@ -2372,8 +2449,17 @@
      },
      "answers": [
       "nach Kiel",
-      "Nach Kiel",
-      "Kiel"
+      "Kiel",
+      "mit dem Zug nach Kiel",
+      "nach Kiel fahren",
+      "mit dem Zug nach Kiel fahren",
+      "Sie wollte nach Kiel fahren",
+      "Er wollte nach Kiel fahren",
+      "Die Person wollte nach Kiel fahren",
+      "Sie wollte mit dem Zug nach Kiel fahren",
+      "Er wollte mit dem Zug nach Kiel fahren",
+      "Die Person wollte mit dem Zug nach Kiel fahren",
+      "Gestern wollte ich mit dem Zug nach Kiel fahren"
      ],
      "grammar": {
       "stem": "Als ich am Bahnhof ankam, ___ mein Zug schon abgefahren. (sein / haben, Präteritum)",
@@ -2413,9 +2499,20 @@
      },
      "answers": [
       "im Garten ihrer Oma",
-      "Im Garten ihrer Oma",
       "im Garten",
-      "Im Garten"
+      "Garten",
+      "der Garten",
+      "im Garten der Oma",
+      "im Garten ihrer Großmutter",
+      "im Garten der Großmutter",
+      "im Garten von ihrer Oma",
+      "im Garten von Oma",
+      "in Omas Garten",
+      "bei ihrer Oma im Garten",
+      "Sie findet ihn im Garten ihrer Oma",
+      "Sie findet den Hund im Garten ihrer Oma",
+      "Sie findet ihren Hund im Garten ihrer Oma",
+      "Am Ende findet sie den Hund im Garten ihrer Oma"
      ],
      "grammar": {
       "stem": "Der Film handelt von einer Lehrerin, ___ ihren Hund sucht. (der, die oder das)",
@@ -2834,9 +2931,27 @@
      },
      "answers": [
       "weil ich so gern schwimme",
-      "Weil ich so gern schwimme.",
       "Weil sie so gern schwimmt.",
-      "Sie schwimmt so gern."
+      "Sie schwimmt so gern.",
+      "weil sie gern schwimmt",
+      "weil sie gerne schwimmt",
+      "weil sie so gerne schwimmt",
+      "weil sie sehr gern schwimmt",
+      "weil sie sehr gerne schwimmt",
+      "Sie schwimmt gern",
+      "Sie schwimmt gerne",
+      "Sie schwimmt so gerne",
+      "Sie schwimmt sehr gern",
+      "Sie schwimmt sehr gerne",
+      "weil ich so gerne schwimme",
+      "weil ich gern schwimme",
+      "weil ich sehr gern schwimme",
+      "Ich schwimme so gern",
+      "Ich würde gern am Meer wohnen, weil ich so gern schwimme",
+      "Sie möchte am Meer wohnen, weil sie so gern schwimmt",
+      "Weil ich gerne schwimme",
+      "Ich schwimme gern",
+      "Ich schwimme gerne"
      ],
      "grammar": {
       "stem": "Ich ___ gern am Meer wohnen. (werden, Konjunktiv II)",
@@ -2877,8 +2992,16 @@
      },
      "answers": [
       "im Sommer",
-      "Im Sommer.",
-      "Sommer"
+      "Sommer",
+      "der Sommer",
+      "im Sommer anfangen",
+      "dass ich im Sommer anfangen kann",
+      "dass sie im Sommer anfangen kann",
+      "Ich hoffe, dass ich im Sommer anfangen kann",
+      "Sie hofft, dass sie im Sommer anfangen kann",
+      "Er hofft, dass er im Sommer anfangen kann",
+      "Die Person hofft, dass sie im Sommer anfangen kann",
+      "Sie hofft, im Sommer anfangen zu können"
      ],
      "grammar": {
       "stem": "Ich ___ gern mehr Zeit für mein Buch. (haben, Konjunktiv II)",
@@ -3303,7 +3426,22 @@
      "answers": [
       "mit dem Zug",
       "Zug",
-      "dem Zug"
+      "dem Zug",
+      "der Zug",
+      "mit der Bahn",
+      "Bahn",
+      "die Bahn",
+      "mit dem Zug ins Büro",
+      "per Zug",
+      "per Bahn",
+      "Sie fahren mit dem Zug",
+      "Sie fahren mit dem Zug ins Büro",
+      "Sie fahren heute mit dem Zug ins Büro",
+      "Heute fahren sie mit dem Zug ins Büro",
+      "Wir fahren mit dem Zug ins Büro",
+      "mit einem Zug",
+      "mit der Bahn ins Büro",
+      "Wir fahren heute mit dem Zug ins Büro"
      ],
      "grammar": {
       "stem": "Früher hatte ich einen Hund, heute habe ich ___ Hund mehr. (kein)",
@@ -3314,7 +3452,8 @@
      "vocabulary": {
       "stem": "Früher war mein Alltag ruhig, ___ habe ich oft wenig Zeit. (heu…)",
       "answers": [
-       "heute"
+       "heute",
+       "heutzutage"
       ]
      },
      "writing": {
@@ -3350,7 +3489,19 @@
       "mit seiner Schwester",
       "seiner Schwester",
       "Schwester",
-      "mit der Schwester"
+      "mit der Schwester",
+      "ihre Schwester",
+      "seine Schwester",
+      "meine Schwester",
+      "die Schwester",
+      "Sie geht mit ihrer Schwester schwimmen",
+      "Er geht mit seiner Schwester schwimmen",
+      "Die Person geht mit ihrer Schwester schwimmen",
+      "Sie geht jeden Samstag mit ihrer Schwester schwimmen",
+      "Er geht jeden Samstag mit seiner Schwester schwimmen",
+      "Jetzt gehe ich jeden Samstag mit meiner Schwester schwimmen",
+      "Ich gehe mit meiner Schwester schwimmen",
+      "Ich gehe jeden Samstag mit meiner Schwester schwimmen"
      ],
      "grammar": {
       "stem": "Früher habe ich samstags gearbeitet, heute arbeite ich samstags nicht ___. (m…)",
@@ -3794,7 +3945,16 @@
       "19",
       "um 19",
       "19 Uhr",
-      "um 19 Uhr"
+      "um 19 Uhr",
+      "um sieben Uhr im Café",
+      "um 7 Uhr im Café",
+      "Lena möchte sich um sieben Uhr im Café treffen",
+      "Lena möchte sich um 7 Uhr im Café treffen",
+      "Sie möchte sich um sieben Uhr treffen",
+      "Sie möchte sich um 7 Uhr treffen",
+      "Lena möchte sich um sieben Uhr treffen",
+      "Lena möchte sich um 7 Uhr treffen",
+      "Sie hat gefragt, ob wir uns um sieben Uhr im Café treffen können"
      ],
      "grammar": {
       "stem": "Lena sagt, ___ sie bis sechs Uhr arbeiten muss. (dass / ob)",
@@ -3826,7 +3986,7 @@
      "text": "Meine Schwester hat mir eine Nachricht geschickt. Sie schreibt, dass ihr Zug Verspätung hat. Sie fragt, ob ich am Eingang des Bahnhofs auf sie warten kann.",
      "audio": "audio/de/b1.de.report_speech.check.transfer.mp3",
      "question": {
-      "zh-CN": "姐姐希望讲述的人在哪里等她？",
+      "zh-CN": "姐姐希望收信人在哪儿等她？",
       "en": "Where does the sister want the narrator to wait for her?",
       "fr": "Où la sœur veut-elle que la personne qui raconte l’attende ?",
       "es": "¿Dónde quiere la hermana que la espere la persona que lo cuenta?",
@@ -3835,7 +3995,21 @@
      "answers": [
       "am Eingang des Bahnhofs",
       "Eingang des Bahnhofs",
-      "am Eingang"
+      "am Eingang",
+      "am Bahnhofseingang",
+      "Bahnhofseingang",
+      "der Bahnhofseingang",
+      "am Eingang vom Bahnhof",
+      "am Eingang zum Bahnhof",
+      "am Eingang des Bahnhofes",
+      "der Eingang des Bahnhofs",
+      "Eingang",
+      "am Eingang des Bahnhofs auf sie warten",
+      "Sie soll am Eingang des Bahnhofs warten",
+      "Er soll am Eingang des Bahnhofs warten",
+      "Die Person soll am Eingang des Bahnhofs warten",
+      "Ich soll am Eingang des Bahnhofs auf sie warten",
+      "Sie fragt, ob ich am Eingang des Bahnhofs auf sie warten kann"
      ],
      "grammar": {
       "stem": "Meine Schwester fragt mich, ___ ich auf sie warten kann. (dass / ob)",
@@ -4214,7 +4388,16 @@
      "answers": [
       "am Montag",
       "Montag",
-      "schon am Montag"
+      "schon am Montag",
+      "bereits am Montag",
+      "am kommenden Montag",
+      "Sie fängt am Montag an",
+      "Lena fängt am Montag an",
+      "Sie fängt schon am Montag an",
+      "Lena fängt schon am Montag an",
+      "Ich fange schon am Montag an",
+      "Am Montag fängt sie an",
+      "Sie beginnt am Montag"
      ],
      "grammar": {
       "stem": "Was für ___ Überraschung! (ein/eine)",
@@ -4247,7 +4430,7 @@
      "text": "Ben: Leider muss ich unseren Ausflug an den See absagen. Mein Bein tut immer noch weh.\nSara: Wie schade! Das tut mir leid. Ich hoffe, dass du bald wieder wandern kannst.",
      "audio": "audio/de/b1.de.react_to_news.check.transfer.mp3",
      "question": {
-      "zh-CN": "本哪里还疼？",
+      "zh-CN": "本说自己哪儿还疼？",
       "en": "What part of Ben’s body still hurts?",
       "fr": "Où Ben a-t-il encore mal ?",
       "es": "¿Qué parte del cuerpo le sigue doliendo a Ben?",
@@ -4257,7 +4440,20 @@
       "Bein",
       "das Bein",
       "sein Bein",
-      "Mein Bein"
+      "Mein Bein",
+      "Bens Bein",
+      "Sein Bein tut weh",
+      "Sein Bein tut immer noch weh",
+      "Mein Bein tut immer noch weh",
+      "Ihm tut das Bein weh",
+      "Ihm tut immer noch das Bein weh",
+      "Ben tut das Bein weh",
+      "Ben tut immer noch das Bein weh",
+      "Das Bein tut ihm immer noch weh",
+      "Das Bein tut Ben immer noch weh",
+      "Bens Bein tut immer noch weh",
+      "Ihm tut sein Bein weh",
+      "Ben tut sein Bein weh"
      ],
      "grammar": {
       "stem": "___ schade, dass du nicht mitkommen kannst! (Wie/Was für)",
@@ -4698,7 +4894,7 @@
      "text": "Ben sagt, dass er samstags nicht mehr arbeiten muss. Wie toll! Er hofft, dass er bald wieder mit uns wandern kann. Er fragt, ob wir am Samstag zum See fahren.",
      "audio": "audio/de/b1.de.review_feelings.check.primary.mp3",
      "question": {
-      "zh-CN": "本问我们星期六是否要去哪儿？请用德语写出目的地。",
+      "zh-CN": "本问我们星期六去不去某个地方。他指的是哪儿？请用德语写出目的地。",
       "en": "Ben asks if we’re going somewhere on Saturday. Where? Answer in German.",
       "fr": "Ben demande si nous allons quelque part samedi. Où ? Répondez en allemand.",
       "es": "Ben pregunta si vamos a algún sitio el sábado. ¿Adónde? Responde en alemán.",
@@ -4706,9 +4902,17 @@
      },
      "answers": [
       "zum See",
-      "Zum See",
       "See",
-      "dem See"
+      "dem See",
+      "der See",
+      "zu dem See",
+      "an den See",
+      "am Samstag zum See",
+      "zum See fahren",
+      "ob wir am Samstag zum See fahren",
+      "Er fragt, ob wir am Samstag zum See fahren",
+      "Ben fragt, ob wir am Samstag zum See fahren",
+      "zum See am Samstag"
      ],
      "grammar": {
       "stem": "Ben fragt, ___ wir am Samstag zum See fahren. (dass / ob)",
@@ -4748,10 +4952,18 @@
      },
      "answers": [
       "für eine Reise nach Japan",
-      "Für eine Reise nach Japan",
       "eine Reise nach Japan",
-      "Eine Reise nach Japan",
-      "Reise nach Japan"
+      "Reise nach Japan",
+      "für die Reise nach Japan",
+      "für eine Japanreise",
+      "für eine Japan-Reise",
+      "eine Japanreise",
+      "Japanreise",
+      "Sie spart für eine Reise nach Japan",
+      "Nora spart für eine Reise nach Japan",
+      "Inzwischen spart sie für eine Reise nach Japan",
+      "Nora spart inzwischen für eine Reise nach Japan",
+      "Sie spart für eine Japanreise"
      ],
      "grammar": {
       "stem": "Nora sagt, ___ sie nächstes Jahr nach Japan fliegen möchte. (dass / ob)",
@@ -5173,7 +5385,7 @@
       "text": "Mein Bruder braucht die Rechnung. Könnten Sie sie ihm bitte schicken?",
       "focus": "sie ihm bitte schicken",
       "meaning": {
-       "zh-CN": "我兄弟需要这张发票。您能把它寄给他吗？",
+       "zh-CN": "我哥哥需要这张发票。您能把它寄给他吗？",
        "en": "My brother needs the invoice. Could you please send it to him?",
        "fr": "Mon frère a besoin de la facture. Pourriez-vous la lui envoyer, s’il vous plaît ?",
        "es": "Mi hermano necesita la factura. ¿Podría enviársela, por favor?",
@@ -5196,8 +5408,20 @@
      },
      "answers": [
       "vor zwei Wochen",
-      "Vor zwei Wochen",
-      "vor 2 Wochen"
+      "vor 2 Wochen",
+      "vor vierzehn Tagen",
+      "vor 14 Tagen",
+      "Ich habe ihn vor zwei Wochen gekauft",
+      "Ich habe ihn vor 2 Wochen gekauft",
+      "Sie hat ihn vor zwei Wochen gekauft",
+      "Er hat ihn vor zwei Wochen gekauft",
+      "Die Person hat den Rucksack vor zwei Wochen gekauft",
+      "Die Person hat den Rucksack vor 2 Wochen gekauft",
+      "Sie hat den Rucksack vor zwei Wochen gekauft",
+      "Er hat den Rucksack vor zwei Wochen gekauft",
+      "Vor zwei Wochen hat die Person den Rucksack gekauft",
+      "Ich habe den Rucksack vor zwei Wochen gekauft",
+      "Ich habe den Rucksack vor 2 Wochen gekauft"
      ],
      "grammar": {
       "stem": "Der Rucksack ist kaputt. Ich möchte ___ umtauschen. (der Rucksack → Personalpronomen)",
@@ -5240,7 +5464,15 @@
       "drei Nächte",
       "drei",
       "3 Nächte",
-      "3"
+      "3",
+      "Auf der Rechnung stehen drei Nächte",
+      "Auf der Rechnung stehen 3 Nächte",
+      "Auf der Rechnung stehen aber drei Nächte",
+      "Auf der Rechnung stehen aber 3 Nächte",
+      "Drei Nächte stehen auf der Rechnung",
+      "3 Nächte stehen auf der Rechnung",
+      "Es sind drei Nächte",
+      "Es sind 3 Nächte"
      ],
      "grammar": {
       "stem": "Meine Schwester hat zu viel bezahlt. Bitte erstatten Sie ___ den Betrag. (meine Schwester → Personalpronomen)",
@@ -5256,7 +5488,7 @@
      },
      "writing": {
       "cue": {
-       "zh-CN": "说你的兄弟多付了20欧元。请酒店把这笔钱退给他，用人称代词指代你的兄弟。",
+       "zh-CN": "说明你哥哥多付了20欧元，请酒店把这笔钱退给他。用人称代词指代你哥哥。",
        "en": "Say that your brother paid 20 euros too much. Ask the hotel to refund him the money, using a personal pronoun for your brother.",
        "fr": "Dites que votre frère a payé 20 euros de trop. Demandez à l’hôtel de lui rembourser cette somme en utilisant un pronom personnel pour désigner votre frère.",
        "es": "Di que tu hermano pagó 20 euros de más. Pide al hotel que le reembolse el dinero usando un pronombre personal para referirte a tu hermano.",
@@ -5326,7 +5558,7 @@
        "en": "I’ll take",
        "fr": "je prendrai",
        "es": "tomaré",
-       "de": "fahre ich mit"
+       "de": "benutze ich"
       }
      },
      {
@@ -5678,7 +5910,22 @@
       "14:30",
       "14:30 Uhr",
       "um 14:30",
-      "um 14:30 Uhr"
+      "um 14:30 Uhr",
+      "um halb drei Uhr",
+      "halb drei Uhr",
+      "um halb 3",
+      "halb 3",
+      "um halb 3 Uhr",
+      "halb 3 Uhr",
+      "Er fährt um halb drei ab",
+      "Er fährt um halb drei vor dem Bahnhof ab",
+      "Der Ersatzbus fährt um halb drei ab",
+      "Der Bus fährt um halb drei ab",
+      "Der Ersatzbus fährt um 14:30 Uhr ab",
+      "um zwei Uhr dreißig",
+      "zwei Uhr dreißig",
+      "um vierzehn Uhr dreißig",
+      "vierzehn Uhr dreißig"
      ],
      "grammar": {
       "stem": "Wenn der Zug nach Leipzig ___, nehme ich den Ersatzbus. (ausfallen)",
@@ -5687,7 +5934,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Der Zug fährt heute nicht. Wo fährt der ___ ab? (Ersatz…)",
+      "stem": "Der Zug fährt heute nicht. An welcher Bushaltestelle fährt der ___ ab? (Ersatz…)",
       "answers": [
        "Ersatzbus"
       ]
@@ -5722,12 +5969,27 @@
       "in das Hotel",
       "ins Hotel der Person",
       "ins Hotel des Reisenden",
-      "ins Hotel der Reisenden"
+      "ins Hotel der Reisenden",
+      "Hotel",
+      "das Hotel",
+      "zu mir ins Hotel",
+      "in mein Hotel",
+      "in ihr Hotel",
+      "in sein Hotel",
+      "zu ihr ins Hotel",
+      "zu ihm ins Hotel",
+      "zum Hotel",
+      "Sie schicken ihn ins Hotel",
+      "Das Personal schickt ihn ins Hotel",
+      "Das Personal schickt den Koffer ins Hotel",
+      "Sie schicken den Koffer ins Hotel",
+      "Wenn Ihr Koffer ankommt, schicken wir ihn zu Ihnen ins Hotel"
      ],
      "grammar": {
       "stem": "Wenn mein Koffer fehlt, ___ das am Schalter. (ich / melden)",
       "answers": [
-       "melde ich"
+       "melde ich",
+       "dann melde ich"
       ]
      },
      "vocabulary": {
@@ -6169,7 +6431,21 @@
       "2",
       "2 Jahre",
       "zwei Jahre Erfahrung",
-      "2 Jahre Erfahrung"
+      "2 Jahre Erfahrung",
+      "schon 2 Jahre",
+      "schon zwei Jahre Erfahrung",
+      "schon 2 Jahre Erfahrung",
+      "zwei Jahre Erfahrung in einem kleinen Hotel",
+      "2 Jahre Erfahrung in einem kleinen Hotel",
+      "Ich habe schon zwei Jahre Erfahrung in einem kleinen Hotel",
+      "Die Person hat zwei Jahre Erfahrung",
+      "Sie hat zwei Jahre Erfahrung",
+      "Er hat zwei Jahre Erfahrung",
+      "Sie hat schon zwei Jahre Erfahrung",
+      "Er hat schon zwei Jahre Erfahrung",
+      "Ich habe zwei Jahre Erfahrung",
+      "Ich habe schon zwei Jahre Erfahrung",
+      "Ich habe schon 2 Jahre Erfahrung in einem kleinen Hotel"
      ],
      "grammar": {
       "stem": "Es macht mir Spaß, unsere Gäste auf Englisch ___ beraten.",
@@ -6209,7 +6485,18 @@
      },
      "answers": [
       "ruhig zu bleiben",
-      "ruhig bleiben"
+      "ruhig bleiben",
+      "Er versucht, ruhig zu bleiben",
+      "Der Koch versucht, ruhig zu bleiben",
+      "Ich versuche, ruhig zu bleiben",
+      "ruhig zu bleiben, wenn viele Gäste gleichzeitig kommen",
+      "Wenn viele Gäste gleichzeitig kommen, versuche ich, ruhig zu bleiben",
+      "die Ruhe zu bewahren",
+      "Ruhe zu bewahren",
+      "Ruhe bewahren",
+      "gelassen zu bleiben",
+      "gelassen bleiben",
+      "die Ruhe bewahren"
      ],
      "grammar": {
       "stem": "Ich habe Lust, in Ihrem Team ___ arbeiten.",
@@ -6618,7 +6905,7 @@
      "text": "Patientin: Seit Montag huste ich oft. Nachts kann ich deshalb schlecht schlafen. Was soll ich machen?\nArzt: Sie sollten sich ausruhen und viel trinken. Wenn es Ihnen am Freitag nicht besser geht, müssen Sie mich anrufen.",
      "audio": "audio/de/b1.de.follow_health_advice.check.primary.mp3",
      "question": {
-      "zh-CN": "如果到了哪一天病人还没有好转，她就必须给医生打电话？",
+      "zh-CN": "如果病情没有好转，病人必须在星期几给医生打电话？",
       "en": "On which day must the patient call the doctor if she isn’t feeling better?",
       "fr": "Quel jour la patiente doit-elle appeler le médecin si elle ne va pas mieux ?",
       "es": "¿Qué día tiene que llamar la paciente al médico si no se encuentra mejor?",
@@ -6626,10 +6913,17 @@
      },
      "answers": [
       "am Freitag",
-      "Freitag"
+      "Freitag",
+      "der Freitag",
+      "Sie muss am Freitag anrufen",
+      "Am Freitag muss sie anrufen",
+      "Sie muss am Freitag den Arzt anrufen",
+      "Sie muss den Arzt am Freitag anrufen",
+      "Die Patientin muss am Freitag den Arzt anrufen",
+      "Am Freitag muss die Patientin den Arzt anrufen"
      ],
      "grammar": {
-      "stem": "Sie ___ sich heute ausruhen. (sollen, Konjunktiv II)",
+      "stem": "Sie ___ sich heute ausruhen. (sollen, Konjunktiv II, höfliche Anrede)",
       "answers": [
        "sollten"
       ]
@@ -6666,7 +6960,19 @@
      },
      "answers": [
       "Auto fahren",
-      "nicht Auto fahren"
+      "nicht Auto fahren",
+      "Autofahren",
+      "das Autofahren",
+      "ein Auto fahren",
+      "kein Auto fahren",
+      "Man darf nicht Auto fahren",
+      "Ich darf nicht Auto fahren",
+      "Sie dürfen nicht Auto fahren",
+      "Danach dürfen Sie nicht Auto fahren",
+      "Danach darf man nicht Auto fahren",
+      "Nach der Tablette darf man nicht Auto fahren",
+      "Man darf kein Auto fahren",
+      "Man darf danach nicht Auto fahren"
      ],
      "grammar": {
       "stem": "Nach der Tablette ___ Sie nicht Auto fahren. (Modalverb der Erlaubnis)",
@@ -7121,7 +7427,12 @@
       "im Hotel am Bahnhof",
       "Hotel am Bahnhof",
       "ein Hotel am Bahnhof",
-      "am Bahnhof"
+      "am Bahnhof",
+      "einem Hotel am Bahnhof",
+      "das Hotel am Bahnhof",
+      "zwei Jahre Erfahrung in einem Hotel am Bahnhof",
+      "Ich habe schon zwei Jahre Erfahrung in einem Hotel am Bahnhof",
+      "Die Person hat in einem Hotel am Bahnhof zwei Jahre Erfahrung gesammelt"
      ],
      "grammar": {
       "stem": "Wenn der Zug ___, können die Gäste den Ersatzbus nehmen. (ausfallen)",
@@ -7161,9 +7472,15 @@
      },
      "answers": [
       "Mein Bruder",
-      "mein Bruder",
       "der Bruder",
-      "Der Bruder"
+      "Bruder",
+      "ihr Bruder",
+      "sein Bruder",
+      "der Bruder der Person",
+      "Mein Bruder meldet das",
+      "Der Bruder meldet es am Schalter",
+      "Der Bruder meldet am Schalter, dass der Koffer fehlt",
+      "Mein Bruder meldet am Schalter, dass mein Koffer fehlt"
      ],
      "grammar": {
       "stem": "Wenn Ihr Koffer ___, melden Sie das bitte am Schalter. (fehlen)",
@@ -7174,7 +7491,8 @@
      "vocabulary": {
       "stem": "Nach dem Flug ist mir ___. (schwin…)",
       "answers": [
-       "schwindlig"
+       "schwindlig",
+       "schwindelig"
       ]
      },
      "writing": {
@@ -7368,7 +7686,7 @@
       "text": "Der Wasserhahn tropft schon seit einer Woche.",
       "focus": "tropft",
       "meaning": {
-       "zh-CN": "水龙头已经滴了一个星期的水了。",
+       "zh-CN": "水龙头一直在滴水，已经一个星期了。",
        "en": "The tap has been dripping for a week now.",
        "fr": "Le robinet goutte depuis une semaine déjà.",
        "es": "El grifo lleva una semana goteando.",
@@ -7633,7 +7951,16 @@
      "answers": [
       "Mittwoch",
       "am Mittwoch",
-      "Am Mittwoch"
+      "für Mittwoch",
+      "für den Mittwoch",
+      "den Mittwoch",
+      "der Mittwoch",
+      "Sie vereinbaren den Termin für Mittwoch",
+      "Der Termin ist am Mittwoch",
+      "Sie kommen am Mittwoch",
+      "Wir können am Mittwoch kommen",
+      "Sie können am Mittwoch kommen",
+      "Sie vereinbaren einen Termin für Mittwoch"
      ],
      "grammar": {
       "stem": "Frau Klein ___ die Heizung am Mittwoch reparieren. (lassen)",
@@ -7666,7 +7993,7 @@
      "text": "Bei uns zu Hause tropft der Wasserhahn und die Waschmaschine ist kaputt. Den Wasserhahn repariert mein Bruder selbst. Die Waschmaschine lassen wir reparieren. Dafür haben wir schon einen Termin am Freitag um acht Uhr.",
      "audio": "audio/de/b1.de.arrange_repair.check.transfer.mp3",
      "question": {
-      "zh-CN": "说话人的哥哥或弟弟自己修什么？",
+      "zh-CN": "说话人的哥哥自己修的是什么？",
       "en": "What does the speaker’s brother repair himself?",
       "fr": "Qu’est-ce que le frère de la personne qui parle répare lui-même ?",
       "es": "¿Qué repara él mismo el hermano de la persona que habla?",
@@ -7674,9 +8001,14 @@
      },
      "answers": [
       "den Wasserhahn",
-      "Den Wasserhahn",
       "Wasserhahn",
-      "der Wasserhahn"
+      "der Wasserhahn",
+      "den tropfenden Wasserhahn",
+      "Er repariert den Wasserhahn",
+      "Er repariert den Wasserhahn selbst",
+      "Der Bruder repariert den Wasserhahn selbst",
+      "Den Wasserhahn repariert mein Bruder selbst",
+      "Mein Bruder repariert den Wasserhahn selbst"
      ],
      "grammar": {
       "stem": "Wann ___ du die Waschmaschine reparieren? (lassen)",
@@ -8061,7 +8393,18 @@
      },
      "answers": [
       "Montag",
-      "am Montag"
+      "am Montag",
+      "den Montag",
+      "für Montag",
+      "auf Montag",
+      "einen Termin am Montag",
+      "mit einem Termin am Montag",
+      "Wie wäre es mit einem Termin am Montag",
+      "Tom schlägt Montag vor",
+      "Tom schlägt den Montag vor",
+      "Er schlägt Montag vor",
+      "Tom schlägt einen Termin am Montag vor",
+      "Er schlägt einen Termin am Montag vor"
      ],
      "grammar": {
       "stem": "Wie wäre es mit ___ Termin am Freitag? (ein)",
@@ -8101,7 +8444,19 @@
      },
      "answers": [
       "ins Kino",
-      "Kino"
+      "Kino",
+      "das Kino",
+      "in das Kino",
+      "ins Kino gehen",
+      "stattdessen ins Kino",
+      "stattdessen ins Kino gehen",
+      "Sie möchte ins Kino gehen",
+      "Mia möchte ins Kino gehen",
+      "Mia möchte stattdessen ins Kino gehen",
+      "Sie möchte stattdessen ins Kino gehen",
+      "Lasst uns stattdessen ins Kino gehen",
+      "Sie schlägt vor, ins Kino zu gehen",
+      "Mia schlägt vor, ins Kino zu gehen"
      ],
      "grammar": {
       "stem": "Ben und Lisa, ___ uns zusammen ins Kino gehen! (lassen, ihr)",
@@ -8194,10 +8549,10 @@
       "text": "mir bitte",
       "meaning": {
        "zh-CN": "请给我",
-       "en": "please, for me",
-       "fr": "pour moi, s’il vous plaît",
-       "es": "para mí, por favor",
-       "de": "bitte für mich"
+       "en": "to me, please",
+       "fr": "à moi, s’il vous plaît",
+       "es": "a mí, por favor",
+       "de": "mir bitte"
       }
      },
      {
@@ -8408,11 +8763,11 @@
      "?"
     ],
     "rule": {
-     "zh-CN": "在正式场合，可以用 Ich hätte eine Frage. 礼貌地引出问题。请求对方提供信息或帮忙时，用第二虚拟式 Könnten Sie …? 或 Würden Sie …?，并把表示具体动作的动词原形放在句末。加上 bitte 会让请求听起来更客气。",
+     "zh-CN": "在正式场合，可以用“Ich hätte eine Frage”礼貌地引出问题。请求对方提供信息或帮忙时，可以用第二虚拟式“Könnten Sie …?”或“Würden Sie …?”，把表示具体动作的动词原形放在句末。加上 bitte 会让请求听起来更客气。",
      "en": "In a formal situation, you can introduce a question politely with Ich hätte eine Frage. To ask for information or a favour, use the Konjunktiv II forms Könnten Sie …? or Würden Sie …? and put the infinitive for the action at the end. Adding bitte makes the request sound even more polite.",
      "fr": "Dans une situation formelle, vous pouvez introduire une question poliment avec Ich hätte eine Frage. Pour demander un renseignement ou un service, employez les formes du Konjunktiv II Könnten Sie …? ou Würden Sie …? et placez l’infinitif qui exprime l’action à la fin. Ajouter bitte rend la demande encore plus polie.",
      "es": "En una situación formal, puedes introducir una pregunta de manera cortés con Ich hätte eine Frage. Para pedir información o un favor, usa las formas del Konjunktiv II Könnten Sie …? o Würden Sie …? y coloca al final el infinitivo que expresa la acción. Añadir bitte hace que la petición suene aún más cortés.",
-     "de": "In einer formellen Situation kannst du höflich mit Ich hätte eine Frage. beginnen. Wenn du eine Information oder Hilfe möchtest, fragst du im Konjunktiv II mit Könnten Sie …? oder Würden Sie …? und stellst den Infinitiv ans Ende. Mit bitte klingt die Frage noch höflicher."
+     "de": "In einer formellen Situation kannst du höflich mit „Ich hätte eine Frage“ beginnen. Wenn du eine Information oder Hilfe möchtest, fragst du im Konjunktiv II mit „Könnten Sie …?“ oder „Würden Sie …?“ und stellst den Infinitiv ans Ende. Mit „bitte“ klingt die Frage noch höflicher."
     },
     "table": {
      "columns": [
@@ -8447,10 +8802,10 @@
      ]
     },
     "caution": {
-     "zh-CN": "注意变音符号：Ich hätte eine Frage. 是现在礼貌地提问，而 Ich hatte eine Frage. 说的是过去的事。用 Könnten Sie 或 Würden Sie 提出请求时，句末的动词用原形，不加 zu。",
-     "en": "Watch the umlaut: Ich hätte eine Frage. politely introduces a question now, while Ich hatte eine Frage. refers to the past. In requests with Könnten Sie or Würden Sie, use the infinitive at the end without zu.",
-     "fr": "Attention au tréma : Ich hätte eine Frage. introduit poliment une question maintenant, tandis que Ich hatte eine Frage. renvoie au passé. Dans une demande avec Könnten Sie ou Würden Sie, placez l’infinitif à la fin sans zu.",
-     "es": "Fíjate en la diéresis: Ich hätte eine Frage. introduce con cortesía una pregunta en el presente, mientras que Ich hatte eine Frage. se refiere al pasado. En las peticiones con Könnten Sie o Würden Sie, usa el infinitivo al final sin zu.",
+     "zh-CN": "注意变音符号。“Ich hätte eine Frage”用来礼貌地引出现在要问的问题，“Ich hatte eine Frage”说的是过去的事。用 Könnten Sie 或 Würden Sie 提出请求时，句末的动词用原形，不加 zu。",
+     "en": "Watch the umlaut: “Ich hätte eine Frage” politely introduces a question now, while “Ich hatte eine Frage” refers to the past. In requests with Könnten Sie or Würden Sie, use the infinitive at the end without zu.",
+     "fr": "Attention au tréma : « Ich hätte eine Frage » introduit poliment une question maintenant, tandis que « Ich hatte eine Frage » renvoie au passé. Dans une demande avec Könnten Sie ou Würden Sie, placez l’infinitif à la fin sans zu.",
+     "es": "Fíjate en la diéresis: «Ich hätte eine Frage» introduce con cortesía una pregunta en el presente, mientras que «Ich hatte eine Frage» se refiere al pasado. En las peticiones con Könnten Sie o Würden Sie, usa el infinitivo al final sin zu.",
      "de": "Achte auf den Umlaut: Mit „Ich hätte eine Frage“ fragst du jetzt höflich nach etwas. „Ich hatte eine Frage“ bezieht sich auf die Vergangenheit. Nach Könnten Sie oder Würden Sie steht der Infinitiv am Ende ohne zu."
     },
     "examples": [
@@ -8470,7 +8825,7 @@
       "text": "Würden Sie mir bitte eine Kopie von diesem Formular machen?",
       "focus": "Würden Sie mir bitte eine Kopie von diesem Formular machen",
       "meaning": {
-       "zh-CN": "您能帮我复印一份这张表格吗？",
+       "zh-CN": "您能帮我把这张表格复印一份吗？",
        "en": "Would you please make me a copy of this form?",
        "fr": "Voudriez-vous me faire une copie de ce formulaire, s’il vous plaît ?",
        "es": "¿Podría hacerme una copia de este formulario, por favor?",
@@ -8494,7 +8849,15 @@
      "answers": [
       "Ihre Unterschrift",
       "Unterschrift",
-      "die Unterschrift"
+      "die Unterschrift",
+      "eine Unterschrift",
+      "die Unterschrift der Studentin",
+      "Es fehlt noch ihre Unterschrift",
+      "Es fehlt noch die Unterschrift",
+      "Unten fehlt noch Ihre Unterschrift",
+      "Unten fehlt noch die Unterschrift",
+      "Die Unterschrift fehlt noch",
+      "Ihre Unterschrift fehlt noch"
      ],
      "grammar": {
       "stem": "Ich ___ eine Frage. (haben, Konjunktiv II)",
@@ -8534,7 +8897,14 @@
      },
      "answers": [
       "heute Nachmittag",
-      "Heute Nachmittag"
+      "heute am Nachmittag",
+      "am Nachmittag",
+      "diesen Nachmittag",
+      "heut Nachmittag",
+      "Ich schicke Ihnen die Kopie heute Nachmittag",
+      "Das Hotel schickt die Kopie heute Nachmittag",
+      "Das Hotel schickt Herrn Berger die Kopie heute Nachmittag",
+      "Heute Nachmittag schickt das Hotel Herrn Berger die Kopie"
      ],
      "grammar": {
       "stem": "___ Sie mir bitte die Rechnung per E-Mail schicken? (werden, Konjunktiv II)",
@@ -8569,7 +8939,7 @@
    "id": "explain_process",
    "position": 19,
    "title": {
-    "zh-CN": "解释怎么做或怎么运作",
+    "zh-CN": "说明操作步骤或工作原理",
     "en": "Explain how something works",
     "fr": "Expliquer comment ça marche",
     "es": "Explicar cómo funciona algo",
@@ -8984,7 +9354,18 @@
       "zehn Minuten",
       "zehn Minuten lang",
       "10 Minuten",
-      "10 Minuten lang"
+      "10 Minuten lang",
+      "10 min",
+      "zehn Minuten lang geknetet",
+      "10 Minuten lang geknetet",
+      "Der Teig wird zehn Minuten lang geknetet",
+      "Der Teig wird 10 Minuten lang geknetet",
+      "Der Teig wird zehn Minuten geknetet",
+      "Der Teig wird 10 Minuten geknetet",
+      "Dann wird der Teig zehn Minuten lang geknetet",
+      "Dann wird der Teig 10 Minuten lang geknetet",
+      "Er wird zehn Minuten lang geknetet",
+      "Er wird 10 Minuten lang geknetet"
      ],
      "grammar": {
       "stem": "Zuerst ___ die Zutaten gemischt. (Passiv im Präsens)",
@@ -8993,7 +9374,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Für die Pizza brauchen wir einen ___. (Te…)",
+      "stem": "Für den Boden der Pizza kneten wir einen ___. (Te…)",
       "answers": [
        "Teig"
       ]
@@ -9027,7 +9408,18 @@
       "Käse und Tomaten",
       "mit Käse und Tomaten",
       "Tomaten und Käse",
-      "mit Tomaten und Käse"
+      "mit Tomaten und Käse",
+      "Käse, Tomaten",
+      "Tomaten, Käse",
+      "mit Käse und mit Tomaten",
+      "mit Tomaten und mit Käse",
+      "Die Brote werden mit Käse und Tomaten belegt",
+      "Die Brote werden mit Tomaten und Käse belegt",
+      "Danach werden die Brote mit Käse und Tomaten belegt",
+      "Sie werden mit Käse und Tomaten belegt",
+      "Sie werden mit Tomaten und Käse belegt",
+      "mit Käse, Tomaten",
+      "mit Tomaten, Käse"
      ],
      "grammar": {
       "stem": "Zuerst ___ das Brot geschnitten. (werden, Passiv im Präsens)",
@@ -9483,8 +9875,12 @@
      },
      "answers": [
       "auf Donnerstag",
-      "Auf Donnerstag",
-      "Donnerstag"
+      "Donnerstag",
+      "auf den Donnerstag",
+      "für Donnerstag",
+      "Sie möchte den Termin auf Donnerstag verschieben",
+      "Frau Koch möchte den Termin auf Donnerstag verschieben",
+      "Könnten wir den Termin auf Donnerstag verschieben"
      ],
      "grammar": {
       "stem": "Wir ___ den Termin auf Donnerstag verschieben. (können, Vorschlag im Konjunktiv II)",
@@ -9524,10 +9920,21 @@
      },
      "answers": [
       "mit Tomaten und Käse",
-      "Mit Tomaten und Käse",
       "Tomaten und Käse",
       "Käse und Tomaten",
-      "mit Käse und Tomaten"
+      "mit Käse und Tomaten",
+      "Tomaten, Käse",
+      "Käse, Tomaten",
+      "mit Tomaten und mit Käse",
+      "mit Käse und mit Tomaten",
+      "mit Tomaten und Käse belegt",
+      "mit Käse und Tomaten belegt",
+      "Er wird mit Tomaten und Käse belegt",
+      "Dann wird er mit Tomaten und Käse belegt",
+      "Der Teig wird mit Tomaten und Käse belegt",
+      "Der Teig wird mit Käse und Tomaten belegt",
+      "mit Käse, Tomaten",
+      "mit Tomaten, Käse"
      ],
      "grammar": {
       "stem": "Die Pizza ___ im Ofen gebacken. (werden, Passiv im Präsens)",
@@ -9890,7 +10297,7 @@
       "text": "Ich glaube, dass wir im Büro besser zusammenarbeiten können.",
       "focus": "Ich glaube, dass wir im Büro besser zusammenarbeiten können",
       "meaning": {
-       "zh-CN": "我觉得我们在办公室能更好地一起工作。",
+       "zh-CN": "我觉得我们在办公室里能配合得更好。",
        "en": "I think we can work together better in the office.",
        "fr": "Je pense que nous pouvons mieux travailler ensemble au bureau.",
        "es": "Creo que podemos trabajar mejor en equipo en la oficina.",
@@ -9913,12 +10320,32 @@
      },
      "answers": [
       "eine Stunde",
-      "Eine Stunde",
       "eine Stunde jeden Tag",
       "jeden Tag eine Stunde",
       "1 Stunde",
       "eine Stunde pro Tag",
-      "1 Stunde pro Tag"
+      "1 Stunde pro Tag",
+      "eine Stunde am Tag",
+      "1 Stunde am Tag",
+      "eine Stunde täglich",
+      "1 Stunde täglich",
+      "jeden Tag 1 Stunde",
+      "60 Minuten",
+      "sechzig Minuten",
+      "60 Minuten pro Tag",
+      "60 Minuten am Tag",
+      "1 h",
+      "1 Std",
+      "eine Std",
+      "Ich spare jeden Tag eine Stunde",
+      "Ich spare jeden Tag 1 Stunde",
+      "Sie spart jeden Tag eine Stunde",
+      "Er spart jeden Tag eine Stunde",
+      "Die Person spart jeden Tag eine Stunde",
+      "Sie spart eine Stunde",
+      "Er spart eine Stunde",
+      "Ich spare eine Stunde",
+      "Ich spare eine Stunde am Tag"
      ],
      "grammar": {
       "stem": "Meiner Meinung nach ___ zu Hause ruhiger als im Büro. (es / ist)",
@@ -9960,12 +10387,25 @@
      "answers": [
       "um halb neun",
       "halb neun",
-      "Um halb neun",
-      "Halb neun",
       "8:30",
       "8:30 Uhr",
       "um 8:30",
-      "um 8:30 Uhr"
+      "um 8:30 Uhr",
+      "um halb 9",
+      "halb 9",
+      "um halb neun Uhr",
+      "halb neun Uhr",
+      "acht Uhr dreißig",
+      "um acht Uhr dreißig",
+      "Er sollte um halb neun anfangen",
+      "Der Deutschkurs sollte um halb neun anfangen",
+      "Der Kurs sollte um halb neun anfangen",
+      "Wir sollten um halb neun anfangen",
+      "Meiner Meinung nach sollten wir um halb neun anfangen",
+      "Der Deutschkurs sollte um 8:30 Uhr anfangen",
+      "Der Kurs sollte um 8:30 Uhr anfangen",
+      "um halb 9 Uhr",
+      "halb 9 Uhr"
      ],
      "grammar": {
       "stem": "Ich finde, dass der Kurs ___. (anfängt / zu früh)",
@@ -10372,10 +10812,24 @@
       "neunhundertfünfzig Euro",
       "neunhundertfünfzig Euro im Monat",
       "950 €",
-      "950€",
       "950",
       "950 € im Monat",
-      "950€ im Monat"
+      "neunhundertfünfzig",
+      "950 Euro pro Monat",
+      "950 € pro Monat",
+      "950 Euro monatlich",
+      "monatlich 950 Euro",
+      "950 im Monat",
+      "950 pro Monat",
+      "Die Miete beträgt 950 Euro",
+      "Die Miete beträgt 950 Euro im Monat",
+      "Die Miete ist 950 Euro hoch",
+      "Sie kostet 950 Euro im Monat",
+      "Sie kostet 950 Euro",
+      "Die Wohnung kostet 950 Euro im Monat",
+      "Die Miete liegt bei 950 Euro",
+      "Die Miete liegt bei 950 Euro im Monat",
+      "Die Miete beträgt 950 Euro pro Monat"
      ],
      "grammar": {
       "stem": "Einerseits ist die Wohnung groß, ___ ist die Miete hoch. (ander…)",
@@ -10419,7 +10873,16 @@
       "2",
       "2 Mal",
       "2-mal",
-      "zwei Mal"
+      "zwei Mal",
+      "zwei",
+      "2 Mal umsteigen",
+      "zwei Mal umsteigen",
+      "2-mal umsteigen",
+      "Ich muss zweimal umsteigen",
+      "Sie muss zweimal umsteigen",
+      "Er muss zweimal umsteigen",
+      "Die Person muss zweimal umsteigen",
+      "Obwohl ich zweimal umsteigen muss"
      ],
      "grammar": {
       "stem": "Ich möchte dort arbeiten, obwohl ich zweimal ___. (muss / umsteigen)",
@@ -10871,7 +11334,21 @@
      },
      "answers": [
       "segeln",
-      "segeln lernen"
+      "segeln lernen",
+      "das Segeln",
+      "zu segeln",
+      "auf einer Insel segeln lernen",
+      "Sie würde segeln lernen",
+      "Er würde segeln lernen",
+      "Die Person würde segeln lernen",
+      "Ich würde segeln lernen",
+      "Sie würde auf einer Insel segeln lernen",
+      "Er würde auf einer Insel segeln lernen",
+      "Ich würde auf einer Insel segeln lernen",
+      "Wenn ich drei Wochen Urlaub hätte, würde ich auf einer Insel segeln lernen",
+      "Sie würde lernen, zu segeln",
+      "Er würde lernen, zu segeln",
+      "auf einer Insel segeln"
      ],
      "grammar": {
       "stem": "Wenn ich mehr Urlaub ___, würde ich länger am Meer bleiben. (haben, Konjunktiv II)",
@@ -10913,7 +11390,18 @@
       "ein Haus mit Garten",
       "Haus mit Garten",
       "ein Haus",
-      "Haus"
+      "Haus",
+      "ein Haus mit einem Garten",
+      "Haus mit einem Garten",
+      "ein Haus mit Garten kaufen",
+      "ein Haus kaufen",
+      "Sie würde ein Haus kaufen",
+      "Er würde ein Haus kaufen",
+      "Ich würde ein Haus mit Garten kaufen",
+      "Sie würde ein Haus mit Garten kaufen",
+      "Er würde ein Haus mit Garten kaufen",
+      "Die Person würde ein Haus mit Garten kaufen",
+      "Wenn ich reich wäre, würde ich ein Haus mit Garten kaufen"
      ],
      "grammar": {
       "stem": "Wenn wir reich ___, würden wir ein Haus am Meer kaufen. (sein, Konjunktiv II)",
@@ -11175,7 +11663,7 @@
      "gender": null,
      "ipa": "/an ˈdaɪ̯nɐ ˈʃtɛlə/",
      "gloss": {
-      "zh-CN": "换作是你；如果我是你",
+      "zh-CN": "站在你的立场上；如果我是你",
       "en": "in your place; if I were you",
       "fr": "à ta place",
       "es": "en tu lugar; yo que tú",
@@ -11242,7 +11730,7 @@
      }
     ],
     "rule": {
-     "zh-CN": "给熟人提建议时，可以用 du solltest 加动词原形。用 an deiner Stelle würde ich 表示换作是你，你会怎么做，语气更委婉。这两种表达中的动词原形都放在句末，不加 zu。",
+     "zh-CN": "给熟人提建议时，可以用 du solltest 加动词原形。想说得委婉些，可以用 an deiner Stelle würde ich，意思是“如果我是你，我会……”。这两种说法中的动词原形都放在句末，不加 zu。",
      "en": "Use du solltest with an infinitive to give advice to someone you address informally. For a softer suggestion, use an deiner Stelle würde ich to say what you would do in their situation. In both patterns, the infinitive goes at the end without zu.",
      "fr": "Pour donner un conseil à une personne que vous tutoyez, employez du solltest avec un infinitif. Pour un conseil plus doux, utilisez an deiner Stelle würde ich pour dire ce que vous feriez à sa place. Dans les deux cas, l’infinitif se place à la fin, sans zu.",
      "es": "Para aconsejar a alguien a quien tuteas, usa du solltest con un infinitivo. Para dar un consejo de forma más suave, usa an deiner Stelle würde ich para decir qué harías en su lugar. En ambos casos, el infinitivo va al final, sin zu.",
@@ -11353,7 +11841,16 @@
      },
      "answers": [
       "nach dem Essen",
-      "Nach dem Essen"
+      "heute Abend nach dem Essen",
+      "nach dem Abendessen",
+      "Ich rufe sie nach dem Essen an",
+      "Sie ruft sie nach dem Essen an",
+      "Mia ruft sie nach dem Essen an",
+      "Mia will ihre Schwester nach dem Essen anrufen",
+      "Sie will sie nach dem Essen anrufen",
+      "Sie will ihre Schwester nach dem Essen anrufen",
+      "Nach dem Essen ruft sie ihre Schwester an",
+      "Mia ruft ihre Schwester nach dem Essen an"
      ],
      "grammar": {
       "stem": "Du ___ dich bei deiner Schwester entschuldigen. (sollen, Konjunktiv II)",
@@ -11385,18 +11882,37 @@
      "text": "Paul: Ich kann eine Stelle in Köln bekommen, aber der Arbeitsweg ist sehr lang.\nLea: An deiner Stelle würde ich fragen, ob du manchmal zu Hause arbeiten kannst.\nPaul: Das ist eine gute Idee. Danke für den Ratschlag! Ich frage morgen nach.",
      "audio": "audio/de/b1.de.give_advice.check.transfer.mp3",
      "question": {
-      "zh-CN": "莉娅建议保罗问问能不能偶尔在哪里工作？",
-      "en": "Where does Lea suggest Paul ask to work sometimes?",
-      "fr": "Où Léa conseille-t-elle à Paul de demander à travailler de temps en temps ?",
-      "es": "¿Dónde le aconseja Lea a Paul que pregunte si puede trabajar de vez en cuando?",
+      "zh-CN": "按莉娅的建议，保罗有时可以在哪儿工作？",
+      "en": "Where does Lea suggest Paul could work from time to time?",
+      "fr": "D’après Léa, où Paul pourrait-il travailler de temps en temps ?",
+      "es": "Según la propuesta de Lea, ¿dónde podría trabajar Paul de vez en cuando?",
       "de": "Wo könnte Paul nach Leas Vorschlag manchmal arbeiten?"
      },
      "answers": [
       "zu Hause",
-      "Zu Hause",
       "zuhause",
       "von zu Hause aus",
-      "von zuhause aus"
+      "von zuhause aus",
+      "daheim",
+      "von daheim aus",
+      "zu Hause arbeiten",
+      "zuhause arbeiten",
+      "im Homeoffice",
+      "im Home-Office",
+      "von zu Hause",
+      "von zuhause",
+      "manchmal zu Hause",
+      "manchmal zu Hause arbeiten",
+      "Er könnte zu Hause arbeiten",
+      "Paul könnte zu Hause arbeiten",
+      "Paul könnte manchmal zu Hause arbeiten",
+      "Er könnte manchmal zu Hause arbeiten",
+      "von daheim",
+      "daheim arbeiten",
+      "Paul könnte manchmal zuhause arbeiten",
+      "Er könnte manchmal zuhause arbeiten",
+      "Paul könnte im Homeoffice arbeiten",
+      "Er könnte im Homeoffice arbeiten"
      ],
      "grammar": {
       "stem": "An deiner Stelle ___ ich erst darüber nachdenken. (werden, Konjunktiv II)",
@@ -11412,7 +11928,7 @@
      },
      "writing": {
       "cue": {
-       "zh-CN": "一位朋友不知道是否该接受一份工作。告诉他，换作是你，你会先考虑一下。",
+       "zh-CN": "一位朋友拿不准是否该接受一份工作。告诉他，如果你处在他的位置上，你会先考虑一下。",
        "en": "A friend isn’t sure whether to accept a job. Tell him that if you were in his place, you’d think it over first.",
        "fr": "Un ami hésite à accepter un poste. Dites-lui qu’à sa place, vous y réfléchiriez d’abord.",
        "es": "Un amigo no sabe si aceptar un puesto de trabajo. Dile que, en su lugar, primero lo pensarías.",
@@ -11699,7 +12215,7 @@
      "gender": null,
      "ipa": "/an ˈdaɪ̯nɐ ˈʃtɛlə/",
      "gloss": {
-      "zh-CN": "换作是你；如果我是你",
+      "zh-CN": "站在你的立场上；如果我是你",
       "en": "in your place; if I were you",
       "fr": "à ta place",
       "es": "en tu lugar; yo que tú",
@@ -11738,7 +12254,7 @@
      }
     ],
     "rule": {
-     "zh-CN": "给熟人提建议时，可以用 du solltest 加动词原形。用 an deiner Stelle würde ich 表示换作是你，你会怎么做，语气更委婉。这两种表达中的动词原形都放在句末，不加 zu。",
+     "zh-CN": "给熟人提建议时，可以用 du solltest 加动词原形。想说得委婉些，可以用 an deiner Stelle würde ich，意思是“如果我是你，我会……”。这两种说法中的动词原形都放在句末，不加 zu。",
      "en": "Use du solltest with an infinitive to give advice to someone you address informally. For a softer suggestion, use an deiner Stelle würde ich to say what you would do in their situation. In both patterns, the infinitive goes at the end without zu.",
      "fr": "Pour donner un conseil à une personne que vous tutoyez, employez du solltest avec un infinitif. Pour un conseil plus doux, utilisez an deiner Stelle würde ich pour dire ce que vous feriez à sa place. Dans les deux cas, l’infinitif se place à la fin, sans zu.",
      "es": "Para aconsejar a alguien a quien tuteas, usa du solltest con un infinitivo. Para dar un consejo de forma más suave, usa an deiner Stelle würde ich para decir qué harías en su lugar. En ambos casos, el infinitivo va al final, sin zu.",
@@ -11841,7 +12357,7 @@
      "text": "Lena hat eine neue Stelle gefunden. Sie sagt: „Einerseits ist der Arbeitsweg kurz, andererseits muss ich samstags arbeiten.“\nIhr Bruder meint: „Meiner Meinung nach ist der kurze Arbeitsweg ein großer Vorteil. An deiner Stelle würde ich die Stelle nehmen.“",
      "audio": "audio/de/b1.de.review_opinions.check.primary.mp3",
      "question": {
-      "zh-CN": "莱娜在新工作中每周哪一天也得上班？请用德语回答。",
+      "zh-CN": "莱娜这份新工作要求她周末哪天上班？请用德语回答。",
       "en": "Which day of the weekend does Lena have to work at her new job? Answer in German.",
       "fr": "Quel jour du week-end Lena doit-elle travailler dans son nouvel emploi ? Répondez en allemand.",
       "es": "¿Qué día del fin de semana tiene que trabajar Lena en su nuevo empleo? Responde en alemán.",
@@ -11849,10 +12365,21 @@
      },
      "answers": [
       "samstags",
-      "Samstags",
       "am Samstag",
-      "Am Samstag",
-      "Samstag"
+      "Samstag",
+      "jeden Samstag",
+      "an Samstagen",
+      "am Sonnabend",
+      "Sonnabend",
+      "sonnabends",
+      "jeden Sonnabend",
+      "Sie muss samstags arbeiten",
+      "Lena muss samstags arbeiten",
+      "Sie muss am Samstag arbeiten",
+      "Lena muss am Samstag arbeiten",
+      "Ich muss samstags arbeiten",
+      "Sie muss jeden Samstag arbeiten",
+      "Lena muss jeden Samstag arbeiten"
      ],
      "grammar": {
       "stem": "An deiner Stelle ___ ich die neue Stelle nehmen. (werden, Konjunktiv II)",
@@ -11892,9 +12419,18 @@
      },
      "answers": [
       "mit dem Bus",
-      "Mit dem Bus",
       "Bus",
-      "dem Bus"
+      "dem Bus",
+      "der Bus",
+      "im Bus",
+      "per Bus",
+      "mit dem Bus fahren",
+      "mit dem Bus in die Altstadt",
+      "mit dem Bus in die Altstadt fahren",
+      "Sie sollten mit dem Bus fahren",
+      "Sie sollten mit dem Bus in die Altstadt fahren",
+      "Wir sollten lieber mit dem Bus in die Altstadt fahren",
+      "Sie sollten lieber mit dem Bus in die Altstadt fahren"
      ],
      "grammar": {
       "stem": "Wenn wir mehr Geld ___, würde ich ein Boot mieten. (haben, Konjunktiv II)",
@@ -12311,8 +12847,17 @@
      },
      "answers": [
       "an den Eingängen",
-      "An den Eingängen",
-      "den Eingängen"
+      "den Eingängen",
+      "Eingänge",
+      "die Eingänge",
+      "an den Parkeingängen",
+      "an den Eingängen zum Park",
+      "an den Eingängen des Parks",
+      "bei den Eingängen",
+      "bei den Parkeingängen",
+      "mehr Mülleimer an den Eingängen aufstellen",
+      "Man sollte mehr Mülleimer an den Eingängen aufstellen",
+      "an den Eingängen im Park"
      ],
      "grammar": {
       "stem": "Man ___ mehr Mülleimer im Park aufstellen. (sollen, Konjunktiv II)",
@@ -12353,7 +12898,16 @@
      },
      "answers": [
       "Verpackungen",
-      "Verpackungen zu vermeiden"
+      "Verpackungen zu vermeiden",
+      "die Verpackungen",
+      "Verpackung",
+      "die Verpackung",
+      "Verpackungen vermeiden",
+      "Mia möchte Verpackungen vermeiden",
+      "Sie möchte Verpackungen vermeiden",
+      "Mia möchte vor allem Verpackungen vermeiden",
+      "Sie möchte vor allem Verpackungen vermeiden",
+      "Mia findet es besonders wichtig, Verpackungen zu vermeiden"
      ],
      "grammar": {
       "stem": "Es ist wichtig, die Umwelt ___ schützen.",
@@ -12364,7 +12918,8 @@
      "vocabulary": {
       "stem": "Wir kaufen die Tomaten ohne ___. (Verpacku…)",
       "answers": [
-       "Verpackung"
+       "Verpackung",
+       "Verpackungen"
       ]
      },
      "writing": {
@@ -12762,8 +13317,20 @@
      },
      "answers": [
       "zwei Wochen",
-      "Zwei Wochen",
-      "2 Wochen"
+      "2 Wochen",
+      "zwei Wochen lang",
+      "2 Wochen lang",
+      "angeblich zwei Wochen",
+      "angeblich 2 Wochen",
+      "vierzehn Tage",
+      "14 Tage",
+      "Angeblich dauert die Reparatur zwei Wochen",
+      "Angeblich dauert die Reparatur 2 Wochen",
+      "Die Reparatur dauert angeblich zwei Wochen",
+      "Die Reparatur dauert angeblich 2 Wochen",
+      "Sie dauert angeblich zwei Wochen",
+      "Sie dauert zwei Wochen",
+      "Sie dauert 2 Wochen"
      ],
      "grammar": {
       "stem": "Laut ___ Bericht wird die Brücke am Montag gesperrt. (der)",
@@ -12806,7 +13373,19 @@
       "Café",
       "das Café im Museum",
       "nur das Café",
-      "nur das Café im Museum"
+      "nur das Café im Museum",
+      "Café im Museum",
+      "das Museumscafé",
+      "Museumscafé",
+      "nur das Museumscafé",
+      "Nur das Café schließt",
+      "Das Café schließt",
+      "Nur das Café im Museum schließt",
+      "Das Café im Museum schließt",
+      "Laut dem Bericht schließt nur das Café im Museum",
+      "Laut dem Bericht schließt nur das Café",
+      "das Café des Museums",
+      "nur das Café des Museums"
      ],
      "grammar": {
       "stem": "Man sagt, ___ das Museum bald schließt. (da…)",
@@ -13039,7 +13618,7 @@
       "text": "Der kurze Arbeitsweg ist ein gutes Argument für diese Wohnung.",
       "focus": "Argument",
       "meaning": {
-       "zh-CN": "上班路程短是支持选择这套公寓的一个好理由。",
+       "zh-CN": "这套公寓离上班的地方近，这是选择它的一大理由。",
        "en": "The short commute is a good argument for choosing this flat.",
        "fr": "Le court trajet pour aller au travail est un bon argument en faveur de cet appartement.",
        "es": "El trayecto corto al trabajo es un buen argumento a favor de este piso.",
@@ -13158,10 +13737,10 @@
     },
     "caution": {
      "zh-CN": "不要把主语放在连接词和变位动词之间。要说 Deshalb nehmen wir den Zug，而不是 Deshalb wir nehmen den Zug。这里的 also 表示结论，不表示“也”。",
-     "en": "Don’t put the subject between the connector and the conjugated verb. Say Deshalb nehmen wir den Zug, not Deshalb wir nehmen den Zug. Here German also means “so”, not “also”.",
+     "en": "Don’t put the subject between the connector and the conjugated verb. Say “Deshalb nehmen wir den Zug”, not “Deshalb wir nehmen den Zug”. Here the German word “also” means “so”, not the English “also”.",
      "fr": "Ne placez pas le sujet entre le connecteur et le verbe conjugué. Dites Deshalb nehmen wir den Zug et non Deshalb wir nehmen den Zug. Ici, also signifie « donc », et non « aussi ».",
      "es": "No pongas el sujeto entre el conector y el verbo conjugado. Di Deshalb nehmen wir den Zug, no Deshalb wir nehmen den Zug. Aquí also significa «por lo tanto», no «también».",
-     "de": "Setze das Subjekt nicht zwischen das Verbindungswort und das konjugierte Verb. Sag deshalb: „Deshalb nehmen wir den Zug“, nicht „Deshalb wir nehmen den Zug“. Das Wort also bedeutet hier nicht auch."
+     "de": "Setze das Subjekt nicht zwischen das Verbindungswort und das konjugierte Verb. Sag deshalb: „Deshalb nehmen wir den Zug“, nicht „Deshalb wir nehmen den Zug“. „Also“ bedeutet hier „deshalb“. Es hat eine andere Bedeutung als „auch“."
     },
     "examples": [
      {
@@ -13221,7 +13800,22 @@
       "20",
       "um 20",
       "20 Uhr",
-      "um 20 Uhr"
+      "um 20 Uhr",
+      "acht Uhr",
+      "schon um acht Uhr",
+      "schon um 8",
+      "schon um 8 Uhr",
+      "schon um 20 Uhr",
+      "Er fährt um acht",
+      "Er fährt um acht Uhr",
+      "Der letzte Bus fährt um acht",
+      "Der letzte Bus fährt um acht Uhr",
+      "Der letzte Bus fährt am Freitag schon um acht",
+      "Der letzte Bus fährt um 20 Uhr",
+      "Der letzte Bus fährt um 8 Uhr",
+      "Außerdem fährt der letzte Bus am Freitag schon um acht",
+      "Der letzte Bus fährt schon um acht",
+      "Er fährt schon um acht"
      ],
      "grammar": {
       "stem": "Außerdem ___ am Samstag mehr Zeit. (wir / haben)",
@@ -13263,7 +13857,17 @@
       "ein Auto",
       "Auto",
       "kein Auto",
-      "kein Auto mehr"
+      "kein Auto mehr",
+      "das Auto",
+      "ein eigenes Auto",
+      "einen Wagen",
+      "Wagen",
+      "den Wagen",
+      "Sie braucht kein Auto mehr",
+      "Er braucht kein Auto mehr",
+      "Die Person braucht kein Auto mehr",
+      "Ich brauche kein Auto mehr",
+      "Also brauche ich kein Auto mehr"
      ],
      "grammar": {
       "stem": "Die Wohnung liegt in der Nähe vom Büro. Also ___ zu Fuß zur Arbeit gehen. (ich / kann)",
@@ -13682,7 +14286,25 @@
      "answers": [
       "am Abend",
       "Abend",
-      "Kurse am Abend"
+      "Kurse am Abend",
+      "abends",
+      "am Abend stattfindende Kurse",
+      "für den Abend",
+      "den Abend",
+      "Abendkurse",
+      "Abendkurs",
+      "einen Abendkurs",
+      "ein Abendkurs",
+      "einen Kurs am Abend",
+      "Kurs am Abend",
+      "Sie sucht einen Kurs am Abend",
+      "Anna Berger sucht einen Kurs am Abend",
+      "Sie sucht einen Abendkurs",
+      "die Kurse am Abend",
+      "die Abendkurse",
+      "einen Kurs für den Abend",
+      "der Abend",
+      "Sie sucht einen Kurs für den Abend"
      ],
      "grammar": {
       "stem": "Ich schreibe ___, weil ich eine Frage zu Ihrem Kurs habe. (Sie, Dativ)",
@@ -13693,7 +14315,8 @@
      "vocabulary": {
       "stem": "Könnten Sie mir bitte weitere ___ zu Ihrem Kurs schicken? (Infor…)",
       "answers": [
-       "Informationen"
+       "Informationen",
+       "Informationsmaterialien"
       ]
      },
      "writing": {
@@ -13722,7 +14345,14 @@
      },
      "answers": [
       "Freitag",
-      "auf Freitag"
+      "auf Freitag",
+      "für Freitag",
+      "auf den Freitag",
+      "den Freitag",
+      "Er möchte den Termin auf Freitag verschieben",
+      "Max möchte den Termin auf Freitag verschieben",
+      "Max Winter möchte den Termin auf Freitag verschieben",
+      "Könnten Sie den Termin bitte auf Freitag verschieben"
      ],
      "grammar": {
       "stem": "Sehr ___ Damen und Herren, ich schreibe Ihnen, weil ich meinen Termin verschieben möchte. (geehrt)",
@@ -14145,10 +14775,10 @@
     },
     "caution": {
      "zh-CN": "不要把主语放在连接词和变位动词之间。要说 Deshalb nehmen wir den Zug，而不是 Deshalb wir nehmen den Zug。这里的 also 表示结论，不表示“也”。",
-     "en": "Don’t put the subject between the connector and the conjugated verb. Say Deshalb nehmen wir den Zug, not Deshalb wir nehmen den Zug. Here German also means “so”, not “also”.",
+     "en": "Don’t put the subject between the connector and the conjugated verb. Say “Deshalb nehmen wir den Zug”, not “Deshalb wir nehmen den Zug”. Here the German word “also” means “so”, not the English “also”.",
      "fr": "Ne placez pas le sujet entre le connecteur et le verbe conjugué. Dites Deshalb nehmen wir den Zug et non Deshalb wir nehmen den Zug. Ici, also signifie « donc », et non « aussi ».",
      "es": "No pongas el sujeto entre el conector y el verbo conjugado. Di Deshalb nehmen wir den Zug, no Deshalb wir nehmen den Zug. Aquí also significa «por lo tanto», no «también».",
-     "de": "Setze das Subjekt nicht zwischen das Verbindungswort und das konjugierte Verb. Sag deshalb: „Deshalb nehmen wir den Zug“, nicht „Deshalb wir nehmen den Zug“. Das Wort also bedeutet hier nicht auch."
+     "de": "Setze das Subjekt nicht zwischen das Verbindungswort und das konjugierte Verb. Sag deshalb: „Deshalb nehmen wir den Zug“, nicht „Deshalb wir nehmen den Zug“. „Also“ bedeutet hier „deshalb“. Es hat eine andere Bedeutung als „auch“."
     },
     "examples": [
      {
@@ -14190,7 +14820,16 @@
      },
      "answers": [
       "am See",
-      "Am See"
+      "See",
+      "der See",
+      "an dem See",
+      "am Seeufer",
+      "am Ufer des Sees",
+      "Am See fehlen Mülleimer",
+      "Es fehlen Mülleimer am See",
+      "Laut dem Bericht fehlen am See Mülleimer",
+      "Laut einem Bericht in der Zeitung fehlen am See Mülleimer",
+      "Mülleimer fehlen am See"
      ],
      "grammar": {
       "stem": "Am See fehlen Mülleimer. Deshalb ___ ich der Stadt einen Brief. (schreiben)",
@@ -14230,7 +14869,16 @@
      },
      "answers": [
       "Brot",
-      "Brot ohne Verpackung"
+      "Brot ohne Verpackung",
+      "das Brot",
+      "unverpacktes Brot",
+      "Brot ohne Verpackung anbieten",
+      "Das Geschäft will Brot ohne Verpackung anbieten",
+      "Das Geschäft will unverpacktes Brot anbieten",
+      "Das Geschäft am Markt will Brot ohne Verpackung anbieten",
+      "Es will Brot ohne Verpackung anbieten",
+      "Laut einem Bericht in der Zeitung will ein Geschäft am Markt bald Brot ohne Verpackung anbieten",
+      "Das Geschäft will bald Brot ohne Verpackung anbieten"
      ],
      "grammar": {
       "stem": "Laut ___ Bericht will das Geschäft bald Brot ohne Verpackung anbieten. (der)",

@@ -1,4 +1,4 @@
-# Report something lost / 说丢了东西
+# Report something lost / 说明自己丢了什么
 
 English A2, lesson 17 of 30. Unit: Getting around / 出行与办事.
 
@@ -72,7 +72,7 @@ lose、leave 和 forget 的一般过去式分别是 lost、left 和 forgot。用
 > My sister left her blue bag on the bus this morning. Her umbrella was in the bag.
 
 - When did the speaker’s sister leave her bag on the bus? / 说话者的姐姐什么时候把包落在公交车上了？
-  <details><summary>Answer / 答案</summary>this morning</details>
+  <details><summary>Answer / 答案</summary>this morning / she left it on the bus this morning / she left her bag on the bus this morning</details>
 - Fill the gap / 填空: My brother ___ his jacket on the train last night. (leave)
   <details><summary>Answer / 答案</summary>left</details>
 - Find the missing word / 补上缺的词: It’s raining. Where’s my ___? (u)

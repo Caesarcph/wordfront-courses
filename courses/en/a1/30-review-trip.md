@@ -27,7 +27,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **a friend** (pl. friends) | /frɛnd/ | a person you know well and like | 朋友 | Kim is my friend.<br>Kim is my friend.<br>金是我的朋友。 |
 | **think** | /θɪŋk/ | to have an opinion | 认为；觉得 | What do you think?<br>What do you think?<br>你觉得呢？ |
 | **beautiful** | /ˈbjutəfəl/ | very nice to look at | 美丽的 | The bridge is beautiful.<br>The bridge is beautiful.<br>这座桥很美。 |
-| **a trip** (pl. trips) | /trɪp/ | a visit to another place and back | 旅行 | The trip to Canada was good.<br>The trip to Canada was good.<br>加拿大之行很不错。 |
+| **a trip** (pl. trips) | /trɪp/ | a journey to another place and back | 旅行 | The trip to Canada was good.<br>The trip to Canada was good.<br>加拿大之行很不错。 |
 | **a beach** (pl. beaches) | /bitʃ/ | the land of sand or stones next to the sea | 海滩 | We walk on the beach in the morning.<br>We walk on the beach in the morning.<br>我们早上在海滩上散步。 |
 
 ## Grammar / 语法
@@ -57,7 +57,7 @@ go 的过去式是 went，不说 goed。过去式在 he、she 后面也不加 -s
   <details><summary>Answer / 答案</summary>very beautiful / beautiful / it is very beautiful</details>
 - Fill the gap / 填空: Yesterday we ___ a small town. (visit)
   <details><summary>Answer / 答案</summary>visited</details>
-- Find the missing word / 补上缺的词: I am not home this week. I am on a ___ in Japan. (tr…)
+- Find the missing word / 补上缺的词: I am not home this week. I am on a ___ in Japan. (tri…)
   <details><summary>Answer / 答案</summary>trip</details>
 - Say it, then write it / 先说再写: Say in one sentence that you went to the beach yesterday. / 用一句话说你昨天去了海滩。
   <details><summary>Answer / 答案</summary>I went to the beach yesterday. / Yesterday I went to the beach.</details>

@@ -60,7 +60,7 @@ noch nie 本身就表示否定，不要再加 nicht。说 Ich bin noch nie geflo
 > Als ich klein war, hatte ich einen Hund. Er hieß Max. Am Sonntag haben wir oft einen Ausflug zum See gemacht.
 
 - What was the dog's name? / 这只狗叫什么名字？
-  <details><summary>Answer / 答案</summary>Max</details>
+  <details><summary>Answer / 答案</summary>Max / Er hieß Max / Der Hund hieß Max</details>
 - Fill the gap / 填空: Ich ___ schon mal am See gezeltet. (haben oder sein?)
   <details><summary>Answer / 答案</summary>habe</details>
 - Find the missing word / 补上缺的词: Als ich klein war, hatte ich einen ___. Er hieß Max. (Hu…)
@@ -73,7 +73,7 @@ noch nie 本身就表示否定，不要再加 nicht。说 Ich bin noch nie geflo
 > Vor drei Jahren bin ich nach Hamburg umgezogen. Ich bin schon mal mit dem Zug nach Paris gefahren, aber ich bin noch nie geflogen.
 
 - Which city did this person move to three years ago? / 这个人三年前搬到了哪座城市？
-  <details><summary>Answer / 答案</summary>Hamburg / nach Hamburg</details>
+  <details><summary>Answer / 答案</summary>Hamburg / nach Hamburg / nach Hamburg umgezogen</details>
 - Fill the gap / 填空: Wir ___ noch nie geflogen. (haben oder sein?)
   <details><summary>Answer / 答案</summary>sind</details>
 - Find the missing word / 补上缺的词: Früher habe ich in Bonn gewohnt. Vor zwei Jahren bin ich nach Berlin ___. (umge…)

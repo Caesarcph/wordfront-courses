@@ -32,9 +32,9 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 ## Grammar / 语法
 
-Say Ich bin einverstanden to agree and Ich bin nicht einverstanden to disagree. Use weil to give a reason and Ich finde, dass … to express an opinion. In clauses introduced by weil or dass, put the conjugated verb at the end of its clause and a comma before the conjunction.
+Say Ich bin einverstanden to agree and Ich bin nicht einverstanden to disagree. Use weil to give a reason and Ich finde, dass … to express an opinion. In clauses introduced by weil or dass, put the conjugated verb at the end of its clause. When the subordinate clause follows the main clause, put a comma before the conjunction.
 
-用 Ich bin einverstanden 表示同意，用 Ich bin nicht einverstanden 表示不同意。用 weil 说明理由，用 Ich finde, dass … 表达看法。weil 和 dass 引导的从句中，变位动词放在该从句的末尾，连词前要加逗号。
+用 Ich bin einverstanden 表示同意，用 Ich bin nicht einverstanden 表示不同意。用 weil 说明理由，用 Ich finde, dass … 表达看法。weil 和 dass 引导的从句中，变位动词放在从句末尾。如果从句接在主句后面，要在连词前加逗号。
 
 **Pattern / 句型:** `Ich bin (nicht) einverstanden,` + `weil ich finde,` + `dass` + `subject / 主语` + `other words / 其他成分` + `conjugated verb / 变位动词`
 
@@ -64,7 +64,7 @@ Viele Grüße
 Ben
 
 - Which city are Ben and his travel companions going to next year? / 本和同行的人明年要去哪个城市？
-  <details><summary>Answer / 答案</summary>Hamburg / nach Hamburg</details>
+  <details><summary>Answer / 答案</summary>Hamburg / nach Hamburg / Sie reisen nach Hamburg</details>
 - Fill the gap / 填空: Ich komme später, weil ich bis fünf Uhr arbeiten ___. (müssen)
   <details><summary>Answer / 答案</summary>muss</details>
 - Find the missing word / 补上缺的词: Das Café am Markt ist sehr schön. Danke für deinen ___! (Ti…)

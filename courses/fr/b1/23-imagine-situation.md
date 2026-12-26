@@ -61,7 +61,7 @@ Use si with the imperfect to imagine a situation different from reality, then us
 > Je travaille du lundi au vendredi. Si je travaillais à mi-temps, je prendrais des cours de peinture le mercredi matin. Le vendredi, je consacrerais plus de temps à ma famille.
 
 - When would this person take painting classes? / 这个人会在什么时候上绘画课？
-  <details><summary>Answer / 答案</summary>le mercredi matin / mercredi matin</details>
+  <details><summary>Answer / 答案</summary>le mercredi matin / mercredi matin / tous les mercredis matin</details>
 - Fill the gap / 填空: Si je travaillais à mi-temps, je ___ des cours de peinture. (prendre au conditionnel présent)
   <details><summary>Answer / 答案</summary>prendrais</details>
 - Find the missing word / 补上缺的词: Si je travaillais à ___, je travaillerais la moitié du temps normal. (m…)

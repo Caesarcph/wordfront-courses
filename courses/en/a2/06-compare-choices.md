@@ -26,7 +26,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **quiet** | /ˈkwaɪət/ | with very little noise | 安静的 | The library is quieter than the café.<br>The library is quieter than the café.<br>图书馆比咖啡馆安静。 |
 | **fast** | /fæst/ | able to go a long way in a short time | 快的；快速的 | This train is very fast.<br>This train is very fast.<br>这趟火车很快。 |
 | **comfortable** | /ˈkʌmftɚbəl/ | making you feel good and relaxed | 舒适的 | The chairs in my office are comfortable.<br>The chairs in my office are comfortable.<br>我办公室里的椅子很舒服。 |
-| **a chair** (pl. chairs) | /tʃɛr/ | a seat for one person with a back | 椅子 | This chair is better than that one.<br>This chair is better than that one.<br>这把椅子比那把好。 |
+| **a chair** (pl. chairs) | /tʃɛr/ | a seat with a back, for one person | 椅子 | This chair is better than that one.<br>This chair is better than that one.<br>这把椅子比那把好。 |
 | **a bus** (pl. buses) | /bʌs/ | a large vehicle that takes many people from place to place by road | 公共汽车；公交车 | I usually take the bus to work.<br>I usually take the bus to work.<br>我通常坐公交车去上班。 |
 | **a train** (pl. trains) | /treɪn/ | a group of connected cars that travel on railroad tracks | 火车 | The train is faster than the bus.<br>The train is faster than the bus.<br>火车比公交车快。 |
 
@@ -63,7 +63,7 @@ To compare two people or things, usually add -er to short adjectives and use tha
 > The bus costs two euros. The train costs twenty euros. The train is faster than the bus, but the bus is cheaper.
 
 - Which is faster, the bus or the train? / 哪种交通工具更快？
-  <details><summary>Answer / 答案</summary>train / the train</details>
+  <details><summary>Answer / 答案</summary>train / the train / the train is faster</details>
 - Fill the gap / 填空: The bus is ___ than the train. (cheap)
   <details><summary>Answer / 答案</summary>cheaper</details>
 - Find the missing word / 补上缺的词: The train costs twenty euros. The bus costs two euros. The train is more ___ than the bus. (cheap / expensive)

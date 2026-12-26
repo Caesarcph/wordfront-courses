@@ -61,7 +61,7 @@ To describe how things used to be, use the simple past of sein and haben: ich wa
 
 > Als ich klein war, hatte ich einen Hund. Nach der Schule war ich oft mit ihm im Park.
 
-- Where was the speaker often with the dog after school? / 说话的人放学后常和狗一起在哪里？
+- Where did the speaker often spend time with their dog after school? / 放学后，说话的人常和狗一起待在哪儿？
   <details><summary>Answer / 答案</summary>im Park / Park / der Park</details>
 - Fill the gap / 填空: Als ich klein war, ___ ich einen Hund. (haben, Präteritum)
   <details><summary>Answer / 答案</summary>hatte</details>

@@ -317,7 +317,12 @@
      "answers": [
       "sur un ballon",
       "un ballon",
-      "ballon"
+      "ballon",
+      "le ballon",
+      "sur le ballon",
+      "il a glissé sur un ballon",
+      "le frère a glissé sur un ballon",
+      "j’ai glissé sur un ballon"
      ],
      "grammar": {
       "stem": "Hier soir, je ___ le dîner depuis dix minutes quand j’ai entendu un bruit. (préparer)",
@@ -358,7 +363,9 @@
      "answers": [
       "devant la pharmacie",
       "la pharmacie",
-      "pharmacie"
+      "pharmacie",
+      "elle a glissé devant la pharmacie",
+      "Léa a glissé devant la pharmacie"
      ],
      "grammar": {
       "stem": "Samedi matin, Léa marchait vers la gare quand, soudain, elle ___ devant la pharmacie. (tomber)",
@@ -785,7 +792,13 @@
      "answers": [
       "inquiète",
       "je me sentais inquiète",
-      "elle se sentait inquiète"
+      "elle se sentait inquiète",
+      "à dix heures je me sentais inquiète",
+      "à dix heures elle se sentait inquiète",
+      "elle était inquiète",
+      "j’étais inquiète",
+      "la personne se sentait inquiète",
+      "elle se faisait du souci"
      ],
      "grammar": {
       "stem": "Je suis soulagée ___ retrouver ma sœur à la gare.",
@@ -826,7 +839,17 @@
      "answers": [
       "anglais",
       "l’anglais",
-      "en anglais"
+      "en anglais",
+      "parler anglais",
+      "parler anglais au bureau",
+      "il doit parler anglais",
+      "il doit parler anglais au bureau",
+      "il doit parler l’anglais",
+      "je dois parler anglais",
+      "je dois parler anglais au bureau",
+      "il doit parler en anglais",
+      "il doit parler en anglais au bureau",
+      "je dois parler en anglais"
      ],
      "grammar": {
       "stem": "Avant mon premier jour de stage, je ___ sens un peu nerveux.",
@@ -1236,13 +1259,23 @@
      "question": {
       "zh-CN": "他们在里昂没赶上的是开往哪个城市的火车？",
       "en": "Which city was the train they missed in Lyon going to?",
-      "fr": "Pour quelle ville était le train qu’ils ont raté à Lyon ?",
+      "fr": "Quelle était la destination du train qu’ils ont raté à Lyon ?",
       "es": "¿A qué ciudad iba el tren que perdieron en Lyon?",
       "de": "In welche Stadt fuhr der Zug, den sie in Lyon verpasst haben?"
      },
      "answers": [
       "Marseille",
-      "pour Marseille"
+      "pour Marseille",
+      "à Marseille",
+      "vers Marseille",
+      "le train pour Marseille",
+      "le train allait à Marseille",
+      "il allait à Marseille",
+      "en direction de Marseille",
+      "à destination de Marseille",
+      "leur correspondance pour Marseille",
+      "la destination était Marseille",
+      "la destination du train était Marseille"
      ],
      "grammar": {
       "stem": "Quand nous sommes arrivés à Lyon, notre correspondance ___ déjà partie. (auxiliaire être à l’imparfait)",
@@ -1284,7 +1317,17 @@
      "answers": [
       "la veille",
       "le vendredi",
-      "vendredi"
+      "vendredi",
+      "le jour précédent",
+      "un jour avant",
+      "la veille du départ",
+      "la veille de son départ",
+      "il a réservé une chambre la veille",
+      "il avait réservé une chambre la veille",
+      "j’avais réservé une chambre la veille",
+      "il a réservé une chambre vendredi",
+      "la veille du voyage",
+      "le jour d’avant"
      ],
      "grammar": {
       "stem": "Quand j’ai pris le bateau, j’___ déjà réservé ma chambre. (réserver au plus-que-parfait)",
@@ -1318,7 +1361,7 @@
    "id": "summarize_story",
    "position": 4,
    "title": {
-    "zh-CN": "讲一部电影或一本书",
+    "zh-CN": "概述一部电影或一本书的情节",
     "en": "Tell the story of a film or book",
     "fr": "Résumer un film ou un livre",
     "es": "Resumir una película o un libro",
@@ -1688,7 +1731,16 @@
       "dans un café",
       "un café",
       "au café",
-      "près de la gare"
+      "près de la gare",
+      "café",
+      "le café",
+      "café près de la gare",
+      "au café près de la gare",
+      "dans le café près de la gare",
+      "elle le retrouve dans un café près de la gare",
+      "elle le retrouve enfin dans un café près de la gare",
+      "elle le retrouve dans un café",
+      "elle retrouve son frère dans un café près de la gare"
      ],
      "grammar": {
       "stem": "C’est l’histoire d’une femme ___ part au Maroc pour retrouver son frère.",
@@ -1730,7 +1782,13 @@
       "professeur de musique",
       "professeur",
       "Il devient professeur de musique.",
-      "Il est professeur de musique."
+      "Il est professeur de musique.",
+      "un professeur de musique",
+      "prof de musique",
+      "il devient prof de musique",
+      "il est prof de musique",
+      "il enseigne la musique",
+      "enseignant de musique"
      ],
      "grammar": {
       "stem": "Le roman ___ je préfère raconte l’histoire d’un boulanger.",
@@ -2135,7 +2193,13 @@
      },
      "answers": [
       "un roman",
-      "roman"
+      "roman",
+      "le roman",
+      "son roman",
+      "Léa lisait un roman",
+      "elle lisait un roman",
+      "Léa lisait un roman sur le quai",
+      "elle lisait un roman sur le quai"
      ],
      "grammar": {
       "stem": "Voici le roman ___ Léa lisait sur le quai.",
@@ -2175,7 +2239,10 @@
      },
      "answers": [
       "Lyon",
-      "à Lyon"
+      "à Lyon",
+      "elles ont raté leur correspondance à Lyon",
+      "les deux sœurs ont raté leur correspondance à Lyon",
+      "à Lyon elles ont raté leur correspondance"
      ],
      "grammar": {
       "stem": "Le film raconte l’histoire de deux sœurs ___ voyagent en train.",
@@ -2552,7 +2619,16 @@
       "mes parents",
       "près de mes parents",
       "ses parents",
-      "près de ses parents"
+      "près de ses parents",
+      "parents",
+      "les parents",
+      "de ses parents",
+      "de mes parents",
+      "elle voudrait habiter près de ses parents",
+      "il voudrait habiter près de ses parents",
+      "je voudrais habiter près de mes parents",
+      "habiter près de mes parents",
+      "habiter près de ses parents"
      ],
      "grammar": {
       "stem": "J’___ ouvrir un café dans mon village. (aimer au conditionnel présent)",
@@ -2592,7 +2668,13 @@
       "de": "Wann möchte die Person ihren ersten Roman fertigstellen?"
      },
      "answers": [
-      "cet été"
+      "cet été",
+      "pendant l’été",
+      "durant l’été",
+      "elle veut finir son premier roman cet été",
+      "il veut finir son premier roman cet été",
+      "finir mon premier roman cet été",
+      "mon objectif c’est de finir mon premier roman cet été"
      ],
      "grammar": {
       "stem": "J’___ finir mon premier roman cet été. (espérer au présent de l’indicatif)",
@@ -2949,7 +3031,19 @@
      },
      "answers": [
       "à vélo",
-      "vélo"
+      "vélo",
+      "à bicyclette",
+      "bicyclette",
+      "je vais travailler à vélo",
+      "elle va travailler à vélo",
+      "il va travailler à vélo",
+      "elle va au travail à vélo",
+      "il va au travail à vélo",
+      "elle y va à vélo",
+      "en faisant du vélo",
+      "il y va à vélo",
+      "j’y vais à vélo",
+      "je vais au travail à vélo"
      ],
      "grammar": {
       "stem": "Avant, je ___ la voiture pour aller au bureau ; maintenant, je ne la prends plus. (prendre à l’imparfait)",
@@ -2990,7 +3084,13 @@
      "answers": [
       "une bibliothèque",
       "la bibliothèque",
-      "bibliothèque"
+      "bibliothèque",
+      "il y a une bibliothèque",
+      "il y a une bibliothèque à la place",
+      "il y a maintenant une bibliothèque",
+      "maintenant il y a une bibliothèque",
+      "une bibliothèque à la place",
+      "il y a une bibliothèque à la place de l’usine"
      ],
      "grammar": {
       "stem": "Avant, il y avait une usine près du parc ; maintenant, il n’y ___ plus d’usine.",
@@ -3374,7 +3474,13 @@
      "answers": [
       "dans le train",
       "le train",
-      "train"
+      "train",
+      "encore dans le train",
+      "il était dans le train",
+      "il était encore dans le train",
+      "il a dit qu’il était encore dans le train",
+      "Paul était encore dans le train",
+      "Paul a dit qu’il était encore dans le train"
      ],
      "grammar": {
       "stem": "Paul a dit ___ la réunion commençait à dix heures.",
@@ -3415,7 +3521,13 @@
      "answers": [
       "du pain",
       "pain",
-      "le pain"
+      "le pain",
+      "acheter du pain",
+      "elle demande si tu peux acheter du pain",
+      "elle me demande d’acheter du pain",
+      "elle demande d’acheter du pain",
+      "elle me demande si je peux acheter du pain",
+      "je dois acheter du pain"
      ],
      "grammar": {
       "stem": "Ma sœur demande ___ tu peux venir dîner samedi. (oui ou non ?)",
@@ -3746,7 +3858,11 @@
       "l’examen de français",
       "examen de français",
       "de français",
-      "français"
+      "français",
+      "un examen de français",
+      "elle a réussi son examen de français",
+      "elle a réussi l’examen de français",
+      "ma sœur a réussi son examen de français"
      ],
      "grammar": {
       "stem": "___ bonne nouvelle pour ta sœur ! (Quel / Quelle)",
@@ -3786,7 +3902,11 @@
      },
      "answers": [
       "samedi",
-      "le samedi"
+      "le samedi",
+      "ce samedi",
+      "elle ferme samedi",
+      "la boulangerie ferme samedi",
+      "la boulangerie de mon village ferme samedi"
      ],
      "grammar": {
       "stem": "___ c’est triste ! (Que / Quelle)",
@@ -4221,7 +4341,14 @@
      "answers": [
       "à l’usine",
       "l’usine",
-      "usine"
+      "usine",
+      "dans une usine",
+      "dans l’usine",
+      "une usine",
+      "elle travaillait à l’usine",
+      "Nora travaillait à l’usine",
+      "avant Nora travaillait à l’usine",
+      "elle travaillait dans une usine"
      ],
      "grammar": {
       "stem": "Nora dit ___ son rêve est de devenir médecin.",
@@ -4262,7 +4389,13 @@
      "answers": [
       "à la gare",
       "la gare",
-      "gare"
+      "gare",
+      "à la gare dimanche matin",
+      "se retrouver à la gare",
+      "le retrouver à la gare",
+      "il propose de se retrouver à la gare",
+      "Paul propose de se retrouver à la gare",
+      "il veut se retrouver à la gare"
      ],
      "grammar": {
       "stem": "Paul me demande ___ je peux venir. (« Est-ce que tu peux venir ? »)",
@@ -4683,7 +4816,16 @@
      },
      "answers": [
       "un remboursement",
-      "remboursement"
+      "remboursement",
+      "le remboursement",
+      "je préfère un remboursement",
+      "il préfère un remboursement",
+      "le client préfère un remboursement",
+      "être remboursé",
+      "se faire rembourser",
+      "récupérer son argent",
+      "le remboursement du téléphone",
+      "qu’on le rembourse"
      ],
      "grammar": {
       "stem": "Ce téléphone ne fonctionne plus. Pourriez-vous ___ remplacer par un autre ?",
@@ -4716,14 +4858,22 @@
      "audio": "audio/fr/b1.fr.make_complaint.check.transfer.mp3",
      "question": {
       "zh-CN": "客人要求酒店为今晚提供什么？",
-      "en": "What did the guest ask for, for the night?",
+      "en": "What did the guest request for the night?",
       "fr": "Qu’est-ce que le client a demandé pour la nuit ?",
       "es": "¿Qué pidió el huésped para pasar la noche?",
       "de": "Worum hat der Gast für die Nacht gebeten?"
      },
      "answers": [
       "une autre chambre",
-      "une autre chambre pour la nuit"
+      "une autre chambre pour la nuit",
+      "autre chambre",
+      "changer de chambre",
+      "un changement de chambre",
+      "il a demandé une autre chambre",
+      "le client a demandé une autre chambre",
+      "il a demandé une autre chambre pour la nuit",
+      "je leur ai demandé une autre chambre pour la nuit",
+      "il leur a demandé une autre chambre pour la nuit"
      ],
      "grammar": {
       "stem": "J’ai parlé aux deux responsables de l’hôtel. Je ___ ai demandé une autre chambre.",
@@ -4928,7 +5078,7 @@
       "text": "Où est le bureau des bagages perdus, s’il vous plaît ?",
       "focus": "bagages",
       "meaning": {
-       "zh-CN": "请问，失物行李处在哪里？",
+       "zh-CN": "请问，行李报失处在哪里？",
        "en": "Where is the lost luggage office, please?",
        "es": "¿Dónde está la oficina de equipajes perdidos, por favor?",
        "de": "Wo ist bitte die Gepäckermittlung?",
@@ -5096,7 +5246,13 @@
      "answers": [
       "au guichet",
       "le guichet",
-      "guichet"
+      "guichet",
+      "au guichet de la gare",
+      "il ira au guichet",
+      "j’irai au guichet",
+      "le voyageur ira au guichet",
+      "j’irai au guichet pour échanger mon billet",
+      "il ira au guichet pour échanger son billet"
      ],
      "grammar": {
       "stem": "Si je ___ ma correspondance, je prendrai le train de midi. (rater)",
@@ -5137,7 +5293,15 @@
      "answers": [
       "bleue",
       "bleu",
-      "une étiquette bleue"
+      "une étiquette bleue",
+      "étiquette bleue",
+      "l’étiquette bleue",
+      "elle est bleue",
+      "l’étiquette est bleue",
+      "l’étiquette de la valise est bleue",
+      "de couleur bleue",
+      "avec une étiquette bleue",
+      "l’étiquette est de couleur bleue"
      ],
      "grammar": {
       "stem": "Si nous retrouvons votre valise, nous vous ___ un message. (laisser au futur simple)",
@@ -5153,7 +5317,7 @@
      },
      "writing": {
       "cue": {
-       "zh-CN": "你在失物行李处工作。告诉旅客，如果你们找到了他的行李箱，就会给他回电话。",
+       "zh-CN": "你在行李报失处工作。请代表团队告诉旅客，找到行李箱后，你们会给他回电话。",
        "en": "You work at the lost luggage office. Tell a traveller that if you find their suitcase, you’ll call them back. Speak on behalf of your team.",
        "fr": "Vous travaillez au bureau des bagages perdus. Au nom de votre équipe, dites à un voyageur que vous le rappellerez si vous retrouvez sa valise.",
        "es": "Trabajas en la oficina de equipajes perdidos. En nombre de tu equipo, dile a un viajero que si encontráis su maleta, le devolveréis la llamada.",
@@ -5411,7 +5575,7 @@
        "zh-CN": "我既能独立工作，也能与他人合作。",
        "en": "I’m able to work alone or with other people.",
        "es": "Soy capaz de trabajar solo o con otras personas.",
-       "de": "Ich kann selbstständig oder mit anderen zusammenarbeiten.",
+       "de": "Ich kann allein oder im Team arbeiten.",
        "fr": "Je suis capable de travailler seul ou avec d’autres personnes."
       }
      },
@@ -5439,7 +5603,7 @@
        "zh-CN": "在上一个岗位上，我负责处理顾客的投诉。",
        "en": "In my previous position, I handled customer complaints.",
        "es": "En mi puesto anterior, gestionaba las reclamaciones de los clientes.",
-       "de": "In meiner früheren Stelle bearbeitete ich Kundenbeschwerden.",
+       "de": "In meiner vorherigen Position habe ich Kundenbeschwerden bearbeitet.",
        "fr": "Dans mon ancien poste, je gérais les réclamations des clients."
       }
      },
@@ -5541,7 +5705,14 @@
      "answers": [
       "en anglais",
       "anglais",
-      "l’anglais"
+      "l’anglais",
+      "répondre en anglais",
+      "répondre aux clients en anglais",
+      "j’ai l’habitude de répondre aux clients en anglais",
+      "elle a l’habitude de répondre aux clients en anglais",
+      "il a l’habitude de répondre aux clients en anglais",
+      "elle répond aux clients en anglais",
+      "il répond aux clients en anglais"
      ],
      "grammar": {
       "stem": "Je ___ gérer les réclamations des clients. (savoir)",
@@ -5587,15 +5758,24 @@
       "à 6 heures",
       "6 heures",
       "6 h",
-      "6h",
       "6:00",
       "06:00",
       "à 6 h",
-      "à 6h",
       "à 6:00",
       "à 06:00",
       "6 heures du matin",
-      "à 6 heures du matin"
+      "à 6 heures du matin",
+      "6 h du matin",
+      "à 6 h du matin",
+      "je peux commencer à six heures du matin",
+      "elle peut commencer à six heures du matin",
+      "il peut commencer à six heures du matin",
+      "elle peut commencer à six heures",
+      "il peut commencer à six heures",
+      "je peux commencer à six heures",
+      "je peux commencer à 6 h du matin",
+      "elle peut commencer à 6 h du matin",
+      "il peut commencer à 6 h du matin"
      ],
      "grammar": {
       "stem": "J’ai l’habitude ___ me lever tôt pour aller travailler.",
@@ -6017,7 +6197,11 @@
       "de": "Wann soll der Patient außer heute Abend noch seine Temperatur messen?"
      },
      "answers": [
-      "demain matin"
+      "demain matin",
+      "le lendemain matin",
+      "demain dans la matinée",
+      "il doit prendre sa température demain matin",
+      "le patient doit prendre sa température demain matin"
      ],
      "grammar": {
       "stem": "Il faut que vous ___ votre température ce soir. (prendre)",
@@ -6059,7 +6243,15 @@
       "le vélo",
       "vélo",
       "faire du vélo",
-      "du vélo"
+      "du vélo",
+      "le cyclisme",
+      "cyclisme",
+      "la bicyclette",
+      "faire de la bicyclette",
+      "le vélo pendant une semaine",
+      "éviter le vélo",
+      "il doit éviter le vélo",
+      "il faut que vous évitiez le vélo pendant une semaine"
      ],
      "grammar": {
       "stem": "Il faut que vous ___ à la maison ce week-end. (rester)",
@@ -6290,7 +6482,7 @@
        "zh-CN": "在上一个岗位上，我负责处理顾客的投诉。",
        "en": "In my previous position, I handled customer complaints.",
        "es": "En mi puesto anterior, gestionaba las reclamaciones de los clientes.",
-       "de": "In meiner früheren Stelle bearbeitete ich Kundenbeschwerden.",
+       "de": "In meiner vorherigen Position habe ich Kundenbeschwerden bearbeitet.",
        "fr": "Dans mon ancien poste, je gérais les réclamations des clients."
       }
      },
@@ -6456,7 +6648,15 @@
       "deux ans",
       "2 ans",
       "pendant deux ans",
-      "pendant 2 ans"
+      "pendant 2 ans",
+      "deux années",
+      "pendant deux années",
+      "elle a travaillé deux ans",
+      "Nadia a travaillé deux ans",
+      "elle a travaillé pendant deux ans",
+      "j’ai travaillé deux ans au guichet d’une gare",
+      "Nadia a travaillé deux ans au guichet d’une gare",
+      "elle a travaillé deux ans au guichet d’une gare"
      ],
      "grammar": {
       "stem": "Si le train est annulé, je ___ aux clients un autre train. (proposer, futur simple)",
@@ -6496,7 +6696,13 @@
      },
      "answers": [
       "le soir",
-      "soir"
+      "soir",
+      "dans la soirée",
+      "Paul doit prendre son médicament le soir",
+      "il doit prendre son médicament le soir",
+      "le médecin lui dit de le prendre le soir",
+      "il faut que vous preniez ce médicament le soir",
+      "prendre ce médicament le soir"
      ],
      "grammar": {
       "stem": "Il faut que vous ___ ce médicament le soir. (prendre)",
@@ -6829,10 +7035,10 @@
     },
     "caution": {
      "zh-CN": "Je répare le robinet 表示我自己修水龙头，Je fais réparer le robinet 表示我请人修。用 je voudrais 提出请求时，后面的两个动词都用原形：je voudrais faire réparer。",
-     "en": "Je répare le robinet means you repair the tap yourself. Je fais réparer le robinet means you get someone else to repair it. After je voudrais, both verbs are infinitives: je voudrais faire réparer.",
+     "en": "Je répare le robinet means “I repair the tap myself.” Je fais réparer le robinet means “I get someone else to repair the tap.” After je voudrais, both verbs are infinitives: je voudrais faire réparer.",
      "fr": "Je répare le robinet signifie que je le répare moi-même. Je fais réparer le robinet signifie que quelqu’un d’autre le répare pour moi. Après je voudrais, les deux verbes sont à l’infinitif : je voudrais faire réparer.",
-     "es": "Je répare le robinet significa que reparas el grifo tú mismo. Je fais réparer le robinet significa que encargas la reparación a otra persona. Después de je voudrais, los dos verbos van en infinitivo: je voudrais faire réparer.",
-     "de": "Je répare le robinet bedeutet, dass du den Wasserhahn selbst reparierst. Je fais réparer le robinet bedeutet, dass du ihn reparieren lässt. Nach je voudrais stehen beide Verben im Infinitiv: je voudrais faire réparer."
+     "es": "Je répare le robinet significa «Reparo el grifo yo mismo». Je fais réparer le robinet significa «Encargo a otra persona que repare el grifo». Después de je voudrais, los dos verbos van en infinitivo: je voudrais faire réparer.",
+     "de": "Je répare le robinet bedeutet „Ich repariere den Wasserhahn selbst“. Je fais réparer le robinet bedeutet „Ich lasse den Wasserhahn reparieren“. Nach je voudrais stehen beide Verben im Infinitiv: je voudrais faire réparer."
     },
     "examples": [
      {
@@ -6876,7 +7082,17 @@
      "answers": [
       "jeudi matin",
       "jeudi",
-      "jeudi matin à neuf heures"
+      "jeudi matin à neuf heures",
+      "jeudi matin à 9 heures",
+      "jeudi matin à 9 h",
+      "jeudi matin à 9:00",
+      "jeudi à neuf heures",
+      "jeudi à neuf heures du matin",
+      "jeudi à 9 h",
+      "ils choisissent jeudi matin",
+      "je peux passer jeudi matin à neuf heures",
+      "jeudi à 9 heures",
+      "jeudi à 9:00"
      ],
      "grammar": {
       "stem": "Ce matin, je ___ réparer mon chauffage. (faire, au présent)",
@@ -6917,7 +7133,13 @@
      "answers": [
       "un devis",
       "devis",
-      "le devis"
+      "le devis",
+      "elle demande un devis",
+      "il demande un devis",
+      "elle lui demande un devis",
+      "je lui demande un devis",
+      "la personne demande un devis au plombier",
+      "elle demande un devis au plombier"
      ],
      "grammar": {
       "stem": "Vendredi, nous ferons ___ le robinet de la douche. (remplacer, à la forme qui convient)",
@@ -7236,8 +7458,8 @@
      "de": "Mit on pourrait und einem Infinitiv machst du einen vorsichtigen Vorschlag: „Wir könnten …“. Du kannst auch mit Et si on und einem Verb im Imparfait einen Vorschlag als Frage formulieren: „Wie wäre es, wenn wir …?“. Das Imparfait drückt hier eine Möglichkeit aus und bezieht sich nicht auf die Vergangenheit."
     },
     "caution": {
-     "zh-CN": "注意两种句式中的动词形式不同：说 On pourrait changer la date.，但要说 Et si on changeait la date ?。在后一种句式中，si 后不用条件式。",
-     "en": "Notice the different verb forms: say On pourrait changer la date. but Et si on changeait la date ? Don’t use the conditional after si in this suggestion pattern.",
+     "zh-CN": "比较“On pourrait changer la date.”和“Et si on changeait la date ?”这两种说法，注意动词形式的区别。后一种句式中，si 后不用条件式。",
+     "en": "Compare “On pourrait changer la date” with “Et si on changeait la date ?” Notice the different verb forms. Don’t use the conditional after si in this suggestion pattern.",
      "fr": "Attention à la forme du verbe : on dit « On pourrait changer la date. » mais « Et si on changeait la date ? ». Dans cette question, on ne met pas le verbe au conditionnel après si.",
      "es": "Fíjate en las distintas formas del verbo: se dice «On pourrait changer la date.» pero «Et si on changeait la date ?». En esta pregunta no se usa el condicional después de si.",
      "de": "Achte auf die unterschiedlichen Verbformen: Es heißt „On pourrait changer la date.“ und „Et si on changeait la date ?“. In dieser Frage steht nach si kein Conditionnel."
@@ -7283,7 +7505,11 @@
      },
      "answers": [
       "vendredi après-midi",
-      "Vendredi après-midi"
+      "vendredi dans l’après-midi",
+      "elles se retrouvent vendredi après-midi",
+      "ils se retrouvent vendredi après-midi",
+      "on se retrouve vendredi après-midi",
+      "et si on se retrouvait vendredi après-midi"
      ],
      "grammar": {
       "stem": "On ___ reporter la réunion à vendredi. (pouvoir au conditionnel présent)",
@@ -7294,7 +7520,10 @@
      "vocabulary": {
       "stem": "La réunion est prévue pour lundi, mais on veut la faire plus tard. On pourrait la ___ à mercredi. (r…)",
       "answers": [
-       "reporter"
+       "reporter",
+       "repousser",
+       "remettre",
+       "reprogrammer"
       ]
      },
      "writing": {
@@ -7323,7 +7552,13 @@
      "answers": [
       "au musée",
       "le musée",
-      "musée"
+      "musée",
+      "aller au musée",
+      "ils décident d’aller au musée",
+      "ils vont au musée",
+      "au musée dimanche",
+      "les amis décident d’aller au musée",
+      "ils vont au musée dimanche"
      ],
      "grammar": {
       "stem": "Et si on ___ au musée dimanche ? (aller à l’imparfait)",
@@ -7340,7 +7575,7 @@
      "writing": {
       "cue": {
        "zh-CN": "朋友建议星期六去公园。告诉朋友你星期六要上班，然后用问句建议改到星期天去。",
-       "en": "A friend suggests going to the park on Saturday. Say that you’re working on Saturday, then ask how about going on Sunday instead.",
+       "en": "A friend suggests going to the park on Saturday. Say that you’re working on Saturday, then suggest Sunday instead with a question beginning “Et si on”.",
        "fr": "Un ami propose d’aller au parc samedi. Dites que vous travaillez samedi, puis proposez d’aller au parc dimanche avec « Et si on ».",
        "es": "Un amigo propone ir al parque el sábado. Dile que trabajas el sábado y propón en forma de pregunta ir el domingo en su lugar.",
        "de": "Ein Freund schlägt vor, am Samstag in den Park zu gehen. Sag, dass du am Samstag arbeitest, und schlage in Form einer Frage vor, stattdessen am Sonntag zu gehen."
@@ -7652,7 +7887,7 @@
      "de": "In formellen Situationen macht das Konditional der Gegenwart eine Bitte höflicher. Um jemanden um einen Gefallen zu bitten, verwendest du Pourriez-vous mit einem Infinitiv. Wenn du wissen möchtest, ob etwas zutrifft, verwendest du J’aimerais savoir si mit einem Subjekt und einem konjugierten Verb."
     },
     "caution": {
-     "zh-CN": "在 J’aimerais savoir si 后面，不要把主语和动词倒装，也不要加 est-ce que。要说 J’aimerais savoir si vous avez une chambre disponible.，不能说 J’aimerais savoir si avez-vous une chambre disponible.。",
+     "zh-CN": "在 J’aimerais savoir si 后面，不要把主语和动词倒装，也不要加 est-ce que。要说“J’aimerais savoir si vous avez une chambre disponible”，不能说“J’aimerais savoir si avez-vous une chambre disponible”。",
      "en": "After J’aimerais savoir si, don’t invert the subject and verb or add est-ce que. Say J’aimerais savoir si vous avez une chambre disponible, not J’aimerais savoir si avez-vous une chambre disponible.",
      "fr": "Après J’aimerais savoir si, on garde le sujet avant le verbe et on n’ajoute pas est-ce que. On dit J’aimerais savoir si vous avez une chambre disponible et non J’aimerais savoir si avez-vous une chambre disponible.",
      "es": "Después de J’aimerais savoir si, no inviertas el sujeto y el verbo ni añadas est-ce que. Di J’aimerais savoir si vous avez une chambre disponible y no J’aimerais savoir si avez-vous une chambre disponible.",
@@ -7698,7 +7933,15 @@
       "de": "Wann wird das Anmeldeformular verschickt?"
      },
      "answers": [
-      "cet après-midi"
+      "cet après-midi",
+      "dans l’après-midi",
+      "aujourd’hui dans l’après-midi",
+      "je vous l’envoie cet après-midi",
+      "elle l’envoie cet après-midi",
+      "elle va l’envoyer cet après-midi",
+      "elle va envoyer le formulaire cet après-midi",
+      "cet après-midi même",
+      "elle va envoyer le formulaire d’inscription cet après-midi"
      ],
      "grammar": {
       "stem": "___-vous vérifier mon dossier, s’il vous plaît ? (pouvoir au conditionnel présent)",
@@ -7741,7 +7984,17 @@
       "deux lits",
       "deux",
       "2 lits",
-      "2"
+      "2",
+      "il y a deux lits",
+      "il y a 2 lits",
+      "il y en a deux",
+      "il y en a 2",
+      "avec deux lits",
+      "avec 2 lits",
+      "la chambre a deux lits",
+      "il y a deux lits dans la chambre",
+      "une chambre avec deux lits",
+      "nous avons une chambre avec deux lits"
      ],
      "grammar": {
       "stem": "J’___ savoir si vous avez une chambre disponible ce soir. (aimer au conditionnel présent)",
@@ -7752,7 +8005,8 @@
      "vocabulary": {
       "stem": "Pourriez-vous ___ si le prix est correct ? (v…)",
       "answers": [
-       "vérifier"
+       "vérifier",
+       "voir"
       ]
      },
      "writing": {
@@ -7776,7 +8030,7 @@
    "id": "explain_process",
    "position": 19,
    "title": {
-    "zh-CN": "解释怎么做或怎么运作",
+    "zh-CN": "说明操作步骤或工作原理",
     "en": "Explain how something works",
     "fr": "Expliquer comment ça marche",
     "es": "Explicar cómo funciona algo",
@@ -7853,7 +8107,7 @@
      {
       "text": "la pâte est pétrie",
       "meaning": {
-       "zh-CN": "面团被揉捏",
+       "zh-CN": "揉面团",
        "en": "the dough is kneaded",
        "fr": "la pâte est pétrie",
        "es": "se amasa la masa",
@@ -8094,7 +8348,7 @@
      "en": "To explain a step without saying who does it, use on with a verb in the third person singular. To focus on what the action is done to, make it the subject and use the passive: a form of être followed by the past participle. The past participle agrees with the subject in gender and number.",
      "fr": "Pour expliquer une étape sans préciser qui fait l’action, on utilise on avec un verbe à la troisième personne du singulier. Pour mettre en avant la chose qui reçoit l’action, on la place en sujet et on utilise le passif : être conjugué suivi du participe passé. Le participe passé s’accorde en genre et en nombre avec le sujet.",
      "es": "Para explicar un paso sin precisar quién realiza la acción, usa on con un verbo en tercera persona del singular. Para destacar lo que recibe la acción, ponlo como sujeto y usa la voz pasiva: el verbo être conjugado seguido del participio pasado. El participio concuerda en género y número con el sujeto.",
-     "de": "Um einen Schritt zu erklären, ohne zu sagen, wer ihn ausführt, verwendest du on mit einem Verb in der 3. Person Singular. Wenn du hervorheben möchtest, womit etwas geschieht, machst du es zum Subjekt und verwendest das Passiv: eine konjugierte Form von être und das Partizip II. Das Partizip stimmt in Geschlecht und Zahl mit dem Subjekt überein."
+     "de": "Um einen Schritt zu erklären, ohne zu sagen, wer ihn ausführt, verwendest du on mit einem Verb in der 3. Person Singular. Wenn du hervorheben möchtest, welche Sache von der Handlung betroffen ist, machst du sie zum Subjekt und verwendest das Passiv: eine konjugierte Form von être und das Partizip II. Das Partizip stimmt in Geschlecht und Zahl mit dem Subjekt überein."
     },
     "table": {
      "columns": [
@@ -8135,7 +8389,7 @@
     "caution": {
      "zh-CN": "用 on 时，即使宾语是复数，动词也要用单数：On vérifie les étiquettes。改成被动语态后，les étiquettes 是阴性复数主语，所以要说 Les étiquettes sont vérifiées。",
      "en": "With on, the verb stays singular even when the object is plural: On vérifie les étiquettes. In the passive, les étiquettes is the feminine plural subject, so say Les étiquettes sont vérifiées.",
-     "fr": "Avec on, le verbe reste au singulier même si le complément est au pluriel : On vérifie les étiquettes. Au passif, les étiquettes devient le sujet, au féminin pluriel : Les étiquettes sont vérifiées.",
+     "fr": "Avec on, le verbe reste au singulier même si le complément est au pluriel : On vérifie les étiquettes. Au passif, le groupe nominal « les étiquettes » devient le sujet, au féminin pluriel : Les étiquettes sont vérifiées.",
      "es": "Con on, el verbo va en singular aunque el complemento sea plural: On vérifie les étiquettes. En la pasiva, les étiquettes es el sujeto femenino plural, así que se dice Les étiquettes sont vérifiées.",
      "de": "Bei on steht das Verb auch dann im Singular, wenn das Objekt im Plural steht: On vérifie les étiquettes. Im Passiv ist les étiquettes das feminine Subjekt im Plural. Deshalb heißt es Les étiquettes sont vérifiées."
     },
@@ -8181,7 +8435,17 @@
       "quinze minutes",
       "pendant quinze minutes",
       "15 minutes",
-      "pendant 15 minutes"
+      "pendant 15 minutes",
+      "un quart d’heure",
+      "pendant un quart d’heure",
+      "15 min",
+      "pendant 15 min",
+      "la pâte est pétrie à la main pendant quinze minutes",
+      "elle est pétrie à la main pendant quinze minutes",
+      "elle est pétrie pendant quinze minutes",
+      "la pâte est pétrie pendant quinze minutes",
+      "on la pétrit pendant quinze minutes",
+      "elle est pétrie pendant 15 minutes"
      ],
      "grammar": {
       "stem": "La pâte est ___ à la main pendant quinze minutes. (pétrir)",
@@ -8222,7 +8486,12 @@
      "answers": [
       "au bureau",
       "le bureau",
-      "bureau"
+      "bureau",
+      "dans le bureau",
+      "il est vérifié au bureau",
+      "le dossier est vérifié au bureau",
+      "on vérifie le dossier au bureau",
+      "ensuite le dossier est vérifié au bureau"
      ],
      "grammar": {
       "stem": "Pour s’inscrire, on ___ d’abord un formulaire. (remplir, au présent)",
@@ -8292,7 +8561,7 @@
       "text": "faisait réparer le four",
       "meaning": {
        "zh-CN": "找人把烤箱修好",
-       "en": "had the oven repaired",
+       "en": "have the oven repaired",
        "fr": "faisait réparer le four",
        "es": "mandáramos reparar el horno",
        "de": "den Backofen reparieren ließen"
@@ -8564,8 +8833,8 @@
      "de": "Mit on pourrait und einem Infinitiv machst du einen vorsichtigen Vorschlag: „Wir könnten …“. Du kannst auch mit Et si on und einem Verb im Imparfait einen Vorschlag als Frage formulieren: „Wie wäre es, wenn wir …?“. Das Imparfait drückt hier eine Möglichkeit aus und bezieht sich nicht auf die Vergangenheit."
     },
     "caution": {
-     "zh-CN": "注意两种句式中的动词形式不同：说 On pourrait changer la date.，但要说 Et si on changeait la date ?。在后一种句式中，si 后不用条件式。",
-     "en": "Notice the different verb forms: say On pourrait changer la date. but Et si on changeait la date ? Don’t use the conditional after si in this suggestion pattern.",
+     "zh-CN": "比较“On pourrait changer la date.”和“Et si on changeait la date ?”这两种说法，注意动词形式的区别。后一种句式中，si 后不用条件式。",
+     "en": "Compare “On pourrait changer la date” with “Et si on changeait la date ?” Notice the different verb forms. Don’t use the conditional after si in this suggestion pattern.",
      "fr": "Attention à la forme du verbe : on dit « On pourrait changer la date. » mais « Et si on changeait la date ? ». Dans cette question, on ne met pas le verbe au conditionnel après si.",
      "es": "Fíjate en las distintas formas del verbo: se dice «On pourrait changer la date.» pero «Et si on changeait la date ?». En esta pregunta no se usa el condicional después de si.",
      "de": "Achte auf die unterschiedlichen Verbformen: Es heißt „On pourrait changer la date.“ und „Et si on changeait la date ?“. In dieser Frage steht nach si kein Conditionnel."
@@ -8611,7 +8880,13 @@
      },
      "answers": [
       "jeudi",
-      "à jeudi"
+      "à jeudi",
+      "pour jeudi",
+      "jusqu’à jeudi",
+      "reporter la formation à jeudi",
+      "on propose de reporter la formation à jeudi",
+      "ils proposent de reporter la formation à jeudi",
+      "et si on reportait la formation à jeudi"
      ],
      "grammar": {
       "stem": "Et si on ___ la formation à la semaine prochaine ? (reporter)",
@@ -8651,7 +8926,11 @@
      },
      "answers": [
       "Paul",
-      "par Paul"
+      "par Paul",
+      "c’est Paul",
+      "Paul vérifie le dossier",
+      "c’est Paul qui vérifie le dossier",
+      "le dossier est vérifié par Paul"
      ],
      "grammar": {
       "stem": "On ___ demander un devis au plombier. (pouvoir au conditionnel présent)",
@@ -9033,7 +9312,7 @@
      "question": {
       "zh-CN": "说话人认为，坐火车有什么好处？",
       "en": "What advantage of travelling by train does the speaker mention?",
-      "fr": "Quel avantage du train la personne donne-t-elle ?",
+      "fr": "Quel avantage du train cette personne mentionne-t-elle ?",
       "es": "¿Qué ventaja de viajar en tren menciona la persona?",
       "de": "Welchen Vorteil des Zugfahrens nennt die Person?"
      },
@@ -9041,7 +9320,14 @@
       "on peut travailler pendant le trajet",
       "travailler pendant le trajet",
       "on peut travailler",
-      "travailler"
+      "travailler",
+      "pouvoir travailler pendant le trajet",
+      "la possibilité de travailler pendant le trajet",
+      "on peut travailler dans le train",
+      "travailler dans le train",
+      "on peut travailler dans le train pendant le trajet",
+      "pouvoir travailler",
+      "il est possible de travailler pendant le trajet"
      ],
      "grammar": {
       "stem": "Je ne pense pas que la voiture ___ plus rapide que le train. (être au subjonctif présent)",
@@ -9057,7 +9343,7 @@
      },
      "writing": {
       "cue": {
-       "zh-CN": "说说你认为公共汽车很方便，因为它经常有班次。",
+       "zh-CN": "请表达这个意思：“我觉得坐公交车很方便，因为班次多。”",
        "en": "Say that you think the bus is convenient because it runs often.",
        "fr": "Dites que vous trouvez le bus pratique parce qu’il passe souvent.",
        "es": "Di que te parece práctico el autobús porque pasa a menudo.",
@@ -9087,20 +9373,28 @@
       "elle ferme à 5 h",
       "elle ferme à 17 heures",
       "elle ferme à 17 h",
-      "elle ferme à 17h",
       "elle ferme à 17:00",
       "la bibliothèque ferme à 5 heures",
       "la bibliothèque ferme à 5 h",
       "la bibliothèque ferme à 17 heures",
       "la bibliothèque ferme à 17 h",
-      "la bibliothèque ferme à 17h",
       "la bibliothèque ferme à 17:00",
       "ferme à 5 heures",
       "ferme à 5 h",
       "ferme à 17 heures",
       "ferme à 17 h",
-      "ferme à 17h",
-      "ferme à 17:00"
+      "ferme à 17:00",
+      "elle ferme trop tôt",
+      "la bibliothèque ferme trop tôt",
+      "elle ferme tôt",
+      "la bibliothèque ferme tôt",
+      "la fermeture à cinq heures",
+      "la fermeture à 17 h",
+      "elle ferme à cinq heures de l’après-midi",
+      "elle ferme à dix-sept heures",
+      "la bibliothèque ferme à dix-sept heures",
+      "elle ferme à cinq heures du soir",
+      "elle ferme déjà à cinq heures"
      ],
      "grammar": {
       "stem": "Je pense que la bibliothèque ___ plus calme que le café. (être au présent de l’indicatif)",
@@ -9501,9 +9795,20 @@
       "850 euros",
       "850 euros par mois",
       "850 €",
-      "850€",
       "850 € par mois",
-      "850€ par mois"
+      "850",
+      "huit cent cinquante",
+      "huit-cent-cinquante",
+      "huit-cent-cinquante euros",
+      "huit-cent-cinquante euros par mois",
+      "850 par mois",
+      "le loyer est de 850 euros",
+      "le loyer est de 850 euros par mois",
+      "le loyer est de huit cent cinquante euros",
+      "le loyer est de huit cent cinquante euros par mois",
+      "850 €/mois",
+      "le loyer est de 850 €",
+      "le loyer est de 850 € par mois"
      ],
      "grammar": {
       "stem": "D’un côté, la maison est grande ; de l’___, elle est loin de la gare.",
@@ -9547,9 +9852,19 @@
       "30 euros",
       "30 euros par semaine",
       "30 €",
-      "30€",
       "30 € par semaine",
-      "30€ par semaine"
+      "30",
+      "trente",
+      "30 par semaine",
+      "elle économise trente euros",
+      "elle économise 30 euros",
+      "elle économise trente euros par semaine",
+      "elle économise 30 euros par semaine",
+      "j’économise trente euros par semaine",
+      "économiser trente euros par semaine",
+      "elle économise 30 €",
+      "elle économise 30 € par semaine",
+      "j’économise 30 € par semaine"
      ],
      "grammar": {
       "stem": "Même ___ le train est plus rapide, je préfère le bus. (s…)",
@@ -9949,7 +10264,14 @@
      },
      "answers": [
       "le mercredi matin",
-      "mercredi matin"
+      "mercredi matin",
+      "tous les mercredis matin",
+      "chaque mercredi matin",
+      "les mercredis matin",
+      "elle prendrait des cours de peinture le mercredi matin",
+      "il prendrait des cours de peinture le mercredi matin",
+      "je prendrais des cours de peinture le mercredi matin",
+      "chaque mercredi dans la matinée"
      ],
      "grammar": {
       "stem": "Si je travaillais à mi-temps, je ___ des cours de peinture. (prendre au conditionnel présent)",
@@ -9990,7 +10312,13 @@
      "answers": [
       "dans le jardin",
       "le jardin",
-      "jardin"
+      "jardin",
+      "dans leur jardin",
+      "dans un jardin",
+      "ils installeraient leur atelier dans le jardin",
+      "ils installeraient un atelier dans le jardin",
+      "nous installerions un atelier dans le jardin",
+      "ils l’installeraient dans le jardin"
      ],
      "grammar": {
       "stem": "Si nous ___ une maison avec un jardin, nous aurions un atelier. (avoir à l’imparfait)",
@@ -10241,7 +10569,7 @@
      "gender": null,
      "ipa": "/a ta plas/",
      "gloss": {
-      "zh-CN": "换作是你；如果我是你",
+      "zh-CN": "如果我是你；站在你的立场上",
       "en": "if I were you",
       "fr": "si j’étais dans ta situation",
       "es": "en tu lugar; si yo fuera tú",
@@ -10327,7 +10655,12 @@
      },
      "answers": [
       "ce soir",
-      "Ce soir"
+      "dans la soirée",
+      "ce soir même",
+      "je vais lui envoyer un message ce soir",
+      "elle va lui envoyer un message ce soir",
+      "il va lui envoyer un message ce soir",
+      "elle va envoyer un message à sa sœur ce soir"
      ],
      "grammar": {
       "stem": "Tu ___ appeler ta sœur pour t’excuser. (devoir au conditionnel présent)",
@@ -10367,7 +10700,12 @@
      },
      "answers": [
       "demain",
-      "Demain"
+      "le lendemain",
+      "demain au plus tard",
+      "au plus tard demain",
+      "je dois donner ma réponse demain",
+      "elle doit donner sa réponse demain",
+      "il doit donner sa réponse demain"
      ],
      "grammar": {
       "stem": "À ta place, je ___ la ville avant de répondre. (visiter au conditionnel présent)",
@@ -10659,7 +10997,7 @@
      "gender": null,
      "ipa": "/a ta plas/",
      "gloss": {
-      "zh-CN": "换作是你；如果我是你",
+      "zh-CN": "如果我是你；站在你的立场上",
       "en": "if I were you",
       "fr": "si j’étais dans ta situation",
       "es": "en tu lugar; si yo fuera tú",
@@ -10812,7 +11150,12 @@
       "un loyer élevé",
       "le loyer est trop élevé",
       "le loyer est cher",
-      "loyer élevé"
+      "loyer élevé",
+      "le loyer est trop cher",
+      "le loyer est très élevé",
+      "son loyer est élevé",
+      "un loyer trop élevé",
+      "le montant élevé du loyer"
      ],
      "grammar": {
       "stem": "Si le loyer était moins élevé, je ___ cet appartement. (prendre)",
@@ -10854,10 +11197,19 @@
       "les horaires",
       "horaires",
       "les horaires de l’atelier",
-      "les horaires de l’atelier du samedi"
+      "les horaires de l’atelier du samedi",
+      "l’horaire",
+      "l’horaire de l’atelier",
+      "les horaires du cours",
+      "les horaires des cours",
+      "demander les horaires",
+      "je demanderais les horaires",
+      "elle lui conseille de demander les horaires",
+      "elle lui conseille de demander les horaires de l’atelier",
+      "à quelle heure commence l’atelier"
      ],
      "grammar": {
-      "stem": "Je ne pense pas que cet atelier ___ gratuit. (être)",
+      "stem": "Je ne pense pas que cet atelier ___ gratuit. (être au subjonctif présent)",
       "answers": [
        "soit"
       ]
@@ -11182,7 +11534,7 @@
     "caution": {
      "zh-CN": "注意 de 的用法：要说 il est important de trier，但要说 il faut trier 和 on doit trier。pour 后面也直接接动词原形：pour protéger。",
      "en": "Watch where you need de: say il est important de trier, but il faut trier and on doit trier. The infinitive also comes directly after pour: pour protéger.",
-     "fr": "Attention à la place de de : on dit il est important de trier, mais il faut trier et on doit trier. Après pour aussi, on met directement l’infinitif : pour protéger.",
+     "fr": "Attention à l’emploi de « de » : on dit il est important de trier, mais il faut trier et on doit trier. Après pour aussi, on met directement l’infinitif : pour protéger.",
      "es": "Fíjate en cuándo se usa de: se dice il est important de trier, pero il faut trier y on doit trier. Después de pour también se pone directamente el infinitivo: pour protéger.",
      "de": "Achte darauf, wann de nötig ist: Es heißt il est important de trier, aber il faut trier und on doit trier. Auch nach pour steht direkt der Infinitiv: pour protéger."
     },
@@ -11228,7 +11580,13 @@
      "answers": [
       "avec les parents",
       "les parents",
-      "parents"
+      "parents",
+      "les parents des élèves",
+      "avec les parents des élèves",
+      "avec les parents d’élèves",
+      "il faut organiser des trajets à pied avec les parents",
+      "organiser des trajets à pied avec les parents",
+      "les parents d’élèves"
      ],
      "grammar": {
       "stem": "Il est important ___ réduire la circulation devant l’école.",
@@ -11270,7 +11628,13 @@
      "answers": [
       "le papier",
       "papier",
-      "par le papier"
+      "par le papier",
+      "du papier",
+      "les déchets en papier",
+      "commencer par le papier",
+      "on commence par le papier",
+      "on propose de commencer par le papier",
+      "et si on commençait par le papier"
      ],
      "grammar": {
       "stem": "Au bureau, on ___ trier les déchets. (devoir au présent)",
@@ -11654,7 +12018,13 @@
       "le journal",
       "journal",
       "selon le journal",
-      "Selon le journal"
+      "du journal",
+      "d’après le journal",
+      "dans le journal",
+      "c’est le journal",
+      "l’information vient du journal",
+      "la source est le journal",
+      "la source de l’information est le journal"
      ],
      "grammar": {
       "stem": "Il paraît ___ le pont fermera lundi.",
@@ -11695,7 +12065,16 @@
      },
      "answers": [
       "le premier dimanche de chaque mois",
-      "premier dimanche de chaque mois"
+      "premier dimanche de chaque mois",
+      "le 1er dimanche de chaque mois",
+      "1er dimanche de chaque mois",
+      "le premier dimanche du mois",
+      "tous les premiers dimanches du mois",
+      "chaque premier dimanche du mois",
+      "le premier dimanche de tous les mois",
+      "le musée sera gratuit le premier dimanche de chaque mois",
+      "d’après la radio le musée sera gratuit le premier dimanche de chaque mois",
+      "le 1er dimanche du mois"
      ],
      "grammar": {
       "stem": "On dit ___ la ville prépare des ateliers de peinture.",
@@ -12058,7 +12437,14 @@
      },
      "answers": [
       "le dimanche",
-      "dimanche"
+      "dimanche",
+      "tous les dimanches",
+      "chaque dimanche",
+      "les dimanches",
+      "ouvrir la bibliothèque le dimanche",
+      "je propose d’ouvrir la bibliothèque le dimanche",
+      "elle propose d’ouvrir la bibliothèque le dimanche",
+      "il propose d’ouvrir la bibliothèque le dimanche"
      ],
      "grammar": {
       "stem": "La bibliothèque ferme trop tôt. C’est ___ je propose de changer les horaires.",
@@ -12069,7 +12455,8 @@
      "vocabulary": {
       "stem": "Le calme est un bon ___ pour étudier à la bibliothèque. (a…)",
       "answers": [
-       "argument"
+       "argument",
+       "atout"
       ]
      },
      "writing": {
@@ -12098,7 +12485,14 @@
      },
      "answers": [
       "à jeudi",
-      "jeudi"
+      "jeudi",
+      "pour jeudi",
+      "jusqu’à jeudi",
+      "reporter la réunion à jeudi",
+      "je propose donc de reporter la réunion à jeudi",
+      "elle propose de reporter la réunion à jeudi",
+      "il propose de reporter la réunion à jeudi",
+      "je propose de reporter la réunion à jeudi"
      ],
      "grammar": {
       "stem": "Le dossier n’est pas complet. De ___, deux personnes seront absentes lundi. (p…)",
@@ -12391,11 +12785,11 @@
      }
     ],
     "rule": {
-     "zh-CN": "写正式信件时，如果不知道收信人是谁，可以用 Madame, Monsieur, 开头，全文使用敬称 vous。用 Je vous écris pour 加动词原形说明写信的目的。正式信件可以用 Je vous prie d’agréer, Madame, Monsieur, mes salutations distinguées. 结尾，然后署名。",
-     "en": "When writing a formal letter to an unknown recipient, open with Madame, Monsieur, and use the polite vous throughout. Use Je vous écris pour followed by an infinitive to state your purpose. You can close a formal letter with Je vous prie d’agréer, Madame, Monsieur, mes salutations distinguées. and then sign your name.",
+     "zh-CN": "写正式信件时，如果不知道收信人是谁，可以用“Madame, Monsieur,”开头，全文使用敬称 vous。用“Je vous écris pour”加动词原形说明写信的目的。结尾可以写“Je vous prie d’agréer, Madame, Monsieur, mes salutations distinguées.”，然后署名。",
+     "en": "When writing a formal letter to an unknown recipient, open with “Madame, Monsieur,” and use the polite vous throughout. Use “Je vous écris pour” followed by an infinitive to state your purpose. You can close the letter with “Je vous prie d’agréer, Madame, Monsieur, mes salutations distinguées.” Then sign your name.",
      "fr": "Si vous ne savez pas à qui vous écrivez, commencez par « Madame, Monsieur, » et utilisez vous dans toute la lettre. Pour expliquer le but de votre lettre, écrivez « Je vous écris pour » suivi d’un infinitif. Vous pouvez terminer par « Je vous prie d’agréer, Madame, Monsieur, mes salutations distinguées. » avant de signer.",
-     "es": "Si no sabes a quién diriges la carta formal, empieza con Madame, Monsieur, y usa el tratamiento de cortesía vous en toda la carta. Para indicar el motivo de la carta, escribe Je vous écris pour seguido de un infinitivo. Puedes terminar con Je vous prie d’agréer, Madame, Monsieur, mes salutations distinguées. y firmar a continuación.",
-     "de": "Wenn du nicht weißt, an wen genau du schreibst, beginnst du mit Madame, Monsieur, und verwendest durchgehend die Höflichkeitsform vous. Mit Je vous écris pour und einem Infinitiv nennst du den Zweck deines Schreibens. Vor der Unterschrift kannst du einen formellen Brief mit Je vous prie d’agréer, Madame, Monsieur, mes salutations distinguées. abschließen."
+     "es": "Si no sabes a quién diriges la carta formal, empieza con «Madame, Monsieur,» y usa el tratamiento de cortesía vous en toda la carta. Para indicar el motivo de la carta, escribe «Je vous écris pour» seguido de un infinitivo. Puedes terminar con «Je vous prie d’agréer, Madame, Monsieur, mes salutations distinguées.» y firmar a continuación.",
+     "de": "Wenn du nicht weißt, an wen genau du schreibst, beginnst du mit „Madame, Monsieur,“ und verwendest durchgehend die Höflichkeitsform vous. Mit „Je vous écris pour“ und einem Infinitiv nennst du den Zweck deines Schreibens. Vor der Unterschrift kannst du einen formellen Brief mit „Je vous prie d’agréer, Madame, Monsieur, mes salutations distinguées.“ abschließen."
     },
     "caution": {
      "zh-CN": "pour 后面用动词原形：写 Je vous écris pour demander…，不要写 Je vous écris pour je demande…。结尾的称呼要和开头一致，并用逗号隔开。",
@@ -12446,10 +12840,17 @@
      "answers": [
       "les cours du soir",
       "cours du soir",
-      "des cours du soir"
+      "des cours du soir",
+      "pour les cours du soir",
+      "les cours de français du soir",
+      "les cours du soir de français",
+      "les horaires des cours du soir",
+      "les cours de français le soir",
+      "pour les cours de français du soir",
+      "pour les cours du soir de français"
      ],
      "grammar": {
-      "stem": "Madame, Monsieur, je vous écris ___ obtenir des renseignements sur vos cours.",
+      "stem": "Madame, Monsieur, je vous écris ___ obtenir des renseignements sur vos cours. (p…)",
       "answers": [
        "pour"
       ]
@@ -12488,7 +12889,15 @@
       "Mon train a été annulé",
       "Son train a été annulé",
       "Le train a été annulé",
-      "Parce que son train a été annulé"
+      "Parce que son train a été annulé",
+      "parce que le train a été annulé",
+      "parce que mon train a été annulé",
+      "son train était annulé",
+      "parce que son train était annulé",
+      "à cause de l’annulation de son train",
+      "à cause de l’annulation du train",
+      "on a annulé son train",
+      "son train a été supprimé"
      ],
      "grammar": {
       "stem": "Je vous ___ d’agréer, Madame, Monsieur, mes salutations distinguées.",
@@ -12893,10 +13302,16 @@
      "answers": [
       "devant l’école de mon quartier",
       "devant l’école",
-      "devant l’école de son quartier"
+      "devant l’école de son quartier",
+      "devant l’école du quartier",
+      "un arrêt de bus devant l’école",
+      "un arrêt de bus devant l’école de mon quartier",
+      "un arrêt de bus devant l’école de son quartier",
+      "elle demande un arrêt de bus devant l’école de son quartier",
+      "elle demande un arrêt de bus devant l’école"
      ],
      "grammar": {
-      "stem": "Le bus est gratuit, ___ je le prends tous les jours. (d… : conclusion)",
+      "stem": "Le bus est gratuit, ___ je le prends tous les jours. (d… : conclusion en un seul mot)",
       "answers": [
        "donc"
       ]
@@ -12934,7 +13349,16 @@
      "answers": [
       "trier les déchets",
       "les vendeurs devront trier les déchets",
-      "ils devront trier les déchets"
+      "ils devront trier les déchets",
+      "trier leurs déchets",
+      "ils doivent trier les déchets",
+      "les vendeurs doivent trier les déchets",
+      "faire le tri des déchets",
+      "ils devront trier leurs déchets",
+      "les vendeurs devront trier leurs déchets",
+      "de plus les vendeurs devront trier les déchets",
+      "faire le tri",
+      "ils devront faire le tri des déchets"
      ],
      "grammar": {
       "stem": "Il y a trop de déchets au marché. ___ je propose de les trier. (C’… p… : conclusion)",

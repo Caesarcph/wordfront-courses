@@ -23,7 +23,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | Word | IPA | English | 中文 | Example |
 |---|---|---|---|---|
 | **broken** | /ˈbroʊkən/ | not working as it should | 坏了的 | Our shower is broken, so we can’t use it.<br>Our shower is broken, so we can’t use it.<br>我们家的淋浴坏了，没法用了。 |
-| **repair** | /rɪˈpɛr/ | make something that is broken work again | 修理 | How much will it cost to repair the shower?<br>How much will it cost to repair the shower?<br>修理淋浴要多少钱？ |
+| **repair** | /rɪˈpɛr/ | make something that is broken work again | 修理 | How much will it cost to repair the shower?<br>How much will it cost to repair the shower?<br>修淋浴设备要多少钱？ |
 | **a water heater** (pl. water heaters) | /ˈwɔtɚ ˌhitɚ/ | a machine that heats water for your home | 热水器 | The water heater stopped working last night.<br>The water heater stopped working last night.<br>热水器昨晚就不工作了。 |
 | **a plumber** (pl. plumbers) | /ˈplʌmɚ/ | a person whose job is to put in and repair water pipes and other equipment | 水管工 | Can you give me the phone number of a good plumber?<br>Can you give me the phone number of a good plumber?<br>你能给我一个手艺好的水管工的电话号码吗？ |
 | **a pipe** (pl. pipes) | /paɪp/ | a long, round tube that carries water or gas | 管子，水管 | There’s a broken pipe under the kitchen sink.<br>There’s a broken pipe under the kitchen sink.<br>厨房水槽下面有根水管坏了。 |
@@ -50,7 +50,7 @@ Use have + object + past participle when you arrange for someone else to do some
 宾语要放在 have 和过去分词之间。I repaired the faucet 表示你自己修了水龙头；I had the faucet repaired 表示你请别人修了水龙头。
 
 - **Could I have the shower repaired tomorrow morning?**
-  Could I have the shower repaired tomorrow morning? / 我可以请人明天上午来修淋浴吗？
+  Could I have the shower repaired tomorrow morning? / 可以请人明天上午来修淋浴设备吗？
 - **We had the kitchen faucet replaced last week.**
   We had the kitchen faucet replaced last week. / 我们上周请人换了厨房的水龙头。
 
@@ -61,7 +61,7 @@ Use have + object + past participle when you arrange for someone else to do some
 > Our water heater is broken. We haven’t had any hot water since Monday. I called a plumber this morning, and we’re having the water heater repaired on Thursday.
 
 - What day are they having the water heater repaired? / 他们约了哪天修热水器？
-  <details><summary>Answer / 答案</summary>Thursday / on Thursday</details>
+  <details><summary>Answer / 答案</summary>Thursday / on Thursday / they’re having it repaired on Thursday</details>
 - Fill the gap / 填空: We’re having the water heater ___ on Thursday. (repair)
   <details><summary>Answer / 答案</summary>repaired</details>
 - Find the missing word / 补上缺的词: I called a ___ to repair the water heater. (m, p, r, u, b, l, e)

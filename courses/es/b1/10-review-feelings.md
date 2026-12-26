@@ -75,11 +75,11 @@ Use dice que followed by the present tense to report what someone says about a c
 > —Pablo dice que ahora vive cerca del mar y pregunta si queremos visitarlo en julio.
 —¡Qué sorpresa! Creía que vivía en el centro. Me gustaría pasar una semana en la playa.
 
-- In which month does Pablo invite us to visit him? / 巴勃罗邀请我们几月去看他？
-  <details><summary>Answer / 答案</summary>en julio / julio</details>
+- Which month does Pablo suggest for our visit? / 巴勃罗邀请我们几月去看他？
+  <details><summary>Answer / 答案</summary>en julio / julio / en el mes de julio</details>
 - Fill the gap / 填空: Pablo nos pregunta ___ queremos ir a la playa con él. (que o si)
   <details><summary>Answer / 答案</summary>si</details>
 - Find the missing word / 补上缺的词: Antes tardaba una hora en llegar a la playa. Ahora ___ diez minutos. (tardar, yo, presente)
   <details><summary>Answer / 答案</summary>tardo</details>
-- Say it, then write it / 先说再写: Express surprise at the news that your brother now lives in Chile. Say that he used to live in Mexico and asks if you want to visit him next year. Finish by saying you would like to go. / 听说你的兄弟现在住在智利，表达惊讶之情。说他以前住在墨西哥，还问你明年是否想去看他。最后说你很想去。
+- Say it, then write it / 先说再写: Express surprise at the news that your brother now lives in Chile. Say that he used to live in Mexico and asks if you want to visit him next year. Finish by saying you would like to go. / 听说你哥哥现在住在智利，先表示惊讶。接着说他以前住在墨西哥，现在问你明年想不想去看他。最后说你很想去。
   <details><summary>Answer / 答案</summary>¡Qué sorpresa! Antes mi hermano vivía en México, pero ahora vive en Chile. Me pregunta si quiero visitarlo el año que viene. Me gustaría ir. / ¡Qué sorpresa! Mi hermano ahora vive en Chile. Antes vivía en México. Me pregunta si quiero ir a visitarlo el año que viene. Me gustaría mucho ir.</details>

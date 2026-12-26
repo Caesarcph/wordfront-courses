@@ -61,7 +61,7 @@ ich will 的意思是“我想要”，不是英语 I will 那样的将来时。
 > Am Samstag will ich mit meinem Bruder nach Bremen fahren. Am Sonntag bleiben wir zu Hause.
 
 - Where do they want to go on Saturday? / 他们星期六想去哪里？
-  <details><summary>Answer / 答案</summary>Bremen / nach Bremen</details>
+  <details><summary>Answer / 答案</summary>Bremen / nach Bremen / Sie wollen nach Bremen fahren</details>
 - Fill the gap / 填空: Am Wochenende ___ ich schwimmen. (wollen)
   <details><summary>Answer / 答案</summary>will</details>
 - Find the missing word / 补上缺的词: Samstag und Sonntag sind das ___. (Wochen…)

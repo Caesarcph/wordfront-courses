@@ -392,7 +392,16 @@
      },
      "answers": [
       "curly hair",
-      "curly"
+      "curly",
+      "Ben has curly hair",
+      "he has curly hair",
+      "Ben has got curly hair",
+      "he has got curly hair",
+      "he’s got curly hair",
+      "his hair is curly",
+      "Ben’s hair is curly",
+      "it is curly",
+      "it’s curly"
      ],
      "grammar": {
       "stem": "My sister ___ got brown eyes.",
@@ -431,7 +440,11 @@
       "de": "Wer hat braune Augen?"
      },
      "answers": [
-      "Nina"
+      "Nina",
+      "Nina has brown eyes",
+      "Nina does",
+      "Nina has",
+      "Nina has got brown eyes"
      ],
      "grammar": {
       "stem": "My two friends ___ very friendly. (be)",
@@ -841,7 +854,14 @@
      },
      "answers": [
       "library",
-      "a library"
+      "a library",
+      "the library",
+      "there is a library",
+      "there’s a library",
+      "there is a library near the station",
+      "there’s a library near the station",
+      "a library is near the station",
+      "the library is near the station"
      ],
      "grammar": {
       "stem": "There ___ some stores near the park. (be)",
@@ -877,12 +897,18 @@
       "en": "What are the cafés near?",
       "fr": "Près de quoi se trouvent les cafés ?",
       "es": "¿Cerca de qué están las cafeterías?",
-      "de": "In wessen Nähe liegen die Cafés?"
+      "de": "Wo gibt es Cafés?"
      },
      "answers": [
       "bridge",
       "the bridge",
-      "near the bridge"
+      "near the bridge",
+      "they are near the bridge",
+      "they’re near the bridge",
+      "the cafés are near the bridge",
+      "the cafes are near the bridge",
+      "there are some cafés near the bridge",
+      "there are some cafes near the bridge"
      ],
      "grammar": {
       "stem": "There aren’t ___ cafés near the museum. (some / any)",
@@ -891,7 +917,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "There is a ___ near the bridge. (s, m, u, m, e, u)",
+      "stem": "There is a ___ near my apartment. (s, m, u, m, e, u)",
       "answers": [
        "museum"
       ]
@@ -1271,7 +1297,19 @@
       "de": "Was trinkt die Person normalerweise zum Frühstück?"
      },
      "answers": [
-      "tea"
+      "tea",
+      "the speaker drinks tea",
+      "the speaker usually drinks tea",
+      "he drinks tea",
+      "he usually drinks tea",
+      "she drinks tea",
+      "she usually drinks tea",
+      "I drink tea",
+      "I usually drink tea",
+      "I usually drink tea with breakfast",
+      "the speaker usually drinks tea with breakfast",
+      "he usually drinks tea with breakfast",
+      "she usually drinks tea with breakfast"
      ],
      "grammar": {
       "stem": "My sister ___ early. (always / get up)",
@@ -1312,7 +1350,11 @@
      "answers": [
       "in the park",
       "the park",
-      "park"
+      "park",
+      "they exercise in the park",
+      "they often exercise in the park",
+      "we exercise in the park",
+      "we often exercise in the park"
      ],
      "grammar": {
       "stem": "We ___ late for work. (never / be)",
@@ -1612,7 +1654,7 @@
     "rule": {
      "zh-CN": "用现在完成时表示从过去开始、现在仍在继续的工作或学习。用 have（主语为 he、she 或 it 时用 has）加过去分词，如 worked 或 studied。for 后接一段时间，since 后接开始的时间点。",
      "en": "Use the present perfect for work or study that started in the past and continues now. Use have (has with he, she or it) and the past participle, like worked or studied. Use for to say how long and since to say when it started.",
-     "fr": "Utilisez le présent parfait pour parler d’un travail ou d’études qui ont commencé dans le passé et qui continuent aujourd’hui. Employez have (has avec he, she ou it) suivi du participe passé, comme worked ou studied. Utilisez for pour indiquer la durée et since pour indiquer le point de départ.",
+     "fr": "Utilisez le present perfect pour parler d’un travail ou d’études qui ont commencé dans le passé et qui continuent aujourd’hui. Employez have (has avec he, she ou it) suivi du participe passé, comme worked ou studied. Utilisez for pour indiquer la durée et since pour indiquer le point de départ.",
      "es": "Usa el presente perfecto para hablar de un trabajo o de unos estudios que empezaron en el pasado y continúan ahora. Usa have (has con he, she o it) y el participio pasado, como worked o studied. Usa for para indicar la duración y since para indicar cuándo empezó la actividad.",
      "de": "Verwende das englische Perfekt für eine Arbeit oder ein Studium, das in der Vergangenheit begonnen hat und bis heute andauert. Verwende have (has bei he, she oder it) und das Partizip II, zum Beispiel worked oder studied. Mit for gibst du die Dauer an, mit since den Beginn."
     },
@@ -1666,7 +1708,35 @@
       "two years",
       "for two years",
       "2 years",
-      "for 2 years"
+      "for 2 years",
+      "the speaker has worked there for two years",
+      "the speaker has worked at the hospital for two years",
+      "he has worked there for two years",
+      "he has worked at the hospital for two years",
+      "he’s worked there for two years",
+      "he’s worked at the hospital for two years",
+      "she has worked there for two years",
+      "she has worked at the hospital for two years",
+      "she’s worked there for two years",
+      "she’s worked at the hospital for two years",
+      "I have worked there for two years",
+      "I have worked at the hospital for two years",
+      "I’ve worked there for two years",
+      "I’ve worked at the hospital for two years",
+      "the speaker has worked there for 2 years",
+      "the speaker has worked at the hospital for 2 years",
+      "he has worked there for 2 years",
+      "he has worked at the hospital for 2 years",
+      "he’s worked there for 2 years",
+      "he’s worked at the hospital for 2 years",
+      "she has worked there for 2 years",
+      "she has worked at the hospital for 2 years",
+      "she’s worked there for 2 years",
+      "she’s worked at the hospital for 2 years",
+      "I have worked there for 2 years",
+      "I have worked at the hospital for 2 years",
+      "I’ve worked there for 2 years",
+      "I’ve worked at the hospital for 2 years"
      ],
      "grammar": {
       "stem": "I have worked at this café ___ two years. (for / since)",
@@ -1706,7 +1776,20 @@
       "de": "Welche Sprache lernt die Person seit 2023?"
      },
      "answers": [
-      "French"
+      "French",
+      "the speaker has studied French",
+      "he has studied French",
+      "he’s studied French",
+      "she has studied French",
+      "she’s studied French",
+      "I have studied French",
+      "I’ve studied French",
+      "I have studied French since 2023",
+      "the speaker has studied French since 2023",
+      "he has studied French since 2023",
+      "he’s studied French since 2023",
+      "she has studied French since 2023",
+      "she’s studied French since 2023"
      ],
      "grammar": {
       "stem": "My brother has studied French ___ 2023. (for / since)",
@@ -2067,7 +2150,7 @@
     "rule": {
      "zh-CN": "用现在完成时表示从过去开始、现在仍在继续的工作或学习。用 have（主语为 he、she 或 it 时用 has）加过去分词，如 worked 或 studied。for 后接一段时间，since 后接开始的时间点。",
      "en": "Use the present perfect for work or study that started in the past and continues now. Use have (has with he, she or it) and the past participle, like worked or studied. Use for to say how long and since to say when it started.",
-     "fr": "Utilisez le présent parfait pour parler d’un travail ou d’études qui ont commencé dans le passé et qui continuent aujourd’hui. Employez have (has avec he, she ou it) suivi du participe passé, comme worked ou studied. Utilisez for pour indiquer la durée et since pour indiquer le point de départ.",
+     "fr": "Utilisez le present perfect pour parler d’un travail ou d’études qui ont commencé dans le passé et qui continuent aujourd’hui. Employez have (has avec he, she ou it) suivi du participe passé, comme worked ou studied. Utilisez for pour indiquer la durée et since pour indiquer le point de départ.",
      "es": "Usa el presente perfecto para hablar de un trabajo o de unos estudios que empezaron en el pasado y continúan ahora. Usa have (has con he, she o it) y el participio pasado, como worked o studied. Usa for para indicar la duración y since para indicar cuándo empezó la actividad.",
      "de": "Verwende das englische Perfekt für eine Arbeit oder ein Studium, das in der Vergangenheit begonnen hat und bis heute andauert. Verwende have (has bei he, she oder it) und das Partizip II, zum Beispiel worked oder studied. Mit for gibst du die Dauer an, mit since den Beginn."
     },
@@ -2133,7 +2216,24 @@
       "at the cafe",
       "a cafe near the hospital",
       "at the cafe near the hospital",
-      "at a cafe near the hospital"
+      "at a cafe near the hospital",
+      "near the hospital",
+      "they meet at a café",
+      "they meet at a cafe",
+      "they meet at a café near the hospital",
+      "they meet at a cafe near the hospital",
+      "they meet at the café",
+      "they meet at the cafe",
+      "they meet at the café near the hospital",
+      "they meet at the cafe near the hospital",
+      "they usually meet at a café",
+      "they usually meet at a cafe",
+      "they usually meet at a café near the hospital",
+      "they usually meet at a cafe near the hospital",
+      "they usually meet at the café",
+      "they usually meet at the cafe",
+      "they usually meet at the café near the hospital",
+      "they usually meet at the cafe near the hospital"
      ],
      "grammar": {
       "stem": "Mia has worked at the hospital ___ two years. (for / since)",
@@ -2179,7 +2279,10 @@
       "two thousand twenty-four",
       "two thousand and twenty-four",
       "two thousand twenty four",
-      "two thousand and twenty four"
+      "two thousand and twenty four",
+      "in 2024",
+      "since 2024",
+      "he started in 2024"
      ],
      "grammar": {
       "stem": "Leo has studied English ___ 2024. (for / since)",
@@ -2432,7 +2535,7 @@
      "ipa": "/tʃɛr/",
      "gloss": {
       "zh-CN": "椅子",
-      "en": "a seat for one person with a back",
+      "en": "a seat with a back, for one person",
       "fr": "chaise",
       "es": "silla",
       "de": "Stuhl"
@@ -2637,7 +2740,12 @@
      },
      "answers": [
       "train",
-      "the train"
+      "the train",
+      "the train is faster",
+      "the train is faster than the bus",
+      "the train is",
+      "it is the train",
+      "it’s the train"
      ],
      "grammar": {
       "stem": "The bus is ___ than the train. (cheap)",
@@ -2677,7 +2785,14 @@
      "answers": [
       "library",
       "the library",
-      "at the library"
+      "at the library",
+      "in the library",
+      "the chairs at the library are better",
+      "the chairs are better at the library",
+      "the chairs in the library are better",
+      "the chairs are better in the library",
+      "they are better at the library",
+      "they’re better at the library"
      ],
      "grammar": {
       "stem": "The chairs at the library are ___ than the chairs at the café. (good)",
@@ -3123,7 +3238,17 @@
       "20 euros",
       "€20",
       "twenty",
-      "20"
+      "20",
+      "it is twenty euros",
+      "it’s twenty euros",
+      "it costs twenty euros",
+      "the blue shirt is twenty euros",
+      "the blue shirt costs twenty euros",
+      "it is 20 euros",
+      "it’s 20 euros",
+      "it costs 20 euros",
+      "the blue shirt is 20 euros",
+      "the blue shirt costs 20 euros"
      ],
      "grammar": {
       "stem": "___ shirts are too small for me. (This / These)",
@@ -3164,7 +3289,13 @@
      },
      "answers": [
       "blue",
-      "in blue"
+      "in blue",
+      "only blue",
+      "only in blue",
+      "it is blue",
+      "it’s blue",
+      "the jacket is blue",
+      "the bigger jacket is blue"
      ],
      "grammar": {
       "stem": "___ jacket is too expensive for me. (That / Those)",
@@ -3574,7 +3705,16 @@
      },
      "answers": [
       "spring",
-      "Spring"
+      "it is spring",
+      "it’s spring",
+      "the speaker’s favorite season is spring",
+      "the speaker’s favourite season is spring",
+      "his favorite season is spring",
+      "his favourite season is spring",
+      "her favorite season is spring",
+      "her favourite season is spring",
+      "my favorite season is spring",
+      "my favourite season is spring"
      ],
      "grammar": {
       "stem": "It ___ raining now. (be)",
@@ -3623,7 +3763,24 @@
       "at the cafe near the station",
       "the cafe",
       "at the cafe",
-      "cafe"
+      "cafe",
+      "near the station",
+      "a café near the station",
+      "a cafe near the station",
+      "at a café near the station",
+      "at a cafe near the station",
+      "the speaker wants to meet at the café",
+      "the speaker wants to meet at the cafe",
+      "the speaker wants to meet at the café near the station",
+      "the speaker wants to meet at the cafe near the station",
+      "he wants to meet at the café",
+      "he wants to meet at the cafe",
+      "he wants to meet at the café near the station",
+      "he wants to meet at the cafe near the station",
+      "she wants to meet at the café",
+      "she wants to meet at the cafe",
+      "she wants to meet at the café near the station",
+      "she wants to meet at the cafe near the station"
      ],
      "grammar": {
       "stem": "It’s usually sunny here ___ spring. (in / on)",
@@ -3661,7 +3818,7 @@
     "zh-CN": "看病时说哪里不舒服",
     "en": "Say what is wrong at the doctor’s",
     "fr": "Dire où l’on a mal chez le médecin",
-    "es": "Explicar qué te duele en el médico",
+    "es": "Decirle al médico qué te duele",
     "de": "Beim Arzt sagen, was wehtut"
    },
    "isReview": false,
@@ -4018,7 +4175,9 @@
      },
      "answers": [
       "water",
-      "Water"
+      "drink water",
+      "the doctor tells the patient to drink water",
+      "the patient should drink water"
      ],
      "grammar": {
       "stem": "I have ___ sore throat. (a or an)",
@@ -4060,7 +4219,11 @@
       "right",
       "right ear",
       "her right ear",
-      "the right ear"
+      "the right ear",
+      "her right ear hurts",
+      "the right ear hurts",
+      "the right one",
+      "her right one"
      ],
      "grammar": {
       "stem": "My stomach ___ after I drink coffee. (hurt)",
@@ -4096,7 +4259,7 @@
     "zh-CN": "出门办事",
     "en": "Out and about",
     "fr": "En ville",
-    "es": "De recados",
+    "es": "Por la ciudad",
     "de": "Unterwegs in der Stadt"
    },
    "isReview": true,
@@ -4512,7 +4675,18 @@
      "answers": [
       "blue",
       "blue jacket",
-      "the blue jacket"
+      "the blue jacket",
+      "a blue jacket",
+      "it is blue",
+      "it’s blue",
+      "the jacket is blue",
+      "the speaker is going to buy the blue jacket",
+      "he is going to buy the blue jacket",
+      "he’s going to buy the blue jacket",
+      "she is going to buy the blue jacket",
+      "she’s going to buy the blue jacket",
+      "I am going to buy the blue jacket",
+      "I’m going to buy the blue jacket"
      ],
      "grammar": {
       "stem": "This shirt is cheaper ___ that shirt.",
@@ -4555,7 +4729,16 @@
       "ear",
       "my ear",
       "the ear",
-      "my ear hurts"
+      "my ear hurts",
+      "his ear",
+      "her ear",
+      "their ear",
+      "the speaker’s ear",
+      "his ear hurts",
+      "her ear hurts",
+      "their ear hurts",
+      "the ear hurts",
+      "the speaker’s ear hurts"
      ],
      "grammar": {
       "stem": "The bus is as fast ___ the train.",
@@ -4906,10 +5089,39 @@
      },
      "answers": [
       "noon",
-      "at noon"
+      "at noon",
+      "it leaves at noon",
+      "the train leaves at noon",
+      "the next train leaves at noon",
+      "12",
+      "12:00",
+      "12 pm",
+      "12:00 pm",
+      "at 12",
+      "at 12:00",
+      "at 12 pm",
+      "at 12:00 pm",
+      "midday",
+      "at midday",
+      "twelve",
+      "at twelve",
+      "twelve o’clock",
+      "at twelve o’clock",
+      "12 noon",
+      "at 12 noon",
+      "12 p.m.",
+      "12:00 p.m.",
+      "at 12 p.m.",
+      "at 12:00 p.m.",
+      "12 o’clock",
+      "at 12 o’clock",
+      "twelve noon",
+      "it leaves at 12",
+      "it leaves at 12 pm",
+      "it leaves at 12 p.m."
      ],
      "grammar": {
-      "stem": "What time ___ the next train leave?",
+      "stem": "What time ___ the next train leave? (do / does)",
       "answers": [
        "does"
       ]
@@ -4931,8 +5143,7 @@
       },
       "examples": [
        "Could I have a one-way ticket to Toronto, please?",
-       "Could I have a one-way ticket to Toronto?",
-       "Could I have a one way ticket to Toronto, please?"
+       "Could I have a one-way ticket to Toronto?"
       ]
      }
     },
@@ -4944,13 +5155,23 @@
       "en": "What platform does the speaker’s train leave from?",
       "fr": "De quel quai part le train de la personne ?",
       "es": "¿De qué andén sale el tren de la persona que habla?",
-      "de": "Von welchem Gleis fährt der Zug der sprechenden Person ab?"
+      "de": "Von welchem Gleis fährt der Zug ab?"
      },
      "answers": [
       "platform two",
       "two",
       "platform 2",
-      "2"
+      "2",
+      "from platform two",
+      "from platform 2",
+      "it leaves from platform two",
+      "it leaves from platform 2",
+      "the train leaves from platform two",
+      "the train leaves from platform 2",
+      "my train leaves from platform two",
+      "my train leaves from platform 2",
+      "my train leaves from platform two at ten in the morning",
+      "my train leaves from platform 2 at 10 in the morning"
      ],
      "grammar": {
       "stem": "What time does the train ___? (leaves / leave)",
@@ -5371,7 +5592,12 @@
       "Central Station",
       "at Central Station",
       "Central",
-      "at Central"
+      "at Central",
+      "change at Central Station",
+      "I change at Central Station",
+      "you change at Central Station",
+      "we change at Central Station",
+      "change at Central"
      ],
      "grammar": {
       "stem": "I go to work by bus, but I go home ___ foot.",
@@ -5412,7 +5638,14 @@
      "answers": [
       "the park",
       "at the park",
-      "park"
+      "park",
+      "I get off at the park",
+      "he gets off at the park",
+      "she gets off at the park",
+      "they get off at the park",
+      "the speaker gets off at the park",
+      "get off at the park",
+      "I get on near the bakery and get off at the park"
      ],
      "grammar": {
       "stem": "We usually go to the museum ___ bus. (by / on)",
@@ -5835,7 +6068,12 @@
       "de": "Was ist im Zimmerpreis enthalten?"
      },
      "answers": [
-      "breakfast"
+      "breakfast",
+      "the price includes breakfast",
+      "it includes breakfast",
+      "the room price includes breakfast",
+      "breakfast is included",
+      "breakfast is included in the price"
      ],
      "grammar": {
       "stem": "I would like a room ___ two nights.",
@@ -5876,7 +6114,11 @@
      },
      "answers": [
       "Saturday",
-      "for Saturday"
+      "for Saturday",
+      "it’s for Saturday",
+      "it is for Saturday",
+      "the reservation is for Saturday",
+      "I have a reservation for Saturday"
      ],
      "grammar": {
       "stem": "Could you ___ my reservation, please? (confirm / to confirm)",
@@ -6205,7 +6447,7 @@
      "de": "Mit Would you like to und der Grundform eines Verbs kannst du jemanden höflich einladen oder etwas vorschlagen. Mit I can come oder I’d love to sagst du zu, mit Sorry, I can’t sagst du höflich ab. Mit I have to und der Grundform eines Verbs kannst du kurz erklären, was du tun musst."
     },
     "caution": {
-     "zh-CN": "can 和 can’t 后直接接动词原形：I can come。would like 和 have 后要加 to：Would you like to come? 和 I have to work。",
+     "zh-CN": "can 和 can’t 后直接接动词原形，如“I can come”。表示“想做某事”或“必须做某事”时，别漏掉 would like to 和 have to 中的 to，如“Would you like to come?”和“I have to work.”",
      "en": "Use the verb without to after can or can’t: I can come. Keep to in Would you like to come? and I have to work.",
      "fr": "Après can ou can’t, utilisez le verbe sans to : I can come. Gardez to dans Would you like to come? et I have to work.",
      "es": "Después de can o can’t, usa el verbo sin to: I can come. Mantén to en Would you like to come? y en I have to work.",
@@ -6254,7 +6496,14 @@
       "work late",
       "work",
       "He has to work late.",
-      "He has to work."
+      "He has to work.",
+      "I have to work late",
+      "Ben has to work late",
+      "Ben has to work",
+      "to work late",
+      "to work",
+      "he has to work late on Saturday",
+      "Ben has to work late on Saturday"
      ],
      "grammar": {
       "stem": "Would you like ___ come to my party?",
@@ -6263,7 +6512,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "Thanks for the ___ to your party. (invite → noun)",
+      "stem": "Thanks for the ___ to your party. (invite → noun ending in -tion)",
       "answers": [
        "invitation"
       ]
@@ -6295,7 +6544,14 @@
      },
      "answers": [
       "Thursday",
-      "on Thursday"
+      "on Thursday",
+      "meet on Thursday",
+      "they agree to meet on Thursday",
+      "they will meet on Thursday",
+      "they’re meeting on Thursday",
+      "they are meeting on Thursday",
+      "they meet on Thursday",
+      "Leo and Emma agree to meet on Thursday"
      ],
      "grammar": {
       "stem": "Sorry, I can’t come. I have ___ work late tonight.",
@@ -6636,7 +6892,7 @@
      "de": "Mit Would you like to und der Grundform eines Verbs kannst du jemanden höflich einladen oder etwas vorschlagen. Mit I can come oder I’d love to sagst du zu, mit Sorry, I can’t sagst du höflich ab. Mit I have to und der Grundform eines Verbs kannst du kurz erklären, was du tun musst."
     },
     "caution": {
-     "zh-CN": "can 和 can’t 后直接接动词原形：I can come。would like 和 have 后要加 to：Would you like to come? 和 I have to work。",
+     "zh-CN": "can 和 can’t 后直接接动词原形，如“I can come”。表示“想做某事”或“必须做某事”时，别漏掉 would like to 和 have to 中的 to，如“Would you like to come?”和“I have to work.”",
      "en": "Use the verb without to after can or can’t: I can come. Keep to in Would you like to come? and I have to work.",
      "fr": "Après can ou can’t, utilisez le verbe sans to : I can come. Gardez to dans Would you like to come? et I have to work.",
      "es": "Después de can o can’t, usa el verbo sin to: I can come. Mantén to en Would you like to come? y en I have to work.",
@@ -6683,10 +6939,13 @@
      },
      "answers": [
       "King Street",
-      "at King Street"
+      "at King Street",
+      "King St",
+      "at King St",
+      "get off at King Street"
      ],
      "grammar": {
-      "stem": "What time ___ the next train leave?",
+      "stem": "What time ___ the next train leave? (do / does)",
       "answers": [
        "does"
       ]
@@ -6727,7 +6986,14 @@
       "two",
       "2",
       "2 nights",
-      "for two nights"
+      "for two nights",
+      "for 2 nights",
+      "it’s for two nights",
+      "it is for two nights",
+      "the room is for two nights",
+      "it’s for 2 nights",
+      "it is for 2 nights",
+      "the room is for 2 nights"
      ],
      "grammar": {
       "stem": "Would you like ___ come to dinner on Sunday?",
@@ -7125,7 +7391,13 @@
      },
      "answers": [
       "after dinner",
-      "After dinner"
+      "after supper",
+      "call me back after dinner",
+      "to call him back after dinner",
+      "he wants her to call him back after dinner",
+      "Ben wants Anna to call him back after dinner",
+      "he would like her to call him back after dinner",
+      "Ben would like Anna to call him back after dinner"
      ],
      "grammar": {
       "stem": "Anna is busy. I’ll call ___ back after dinner. (she)",
@@ -7165,7 +7437,11 @@
      },
      "answers": [
       "tomorrow morning",
-      "Tomorrow morning"
+      "I’ll call him back tomorrow morning",
+      "I will call him back tomorrow morning",
+      "the caller will call him back tomorrow morning",
+      "they’ll call him back tomorrow morning",
+      "they will call him back tomorrow morning"
      ],
      "grammar": {
       "stem": "Dr. Green is at the hospital. Could I speak to ___? (he)",
@@ -7176,7 +7452,9 @@
      "vocabulary": {
       "stem": "Could you ___ on for a minute, please? I’ll ask Dr. Green.",
       "answers": [
-       "hold"
+       "hold",
+       "hang",
+       "stay"
       ]
      },
      "writing": {
@@ -7200,7 +7478,7 @@
    "id": "lost_item",
    "position": 17,
    "title": {
-    "zh-CN": "说丢了东西",
+    "zh-CN": "说明自己丢了什么",
     "en": "Report something lost",
     "fr": "Signaler un objet perdu",
     "es": "Decir que has perdido algo",
@@ -7219,7 +7497,7 @@
    },
    "canDo": "Explain a simple problem: say what was lost or forgotten, where and when.",
    "focus": {
-    "fr": "passé composé of irregular verbs with avoir (perdu, oublié, laissé, pris); possessives",
+    "fr": "passé composé of regular and irregular verbs with avoir (perdu, oublié, laissé, pris); possessives",
     "en": "past simple of irregular verbs (lost, left, forgot); possessives",
     "es": "pretérito indefinido (perdí, dejé, olvidé); possessives mi, tu, su",
     "de": "Perfekt with haben (verloren, vergessen, liegen lassen); possessives"
@@ -7567,7 +7845,16 @@
      "answers": [
       "at the station",
       "the station",
-      "station"
+      "station",
+      "at the train station",
+      "the train station",
+      "train station",
+      "I lost my wallet at the station",
+      "I lost my wallet at the station yesterday afternoon",
+      "they lost their wallet at the station",
+      "the speaker lost the wallet at the station",
+      "he lost his wallet at the station",
+      "she lost her wallet at the station"
      ],
      "grammar": {
       "stem": "I ___ my keys at the park yesterday. (lose)",
@@ -7607,7 +7894,12 @@
       "de": "Wann hat die Schwester der sprechenden Person ihre Tasche im Bus liegen lassen?"
      },
      "answers": [
-      "this morning"
+      "this morning",
+      "she left it on the bus this morning",
+      "she left her bag on the bus this morning",
+      "she left it this morning",
+      "my sister left her blue bag on the bus this morning",
+      "she left her blue bag on the bus this morning"
      ],
      "grammar": {
       "stem": "My brother ___ his jacket on the train last night. (leave)",
@@ -7969,7 +8261,7 @@
      "de": "Für Anweisungen im Imperativ verwendest du die Grundform des Verbs, zum Beispiel cut, add oder put, normalerweise ohne das Subjekt you. Verwende first für den ersten Schritt, then für den nächsten und finally für den letzten."
     },
     "caution": {
-     "zh-CN": "祈使句中的动词前不加 to。要说 First, cut the bread.，不要说 First, to cut the bread.。",
+     "zh-CN": "祈使句中的动词前不加 to。要说“First, cut the bread.”，不要说“First, to cut the bread.”",
      "en": "Do not put to before the verb in an instruction. Say First, cut the bread, not First, to cut the bread.",
      "fr": "Ne mettez pas to devant le verbe à l’impératif. Dites First, cut the bread et non First, to cut the bread.",
      "es": "No pongas to delante del verbo en imperativo. Di First, cut the bread y no First, to cut the bread.",
@@ -8016,7 +8308,14 @@
      },
      "answers": [
       "the cheese",
-      "cheese"
+      "cheese",
+      "add the cheese",
+      "finally add the cheese",
+      "I add the cheese",
+      "you add the cheese",
+      "I add the cheese last",
+      "you add the cheese last",
+      "add cheese"
      ],
      "grammar": {
       "stem": "First, ___ the tomatoes in half. (cut / to cut)",
@@ -8057,7 +8356,14 @@
      "answers": [
       "the brown button",
       "brown button",
-      "brown"
+      "brown",
+      "the brown one",
+      "brown one",
+      "press the brown button",
+      "I press the brown button",
+      "you press the brown button",
+      "the brown button for coffee",
+      "press the brown button for coffee"
      ],
      "grammar": {
       "stem": "Then ___ the blue button for tea. (press / to press)",
@@ -8358,7 +8664,7 @@
    ],
    "grammar": {
     "pattern": [
-     "You must / must not / Please do not",
+     "You must / You must not / Please do not",
      {
       "zh-CN": "动词原形",
       "en": "base verb",
@@ -8369,14 +8675,14 @@
     ],
     "rule": {
      "zh-CN": "must 表示必须做某事，must not 表示禁止做某事，两者后面都接动词原形。Please do not 后接动词原形，礼貌地提醒人们不要做某事。简短的告示常用 No 加动词的 -ing 形式表示禁止。",
-     "en": "Use must for something you have to do and must not for something you cannot do. Use the base verb after must, must not and the polite phrase Please do not. Short notices often use No + a verb ending in -ing to say something is not allowed.",
+     "en": "Use must for something you have to do and must not for something you are not allowed to do. Use the base verb after must, must not and the polite phrase Please do not. Short notices often use No + a verb ending in -ing to say something is not allowed.",
      "fr": "Must indique une obligation et must not une interdiction. Après must, must not et la formule polie Please do not, utilisez la base verbale. Les avis courts expriment souvent une interdiction avec No suivi d’un verbe en -ing.",
      "es": "Must expresa una obligación y must not expresa una prohibición. Después de must, must not y la fórmula de cortesía Please do not, usa el verbo en su forma base. Los avisos breves suelen expresar una prohibición con No seguido de un verbo terminado en -ing.",
      "de": "Must drückt eine Pflicht aus, must not ein Verbot. Nach must, must not und der höflichen Formulierung Please do not steht das Verb in der Grundform. Auf kurzen Hinweisschildern steht bei Verboten oft No mit einem Verb in der -ing-Form."
     },
     "caution": {
      "zh-CN": "must not 表示“不准”，而不是“不必”。注意两种形式的区别：Please do not smoke 和 No smoking。",
-     "en": "Must not means you cannot do something, not that you do not have to do it. Compare Please do not smoke and No smoking.",
+     "en": "Must not means you are not allowed to do something, not that you do not have to do it. Compare Please do not smoke and No smoking.",
      "fr": "Must not signifie que c’est interdit, et non que c’est facultatif. Comparez Please do not smoke et No smoking.",
      "es": "Must not significa que algo está prohibido, no que sea opcional. Compara Please do not smoke y No smoking.",
      "de": "Must not bedeutet „nicht dürfen“, nicht „nicht müssen“. Vergleiche Please do not smoke und No smoking."
@@ -8423,7 +8729,14 @@
      "answers": [
       "River Street",
       "on River Street",
-      "from River Street"
+      "from River Street",
+      "River St",
+      "from River St",
+      "on River St",
+      "enter on River Street",
+      "you must enter on River Street",
+      "you must enter from River Street",
+      "I must enter from River Street"
      ],
      "grammar": {
       "stem": "You must not ___ this room. (enter / to enter)",
@@ -8466,7 +8779,19 @@
       "at two",
       "two o’clock",
       "2",
-      "2:00"
+      "2:00",
+      "at two o’clock",
+      "at 2",
+      "at 2:00",
+      "2 o’clock",
+      "at 2 o’clock",
+      "it opens at two",
+      "it opens at 2",
+      "the café opens at two",
+      "the cafe opens at two",
+      "the café opens at 2",
+      "the cafe opens at 2",
+      "it opens at two o’clock"
      ],
      "grammar": {
       "stem": "No ___ in the library. (smoke)",
@@ -8899,7 +9224,12 @@
       "the blue button",
       "blue button",
       "the blue one",
-      "blue"
+      "blue",
+      "press the blue button",
+      "first press the blue button",
+      "you press the blue button first",
+      "it says to press the blue button",
+      "the notice says to press the blue button first"
      ],
      "grammar": {
       "stem": "Is Ben available? Could I speak to ___? (he / him)",
@@ -8942,7 +9272,16 @@
       "umbrella",
       "an umbrella",
       "my umbrella",
-      "their umbrella"
+      "their umbrella",
+      "the umbrella",
+      "her umbrella",
+      "his umbrella",
+      "I left my umbrella at her café",
+      "I left my umbrella at her cafe",
+      "the caller left an umbrella",
+      "they left their umbrella",
+      "she left her umbrella",
+      "he left his umbrella"
      ],
      "grammar": {
       "stem": "Anna is busy. I’ll call ___ back after noon. (she / her)",
@@ -9378,7 +9717,17 @@
      },
      "answers": [
       "two elephants",
-      "elephants"
+      "elephants",
+      "2 elephants",
+      "we saw two elephants",
+      "they saw two elephants",
+      "we saw 2 elephants",
+      "they saw 2 elephants",
+      "first we saw two elephants",
+      "they saw two elephants first",
+      "they saw elephants",
+      "we saw elephants",
+      "first we saw 2 elephants"
      ],
      "grammar": {
       "stem": "First, we ___ to the zoo. Then we saw an elephant. (go)",
@@ -9425,7 +9774,25 @@
       "cafe",
       "a cafe near the station",
       "to a cafe",
-      "to a cafe near the station"
+      "to a cafe near the station",
+      "the café",
+      "the cafe",
+      "to the café",
+      "to the cafe",
+      "the café near the station",
+      "the cafe near the station",
+      "they went to a café",
+      "they went to a cafe",
+      "we went to a café near the station",
+      "we went to a cafe near the station",
+      "they went to a café near the station",
+      "they went to a cafe near the station",
+      "after that we went to a café near the station",
+      "after that we went to a cafe near the station",
+      "to the café near the station",
+      "to the cafe near the station",
+      "café near the station",
+      "cafe near the station"
      ],
      "grammar": {
       "stem": "We went shopping yesterday. After that, we ___ home by train. (come)",
@@ -9829,7 +10196,14 @@
      "answers": [
       "in the park",
       "the park",
-      "park"
+      "park",
+      "at the park",
+      "I used to play in the park",
+      "I used to play in the park after school",
+      "they played in the park",
+      "they used to play in the park",
+      "the speaker played in the park",
+      "the speaker used to play in the park"
      ],
      "grammar": {
       "stem": "When I ___ a child, I used to play outside. (be)",
@@ -9869,7 +10243,16 @@
      "answers": [
       "my brother",
       "brother",
-      "the speaker’s brother"
+      "the speaker’s brother",
+      "with my brother",
+      "his brother",
+      "her brother",
+      "their brother",
+      "with his brother",
+      "with her brother",
+      "with their brother",
+      "with the speaker’s brother",
+      "I used to ride my bike there with my brother"
      ],
      "grammar": {
       "stem": "When I was a child, we used to ___ near the beach. (live / lived)",
@@ -9903,10 +10286,10 @@
    "position": 23,
    "title": {
     "zh-CN": "讲人生大事",
-    "en": "Tell key events in your life",
+    "en": "Talk about key events in your life",
     "fr": "Raconter les étapes de sa vie",
     "es": "Contar las etapas de tu vida",
-    "de": "Lebensstationen erzählen"
+    "de": "Von wichtigen Stationen im Leben erzählen"
    },
    "isReview": false,
    "unit": {
@@ -10237,7 +10620,12 @@
       "two thousand and five",
       "in two thousand and five",
       "twenty oh five",
-      "in twenty oh five"
+      "in twenty oh five",
+      "they moved to Canada in 2005",
+      "my family moved to Canada in 2005",
+      "the family moved to Canada in 2005",
+      "they moved in 2005",
+      "it was in 2005"
      ],
      "grammar": {
       "stem": "I ___ born in 1997.",
@@ -10280,10 +10668,18 @@
       "a small hospital",
       "at a hospital",
       "a hospital",
-      "hospital"
+      "hospital",
+      "small hospital",
+      "in a small hospital",
+      "in a hospital",
+      "it was at a small hospital",
+      "it was at a hospital",
+      "my first job was at a small hospital",
+      "their first job was at a small hospital",
+      "the speaker’s first job was at a small hospital"
      ],
      "grammar": {
-      "stem": "I finished college ___ 2018.",
+      "stem": "I finished college ___ 2018. (in / on / at)",
       "answers": [
        "in"
       ]
@@ -10620,7 +11016,7 @@
     "rule": {
      "zh-CN": "用现在完成时谈论到目前为止的人生经历。提问时，把 have 或 has 放在主语前，ever 放在主语和过去分词之间。要说从来没做过某事，把 never 放在 have 或 has 和过去分词之间。",
      "en": "Use the present perfect to talk about experiences in your life up to now. In a question, put have or has before the subject and ever before the past participle. To say you have not done something at any time, put never between have or has and the past participle.",
-     "fr": "Utilisez le présent parfait pour parler de vos expériences jusqu’à aujourd’hui. Dans une question, placez have ou has avant le sujet et ever avant le participe passé. Pour dire que vous n’avez jamais fait quelque chose, placez never entre have ou has et le participe passé.",
+     "fr": "Utilisez le present perfect pour parler de vos expériences jusqu’à aujourd’hui. Dans une question, placez have ou has avant le sujet et ever avant le participe passé. Pour dire que vous n’avez jamais fait quelque chose, placez never entre have ou has et le participe passé.",
      "es": "Usa el presente perfecto para hablar de tus experiencias hasta ahora. En una pregunta, coloca have o has antes del sujeto y ever antes del participio pasado. Para decir que nunca has hecho algo, coloca never entre have o has y el participio pasado.",
      "de": "Mit dem Present Perfect sprichst du über deine bisherigen Erfahrungen. In einer Frage steht have oder has vor dem Subjekt und ever vor dem Partizip II. Wenn du etwas noch nie gemacht hast, setzt du never zwischen have oder has und das Partizip II."
     },
@@ -10724,7 +11120,16 @@
      "answers": [
       "on the beach",
       "the beach",
-      "beach"
+      "beach",
+      "at the beach",
+      "twice on the beach",
+      "I’ve ridden a horse twice on the beach",
+      "I have ridden a horse twice on the beach",
+      "they’ve ridden a horse on the beach",
+      "they have ridden a horse on the beach",
+      "on a beach",
+      "I’ve ridden a horse on the beach",
+      "I have ridden a horse on the beach"
      ],
      "grammar": {
       "stem": "Have you ever ___ a horse? (ride)",
@@ -10733,7 +11138,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "I’ve been to Japan two times. I’ve been there ___.",
+      "stem": "I’ve been to Japan two times. I’ve been there ___. (one word)",
       "answers": [
        "twice"
       ]
@@ -10763,7 +11168,16 @@
      },
      "answers": [
       "once",
-      "one time"
+      "one time",
+      "one",
+      "1",
+      "1 time",
+      "just once",
+      "only once",
+      "he’s swum in the ocean once",
+      "he has swum in the ocean once",
+      "he’s swum there once",
+      "he has swum there once"
      ],
      "grammar": {
       "stem": "My sister has never ___ in the ocean. (swim)",
@@ -10772,7 +11186,7 @@
       ]
      },
      "vocabulary": {
-      "stem": "I’ve visited Canada just one time. I’ve visited Canada just ___.",
+      "stem": "I’ve visited Canada just one time. I’ve visited Canada just ___. (one word)",
       "answers": [
        "once"
       ]
@@ -11143,7 +11557,17 @@
      "answers": [
       "my daughter",
       "daughter",
-      "the speaker’s daughter"
+      "the speaker’s daughter",
+      "with my daughter",
+      "his daughter",
+      "her daughter",
+      "their daughter",
+      "with his daughter",
+      "with her daughter",
+      "with their daughter",
+      "with the speaker’s daughter",
+      "I went there with my daughter",
+      "last Saturday I went there with my daughter"
      ],
      "grammar": {
       "stem": "When I was a child, I used to ___ my bike to school. (ride / rode)",
@@ -11186,7 +11610,13 @@
       "twice",
       "two times",
       "two",
-      "2"
+      "2",
+      "2 times",
+      "I’ve swum in the ocean twice",
+      "I have swum in the ocean twice",
+      "the speaker has swum in the ocean twice",
+      "they’ve swum in the ocean twice",
+      "they have swum in the ocean twice"
      ],
      "grammar": {
       "stem": "Have you ever ___ a horse? (rode / ridden)",
@@ -11572,7 +12002,18 @@
       "in two weeks",
       "two weeks",
       "in 2 weeks",
-      "2 weeks"
+      "2 weeks",
+      "two weeks from now",
+      "2 weeks from now",
+      "in a fortnight",
+      "in two weeks’ time",
+      "in 2 weeks’ time",
+      "I’ll apply for a new passport in two weeks",
+      "I will apply for a new passport in two weeks",
+      "they’ll apply in two weeks",
+      "they will apply in two weeks",
+      "a fortnight from now",
+      "in a fortnight’s time"
      ],
      "grammar": {
       "stem": "My sister ___ going to study abroad next year. (am / is / are)",
@@ -11613,7 +12054,16 @@
      },
      "answers": [
       "chairs",
-      "the chairs"
+      "the chairs",
+      "some chairs",
+      "buy the chairs",
+      "they’ll buy the chairs",
+      "they will buy the chairs",
+      "they’ll buy chairs",
+      "they will buy chairs",
+      "we’ll buy the chairs",
+      "we’ll buy the chairs in a month",
+      "we will buy the chairs in a month"
      ],
      "grammar": {
       "stem": "We’ll ___ the café next year. (open / to open)",
@@ -11917,7 +12367,7 @@
     ],
     "rule": {
      "zh-CN": "用 I agree 或 I don’t agree 表示你是否同意对方的看法。用 I think 引出自己的看法，后面的 that 可以省略。用 because 引出理由，后面接主语和动词。",
-     "en": "Say I agree or I don’t agree to answer someone’s opinion. Give your opinion with I think; you can leave out that. Use because to give a reason, with a subject and a verb after it.",
+     "en": "Say I agree or I don’t agree to respond to someone’s opinion. Give your opinion with I think; you can leave out that. Use because to give a reason, with a subject and a verb after it.",
      "fr": "Dites I agree ou I don’t agree pour indiquer si vous partagez l’avis de quelqu’un. Donnez votre avis avec I think ; vous pouvez omettre that. Introduisez la raison avec because, suivi d’un sujet et d’un verbe.",
      "es": "Di I agree o I don’t agree para indicar si compartes la opinión de otra persona. Da tu opinión con I think; puedes omitir that. Usa because para dar una razón y añade un sujeto y un verbo a continuación.",
      "de": "Mit I agree oder I don’t agree sagst du, ob du jemandem zustimmst. Mit I think leitest du deine Meinung ein; that kannst du weglassen. Nach because folgt die Begründung mit Subjekt und Verb."
@@ -11974,7 +12424,22 @@
       "it’s too crowded",
       "because it’s too crowded",
       "it is too crowded",
-      "because it is too crowded"
+      "because it is too crowded",
+      "it’s crowded",
+      "it is crowded",
+      "because it’s crowded",
+      "because it is crowded",
+      "the café is too crowded",
+      "the cafe is too crowded",
+      "because the café is too crowded",
+      "because the cafe is too crowded",
+      "too many people",
+      "there are too many people",
+      "because there are too many people",
+      "I don’t like the café because it’s too crowded",
+      "I don’t like the cafe because it’s too crowded",
+      "he doesn’t like the café because it’s too crowded",
+      "he doesn’t like the cafe because it’s too crowded"
      ],
      "grammar": {
       "stem": "Why do you like this café? ___ the coffee is delicious. (Because / But)",
@@ -12018,7 +12483,17 @@
       "it’s too slow",
       "because it’s too slow",
       "it is too slow",
-      "because it is too slow"
+      "because it is too slow",
+      "it’s slow",
+      "it is slow",
+      "because it’s slow",
+      "because it is slow",
+      "the bus is too slow",
+      "because the bus is too slow",
+      "I don’t like the bus because it’s too slow",
+      "she doesn’t like the bus because it’s too slow",
+      "it takes too long",
+      "because it takes too long"
      ],
      "grammar": {
       "stem": "I ___ agree. I think the train is better. (Use the short form of do not.)",
@@ -12054,7 +12529,7 @@
    "position": 28,
    "title": {
     "zh-CN": "道谢和道歉",
-    "en": "Thank and apologise",
+    "en": "Say thank you and apologize",
     "fr": "Remercier et s’excuser",
     "es": "Dar las gracias y pedir perdón",
     "de": "Sich bedanken und entschuldigen"
@@ -12357,7 +12832,12 @@
      "answers": [
       "book",
       "a book",
-      "the book"
+      "the book",
+      "he gave her a book",
+      "Ben gave Mia a book",
+      "he gave Mia a book",
+      "Ben gave her a book",
+      "it was a book"
      ],
      "grammar": {
       "stem": "Thank you ___ the beautiful gift.",
@@ -12389,7 +12869,7 @@
      "text": "Leo: I’m sorry for being late. I waited twenty minutes for the bus. Ana: No problem. I just got here.",
      "audio": "audio/en/a2.en.thank_apologize.check.transfer.mp3",
      "question": {
-      "zh-CN": "利奥等了多长时间的公交车？",
+      "zh-CN": "利奥等公交车等了多久？",
       "en": "How long did Leo wait for the bus?",
       "fr": "Combien de temps Leo a-t-il attendu le bus ?",
       "es": "¿Cuánto tiempo esperó Leo el autobús?",
@@ -12399,7 +12879,19 @@
       "twenty minutes",
       "20 minutes",
       "for twenty minutes",
-      "for 20 minutes"
+      "for 20 minutes",
+      "20 mins",
+      "20 min",
+      "for 20 mins",
+      "for 20 min",
+      "he waited twenty minutes",
+      "he waited 20 minutes",
+      "Leo waited twenty minutes",
+      "Leo waited 20 minutes",
+      "I waited twenty minutes for the bus",
+      "I waited 20 minutes for the bus",
+      "he waited twenty minutes for the bus",
+      "he waited 20 minutes for the bus"
      ],
      "grammar": {
       "stem": "I’m sorry for ___ late. (be)",
@@ -12699,7 +13191,7 @@
      "gender": null,
      "ipa": "/si ju sun/",
      "gloss": {
-      "zh-CN": "回头见；很快见",
+      "zh-CN": "回头见；回见",
       "en": "a friendly goodbye when you think you will meet again soon",
       "fr": "à bientôt",
       "es": "hasta pronto",
@@ -12750,7 +13242,7 @@
      }
     ],
     "rule": {
-     "zh-CN": "邮件开头用 Dear 加上朋友的名字，名字后加逗号。用 I’m writing to 加动词原形说明写邮件的目的。结尾用 Best wishes, 或 See you soon,，然后另起一行写上你的名字。",
+     "zh-CN": "邮件开头用 Dear 加上朋友的名字，名字后加逗号。用 I’m writing to 加动词原形说明写邮件的目的。结尾用“Best wishes,”或“See you soon,”，然后另起一行写上你的名字。",
      "en": "Start with Dear and your friend’s name, followed by a comma. Use I’m writing to and the base form of a verb to say why you are writing. End with Best wishes, or See you soon, and put your name on the next line.",
      "fr": "Commencez par Dear suivi du prénom de votre ami et d’une virgule. Utilisez I’m writing to suivi d’un verbe à l’infinitif pour dire pourquoi vous écrivez. Terminez par Best wishes, ou See you soon, puis écrivez votre prénom à la ligne.",
      "es": "Empieza con Dear seguido del nombre de tu amigo y una coma. Usa I’m writing to seguido de un verbo en infinitivo para decir por qué escribes. Termina con Best wishes, o See you soon, y escribe tu nombre en la línea siguiente.",
@@ -12800,12 +13292,22 @@
       "en": "Where did Kate start her new job?",
       "fr": "Où Kate a-t-elle commencé à travailler ?",
       "es": "¿Dónde empezó Kate su nuevo trabajo?",
-      "de": "Wo hat Kate ihre neue Stelle angefangen?"
+      "de": "Wo hat Kate ihre neue Stelle angetreten?"
      },
      "answers": [
       "a library",
       "library",
-      "at a library"
+      "at a library",
+      "in a library",
+      "the library",
+      "at the library",
+      "in the library",
+      "she started her new job at a library",
+      "Kate started her new job at a library",
+      "I started a new job at a library on Monday",
+      "she started working at a library",
+      "I started a new job at a library",
+      "she started a new job at a library"
      ],
      "grammar": {
       "stem": "I’m writing ___ tell you about my new job.",
@@ -12845,7 +13347,14 @@
      },
      "answers": [
       "Thursday",
-      "by Thursday"
+      "by Thursday",
+      "Thursday at the latest",
+      "by Thursday at the latest",
+      "please reply by Thursday",
+      "reply by Thursday",
+      "he should reply by Thursday",
+      "Tom should reply by Thursday",
+      "she wants him to reply by Thursday"
      ],
      "grammar": {
       "stem": "I sent you an email ___ invite you to dinner.",
@@ -13199,7 +13708,7 @@
     ],
     "rule": {
      "zh-CN": "用 I agree 或 I don’t agree 表示你是否同意对方的看法。用 I think 引出自己的看法，后面的 that 可以省略。用 because 引出理由，后面接主语和动词。",
-     "en": "Say I agree or I don’t agree to answer someone’s opinion. Give your opinion with I think; you can leave out that. Use because to give a reason, with a subject and a verb after it.",
+     "en": "Say I agree or I don’t agree to respond to someone’s opinion. Give your opinion with I think; you can leave out that. Use because to give a reason, with a subject and a verb after it.",
      "fr": "Dites I agree ou I don’t agree pour indiquer si vous partagez l’avis de quelqu’un. Donnez votre avis avec I think ; vous pouvez omettre that. Introduisez la raison avec because, suivi d’un sujet et d’un verbe.",
      "es": "Di I agree o I don’t agree para indicar si compartes la opinión de otra persona. Da tu opinión con I think; puedes omitir that. Usa because para dar una razón y añade un sujeto y un verbo a continuación.",
      "de": "Mit I agree oder I don’t agree sagst du, ob du jemandem zustimmst. Mit I think leitest du deine Meinung ein; that kannst du weglassen. Nach because folgt die Begründung mit Subjekt und Verb."
@@ -13252,7 +13761,13 @@
      },
      "answers": [
       "Monday",
-      "on Monday"
+      "on Monday",
+      "he’s going to apply on Monday",
+      "he is going to apply on Monday",
+      "Ben is going to apply on Monday",
+      "I’m going to apply for a passport on Monday",
+      "he’s going to apply for a passport on Monday",
+      "Ben is going to apply for a passport on Monday"
      ],
      "grammar": {
       "stem": "Thank you for ___ for me at the station. (wait / waiting)",
@@ -13296,7 +13811,23 @@
       "because the cafe is too noisy",
       "the cafe is too noisy",
       "it’s too noisy",
-      "too noisy"
+      "too noisy",
+      "it is too noisy",
+      "because it’s too noisy",
+      "because it is too noisy",
+      "the café’s too noisy",
+      "the cafe’s too noisy",
+      "because the café’s too noisy",
+      "because the cafe’s too noisy",
+      "the café is too loud",
+      "the cafe is too loud",
+      "because the café is too loud",
+      "because the cafe is too loud",
+      "because it’s too loud",
+      "because it is too loud",
+      "it’s too loud",
+      "it is too loud",
+      "too loud"
      ],
      "grammar": {
       "stem": "I’m going ___ call you after work. (to / for)",

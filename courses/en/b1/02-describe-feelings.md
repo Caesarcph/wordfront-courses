@@ -25,7 +25,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **feel** | /fil/ | to have a particular feeling | 感到；觉得 | How do you feel about your new job?<br>How do you feel about your new job?<br>你对新工作感觉怎么样？ |
 | **happy** | /ˈhæpi/ | feeling good because you like what is happening | 开心的；快乐的 | I felt so happy when my family came to visit.<br>I felt so happy when my family came to visit.<br>家人来看我时，我特别开心。 |
 | **excited** | /ɪkˈsaɪtɪd/ | very happy and full of energy about something | 兴奋的；激动的 | We’re excited about our trip to Canada next month.<br>We’re excited about our trip to Canada next month.<br>想到下个月要去加拿大旅行，我们都很兴奋。 |
-| **surprised** | /sɚˈpraɪzd/ | feeling that something happened that you did not expect | 惊讶的；意外的 | I was surprised to see my teacher at the party.<br>I was surprised to see my teacher at the party.<br>在聚会上看到老师，我很惊讶。 |
+| **surprised** | /sɚˈpraɪzd/ | feeling that something happened that you did not expect | 感到惊讶的；感到意外的 | I was surprised to see my teacher at the party.<br>I was surprised to see my teacher at the party.<br>在聚会上看到老师，我很惊讶。 |
 | **surprising** | /sɚˈpraɪzɪŋ/ | making you feel surprised because you did not expect it | 令人惊讶的；出人意料的 | My brother shared some surprising news at dinner.<br>My brother shared some surprising news at dinner.<br>晚饭时，我哥哥告诉了我们一些令人惊讶的消息。 |
 | **worried** | /ˈwɝid/ | thinking that something bad might happen | 担心的；忧虑的 | I’m worried about my son because he has a high fever.<br>I’m worried about my son because he has a high fever.<br>我很担心儿子，因为他发高烧了。 |
 | **worrying** | /ˈwɝiɪŋ/ | making you think that something bad might happen | 令人担心的 | I got a worrying message from my daughter last night.<br>I got a worrying message from my daughter last night.<br>昨晚我收到女儿发来的一条令人担心的消息。 |

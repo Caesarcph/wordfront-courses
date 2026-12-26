@@ -64,7 +64,7 @@ poner 的 tú 肯定命令式是不规则的：用 pon，不用 pone。发出指
 > Primero corta la manzana. Luego pon la manzana en la ensalada. Al final añade el queso.
 
 - Which ingredient do you add at the end? Answer in Spanish. / 最后要加入什么食材？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>el queso / queso</details>
+  <details><summary>Answer / 答案</summary>el queso / queso / añado el queso</details>
 - Fill the gap / 填空: Primero ___ la manzana. (cortar, imperativo de tú)
   <details><summary>Answer / 答案</summary>corta</details>
 - Find the missing word / 补上缺的词: ___ un poco de queso a la ensalada. (Añade o Pulsa)

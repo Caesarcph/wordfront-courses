@@ -1,4 +1,4 @@
-# Tell key events in your life / 讲人生大事
+# Talk about key events in your life / 讲人生大事
 
 English A2, lesson 23 of 30. Unit: Stories and plans / 经历与打算.
 
@@ -67,7 +67,7 @@ Use I was born in and a year to say when you were born. Use the past simple for 
 
 - Where was the speaker’s first job? / 说话者的第一份工作是在哪里做的？
   <details><summary>Answer / 答案</summary>at a small hospital / a small hospital / at a hospital</details>
-- Fill the gap / 填空: I finished college ___ 2018.
+- Fill the gap / 填空: I finished college ___ 2018. (in / on / at)
   <details><summary>Answer / 答案</summary>in</details>
 - Find the missing word / 补上缺的词: I started this job three years ___. (ago / born)
   <details><summary>Answer / 答案</summary>ago</details>

@@ -73,7 +73,7 @@ To say how long you’ve been working or studying, use the present tense followe
 > Mi hermana estudia medicina en la universidad desde hace dos años. Mi hermano es profesor de español desde hace ocho años.
 
 - What does the speaker’s sister study at university? Answer in Spanish. / 说话的人的姐妹在大学学什么？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>medicina / estudia medicina</details>
+  <details><summary>Answer / 答案</summary>medicina / estudia medicina / estudia medicina en la universidad</details>
 - Fill the gap / 填空: Mi hermano es profesor ___ hace ocho años. (desde o en)
   <details><summary>Answer / 答案</summary>desde</details>
 - Find the missing word / 补上缺的词: Estudio ___ para ser médica. (medicina u oficina)

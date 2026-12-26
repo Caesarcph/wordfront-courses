@@ -73,7 +73,7 @@ Use I would like to (or I’d like to) to say what you want to do, and I’d lov
 > My goal is to climb a mountain in Japan. I hope to go in July because my brother is free then. He lives in Japan, and I’d love to climb the mountain with him.
 
 - What month does the speaker hope to go to Japan? / 说话的人希望几月去日本？
-  <details><summary>Answer / 答案</summary>July / in July</details>
+  <details><summary>Answer / 答案</summary>July / in July / I hope to go in July</details>
 - Fill the gap / 填空: I hope ___ climb a mountain with my brother. (to / for)
   <details><summary>Answer / 答案</summary>to</details>
 - Find the missing word / 补上缺的词: My ___ is to climb a mountain in Japan. (l, o, g, a)

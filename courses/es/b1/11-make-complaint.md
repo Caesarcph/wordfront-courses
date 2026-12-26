@@ -77,7 +77,7 @@ Use the direct object pronoun lo for a masculine singular noun and la for a femi
 > En el hotel me cobraron dos veces el desayuno. Se lo dije a la señora de la recepción y le enseñé el recibo. Me devolvieron el dinero esa misma tarde.
 
 - What did the hotel charge for twice? Answer in Spanish. / 酒店把哪一项费用收了两次？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>el desayuno / desayuno</details>
+  <details><summary>Answer / 答案</summary>el desayuno / desayuno / por el desayuno</details>
 - Fill the gap / 填空: Ya le enseñé el recibo a Ana. También ___ enseñé a Luis. (se lo o se la)
   <details><summary>Answer / 答案</summary>se lo</details>
 - Find the missing word / 补上缺的词: En el hotel me ___ dos veces el desayuno. (cobraron o repararon)

@@ -61,7 +61,7 @@ Use Mir tut … weh or Mir tun … weh to say where you hurt. Use tut for a sing
 > Arzt: Was tut Ihnen weh? – Patient: Mir tut seit gestern der Hals weh. – Arzt: Trinken Sie bitte warmen Tee.
 
 - What does the doctor advise the patient to drink? / 医生建议病人喝什么？
-  <details><summary>Answer / 答案</summary>warmen Tee / Tee / Warmer Tee</details>
+  <details><summary>Answer / 答案</summary>warmen Tee / Tee / einen warmen Tee</details>
 - Fill the gap / 填空: Mir ___ der Hals weh. (wehtun)
   <details><summary>Answer / 答案</summary>tut</details>
 - Find the missing word / 补上缺的词: Mir tut der ___ weh. (Ha…)
@@ -74,7 +74,7 @@ Use Mir tut … weh or Mir tun … weh to say where you hurt. Use tut for a sing
 > Ich bin heute beim Arzt. Mir tun die Beine weh. Der Arzt sagt: „Bleiben Sie heute zu Hause und schlafen Sie viel.“
 
 - Which part of the speaker’s body hurts? / 说话的人哪里疼？
-  <details><summary>Answer / 答案</summary>die Beine / Beine / Die Beine</details>
+  <details><summary>Answer / 答案</summary>die Beine / Beine / Die Beine tun weh.</details>
 - Fill the gap / 填空: Mir ___ die Augen weh. (wehtun)
   <details><summary>Answer / 答案</summary>tun</details>
 - Find the missing word / 补上缺的词: Nach dem Schwimmen tun mir die ___ weh. (Bei…)

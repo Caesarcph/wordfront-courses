@@ -67,7 +67,7 @@ Use an exclamation to express surprise, pleasure or sadness. Before a noun, quel
 — Il est très inquiet.
 
 - What day is the bakery closing? / 面包店哪天关门？
-  <details><summary>Answer / 答案</summary>samedi / le samedi</details>
+  <details><summary>Answer / 答案</summary>samedi / le samedi / ce samedi</details>
 - Fill the gap / 填空: ___ c’est triste ! (Que / Quelle)
   <details><summary>Answer / 答案</summary>Que</details>
 - Find the missing word / 补上缺的词: J’ai retrouvé mon portefeuille avec tout mon argent. Quel ___ ! (soul…)

@@ -64,7 +64,7 @@ Use soler in the present tense followed by an infinitive to describe a habit. On
 
 - Where does Pablo usually have breakfast? / 巴勃罗通常在哪里吃早餐？
   <details><summary>Answer / 答案</summary>en la plaza de mi barrio / la plaza de mi barrio / en la plaza</details>
-- Fill the gap / 填空: Mi hermana ___ caminar por la mañana. (soler)
+- Fill the gap / 填空: Mi hermana ___ caminar por la mañana. (soler, en presente)
   <details><summary>Answer / 答案</summary>suele</details>
 - Find the missing word / 补上缺的词: Mi hermano tiene el ___ corto y oscuro. (pelo u ojos)
   <details><summary>Answer / 答案</summary>pelo</details>
@@ -77,7 +77,7 @@ Use soler in the present tense followed by an infinitive to describe a habit. On
 
 - How long has Laura been studying medicine? / 劳拉学医多久了？
   <details><summary>Answer / 答案</summary>desde hace tres meses / tres meses / desde hace 3 meses</details>
-- Fill the gap / 填空: Yo ___ cenar en casa los domingos. (soler)
+- Fill the gap / 填空: Yo ___ cenar en casa los domingos. (soler, en presente)
   <details><summary>Answer / 答案</summary>suelo</details>
 - Find the missing word / 补上缺的词: En mi ___ hay muchas tiendas y una plaza. (barrio u oficina)
   <details><summary>Answer / 答案</summary>barrio</details>

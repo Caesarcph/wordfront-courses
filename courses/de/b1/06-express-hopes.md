@@ -61,7 +61,7 @@ Use the Konjunktiv II to express a wish: use ich würde gern with an infinitive 
 > Ich würde gern am Meer wohnen, weil ich so gern schwimme. Meine Schwester wohnt schon in Kiel. Ich hoffe, dass ich dort bald eine Stelle als Köchin finde.
 
 - Why would the speaker like to live by the sea? / 说话的人为什么想住在海边？
-  <details><summary>Answer / 答案</summary>weil ich so gern schwimme / Weil ich so gern schwimme. / Weil sie so gern schwimmt.</details>
+  <details><summary>Answer / 答案</summary>weil ich so gern schwimme / Weil sie so gern schwimmt. / Sie schwimmt so gern.</details>
 - Fill the gap / 填空: Ich ___ gern am Meer wohnen. (werden, Konjunktiv II)
   <details><summary>Answer / 答案</summary>würde</details>
 - Find the missing word / 补上缺的词: Ein Haus am Meer ist mein großer ___. (Tra…)
@@ -74,7 +74,7 @@ Use the Konjunktiv II to express a wish: use ich würde gern with an infinitive 
 > Meine Oma hat mir als Kind oft Geschichten erzählt. Jetzt möchte ich ein Buch über ihre Kindheit schreiben. Ich hätte gern mehr Zeit dafür und hoffe, dass ich im Sommer anfangen kann.
 
 - When does the speaker hope to start writing the book? / 说话的人希望什么时候开始写书？
-  <details><summary>Answer / 答案</summary>im Sommer / Im Sommer. / Sommer</details>
+  <details><summary>Answer / 答案</summary>im Sommer / Sommer / der Sommer</details>
 - Fill the gap / 填空: Ich ___ gern mehr Zeit für mein Buch. (haben, Konjunktiv II)
   <details><summary>Answer / 答案</summary>hätte</details>
 - Find the missing word / 补上缺的词: Ich ___, dass ich im Sommer mit meinem Buch anfangen kann. (hoff…)

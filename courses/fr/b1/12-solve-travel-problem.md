@@ -24,7 +24,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **annuler** | /a.ny.le/ | to cancel something that was planned | 取消 | On a annulé mon train à cause de la neige.<br>My train was cancelled because of the snow.<br>因为下雪，我要坐的那趟火车取消了。 |
 | **le vol** (pl. vols) | /vɔl/ | a journey by plane | 航班 | Mon vol pour Lyon a deux heures de retard.<br>My flight to Lyon is two hours late.<br>我飞往里昂的航班晚点了两个小时。 |
 | **échanger** | /e.ʃɑ̃.ʒe/ | to give something back and get something else in its place | 换；调换 | Est-ce que je peux échanger mon billet contre un billet pour demain ?<br>Can I exchange my ticket for one for tomorrow?<br>我可以把这张票换成明天的票吗？ |
-| **le bagage** (pl. bagages) | /ba.ɡaʒ/ | a piece of luggage | 一件行李 | Où est le bureau des bagages perdus, s’il vous plaît ?<br>Where is the lost luggage office, please?<br>请问，失物行李处在哪里？ |
+| **le bagage** (pl. bagages) | /ba.ɡaʒ/ | a piece of luggage | 一件行李 | Où est le bureau des bagages perdus, s’il vous plaît ?<br>Where is the lost luggage office, please?<br>请问，行李报失处在哪里？ |
 | **la valise** (pl. valises) | /va.liz/ | a suitcase for carrying clothes and other things when travelling | 旅行箱；行李箱 | Ma valise est grande et bleue, avec une petite étiquette noire.<br>My suitcase is large and blue, with a small black tag.<br>我的行李箱很大，是蓝色的，上面有一个黑色的小标签。 |
 | **signaler** | /si.ɲa.le/ | to tell someone about a problem | 报告；告知 | Je voudrais signaler la perte de ma valise.<br>I’d like to report the loss of my suitcase.<br>我想报告行李箱丢失的情况。 |
 | **l’étiquette** (pl. étiquettes) | /e.ti.kɛt/ | a tag with information on it, attached to an item | 标签；行李牌 | J’ai noté mon numéro de téléphone sur l’étiquette de ma valise.<br>I wrote my phone number on my suitcase tag.<br>我在行李箱的标签上写了我的电话号码。 |
@@ -72,5 +72,5 @@ To say what you’ll do if something happens, use si with the present tense for 
   <details><summary>Answer / 答案</summary>laisserons</details>
 - Find the missing word / 补上缺的词: J’ai écrit mon nom sur l’___ de ma valise. (é…)
   <details><summary>Answer / 答案</summary>étiquette</details>
-- Say it, then write it / 先说再写: You work at the lost luggage office. Tell a traveller that if you find their suitcase, you’ll call them back. Speak on behalf of your team. / 你在失物行李处工作。告诉旅客，如果你们找到了他的行李箱，就会给他回电话。
+- Say it, then write it / 先说再写: You work at the lost luggage office. Tell a traveller that if you find their suitcase, you’ll call them back. Speak on behalf of your team. / 你在行李报失处工作。请代表团队告诉旅客，找到行李箱后，你们会给他回电话。
   <details><summary>Answer / 答案</summary>Si nous retrouvons votre valise, nous vous rappellerons. / Nous vous rappellerons si nous retrouvons votre valise.</details>

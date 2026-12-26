@@ -60,11 +60,11 @@ Am Abend 虽然有两个词，但整体只占第一位。后面直接接动词�
 > Morgens trinke ich immer Kaffee. Mittags trinke ich oft Wasser. Abends trinke ich manchmal Tee, aber nie Kaffee.
 
 - What does the speaker sometimes drink in the evening? / 说话的人晚上有时喝什么？
-  <details><summary>Answer / 答案</summary>Tee / Tee.</details>
+  <details><summary>Answer / 答案</summary>Tee / Sie trinkt manchmal Tee. / Er trinkt manchmal Tee.</details>
 - Fill the gap / 填空: Morgens ___ oft Kaffee. (ich / trinken)
   <details><summary>Answer / 答案</summary>trinke ich</details>
 - Find the missing word / 补上缺的词: Abends trinke ich ___ Kaffee. Kein einziges Mal! (ni…)
-  <details><summary>Answer / 答案</summary>nie</details>
+  <details><summary>Answer / 答案</summary>nie / niemals</details>
 - Say it, then write it / 先说再写: Say that you often drink tea in the morning. Start with the time of day. / 说你早上经常喝茶。把时间放在句首。
   <details><summary>Answer / 答案</summary>Morgens trinke ich oft Tee. / Am Morgen trinke ich oft Tee.</details>
 
@@ -73,7 +73,7 @@ Am Abend 虽然有两个词，但整体只占第一位。后面直接接动词�
 > Am Samstag gehen wir oft ins Schwimmbad. Am Sonntag besuchen wir manchmal meine Eltern. Am Wochenende bleiben wir selten zu Hause.
 
 - Where do they often go on Saturdays? / 他们星期六经常去哪里？
-  <details><summary>Answer / 答案</summary>ins Schwimmbad / Schwimmbad / das Schwimmbad</details>
+  <details><summary>Answer / 答案</summary>ins Schwimmbad / Schwimmbad / in das Schwimmbad</details>
 - Fill the gap / 填空: Am Sonntag ___ manchmal ins Kino. (wir / gehen)
   <details><summary>Answer / 答案</summary>gehen wir</details>
 - Find the missing word / 补上缺的词: Wir bleiben nicht oft zu Hause. Wir bleiben nur ___ zu Hause. (sel…)

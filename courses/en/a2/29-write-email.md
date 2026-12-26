@@ -38,13 +38,13 @@ Sam
 | **share** | /ʃɛr/ | to tell someone about something you know | 分享；告诉 | Can I share some news with you?<br>Can I share some news with you?<br>我能跟你分享一个消息吗？ |
 | **reply** | /rɪˈplaɪ/ | to answer a message or an email | 回复；回信 | Please reply to my email soon.<br>Please reply to my email soon.<br>请尽快回复我的邮件。 |
 | **best wishes** | /bɛst ˈwɪʃɪz/ | a friendly way to end an email or a letter | 祝好（邮件结尾用语） | Please write back soon. Best wishes, Anna<br>Please write back soon. Best wishes, Anna<br>请尽快回信。 祝好！ 安娜 |
-| **see you soon** | /si ju sun/ | a friendly goodbye when you think you will meet again soon | 回头见；很快见 | Thanks for the invitation! See you soon, Ben<br>Thanks for the invitation! See you soon, Ben<br>谢谢你的邀请！ 回头见！ 本 |
+| **see you soon** | /si ju sun/ | a friendly goodbye when you think you will meet again soon | 回头见；回见 | Thanks for the invitation! See you soon, Ben<br>Thanks for the invitation! See you soon, Ben<br>谢谢你的邀请！ 回头见！ 本 |
 
 ## Grammar / 语法
 
 Start with Dear and your friend’s name, followed by a comma. Use I’m writing to and the base form of a verb to say why you are writing. End with Best wishes, or See you soon, and put your name on the next line.
 
-邮件开头用 Dear 加上朋友的名字，名字后加逗号。用 I’m writing to 加动词原形说明写邮件的目的。结尾用 Best wishes, 或 See you soon,，然后另起一行写上你的名字。
+邮件开头用 Dear 加上朋友的名字，名字后加逗号。用 I’m writing to 加动词原形说明写邮件的目的。结尾用“Best wishes,”或“See you soon,”，然后另起一行写上你的名字。
 
 **Pattern / 句型:** `Dear` + `your friend’s name / 收件人的名字` + `,` + `I’m writing` + `to` + `base form of the verb / 动词原形` + `…` + `Best wishes, / See you soon,` + `your name / 你的名字`
 
@@ -107,7 +107,7 @@ See you soon,
 Emma
 
 - By what day does Emma want Tom to reply? / 埃玛希望汤姆最晚在星期几回复？
-  <details><summary>Answer / 答案</summary>Thursday / by Thursday</details>
+  <details><summary>Answer / 答案</summary>Thursday / by Thursday / Thursday at the latest</details>
 - Fill the gap / 填空: I sent you an email ___ invite you to dinner.
   <details><summary>Answer / 答案</summary>to</details>
 - Find the missing word / 补上缺的词: Please ___ to my email by Friday. (share or reply)

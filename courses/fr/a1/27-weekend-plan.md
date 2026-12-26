@@ -53,7 +53,7 @@ se reposer 前要加 me：je vais me reposer，不能说 je vais reposer。
 > Samedi, je vais rester à la maison. Dimanche, je vais aller au parc.
 
 - Where does the person go on Sunday? / 这个人星期日去哪里？
-  <details><summary>Answer / 答案</summary>au parc / parc</details>
+  <details><summary>Answer / 答案</summary>au parc / parc / elle va au parc</details>
 - Fill the gap / 填空: Ce week-end, je vais ___ reposer.
   <details><summary>Answer / 答案</summary>me</details>
 - Find the missing word / 补上缺的词: Je vais au ___ dimanche. (pa…)
@@ -66,7 +66,7 @@ se reposer 前要加 me：je vais me reposer，不能说 je vais reposer。
 > Mon frère va au marché samedi. Moi, je vais faire une promenade dimanche.
 
 - Where does the brother go on Saturday? / 哥哥星期六去哪里？
-  <details><summary>Answer / 答案</summary>au marché / marché</details>
+  <details><summary>Answer / 答案</summary>au marché / marché / il va au marché</details>
 - Fill the gap / 填空: Elle va ___ reposer dimanche.
   <details><summary>Answer / 答案</summary>se</details>
 - Find the missing word / 补上缺的词: Je fais une ___ au parc. (pro…)

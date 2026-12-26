@@ -56,8 +56,8 @@ noch nie 本身就表示否定，不要再加 nicht。说 Ich bin noch nie geflo
 
 > Ich habe schon mal mit meiner Schwester am See gezeltet. Im Wald habe ich noch nie gezeltet.
 
-- Where has the speaker camped with their sister? / 说话的人和姐妹在哪里露过营？
-  <details><summary>Answer / 答案</summary>am See / Am See / See</details>
+- Where has the speaker camped with their sister? / 说话的人和姐姐在哪儿露过营？
+  <details><summary>Answer / 答案</summary>am See / See / der See</details>
 - Fill the gap / 填空: Ich ___ schon einmal am Strand gezeltet. (Perfekt von zelten)
   <details><summary>Answer / 答案</summary>habe</details>
 - Find the missing word / 补上缺的词: Wir wollen am See zelten. Dafür brauchen wir ein ___. (Ze…)
@@ -70,7 +70,7 @@ noch nie 本身就表示否定，不要再加 nicht。说 Ich bin noch nie geflo
 > Meine Mutter ist schon einmal nach Wien geflogen. Ich bin noch nie geflogen. Ich bin mit dem Zug nach Wien gefahren.
 
 - How did the speaker travel to Vienna? / 说话的人是乘什么交通工具去维也纳的？
-  <details><summary>Answer / 答案</summary>mit dem Zug / Mit dem Zug / Zug</details>
+  <details><summary>Answer / 答案</summary>mit dem Zug / Zug / der Zug</details>
 - Fill the gap / 填空: Meine Eltern ___ noch nie nach Wien geflogen. (Perfekt von fliegen)
   <details><summary>Answer / 答案</summary>sind</details>
 - Find the missing word / 补上缺的词: Wir fliegen nach Wien. Im ___ habe ich gern einen Platz am Fenster. (Flugz…)

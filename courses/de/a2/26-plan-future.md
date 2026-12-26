@@ -62,7 +62,7 @@ To talk about future plans, you often use the present tense with a time expressi
 > Nächstes Jahr ziehe ich nach Hamburg um. Dort werde ich eine Ausbildung zum Koch machen. Mein Bruder bleibt in Bonn.
 
 - Which city is the speaker moving to next year? / 说话的人明年搬到哪座城市？
-  <details><summary>Answer / 答案</summary>Hamburg / nach Hamburg</details>
+  <details><summary>Answer / 答案</summary>Hamburg / nach Hamburg / Ich ziehe nach Hamburg um</details>
 - Fill the gap / 填空: Nächstes Jahr ___ ich in Hamburg arbeiten. (werden)
   <details><summary>Answer / 答案</summary>werde</details>
 - Find the missing word / 补上缺的词: Was sind deine ___ für das Wochenende? (Plä…)
@@ -75,7 +75,7 @@ To talk about future plans, you often use the present tense with a time expressi
 > Wir planen eine Reise nach Italien. In zwei Jahren fahren wir mit dem Zug nach Rom. Dort werden wir eine Woche bleiben.
 
 - When are they planning to go to Rome? / 他们打算什么时候去罗马？
-  <details><summary>Answer / 答案</summary>In zwei Jahren / in zwei Jahren / in 2 Jahren</details>
+  <details><summary>Answer / 答案</summary>In zwei Jahren / in 2 Jahren / Sie fahren in zwei Jahren nach Rom</details>
 - Fill the gap / 填空: In zwei Jahren ___ du mit dem Zug nach Rom. (fahren, Präsens)
   <details><summary>Answer / 答案</summary>fährst</details>
 - Find the missing word / 补上缺的词: Wir ___ eine Reise ans Meer. (pla…)

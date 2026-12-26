@@ -1,4 +1,4 @@
-# Report something lost / 说丢了东西
+# Report something lost / 说明自己丢了什么
 
 Spanish A2, lesson 17 of 30. Unit: Getting around / 出行与办事.
 

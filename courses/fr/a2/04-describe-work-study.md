@@ -67,7 +67,7 @@ Use the present tense with depuis for something that started in the past and is 
 > J’étudie le droit à l’université depuis deux ans. Depuis lundi, je fais un stage dans une petite entreprise.
 
 - What does the speaker study at university? / 说话者在大学学什么？
-  <details><summary>Answer / 答案</summary>le droit / droit</details>
+  <details><summary>Answer / 答案</summary>le droit / droit / elle étudie le droit</details>
 - Fill the gap / 填空: Ma sœur ___ le droit depuis deux ans. (étudier, au présent)
   <details><summary>Answer / 答案</summary>étudie</details>
 - Find the missing word / 补上缺的词: Je fais un ___ de trois mois dans une entreprise pour apprendre un métier. (stage ou bureau ?)

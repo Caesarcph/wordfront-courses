@@ -76,10 +76,10 @@ Use wenn to introduce a condition. The conjugated verb goes at the end of the we
 > Nach dem Flug ist mir schwindlig. Mein Bruder meldet am Schalter, dass mein Koffer fehlt. Ich rufe meinen Arzt an. Er sagt: „Sie sollten sich heute ausruhen. Sie dürfen nicht Auto fahren.“
 
 - Who reports the missing suitcase at the counter? Answer in German. / 谁在服务柜台报告了行李箱不见的事？请用德语回答。
-  <details><summary>Answer / 答案</summary>Mein Bruder / mein Bruder / der Bruder</details>
+  <details><summary>Answer / 答案</summary>Mein Bruder / der Bruder / Bruder</details>
 - Fill the gap / 填空: Wenn Ihr Koffer ___, melden Sie das bitte am Schalter. (fehlen)
   <details><summary>Answer / 答案</summary>fehlt</details>
 - Find the missing word / 补上缺的词: Nach dem Flug ist mir ___. (schwin…)
-  <details><summary>Answer / 答案</summary>schwindlig</details>
+  <details><summary>Answer / 答案</summary>schwindlig / schwindelig</details>
 - Say it, then write it / 先说再写: Give someone who feels dizzy advice in two sentences. Use the formal form of address, recommend resting today and say that they must not drive. / 用两句话给一位头晕的人提建议。请用敬称，建议对方今天休息，并说明对方不能开车。
   <details><summary>Answer / 答案</summary>Sie sollten sich heute ausruhen. Sie dürfen nicht Auto fahren. / Wenn Ihnen schwindlig ist, sollten Sie sich heute ausruhen. Sie dürfen nicht Auto fahren.</details>

@@ -37,9 +37,9 @@ Use on pourrait followed by an infinitive to make a gentle suggestion: “We cou
 
 **Pattern / 句型:** `Et si on` + `verb in the imperfect / 动词的未完成过去时形式` + `?`
 
-**Watch out / 注意:** Notice the different verb forms: say On pourrait changer la date. but Et si on changeait la date ? Don’t use the conditional after si in this suggestion pattern.
+**Watch out / 注意:** Compare “On pourrait changer la date” with “Et si on changeait la date ?” Notice the different verb forms. Don’t use the conditional after si in this suggestion pattern.
 
-注意两种句式中的动词形式不同：说 On pourrait changer la date.，但要说 Et si on changeait la date ?。在后一种句式中，si 后不用条件式。
+比较“On pourrait changer la date.”和“Et si on changeait la date ?”这两种说法，注意动词形式的区别。后一种句式中，si 后不用条件式。
 
 - **On pourrait avancer la réunion de jeudi à mercredi.**
   We could move the meeting forward from Thursday to Wednesday. / 我们可以把会议从星期四提前到星期三。
@@ -55,11 +55,11 @@ Use on pourrait followed by an infinitive to make a gentle suggestion: “We cou
 — Bonne idée ! Ça me convient.
 
 - When do the two people finally agree to meet? / 两人最后同意什么时候见面？
-  <details><summary>Answer / 答案</summary>vendredi après-midi / Vendredi après-midi</details>
+  <details><summary>Answer / 答案</summary>vendredi après-midi / vendredi dans l’après-midi / elles se retrouvent vendredi après-midi</details>
 - Fill the gap / 填空: On ___ reporter la réunion à vendredi. (pouvoir au conditionnel présent)
   <details><summary>Answer / 答案</summary>pourrait</details>
 - Find the missing word / 补上缺的词: La réunion est prévue pour lundi, mais on veut la faire plus tard. On pourrait la ___ à mercredi. (r…)
-  <details><summary>Answer / 答案</summary>reporter</details>
+  <details><summary>Answer / 答案</summary>reporter / repousser / remettre</details>
 - Say it, then write it / 先说再写: Use “We could …” to suggest moving the meeting forward to Tuesday. / 用“我们可以……”的说法，建议把会议提前到星期二。
   <details><summary>Answer / 答案</summary>On pourrait avancer la réunion à mardi.</details>
 
@@ -75,5 +75,5 @@ Use on pourrait followed by an infinitive to make a gentle suggestion: “We cou
   <details><summary>Answer / 答案</summary>allait</details>
 - Find the missing word / 补上缺的词: — On pourrait dîner chez moi. — Bonne ___ ! Je vais préparer une salade. (i…)
   <details><summary>Answer / 答案</summary>idée</details>
-- Say it, then write it / 先说再写: A friend suggests going to the park on Saturday. Say that you’re working on Saturday, then ask how about going on Sunday instead. / 朋友建议星期六去公园。告诉朋友你星期六要上班，然后用问句建议改到星期天去。
+- Say it, then write it / 先说再写: A friend suggests going to the park on Saturday. Say that you’re working on Saturday, then suggest Sunday instead with a question beginning “Et si on”. / 朋友建议星期六去公园。告诉朋友你星期六要上班，然后用问句建议改到星期天去。
   <details><summary>Answer / 答案</summary>Je travaille samedi. Et si on allait au parc dimanche ? / Samedi, je travaille. Et si on allait plutôt au parc dimanche ?</details>

@@ -46,9 +46,9 @@ I look forward to hearing from you.
 
 ## Grammar / 语法
 
-In a formal letter or email, you can start with Dear Sir or Madam, if you do not know the reader’s name. Use I am writing to plus the base form of a verb to state your purpose, then make your request or give your reason. If you would like a reply, you can end with I look forward to hearing from you. and then add Sincerely, and your name.
+In a formal letter or email, you can start with “Dear Sir or Madam,” if you do not know the reader’s name. Use “I am writing to” plus the base form of a verb to state your purpose, then make your request or give your reason. If you would like a reply, you can end with “I look forward to hearing from you.” Add “Sincerely,” and put your name on the next line.
 
-写正式信件或邮件时，如果不知道收件人的姓名，可以用 Dear Sir or Madam, 开头。用 I am writing to 加动词原形说明写信目的，然后提出请求或说明原因。如果希望对方回复，可以在署名前写 I look forward to hearing from you.，再用 Sincerely, 加上自己的姓名。
+写正式信件或邮件时，如果不知道收件人的姓名，可以用“Dear Sir or Madam,”开头。用“I am writing to”加动词原形说明写信目的，然后提出请求或说明原因。如果希望对方回复，可以写“I look forward to hearing from you.”，最后写上“Sincerely,”，再另起一行署名。
 
 **Pattern / 句型:** `Dear Sir or Madam, I am writing to` + `base form of the verb / 动词原形`
 
@@ -106,8 +106,8 @@ I look forward to hearing from you.
 Sincerely,
 Maria Lopez
 
-- The writer asks if the course fee includes something. What is it? / 写信人问课程费用是否包括什么？
-  <details><summary>Answer / 答案</summary>the books / books</details>
+- The writer asks if the course fee includes something. What is it? / 写信人想知道学费里是否包含某样东西。她指的是什么？
+  <details><summary>Answer / 答案</summary>the books / books / the cost of the books</details>
 - Fill the gap / 填空: I look forward to ___ from you. (hear)
   <details><summary>Answer / 答案</summary>hearing</details>
 - Find the missing word / 补上缺的词: Could you tell me the course ___? (e, f, e)
@@ -141,7 +141,7 @@ Sincerely,
 David Chen
 
 - What day does the writer suggest for the interview instead? / 写信人建议改在哪一天面试？
-  <details><summary>Answer / 答案</summary>Thursday / on Thursday</details>
+  <details><summary>Answer / 答案</summary>Thursday / on Thursday / Thursday instead</details>
 - Fill the gap / 填空: I am writing to ___ for a new interview date. (ask / asking)
   <details><summary>Answer / 答案</summary>ask</details>
 - Find the missing word / 补上缺的词: I am writing to ___ a new interview date. (e, q, t, r, s, u, e)

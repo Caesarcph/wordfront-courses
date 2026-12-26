@@ -32,9 +32,9 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 ## Grammar / 语法
 
-Give an opinion with creo que and a sentence. The adjective agrees with the noun: -o becomes -a in the feminine, while adjectives ending in -e or a consonant stay the same.
+Give an opinion with creo que and a sentence. The adjective agrees with the noun: -o becomes -a in the feminine, while adjectives ending in -e, and most of those ending in a consonant, stay the same.
 
-表达看法用 creo que 加句子。形容词要和名词的性一致：以 -o 结尾的，阴性改为 -a；以 -e 或辅音结尾的不变。
+表达看法用 creo que 加句子。形容词要和名词的性一致：以 -o 结尾的，阴性改为 -a；以 -e 结尾的不变，以辅音结尾的大多也不变。
 
 **Pattern / 句型:** `Creo que` + `thing / 事物` + `es` + `adjective / 形容词`
 
@@ -74,7 +74,7 @@ Give an opinion with creo que and a sentence. The adjective agrees with the noun
 > El libro es interesante y creo que no es difícil. La película es aburrida.
 
 - What does the speaker think of the film? Give the Spanish adjective used. / 说话的人觉得电影怎么样？写出原文中的西语形容词。
-  <details><summary>Answer / 答案</summary>aburrida / es aburrida</details>
+  <details><summary>Answer / 答案</summary>aburrida / es aburrida / la película es aburrida</details>
 - Fill the gap / 填空: Creo ___ el parque es bonito. (que o qué)
   <details><summary>Answer / 答案</summary>que</details>
 - Find the missing word / 补上缺的词: La playa es ___ bonita. (muy o ayer)

@@ -47,7 +47,7 @@ Use erstens to introduce your first reason and außerdem to add another one. Use
 | Deshalb | nehme | ich den Bus. |
 | Also | können | wir das Auto zu Hause lassen. |
 
-**Watch out / 注意:** Don’t put the subject between the connector and the conjugated verb. Say Deshalb nehmen wir den Zug, not Deshalb wir nehmen den Zug. Here German also means “so”, not “also”.
+**Watch out / 注意:** Don’t put the subject between the connector and the conjugated verb. Say “Deshalb nehmen wir den Zug”, not “Deshalb wir nehmen den Zug”. Here the German word “also” means “so”, not the English “also”.
 
 不要把主语放在连接词和变位动词之间。要说 Deshalb nehmen wir den Zug，而不是 Deshalb wir nehmen den Zug。这里的 also 表示结论，不表示“也”。
 
@@ -68,7 +68,7 @@ Mit freundlichen Grüßen
 Anna Berger
 
 - According to the report, where are there not enough rubbish bins? Answer in German. / 据报道，哪里缺少垃圾桶？请用德语回答。
-  <details><summary>Answer / 答案</summary>am See / Am See</details>
+  <details><summary>Answer / 答案</summary>am See / See / der See</details>
 - Fill the gap / 填空: Am See fehlen Mülleimer. Deshalb ___ ich der Stadt einen Brief. (schreiben)
   <details><summary>Answer / 答案</summary>schreibe</details>
 - Find the missing word / 补上缺的词: Am See gibt es zu wenige ___. Wo soll man den Müll hinbringen? (Müllei…)
@@ -91,7 +91,7 @@ Alex Weber</details>
 > Laut einem Bericht in der Zeitung will ein Geschäft am Markt bald Brot ohne Verpackung anbieten. Das Geschäft hat den Plan bestätigt. Mia findet die Idee gut: „Erstens vermeiden wir so Müll, außerdem sparen wir Geld für die Verpackung.“
 
 - What food does the shop by the market plan to sell without packaging? Answer in German. / 市场旁的商店打算出售什么不带包装的食品？请用德语回答。
-  <details><summary>Answer / 答案</summary>Brot / Brot ohne Verpackung</details>
+  <details><summary>Answer / 答案</summary>Brot / Brot ohne Verpackung / das Brot</details>
 - Fill the gap / 填空: Laut ___ Bericht will das Geschäft bald Brot ohne Verpackung anbieten. (der)
   <details><summary>Answer / 答案</summary>dem</details>
 - Find the missing word / 补上缺的词: Die Zeitung hat über den Plan berichtet. Das Geschäft hat ihn jetzt offiziell ___. (bestä…)

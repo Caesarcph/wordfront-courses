@@ -56,7 +56,7 @@ I would like 后接动词时要加 to，如 I would like to reserve a room。Cou
 > I would like a room for two nights, please. Could you confirm the price? — Yes, it’s eighty euros for two nights. The price includes breakfast.
 
 - What does the room price include? / 房价包含什么？
-  <details><summary>Answer / 答案</summary>breakfast</details>
+  <details><summary>Answer / 答案</summary>breakfast / the price includes breakfast / it includes breakfast</details>
 - Fill the gap / 填空: I would like a room ___ two nights.
   <details><summary>Answer / 答案</summary>for</details>
 - Find the missing word / 补上缺的词: I would like a room with two ___. (bed)
@@ -69,7 +69,7 @@ I would like 后接动词时要加 to，如 I would like to reserve a room。Cou
 > I have a reservation for Saturday. Could you confirm the number of rooms? — Yes, you have two rooms for one night. Each room has two beds.
 
 - What day is the reservation for? / 这位客人预订了星期几的房间？
-  <details><summary>Answer / 答案</summary>Saturday / for Saturday</details>
+  <details><summary>Answer / 答案</summary>Saturday / for Saturday / it’s for Saturday</details>
 - Fill the gap / 填空: Could you ___ my reservation, please? (confirm / to confirm)
   <details><summary>Answer / 答案</summary>confirm</details>
 - Find the missing word / 补上缺的词: I would like to make a ___ for Saturday. (reserve)

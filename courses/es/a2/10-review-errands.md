@@ -74,7 +74,7 @@ más 和 menos 与 que 搭配，tan 与 como 搭配。mejor 本身就表示“�
 > Hoy hace frío y llueve. Tengo una cita con la médica. Desde hace tres días me duele la garganta y desde ayer tengo fiebre.
 
 - What has been hurting the speaker for three days? / 说话的人哪个部位已经疼了三天？
-  <details><summary>Answer / 答案</summary>la garganta / garganta</details>
+  <details><summary>Answer / 答案</summary>la garganta / garganta / le duele la garganta</details>
 - Fill the gap / 填空: Esta camisa blanca es tan cara ___ la roja.
   <details><summary>Answer / 答案</summary>como</details>
 - Find the missing word / 补上缺的词: Desde ayer me duele el ___. (pie o pies)

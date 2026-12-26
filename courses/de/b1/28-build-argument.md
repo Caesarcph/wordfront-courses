@@ -25,7 +25,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | **außerdem** | /ˈaʊ̯sɐˌdeːm/ | in addition; besides | 此外；而且 | Außerdem liegt die Wohnung in der Nähe vom Bahnhof.<br>In addition, the flat is near the station.<br>此外，这套公寓离火车站很近。 |
 | **deshalb** | /ˈdɛsˌhalp/ | for that reason; that’s why | 因此；所以 | Deshalb möchte ich die Wohnung mieten.<br>That’s why I’d like to rent the flat.<br>所以我想租这套公寓。 |
 | **also** | /ˈalzoː/ | so; therefore | 所以；由此可见 | Der letzte Bus ist schon weg, also gehen wir zu Fuß.<br>The last bus has already gone, so we’re walking.<br>末班车已经开走了，所以我们走路去。 |
-| **das Argument** (pl. Argumente) | /aʁɡuˈmɛnt/ | argument; reason for or against something | 论据；支持或反对某事的理由 | Der kurze Arbeitsweg ist ein gutes Argument für diese Wohnung.<br>The short commute is a good argument for choosing this flat.<br>上班路程短是支持选择这套公寓的一个好理由。 |
+| **das Argument** (pl. Argumente) | /aʁɡuˈmɛnt/ | argument; reason for or against something | 论据；支持或反对某事的理由 | Der kurze Arbeitsweg ist ein gutes Argument für diese Wohnung.<br>The short commute is a good argument for choosing this flat.<br>这套公寓离上班的地方近，这是选择它的一大理由。 |
 | **überzeugen** | /yːbɐˈtsɔʏ̯ɡn̩/ | to convince; to persuade | 说服；使信服 | Deine Argumente haben mich überzeugt.<br>Your arguments convinced me.<br>你的论据说服了我。 |
 
 ## Grammar / 语法
@@ -43,7 +43,7 @@ Use erstens to introduce your first reason and außerdem to add another one. Use
 | Deshalb | nehme | ich den Bus. |
 | Also | können | wir das Auto zu Hause lassen. |
 
-**Watch out / 注意:** Don’t put the subject between the connector and the conjugated verb. Say Deshalb nehmen wir den Zug, not Deshalb wir nehmen den Zug. Here German also means “so”, not “also”.
+**Watch out / 注意:** Don’t put the subject between the connector and the conjugated verb. Say “Deshalb nehmen wir den Zug”, not “Deshalb wir nehmen den Zug”. Here the German word “also” means “so”, not the English “also”.
 
 不要把主语放在连接词和变位动词之间。要说 Deshalb nehmen wir den Zug，而不是 Deshalb wir nehmen den Zug。这里的 also 表示结论，不表示“也”。
 

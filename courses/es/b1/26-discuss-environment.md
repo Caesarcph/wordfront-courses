@@ -78,7 +78,7 @@ hay 后面要加 que，再接动词不定式；es importante 后面则直接接�
 —Podríamos poner una caja para el papel cerca de la puerta.
 
 - Where do they suggest putting the box for paper? Answer in Spanish. / 他们提议把收集纸张的箱子放在哪里？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>cerca de la puerta / en la oficina, cerca de la puerta</details>
+  <details><summary>Answer / 答案</summary>cerca de la puerta / en la oficina, cerca de la puerta / cerca de la puerta de la oficina</details>
 - Fill the gap / 填空: Es importante separar el papel del plástico para ___ los dos materiales. (reciclar o reciclamos)
   <details><summary>Answer / 答案</summary>reciclar</details>
 - Find the missing word / 补上缺的词: En lugar de juntar el papel y el plástico, podemos ___ el papel del plástico. (separar o proteger)

@@ -74,7 +74,7 @@ Use the imperfect to describe how things were or what you used to do: era (I was
 
 > Cuando era pequeña, tenía una bicicleta blanca. Mi hermana tenía una bicicleta roja. Los lunes íbamos juntas a la escuela en bicicleta.
 
-- What color was the speaker’s sister’s bicycle? Answer in Spanish. / 说话的人的姐妹以前有一辆什么颜色的自行车？用西班牙语回答。
+- What color was the speaker’s sister’s bicycle? Answer in Spanish. / 讲述者的姐姐以前有一辆什么颜色的自行车？请用西班牙语回答。
   <details><summary>Answer / 答案</summary>roja / una bicicleta roja / bicicleta roja</details>
 - Fill the gap / 填空: Cuando era pequeña, yo ___ una bicicleta blanca. (tenía o tenías)
   <details><summary>Answer / 答案</summary>tenía</details>

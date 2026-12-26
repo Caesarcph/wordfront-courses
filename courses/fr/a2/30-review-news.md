@@ -76,10 +76,10 @@ Use the simple future to talk about plans and dans + a length of time to say how
 > Cher Paul, désolée de te déranger ! Je t’écris parce que je prépare un examen. Est-ce que tu seras disponible mardi pour étudier avec moi ? J’attends ta réponse. Bises, Julie
 
 - What is Julie preparing for? / 朱莉正在准备什么？
-  <details><summary>Answer / 答案</summary>un examen / examen</details>
+  <details><summary>Answer / 答案</summary>un examen / examen / son examen</details>
 - Fill the gap / 填空: Demain, nous ___ une fête pour Julie. (organiser, futur simple)
   <details><summary>Answer / 答案</summary>organiserons</details>
-- Find the missing word / 补上缺的词: Je t’ai envoyé un e-mail et j’attends ta ___. (r…)
+- Find the missing word / 补上缺的词: Je t’ai envoyé un e-mail et j’attends ta ___. (rép…)
   <details><summary>Answer / 答案</summary>réponse</details>
 - Say it, then write it / 先说再写: You’re Julie. Write a short email to Paul. Apologise for bothering him and explain that you can’t come on Tuesday because you have to work. / 你是朱莉。给保罗写一封简短的电子邮件，为打扰他道歉，并告诉他你星期二不能来，因为你要工作。
   <details><summary>Answer / 答案</summary>Cher Paul, désolée de te déranger ! Je ne peux pas venir mardi parce que je dois travailler. Bises, Julie / Salut Paul, je suis désolée de te déranger. Mardi, je ne peux pas venir car je dois travailler. À bientôt ! Julie</details>

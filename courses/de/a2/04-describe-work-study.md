@@ -69,14 +69,14 @@ Use seit with the dative and a verb in the present tense for something that bega
 - Find the missing word / 补上缺的词: Meine Schwester macht eine ___ zur Köchin. (Ausb…)
   <details><summary>Answer / 答案</summary>Ausbildung</details>
 - Say it, then write it / 先说再写: Say that you have been working in a café for two years. / 说你在一家咖啡馆工作已经两年了。
-  <details><summary>Answer / 答案</summary>Ich arbeite seit zwei Jahren in einem Café. / Seit zwei Jahren arbeite ich in einem Café. / Ich arbeite in einem Café seit zwei Jahren.</details>
+  <details><summary>Answer / 答案</summary>Ich arbeite seit zwei Jahren in einem Café. / Seit zwei Jahren arbeite ich in einem Café.</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
 
 > Mein Bruder studiert seit einem Jahr in Leipzig. Am Samstag arbeitet er in einem Geschäft in der Nähe der Universität.
 
-- In which city does the speaker’s brother study? / 说话人的兄弟在哪座城市上大学？
-  <details><summary>Answer / 答案</summary>Leipzig / in Leipzig</details>
+- In which city does the speaker’s brother study? / 说话人的哥哥在哪座城市上大学？
+  <details><summary>Answer / 答案</summary>Leipzig / in Leipzig / Er studiert in Leipzig.</details>
 - Fill the gap / 填空: Mein Bruder studiert seit ___ Monat in Köln. (ein)
   <details><summary>Answer / 答案</summary>einem</details>
 - Find the missing word / 补上缺的词: Ich ___ an der Universität Bonn. (stud…)

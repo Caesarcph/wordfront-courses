@@ -61,7 +61,7 @@ Tom: Am Freitag habe ich leider keine Zeit. Wie wäre es mit einem Termin am Mon
 Lea: Das klingt gut!
 
 - Which day does Tom suggest for the meeting? / 汤姆建议把时间定在哪一天？
-  <details><summary>Answer / 答案</summary>Montag / am Montag</details>
+  <details><summary>Answer / 答案</summary>Montag / am Montag / den Montag</details>
 - Fill the gap / 填空: Wie wäre es mit ___ Termin am Freitag? (ein)
   <details><summary>Answer / 答案</summary>einem</details>
 - Find the missing word / 补上缺的词: Ich habe einen ___ für unser Team. (Vorsch…)
@@ -77,7 +77,7 @@ Ben: Gute Idee! Und du, Lisa?
 Lisa: Ich bin einverstanden.
 
 - Where does Mia suggest going instead? / 米娅建议大家改去哪里？
-  <details><summary>Answer / 答案</summary>ins Kino / Kino</details>
+  <details><summary>Answer / 答案</summary>ins Kino / Kino / das Kino</details>
 - Fill the gap / 填空: Ben und Lisa, ___ uns zusammen ins Kino gehen! (lassen, ihr)
   <details><summary>Answer / 答案</summary>lasst</details>
 - Find the missing word / 补上缺的词: Das Museum ist geschlossen. Wir könnten ___ ins Kino gehen. (stattd…)

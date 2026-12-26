@@ -52,7 +52,7 @@ finden 的词干以 d 结尾，du 和 er/sie 的形式要多加一个 e：du fin
 - **Wie findest du das Buch?**
   What do you think of the book? / 你觉得这本书怎么样？
 - **Meine Schwester findet den Film langweilig.**
-  My sister finds the film boring. / 我的姐妹觉得这部电影很无聊。
+  My sister finds the film boring. / 我姐姐觉得这部电影很无聊。
 
 ## Practice / 练习
 
@@ -64,7 +64,7 @@ finden 的词干以 d 结尾，du 和 er/sie 的形式要多加一个 e：du fin
   <details><summary>Answer / 答案</summary>interessant / sehr interessant / Sie findet den Film sehr interessant</details>
 - Fill the gap / 填空: Wie ___ du das Buch? (finden)
   <details><summary>Answer / 答案</summary>findest</details>
-- Find the missing word / 补上缺的词: Der Film ist nicht interessant. Er ist ___. (lang…)
+- Find the missing word / 补上缺的词: Der Film ist nicht interessant. Er ist ___. (langw…)
   <details><summary>Answer / 答案</summary>langweilig</details>
 - Say it, then write it / 先说再写: Say that you find the book interesting. / 说你觉得这本书很有意思。
   <details><summary>Answer / 答案</summary>Ich finde das Buch interessant. / Ich finde das Buch sehr interessant. / Das Buch finde ich interessant.</details>
@@ -73,7 +73,7 @@ finden 的词干以 d 结尾，du 和 er/sie 的形式要多加一个 e：du fin
 
 > Mein Bruder findet die Stadt langweilig. Ich finde die Stadt schön, aber sehr teuer.
 
-- What does the brother think of the city? / 兄弟觉得这座城市怎么样？
+- What does the brother think of the city? / 说话人的哥哥觉得这座城市怎么样？
   <details><summary>Answer / 答案</summary>langweilig / Er findet die Stadt langweilig / Er findet sie langweilig</details>
 - Fill the gap / 填空: Ich finde ___ Film sehr schön. (der)
   <details><summary>Answer / 答案</summary>den</details>

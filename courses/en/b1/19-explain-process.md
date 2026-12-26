@@ -1,4 +1,4 @@
-# Explain how something works / 解释怎么做或怎么运作
+# Explain how something works / 说明操作步骤或工作原理
 
 English B1, lesson 19 of 30. Unit: Sorting things out / 解决问题.
 
@@ -75,7 +75,7 @@ Use the passive when you want to explain what happens to something rather than w
 > Yesterday, we had a picnic in the park. First, the sandwiches were made at my sister’s house. Then they were cut in half and packed in two bags. Finally, the bags were taken to the park by bike.
 
 - Where were the sandwiches made? / 三明治是在哪里做的？
-  <details><summary>Answer / 答案</summary>at my sister’s house / my sister’s house</details>
+  <details><summary>Answer / 答案</summary>at my sister’s house / my sister’s house / at the speaker’s sister’s house</details>
 - Fill the gap / 填空: The sandwiches ___ in two bags before the picnic yesterday. (pack, past passive)
   <details><summary>Answer / 答案</summary>were packed</details>
 - Find the missing word / 补上缺的词: We need to ___ the sandwiches in bags for the picnic. (k, p, c, a)

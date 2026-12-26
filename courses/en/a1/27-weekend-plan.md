@@ -22,7 +22,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | Word | IPA | English | 中文 | Example |
 |---|---|---|---|---|
 | **a weekend** (pl. weekends) | /ˈwikɛnd/ | Saturday and Sunday | 周末 | I don’t work on the weekend.<br>I don’t work on the weekend.<br>我周末不工作。 |
-| **be going to** | /bi ˈɡoʊɪŋ tu/ | used to talk about a plan for the future | 打算；将要 | I am going to call my brother.<br>I am going to call my brother.<br>我打算给我的兄弟打电话。 |
+| **be going to** | /bi ˈɡoʊɪŋ tu/ | used to talk about a plan for the future | 打算；将要 | I am going to call my brother.<br>I am going to call my brother.<br>我打算给我哥哥打电话。 |
 | **Sunday** | /ˈsʌndeɪ/ | the day after Saturday | 星期日 | The café opens at noon on Sunday.<br>The café opens at noon on Sunday.<br>咖啡馆星期日中午开门。 |
 | **a park** (pl. parks) | /pɑrk/ | a public place with grass and trees | 公园 | The park is near my house.<br>The park is near my house.<br>公园在我家附近。 |
 | **a friend** (pl. friends) | /frɛnd/ | a person you know well and like | 朋友 | Kim is my friend.<br>Kim is my friend.<br>金是我的朋友。 |

@@ -60,7 +60,7 @@ Use laut with the dative to name your source, as in laut dem Bericht (according 
 > Laut der Zeitung wird die Brücke am Montag gesperrt. Die Stadt lässt die Brücke reparieren. Angeblich dauert die Reparatur zwei Wochen. Die Stadt hat aber noch nicht bestätigt, wie lange die Brücke gesperrt bleibt.
 
 - How long are the repairs supposed to take? / 据说维修需要多长时间？
-  <details><summary>Answer / 答案</summary>zwei Wochen / Zwei Wochen / 2 Wochen</details>
+  <details><summary>Answer / 答案</summary>zwei Wochen / 2 Wochen / zwei Wochen lang</details>
 - Fill the gap / 填空: Laut ___ Bericht wird die Brücke am Montag gesperrt. (der)
   <details><summary>Answer / 答案</summary>dem</details>
 - Find the missing word / 补上缺的词: Die Stadt hat die Meldung noch nicht ___. (bestä…)

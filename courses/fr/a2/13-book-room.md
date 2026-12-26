@@ -68,7 +68,7 @@ Use the conditional je voudrais followed by an infinitive to say politely what y
   <details><summary>Answer / 答案</summary>deux lits / deux / 2 lits</details>
 - Fill the gap / 填空: Est-ce que je ___ avoir cette chambre pour une nuit ? (pouvoir au conditionnel)
   <details><summary>Answer / 答案</summary>pourrais</details>
-- Find the missing word / 补上缺的词: Vous avez une chambre ___ pour ce soir ? (d…)
+- Find the missing word / 补上缺的词: Vous avez une chambre ___ pour ce soir ? (dis…)
   <details><summary>Answer / 答案</summary>disponible</details>
 - Say it, then write it / 先说再写: Politely ask the hotel staff if they could book a room with two beds for three nights. / 礼貌地问酒店工作人员能否帮你预订一间有两张床的客房，住三晚。
   <details><summary>Answer / 答案</summary>Pourriez-vous réserver une chambre avec deux lits pour trois nuits ? / Pourriez-vous me réserver une chambre avec deux lits pour trois nuits, s’il vous plaît ?</details>

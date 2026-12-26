@@ -59,18 +59,18 @@ Ninety lessons over eighteen weeks. Each week is four new lessons and one review
 | 9 | 14 | [Accept or decline an invitation](a2/14-answer-invitation.md) | 接受或婉拒邀请 | Sorry, I can’t come to dinner. I have to work. |
 | 9 | 15 | [A few days away](a2/15-review-travel.md) (review) | 出门几天 | Would you like to join us for dinner at the hotel? |
 | 10 | 16 | [Make a simple phone call](a2/16-make-phone-call.md) | 打个简单电话 | I’ll call her back after work. |
-| 10 | 17 | [Report something lost](a2/17-lost-item.md) | 说丢了东西 | I lost my wallet at the station yesterday. |
+| 10 | 17 | [Report something lost](a2/17-lost-item.md) | 说明自己丢了什么 | I lost my wallet at the station yesterday. |
 | 10 | 18 | [Follow simple instructions](a2/18-follow-recipe.md) | 按步骤做事 | First, cut the tomato. Then put it on the bread. Finally, add cheese. |
 | 10 | 19 | [Understand a notice](a2/19-read-notice.md) | 看懂告示 | You must not enter this room. |
 | 10 | 20 | [Sorting things out](a2/20-review-services.md) (review) | 解决小麻烦 | Could you tell her I lost my bag at the café? |
 | 11 | 21 | [Tell the story of a day out](a2/21-narrate-day-out.md) | 讲述一次外出 | First, we went shopping. Then we saw friends. After that, we came home. |
 | 11 | 22 | [Talk about your childhood](a2/22-describe-childhood.md) | 谈童年 | When I was a child, I used to play outside after school. |
-| 11 | 23 | [Tell key events in your life](a2/23-tell-life-events.md) | 讲人生大事 | I was born in 1998 and moved here two years ago. |
+| 11 | 23 | [Talk about key events in your life](a2/23-tell-life-events.md) | 讲人生大事 | I was born in 1998 and moved here two years ago. |
 | 11 | 24 | [Say what you have done](a2/24-share-experience.md) | 说说做过的事 | Have you ever ridden a horse? |
 | 11 | 25 | [Your own story](a2/25-review-stories.md) (review) | 讲讲自己的故事 | When I was a child, I used to ride horses. |
 | 12 | 26 | [Talk about future plans](a2/26-plan-future.md) | 谈将来的打算 | I’m going to study abroad next year. I’ll apply in two weeks. |
 | 12 | 27 | [Give reasons](a2/27-explain-reasons.md) | 说明理由 | I agree. I think this café is great because it’s quiet. |
-| 12 | 28 | [Thank and apologise](a2/28-thank-apologize.md) | 道谢和道歉 | Thank you for waiting for me. |
+| 12 | 28 | [Say thank you and apologize](a2/28-thank-apologize.md) | 道谢和道歉 | Thank you for waiting for me. |
 | 12 | 29 | [Write a short email](a2/29-write-email.md) | 写一封短邮件 | Dear Mia, I’m writing to share some news. Best wishes, Sam |
 | 12 | 30 | [Keeping in touch](a2/30-review-news.md) (review) | 保持联系 | I’m going to travel by train because the bus is too slow. |
 
@@ -81,7 +81,7 @@ Ninety lessons over eighteen weeks. Each week is four new lessons and one review
 | 13 | 1 | [Tell what happened](b1/01-tell-anecdote.md) | 讲一件发生过的事 | I was walking home when I heard a loud noise. |
 | 13 | 2 | [Say how you feel](b1/02-describe-feelings.md) | 说出自己的感受 | I felt excited about the trip, but the long train ride was boring. |
 | 13 | 3 | [Recount a journey](b1/03-recount-journey.md) | 讲述一次旅行 | Our train had already left when we reached the station. |
-| 13 | 4 | [Tell the story of a film or book](b1/04-summarize-story.md) | 讲一部电影或一本书 | The story is about a nurse who discovers a family secret. |
+| 13 | 4 | [Tell the story of a film or book](b1/04-summarize-story.md) | 概述一部电影或一本书的情节 | The story is about a nurse who discovers a family secret. |
 | 13 | 5 | [Stories from the past](b1/05-review-anecdotes.md) (review) | 聊聊往事 | I was picking up my suitcase when I heard someone shout my name. |
 | 14 | 6 | [Talk about hopes and dreams](b1/06-express-hopes.md) | 说说愿望和梦想 | I’d love to become a nurse because I like helping people. |
 | 14 | 7 | [Talk about how things have changed](b1/07-talk-about-change.md) | 谈变化 | I used to work downtown, but I don’t work there anymore. |
@@ -96,7 +96,7 @@ Ninety lessons over eighteen weeks. Each week is four new lessons and one review
 | 16 | 16 | [Get something repaired](b1/16-arrange-repair.md) | 安排修理 | I’m having my water heater repaired on Thursday. |
 | 16 | 17 | [Suggest a solution](b1/17-suggest-solution.md) | 提出解决办法 | We could postpone the meeting until Thursday. |
 | 16 | 18 | [Make a polite request](b1/18-make-polite-request.md) | 礼貌地请求 | Would you mind sending me a copy of the form? |
-| 16 | 19 | [Explain how something works](b1/19-explain-process.md) | 解释怎么做或怎么运作 | First, the dough is shaped by hand, and then it is baked in an oven. |
+| 16 | 19 | [Explain how something works](b1/19-explain-process.md) | 说明操作步骤或工作原理 | First, the dough is shaped by hand, and then it is baked in an oven. |
 | 16 | 20 | [Getting things done](b1/20-review-workplace.md) (review) | 把事情办好 | Would you mind postponing the meeting until we have the oven repaired? |
 | 17 | 21 | [Give your opinion](b1/21-give-opinion.md) | 发表看法 | In my opinion, the train is more convenient because the station is near my office. |
 | 17 | 22 | [Weigh pros and cons](b1/22-weigh-pros-cons.md) | 权衡利弊 | On the one hand, the bus is cheap. On the other hand, it’s slow. |

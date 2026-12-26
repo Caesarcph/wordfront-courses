@@ -65,7 +65,7 @@ mit 后面要用第三格：mit einem Ausflug，而不是 mit einen Ausflug。La
 – Ja, gern. Könnten Sie uns bitte noch das Formular unterschreiben und zurückschicken?
 
 - What day would Ms Koch like to move the appointment to? Answer in German. / 科赫女士想把预约改到星期几？请用德语回答。
-  <details><summary>Answer / 答案</summary>auf Donnerstag / Auf Donnerstag / Donnerstag</details>
+  <details><summary>Answer / 答案</summary>auf Donnerstag / Donnerstag / auf den Donnerstag</details>
 - Fill the gap / 填空: Wir ___ den Termin auf Donnerstag verschieben. (können, Vorschlag im Konjunktiv II)
   <details><summary>Answer / 答案</summary>könnten</details>
 - Find the missing word / 补上缺的词: Könnten Sie bitte das Formular ___? Hier fehlt noch Ihre Unterschrift. (untersch…)
@@ -80,7 +80,7 @@ mit 后面要用第三格：mit einem Ausflug，而不是 mit einen Ausflug。La
 – Ich esse keinen Käse. Könnte ich stattdessen Zwiebeln nehmen?
 
 - According to Mia, what goes on the dough after it is kneaded? Answer in German. / 米娅说，面团揉好后要在上面放什么？请用德语回答。
-  <details><summary>Answer / 答案</summary>mit Tomaten und Käse / Mit Tomaten und Käse / Tomaten und Käse</details>
+  <details><summary>Answer / 答案</summary>mit Tomaten und Käse / Tomaten und Käse / Käse und Tomaten</details>
 - Fill the gap / 填空: Die Pizza ___ im Ofen gebacken. (werden, Passiv im Präsens)
   <details><summary>Answer / 答案</summary>wird</details>
 - Find the missing word / 补上缺的词: Die Pizza wird im ___ gebacken. (Of…)

@@ -1,4 +1,4 @@
-# Tell key events in your life / 讲人生大事
+# Talk about key events in your life / 讲人生大事
 
 French A2, lesson 23 of 30. Unit: Stories and plans / 经历与打算.
 
@@ -54,7 +54,7 @@ Use the passé composé for past life events: a man says je suis né and a woman
 > Je suis né en 1997 à Lyon. Je suis entré au lycée en 2012. En 2019, j’ai obtenu mon diplôme de droit.
 
 - In what year did the speaker get his law degree? / 说话者哪一年拿到了法学文凭？
-  <details><summary>Answer / 答案</summary>2019 / En 2019 / en 2019</details>
+  <details><summary>Answer / 答案</summary>2019 / en 2019 / deux mille dix-neuf</details>
 - Fill the gap / 填空: Je suis née ___ 1997 à Lyon.
   <details><summary>Answer / 答案</summary>en</details>
 - Find the missing word / 补上缺的词: Ma sœur est ___ en 2001 à Paris. (naître)

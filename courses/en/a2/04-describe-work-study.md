@@ -65,7 +65,7 @@ Use the present perfect for work or study that started in the past and continues
 > I’m a student in Canada. I speak Spanish at home. I have studied French since 2023. I usually study at the library after class.
 
 - What language has the speaker studied since 2023? / 说话者从2023年起一直在学哪种语言？
-  <details><summary>Answer / 答案</summary>French</details>
+  <details><summary>Answer / 答案</summary>French / the speaker has studied French / he has studied French</details>
 - Fill the gap / 填空: My brother has studied French ___ 2023. (for / since)
   <details><summary>Answer / 答案</summary>since</details>
 - Find the missing word / 补上缺的词: I’m a ___. I study English and French. (student / hospital)

@@ -31,7 +31,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 ## Grammar / 语法
 
-Say I agree or I don’t agree to answer someone’s opinion. Give your opinion with I think; you can leave out that. Use because to give a reason, with a subject and a verb after it.
+Say I agree or I don’t agree to respond to someone’s opinion. Give your opinion with I think; you can leave out that. Use because to give a reason, with a subject and a verb after it.
 
 用 I agree 或 I don’t agree 表示你是否同意对方的看法。用 I think 引出自己的看法，后面的 that 可以省略。用 because 引出理由，后面接主语和动词。
 

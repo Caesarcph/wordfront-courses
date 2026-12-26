@@ -63,7 +63,7 @@ I used to work nights 表示“我以前上夜班”，而 I’m used to working
 > I have two years of experience working in a hotel. I’m good at solving problems with reservations. I’d like this position because I can use my French to help customers.
 
 - What language does the person want to use to help customers? / 求职者想用哪种语言帮助顾客？
-  <details><summary>Answer / 答案</summary>French</details>
+  <details><summary>Answer / 答案</summary>French / in French / my French</details>
 - Fill the gap / 填空: I’m good at ___ problems with reservations. (solve)
   <details><summary>Answer / 答案</summary>solving</details>
 - Find the missing word / 补上缺的词: I have two years of ___ working in a hotel. (n, e, p, x, e, r, c, i, e, e)
@@ -76,7 +76,7 @@ I used to work nights 表示“我以前上夜班”，而 I’m used to working
 > Mia: Why would you like to work at our bakery?
 Ben: I love making bread, and I’d like to join your team. I’m used to getting up early, so I’ll be able to start work at five in the morning.
 
-- What time will Ben be able to start work in the morning? / 本早上几点能开始工作？
+- What time will Ben be able to start work in the morning? / 本说他早上几点就能开始工作？
   <details><summary>Answer / 答案</summary>five / at five / five in the morning</details>
 - Fill the gap / 填空: I’m used to ___ up early. (get)
   <details><summary>Answer / 答案</summary>getting</details>

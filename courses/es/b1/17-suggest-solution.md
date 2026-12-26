@@ -31,9 +31,9 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 ## Grammar / 语法
 
-Use ¿Por qué no…? or ¿Y si…? with the present indicative to make a suggestion; use the we form for something you can do together. Podríamos followed by an infinitive is a softer way to suggest an action. To agree, say Me parece una buena idea, or explain a difficulty and suggest an alternative with ¿Y si…?
+Use ¿Por qué no…? or ¿Y si…? with the present indicative to make a suggestion; use the we form for something you can do together. Podríamos followed by an infinitive is a softer way to suggest an action. To agree, say Me parece una buena idea. If you see a problem, explain it and suggest an alternative with ¿Y si…?
 
-用 ¿Por qué no…? 或 ¿Y si…? 加直陈式现在时提出建议；建议大家一起做某事时，动词用第一人称复数。也可以用 Podríamos 加动词原形，语气比较委婉。接受建议时可以说 Me parece una buena idea，也可以先说明困难，再用 ¿Y si…? 提出另一种办法。
+用 ¿Por qué no…? 或 ¿Y si…? 加直陈式现在时提出建议。建议大家一起做某事时，动词用第一人称复数。也可以用 Podríamos 加动词原形，语气比较委婉。接受建议时可以说 Me parece una buena idea。如果觉得有困难，可以先说明原因，再用 ¿Y si…? 提出另一种办法。
 
 **Pattern / 句型:** `¿Por qué no` + `verb in the present, we form / 现在时动词（我们）` + `?`
 

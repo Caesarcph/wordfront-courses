@@ -1,4 +1,4 @@
-# Explain how something works / 解释怎么做或怎么运作
+# Explain how something works / 说明操作步骤或工作原理
 
 French B1, lesson 19 of 30. Unit: Sorting things out / 解决问题.
 
@@ -17,7 +17,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 | on mélange | you mix | 把……混合 |
 | la farine et l’eau | the flour and water | 面粉和水 |
 | puis | then | 然后 |
-| la pâte est pétrie | the dough is kneaded | 面团被揉捏 |
+| la pâte est pétrie | the dough is kneaded | 揉面团 |
 | à la main | by hand | 用手 |
 
 ## Words / 词汇

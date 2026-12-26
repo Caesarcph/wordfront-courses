@@ -53,13 +53,13 @@ Use “Could I have …?” to ask for a ticket politely. A one-way ticket takes
 > A: Could I have a one-way ticket to Montreal, please? B: Of course. A: What time does the next train leave? B: It leaves at noon.
 
 - What time does the next train to Montreal leave? / 下一班去蒙特利尔的火车几点出发？
-  <details><summary>Answer / 答案</summary>noon / at noon</details>
-- Fill the gap / 填空: What time ___ the next train leave?
+  <details><summary>Answer / 答案</summary>noon / at noon / it leaves at noon</details>
+- Fill the gap / 填空: What time ___ the next train leave? (do / does)
   <details><summary>Answer / 答案</summary>does</details>
 - Find the missing word / 补上缺的词: I’m going to Ottawa and back. Could I have a ___ ticket, please? (one-way / round-trip)
   <details><summary>Answer / 答案</summary>round-trip / round trip</details>
 - Say it, then write it / 先说再写: Politely ask for a one-way ticket to Toronto. / 礼貌地要一张去多伦多的单程票。
-  <details><summary>Answer / 答案</summary>Could I have a one-way ticket to Toronto, please? / Could I have a one-way ticket to Toronto? / Could I have a one way ticket to Toronto, please?</details>
+  <details><summary>Answer / 答案</summary>Could I have a one-way ticket to Toronto, please? / Could I have a one-way ticket to Toronto?</details>
 
 ### Second round, in a new situation / 第二轮：换一个情境
 

@@ -61,7 +61,7 @@ Use the past simple to talk about things that happened. The past forms of go, se
 > Yesterday, my brother and I went to the zoo. First, we saw two elephants. Then we had a picnic. After that, we came home by bus.
 
 - What did the speaker and their brother see first at the zoo? / 说话者和哥哥在动物园最先看到了什么？
-  <details><summary>Answer / 答案</summary>two elephants / elephants</details>
+  <details><summary>Answer / 答案</summary>two elephants / elephants / 2 elephants</details>
 - Fill the gap / 填空: First, we ___ to the zoo. Then we saw an elephant. (go)
   <details><summary>Answer / 答案</summary>went</details>
 - Find the missing word / 补上缺的词: At the zoo, we saw an ___ with big ears and a long nose.

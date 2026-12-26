@@ -33,7 +33,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 
 ## Grammar / 语法
 
-Say I agree or I don’t agree to answer someone’s opinion. Give your opinion with I think; you can leave out that. Use because to give a reason, with a subject and a verb after it.
+Say I agree or I don’t agree to respond to someone’s opinion. Give your opinion with I think; you can leave out that. Use because to give a reason, with a subject and a verb after it.
 
 用 I agree 或 I don’t agree 表示你是否同意对方的看法。用 I think 引出自己的看法，后面的 that 可以省略。用 because 引出理由，后面接主语和动词。
 
@@ -58,7 +58,7 @@ Best wishes,
 Ben
 
 - What day is Ben going to apply for a passport? Answer in English. / 本打算星期几申请护照？请用英语回答。
-  <details><summary>Answer / 答案</summary>Monday / on Monday</details>
+  <details><summary>Answer / 答案</summary>Monday / on Monday / he’s going to apply on Monday</details>
 - Fill the gap / 填空: Thank you for ___ for me at the station. (wait / waiting)
   <details><summary>Answer / 答案</summary>waiting</details>
 - Find the missing word / 补上缺的词: I’m going to apply for a ___ before I travel abroad. (passport / reply)

@@ -25,7 +25,7 @@ With audio and answer checking on the site: [English](https://wordfront.ca/learn
 |---|---|---|---|---|
 | **dentro de** | /ˈdentɾo de/ | in (a period of time) | 在……之后 | Voy a empezar las clases dentro de dos semanas.<br>I'm going to start classes in two weeks.<br>两周后我要开始上课。 |
 | **el año que viene** | /el ˈaɲo ke ˈbjene/ | next year | 明年 | Estudiaré medicina el año que viene.<br>I'll study medicine next year.<br>我明年将学习医学。 |
-| **pronto** | /ˈpɾonto/ | soon | 很快；不久 | Mi hermana va a terminar sus estudios pronto.<br>My sister is going to finish her studies soon.<br>我的姐妹很快就要完成学业了。 |
+| **pronto** | /ˈpɾonto/ | soon | 很快；不久 | Mi hermana va a terminar sus estudios pronto.<br>My sister is going to finish her studies soon.<br>我姐姐很快就要完成学业了。 |
 | **casarse** | /kaˈsaɾse/ | to get married | 结婚 | Ana y Luis van a casarse en verano.<br>Ana and Luis are going to get married in the summer.<br>安娜和路易斯打算夏天结婚。 |
 | **la boda** (pl. bodas) | /ˈboda/ | wedding | 婚礼 | La boda será en la playa.<br>The wedding will be on the beach.<br>婚礼将在海滩上举行。 |
 | **organizar** | /oɾɡaniˈsaɾ/ | to organize | 组织；筹备 | Vamos a organizar una fiesta para toda la familia.<br>We're going to organize a party for the whole family.<br>我们打算为全家人举办一场聚会。 |
@@ -76,7 +76,7 @@ Use the present tense of ir + a + infinitive to describe a plan, or use the simp
 > Mi hermana va a graduarse dentro de un mes. El año que viene trabajará en una empresa en Madrid. Yo estudiaré medicina en México.
 
 - What will the speaker study next year? Answer in Spanish. / 说话的人明年将学习什么？用西班牙语回答。
-  <details><summary>Answer / 答案</summary>medicina / Medicina</details>
+  <details><summary>Answer / 答案</summary>medicina / medicina en México / estudiará medicina</details>
 - Fill the gap / 填空: El año que viene mi hermana ___ en Madrid. (trabajaré o trabajará)
   <details><summary>Answer / 答案</summary>trabajará</details>
 - Find the missing word / 补上缺的词: Voy a ___ para comprar un apartamento. (ahorrar o casarme)

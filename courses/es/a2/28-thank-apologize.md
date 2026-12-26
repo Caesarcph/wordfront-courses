@@ -1,4 +1,4 @@
-# Thank and apologise / 道谢和道歉
+# Say thank you and apologize / 道谢和道歉
 
 Spanish A2, lesson 28 of 30. Unit: Stories and plans / 经历与打算.
 
