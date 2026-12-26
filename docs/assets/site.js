@@ -28,7 +28,8 @@
   // ----- counting -----
   // At wordfront.ca only: one is added to a daily total for this page's language and the kind of site the reader came
   // from. Nothing is stored here, nothing identifies anybody, and a browser that asks not to be tracked is not counted.
-  if (location.hostname === 'wordfront.ca' && navigator.doNotTrack !== '1' && !navigator.globalPrivacyControl) (function () {
+  if (location.hostname === 'wordfront.ca' && navigator.doNotTrack !== '1' && !navigator.globalPrivacyControl
+    && !navigator.webdriver) (function () { // nor are browsers driven by a program, our own checks among them
     var known = ['google', 'bing', 'youtube', 'tiktok', 'xiaohongshu', 'bilibili', 'reddit', 'instagram', 'facebook', 'discord'];
     var from = 'direct';
     try {
