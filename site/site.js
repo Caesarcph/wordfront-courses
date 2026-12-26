@@ -81,7 +81,11 @@
     event.preventDefault();
     var given = plain(form.elements.a.value, form.elements.a.lang);
     if (!given) { form.elements.a.focus(); return; }
-    var right = JSON.parse(form.getAttribute('data-answers')).some(function (a) { return plain(a, form.elements.a.lang) === given; });
+    // A gap is answered by the missing words or by the whole sentence. The hint in brackets after it is not part of it.
+    var line = form.querySelector('.stem .tl'), stem = line ? line.textContent.replace(/\s*\([^()_]*\)\s*$/, '') : '';
+    var right = JSON.parse(form.getAttribute('data-answers')).some(function (a) {
+      return [a].concat(stem.indexOf('___') < 0 ? [] : [stem.replace('___', function () { return a; })]).some(function (said) { return plain(said, form.elements.a.lang) === given; });
+    });
     form.classList.toggle('is-right', right);
     form.classList.add('answered');
   });
