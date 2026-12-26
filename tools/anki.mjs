@@ -17,7 +17,7 @@ const LEVELS = ['a1', 'a2', 'b1'], ORDER = ['fr', 'en', 'es', 'de'];
 const esc = v => String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const number = text => parseInt(createHash('sha1').update(text).digest('hex').slice(0, 11), 16); // 44 bits: a safe integer
 const headword = w => (w.article ? w.article + (/[’']$/.test(w.article) ? '' : ' ') : '') + w.headword;
-const STAMP = 1798329600; // a fixed time, so the same data gives the same deck; raise it when the text changes, or Anki keeps the old cards
+const STAMP = 1798416000; // a fixed time, so the same data gives the same deck; raise it when the text changes, or Anki keeps the old cards
 
 function zip(entries) {
   const parts = [], index = []; let at = 0;
